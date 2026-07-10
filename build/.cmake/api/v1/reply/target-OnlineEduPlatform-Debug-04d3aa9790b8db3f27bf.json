@@ -317,11 +317,11 @@
 	"dependencies" : 
 	[
 		{
-			"backtrace" : 0,
-			"id" : "OnlineEduPlatform_autogen::@6890427a1f51a3e7e1df"
+			"id" : "OnlineEduPlatform_autogen_timestamp_deps::@6890427a1f51a3e7e1df"
 		},
 		{
-			"id" : "OnlineEduPlatform_autogen_timestamp_deps::@6890427a1f51a3e7e1df"
+			"backtrace" : 0,
+			"id" : "OnlineEduPlatform_autogen::@6890427a1f51a3e7e1df"
 		}
 	],
 	"id" : "OnlineEduPlatform::@6890427a1f51a3e7e1df",
