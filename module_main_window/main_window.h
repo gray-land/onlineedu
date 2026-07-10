@@ -1,0 +1,36 @@
+#ifndef MAIN_WINDOW_H
+#define MAIN_WINDOW_H
+
+#include <QMainWindow>
+#include "global_def.h"
+
+namespace Ui {
+class MainWindow;
+}
+
+class MainWindow : public QMainWindow {
+    Q_OBJECT
+
+public:
+    explicit MainWindow(QWidget *parent = nullptr);
+    ~MainWindow();
+    void setUserInfo(const UserInfo& user);
+
+private slots:
+    void on_createBtn_clicked();
+    void on_editBtn_clicked();
+    void on_deleteBtn_clicked();
+    void on_approveBtn_clicked();
+    void on_rejectBtn_clicked();
+    void on_refreshBtn_clicked();
+
+private:
+    void loadCourses();
+    void setupTable();
+    void updateButtonsVisibility();
+
+    Ui::MainWindow *ui;
+    UserInfo m_user;
+};
+
+#endif // MAIN_WINDOW_H

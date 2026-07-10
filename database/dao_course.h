@@ -10,8 +10,12 @@ public:
     bool addCourse(const CourseInfo& course);
     QList<CourseInfo> queryCourseList();
     QList<CourseInfo> queryCourseByTeacher(int teacher_id);
+    QList<CourseInfo> queryApprovedCourses();
     CourseInfo queryCourseById(int course_id);
+    bool updateCourse(const CourseInfo& course);
+    bool deleteCourse(int course_id);
     bool bindTeacher(int course_id, int teacher_id);
+    bool updateCourseStatus(int course_id, int status);
 };
 
 #endif // DAO_COURSE_H

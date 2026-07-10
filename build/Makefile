@@ -178,6 +178,174 @@ OnlineEduPlatform_autogen/mocs_compilation.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.s
 .PHONY : OnlineEduPlatform_autogen/mocs_compilation.cpp.s
 
+base_tool/file_util.obj: base_tool/file_util.cpp.obj
+.PHONY : base_tool/file_util.obj
+
+# target to build an object file
+base_tool/file_util.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/base_tool/file_util.cpp.obj
+.PHONY : base_tool/file_util.cpp.obj
+
+base_tool/file_util.i: base_tool/file_util.cpp.i
+.PHONY : base_tool/file_util.i
+
+# target to preprocess a source file
+base_tool/file_util.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/base_tool/file_util.cpp.i
+.PHONY : base_tool/file_util.cpp.i
+
+base_tool/file_util.s: base_tool/file_util.cpp.s
+.PHONY : base_tool/file_util.s
+
+# target to generate assembly for a file
+base_tool/file_util.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/base_tool/file_util.cpp.s
+.PHONY : base_tool/file_util.cpp.s
+
+base_tool/msg_encode.obj: base_tool/msg_encode.cpp.obj
+.PHONY : base_tool/msg_encode.obj
+
+# target to build an object file
+base_tool/msg_encode.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/base_tool/msg_encode.cpp.obj
+.PHONY : base_tool/msg_encode.cpp.obj
+
+base_tool/msg_encode.i: base_tool/msg_encode.cpp.i
+.PHONY : base_tool/msg_encode.i
+
+# target to preprocess a source file
+base_tool/msg_encode.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/base_tool/msg_encode.cpp.i
+.PHONY : base_tool/msg_encode.cpp.i
+
+base_tool/msg_encode.s: base_tool/msg_encode.cpp.s
+.PHONY : base_tool/msg_encode.s
+
+# target to generate assembly for a file
+base_tool/msg_encode.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/base_tool/msg_encode.cpp.s
+.PHONY : base_tool/msg_encode.cpp.s
+
+database/dao_course.obj: database/dao_course.cpp.obj
+.PHONY : database/dao_course.obj
+
+# target to build an object file
+database/dao_course.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/database/dao_course.cpp.obj
+.PHONY : database/dao_course.cpp.obj
+
+database/dao_course.i: database/dao_course.cpp.i
+.PHONY : database/dao_course.i
+
+# target to preprocess a source file
+database/dao_course.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/database/dao_course.cpp.i
+.PHONY : database/dao_course.cpp.i
+
+database/dao_course.s: database/dao_course.cpp.s
+.PHONY : database/dao_course.s
+
+# target to generate assembly for a file
+database/dao_course.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/database/dao_course.cpp.s
+.PHONY : database/dao_course.cpp.s
+
+database/dao_danmu.obj: database/dao_danmu.cpp.obj
+.PHONY : database/dao_danmu.obj
+
+# target to build an object file
+database/dao_danmu.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/database/dao_danmu.cpp.obj
+.PHONY : database/dao_danmu.cpp.obj
+
+database/dao_danmu.i: database/dao_danmu.cpp.i
+.PHONY : database/dao_danmu.i
+
+# target to preprocess a source file
+database/dao_danmu.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/database/dao_danmu.cpp.i
+.PHONY : database/dao_danmu.cpp.i
+
+database/dao_danmu.s: database/dao_danmu.cpp.s
+.PHONY : database/dao_danmu.s
+
+# target to generate assembly for a file
+database/dao_danmu.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/database/dao_danmu.cpp.s
+.PHONY : database/dao_danmu.cpp.s
+
+database/dao_homework.obj: database/dao_homework.cpp.obj
+.PHONY : database/dao_homework.obj
+
+# target to build an object file
+database/dao_homework.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/database/dao_homework.cpp.obj
+.PHONY : database/dao_homework.cpp.obj
+
+database/dao_homework.i: database/dao_homework.cpp.i
+.PHONY : database/dao_homework.i
+
+# target to preprocess a source file
+database/dao_homework.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/database/dao_homework.cpp.i
+.PHONY : database/dao_homework.cpp.i
+
+database/dao_homework.s: database/dao_homework.cpp.s
+.PHONY : database/dao_homework.s
+
+# target to generate assembly for a file
+database/dao_homework.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/database/dao_homework.cpp.s
+.PHONY : database/dao_homework.cpp.s
+
+database/dao_user.obj: database/dao_user.cpp.obj
+.PHONY : database/dao_user.obj
+
+# target to build an object file
+database/dao_user.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/database/dao_user.cpp.obj
+.PHONY : database/dao_user.cpp.obj
+
+database/dao_user.i: database/dao_user.cpp.i
+.PHONY : database/dao_user.i
+
+# target to preprocess a source file
+database/dao_user.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/database/dao_user.cpp.i
+.PHONY : database/dao_user.cpp.i
+
+database/dao_user.s: database/dao_user.cpp.s
+.PHONY : database/dao_user.s
+
+# target to generate assembly for a file
+database/dao_user.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/database/dao_user.cpp.s
+.PHONY : database/dao_user.cpp.s
+
+database/db_manager.obj: database/db_manager.cpp.obj
+.PHONY : database/db_manager.obj
+
+# target to build an object file
+database/db_manager.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/database/db_manager.cpp.obj
+.PHONY : database/db_manager.cpp.obj
+
+database/db_manager.i: database/db_manager.cpp.i
+.PHONY : database/db_manager.i
+
+# target to preprocess a source file
+database/db_manager.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/database/db_manager.cpp.i
+.PHONY : database/db_manager.cpp.i
+
+database/db_manager.s: database/db_manager.cpp.s
+.PHONY : database/db_manager.s
+
+# target to generate assembly for a file
+database/db_manager.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/database/db_manager.cpp.s
+.PHONY : database/db_manager.cpp.s
+
 main.obj: main.cpp.obj
 .PHONY : main.obj
 
@@ -202,6 +370,126 @@ main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/main.cpp.s
 .PHONY : main.cpp.s
 
+module_course_mgr/course_create_dialog.obj: module_course_mgr/course_create_dialog.cpp.obj
+.PHONY : module_course_mgr/course_create_dialog.obj
+
+# target to build an object file
+module_course_mgr/course_create_dialog.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_create_dialog.cpp.obj
+.PHONY : module_course_mgr/course_create_dialog.cpp.obj
+
+module_course_mgr/course_create_dialog.i: module_course_mgr/course_create_dialog.cpp.i
+.PHONY : module_course_mgr/course_create_dialog.i
+
+# target to preprocess a source file
+module_course_mgr/course_create_dialog.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_create_dialog.cpp.i
+.PHONY : module_course_mgr/course_create_dialog.cpp.i
+
+module_course_mgr/course_create_dialog.s: module_course_mgr/course_create_dialog.cpp.s
+.PHONY : module_course_mgr/course_create_dialog.s
+
+# target to generate assembly for a file
+module_course_mgr/course_create_dialog.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_create_dialog.cpp.s
+.PHONY : module_course_mgr/course_create_dialog.cpp.s
+
+module_course_mgr/course_service.obj: module_course_mgr/course_service.cpp.obj
+.PHONY : module_course_mgr/course_service.obj
+
+# target to build an object file
+module_course_mgr/course_service.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_service.cpp.obj
+.PHONY : module_course_mgr/course_service.cpp.obj
+
+module_course_mgr/course_service.i: module_course_mgr/course_service.cpp.i
+.PHONY : module_course_mgr/course_service.i
+
+# target to preprocess a source file
+module_course_mgr/course_service.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_service.cpp.i
+.PHONY : module_course_mgr/course_service.cpp.i
+
+module_course_mgr/course_service.s: module_course_mgr/course_service.cpp.s
+.PHONY : module_course_mgr/course_service.s
+
+# target to generate assembly for a file
+module_course_mgr/course_service.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_service.cpp.s
+.PHONY : module_course_mgr/course_service.cpp.s
+
+module_login/login_verify.obj: module_login/login_verify.cpp.obj
+.PHONY : module_login/login_verify.obj
+
+# target to build an object file
+module_login/login_verify.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_login/login_verify.cpp.obj
+.PHONY : module_login/login_verify.cpp.obj
+
+module_login/login_verify.i: module_login/login_verify.cpp.i
+.PHONY : module_login/login_verify.i
+
+# target to preprocess a source file
+module_login/login_verify.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_login/login_verify.cpp.i
+.PHONY : module_login/login_verify.cpp.i
+
+module_login/login_verify.s: module_login/login_verify.cpp.s
+.PHONY : module_login/login_verify.s
+
+# target to generate assembly for a file
+module_login/login_verify.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_login/login_verify.cpp.s
+.PHONY : module_login/login_verify.cpp.s
+
+module_login/login_window.obj: module_login/login_window.cpp.obj
+.PHONY : module_login/login_window.obj
+
+# target to build an object file
+module_login/login_window.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_login/login_window.cpp.obj
+.PHONY : module_login/login_window.cpp.obj
+
+module_login/login_window.i: module_login/login_window.cpp.i
+.PHONY : module_login/login_window.i
+
+# target to preprocess a source file
+module_login/login_window.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_login/login_window.cpp.i
+.PHONY : module_login/login_window.cpp.i
+
+module_login/login_window.s: module_login/login_window.cpp.s
+.PHONY : module_login/login_window.s
+
+# target to generate assembly for a file
+module_login/login_window.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_login/login_window.cpp.s
+.PHONY : module_login/login_window.cpp.s
+
+module_main_window/main_window.obj: module_main_window/main_window.cpp.obj
+.PHONY : module_main_window/main_window.obj
+
+# target to build an object file
+module_main_window/main_window.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj
+.PHONY : module_main_window/main_window.cpp.obj
+
+module_main_window/main_window.i: module_main_window/main_window.cpp.i
+.PHONY : module_main_window/main_window.i
+
+# target to preprocess a source file
+module_main_window/main_window.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.i
+.PHONY : module_main_window/main_window.cpp.i
+
+module_main_window/main_window.s: module_main_window/main_window.cpp.s
+.PHONY : module_main_window/main_window.s
+
+# target to generate assembly for a file
+module_main_window/main_window.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.s
+.PHONY : module_main_window/main_window.cpp.s
+
 # Help Target
 help:
 	@echo The following are some of the valid targets for this Makefile:
@@ -216,9 +504,45 @@ help:
 	@echo ... OnlineEduPlatform_autogen/mocs_compilation.obj
 	@echo ... OnlineEduPlatform_autogen/mocs_compilation.i
 	@echo ... OnlineEduPlatform_autogen/mocs_compilation.s
+	@echo ... base_tool/file_util.obj
+	@echo ... base_tool/file_util.i
+	@echo ... base_tool/file_util.s
+	@echo ... base_tool/msg_encode.obj
+	@echo ... base_tool/msg_encode.i
+	@echo ... base_tool/msg_encode.s
+	@echo ... database/dao_course.obj
+	@echo ... database/dao_course.i
+	@echo ... database/dao_course.s
+	@echo ... database/dao_danmu.obj
+	@echo ... database/dao_danmu.i
+	@echo ... database/dao_danmu.s
+	@echo ... database/dao_homework.obj
+	@echo ... database/dao_homework.i
+	@echo ... database/dao_homework.s
+	@echo ... database/dao_user.obj
+	@echo ... database/dao_user.i
+	@echo ... database/dao_user.s
+	@echo ... database/db_manager.obj
+	@echo ... database/db_manager.i
+	@echo ... database/db_manager.s
 	@echo ... main.obj
 	@echo ... main.i
 	@echo ... main.s
+	@echo ... module_course_mgr/course_create_dialog.obj
+	@echo ... module_course_mgr/course_create_dialog.i
+	@echo ... module_course_mgr/course_create_dialog.s
+	@echo ... module_course_mgr/course_service.obj
+	@echo ... module_course_mgr/course_service.i
+	@echo ... module_course_mgr/course_service.s
+	@echo ... module_login/login_verify.obj
+	@echo ... module_login/login_verify.i
+	@echo ... module_login/login_verify.s
+	@echo ... module_login/login_window.obj
+	@echo ... module_login/login_window.i
+	@echo ... module_login/login_window.s
+	@echo ... module_main_window/main_window.obj
+	@echo ... module_main_window/main_window.i
+	@echo ... module_main_window/main_window.s
 .PHONY : help
 
 
