@@ -1,0 +1,88 @@
+#include "dao_course.h"
+#include <QSqlQuery>
+
+bool DaoCourse::addCourse(const CourseInfo& course) {
+    QSqlQuery query;
+    query.prepare("INSERT INTO t_course (course_name, teacher_id, course_desc, "
+                  "cover_img, price, total_hour, status) "
+                  "VALUES (?, ?, ?, ?, ?, ?, ?)");
+    query.addBindValue(course.course_name);
+    query.addBindValue(course.teacher_id);
+    query.addBindValue(course.course_desc);
+    query.addBindValue(course.cover_img);
+    query.addBindValue(course.price);
+    query.addBindValue(course.total_hour);
+    query.addBindValue(course.status);
+    return query.exec();
+}
+
+QList<CourseInfo> DaoCourse::queryCourseList() {
+    QList<CourseInfo> list;
+    QSqlQuery query("SELECT course_id, course_name, teacher_id, course_desc, "
+                    "cover_img, price, total_hour, status FROM t_course");
+    while (query.next()) {
+        CourseInfo course;
+        course.course_id = query.value(0).toInt();
+        course.course_name = query.value(1).toString();
+        course.teacher_id = query.value(2).toInt();
+        course.course_desc = query.value(3).toString();
+        course.cover_img = query.value(4).toString();
+        course.price = query.value(5).toDouble();
+        course.total_hour = query.value(6).toInt();
+        course.status = query.value(7).toInt();
+        list.append(course);
+    }
+    return list;
+}
+
+QList<CourseInfo> DaoCourse::queryCourseByTeacher(int teacher_id) {
+    QList<CourseInfo> list;
+    QSqlQuery query;
+    query.prepare("SELECT course_id, course_name, teacher_id, course_desc, "
+                  "cover_img, price, total_hour, status "
+                  "FROM t_course WHERE teacher_id = ?");
+    query.addBindValue(teacher_id);
+    if (query.exec()) {
+        while (query.next()) {
+            CourseInfo course;
+            course.course_id = query.value(0).toInt();
+            course.course_name = query.value(1).toString();
+            course.teacher_id = query.value(2).toInt();
+            course.course_desc = query.value(3).toString();
+            course.cover_img = query.value(4).toString();
+            course.price = query.value(5).toDouble();
+            course.total_hour = query.value(6).toInt();
+            course.status = query.value(7).toInt();
+            list.append(course);
+        }
+    }
+    return list;
+}
+
+CourseInfo DaoCourse::queryCourseById(int course_id) {
+    CourseInfo course;
+    QSqlQuery query;
+    query.prepare("SELECT course_id, course_name, teacher_id, course_desc, "
+                  "cover_img, price, total_hour, status "
+                  "FROM t_course WHERE course_id = ?");
+    query.addBindValue(course_id);
+    if (query.exec() && query.next()) {
+        course.course_id = query.value(0).toInt();
+        course.course_name = query.value(1).toString();
+        course.teacher_id = query.value(2).toInt();
+        course.course_desc = query.value(3).toString();
+        course.cover_img = query.value(4).toString();
+        course.price = query.value(5).toDouble();
+        course.total_hour = query.value(6).toInt();
+        course.status = query.value(7).toInt();
+    }
+    return course;
+}
+
+bool DaoCourse::bindTeacher(int course_id, int teacher_id) {
+    QSqlQuery query;
+    query.prepare("UPDATE t_course SET teacher_id = ? WHERE course_id = ?");
+    query.addBindValue(teacher_id);
+    query.addBindValue(course_id);
+    return query.exec();
+}

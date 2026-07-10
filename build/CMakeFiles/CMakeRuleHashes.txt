@@ -1,0 +1,2 @@
+# Hashes of file build rules.
+72675d5413daf870f6716f5da83e245c OnlineEduPlatform_autogen/timestamp

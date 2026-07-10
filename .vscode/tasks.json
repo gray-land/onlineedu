@@ -1,0 +1,37 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "cmake build",
+            "type": "shell",
+            "command": "D:\\Qt\\Tools\\CMake_64\\bin\\cmake.exe",
+            "args": [
+                "--build",
+                "build"
+            ],
+            "options": {
+                "cwd": "${workspaceFolder}"
+            },
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": [
+                "$gcc"
+            ]
+        },
+        {
+            "label": "run app",
+            "type": "shell",
+            "command": "${workspaceFolder}/build/OnlineEduPlatform.exe",
+            "args": [],
+            "options": {
+                "cwd": "${workspaceFolder}/build",
+                "env": {
+                    "PATH": "D:\\Qt\\6.11.1\\mingw_64\\bin;${env:PATH}"
+                }
+            },
+            "dependsOn": "cmake build"
+        }
+    ]
+}

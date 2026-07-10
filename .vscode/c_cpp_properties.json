@@ -1,0 +1,20 @@
+{
+    "configurations": [
+        {
+            "name": "Qt-MinGW",
+            "intelliSenseMode": "windows-gcc-x64",
+            "compilerPath": "D:/Qt/6.5.0/mingw_64/bin/g++.exe",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "D:/Qt/6.5.0/mingw_64/include",
+                "D:/Qt/6.5.0/mingw_64/include/QtCore",
+                "D:/Qt/6.5.0/mingw_64/include/QtGui",
+                "D:/Qt/6.5.0/mingw_64/include/QtWidgets"
+            ],
+            "defines": []
+        }
+    ],
+    "version": 4
+}

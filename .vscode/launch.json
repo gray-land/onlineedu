@@ -1,0 +1,22 @@
+{
+    "version": "0.2.0",
+    "configurations": [
+        {
+            "name": "Qt启动",
+            "type": "cppvsdbg",
+            "request": "launch",
+            "program": "${workspaceFolder}/build/OnlineEduPlatform.exe",
+            "args": [],
+            "stopAtEntry": false,
+            "cwd": "${workspaceFolder}/build",
+            "environment": [
+                {
+                    "name": "PATH",
+                    "value": "D:\\Qt\\6.11.1\\mingw_64\\bin;${env:PATH}"
+                }
+            ],
+            "externalConsole": false,
+            "preLaunchTask": "cmake build"
+        }
+    ]
+}

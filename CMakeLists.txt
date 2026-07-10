@@ -1,0 +1,38 @@
+cmake_minimum_required(VERSION 3.20)
+project(OnlineEduPlatform)
+
+set(CMAKE_CXX_STANDARD 17)
+set(CMAKE_CXX_STANDARD_REQUIRED ON)
+
+set(CMAKE_INCLUDE_CURRENT_DIR ON)
+set(CMAKE_AUTOMOC ON)
+set(CMAKE_AUTOUIC ON)
+set(CMAKE_AUTORCC ON)
+
+set(Qt6_DIR "D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6" CACHE PATH "Qt6 installation directory")
+
+find_package(Qt6 REQUIRED COMPONENTS
+    Widgets
+    Sql
+)
+
+add_executable(OnlineEduPlatform
+    main.cpp
+    base_tool/file_util.cpp
+    base_tool/msg_encode.cpp
+    database/db_manager.cpp
+    database/dao_user.cpp
+    database/dao_course.cpp
+    database/dao_homework.cpp
+    database/dao_danmu.cpp
+)
+
+target_link_libraries(OnlineEduPlatform PRIVATE
+    Qt6::Widgets
+    Qt6::Sql
+)
+
+target_include_directories(OnlineEduPlatform PRIVATE
+    ${CMAKE_CURRENT_SOURCE_DIR}/base_tool
+    ${CMAKE_CURRENT_SOURCE_DIR}/database
+)

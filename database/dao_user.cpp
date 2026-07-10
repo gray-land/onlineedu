@@ -1,0 +1,62 @@
+#include "dao_user.h"
+#include <QSqlQuery>
+#include <QSqlError>
+
+bool DaoUser::login(const QString& username, const QString& password) {
+    QSqlQuery query;
+    query.prepare("SELECT COUNT(*) FROM t_user WHERE username = ? AND password = ? AND status = 1");
+    query.addBindValue(username);
+    query.addBindValue(password);
+    if (query.exec() && query.next()) {
+        return query.value(0).toInt() > 0;
+    }
+    return false;
+}
+
+bool DaoUser::registerUser(const QString& username, const QString& password,
+                           const QString& real_name, const QString& phone,
+                           UserRole role) {
+    QSqlQuery query;
+    query.prepare("INSERT INTO t_user (username, password, real_name, phone, role) "
+                  "VALUES (?, ?, ?, ?, ?)");
+    query.addBindValue(username);
+    query.addBindValue(password);
+    query.addBindValue(real_name);
+    query.addBindValue(phone);
+    query.addBindValue(static_cast<int>(role));
+    return query.exec();
+}
+
+UserInfo DaoUser::queryUserInfo(int user_id) {
+    UserInfo info;
+    QSqlQuery query;
+    query.prepare("SELECT user_id, username, real_name, phone, role, status "
+                  "FROM t_user WHERE user_id = ?");
+    query.addBindValue(user_id);
+    if (query.exec() && query.next()) {
+        info.user_id = query.value(0).toInt();
+        info.username = query.value(1).toString();
+        info.real_name = query.value(2).toString();
+        info.phone = query.value(3).toString();
+        info.role = static_cast<UserRole>(query.value(4).toInt());
+        info.status = query.value(5).toInt();
+    }
+    return info;
+}
+
+UserInfo DaoUser::queryUserInfoByUsername(const QString& username) {
+    UserInfo info;
+    QSqlQuery query;
+    query.prepare("SELECT user_id, username, real_name, phone, role, status "
+                  "FROM t_user WHERE username = ?");
+    query.addBindValue(username);
+    if (query.exec() && query.next()) {
+        info.user_id = query.value(0).toInt();
+        info.username = query.value(1).toString();
+        info.real_name = query.value(2).toString();
+        info.phone = query.value(3).toString();
+        info.role = static_cast<UserRole>(query.value(4).toInt());
+        info.status = query.value(5).toInt();
+    }
+    return info;
+}
