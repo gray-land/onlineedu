@@ -50,7 +50,7 @@
 			{
 				"command" : 1,
 				"file" : 0,
-				"line" : 30,
+				"line" : 32,
 				"parent" : 0
 			},
 			{
@@ -172,7 +172,7 @@
 			{
 				"command" : 7,
 				"file" : 0,
-				"line" : 35,
+				"line" : 37,
 				"parent" : 0
 			}
 		]
@@ -254,6 +254,10 @@
 					"path" : "D:/OnlineEduPlatform/database"
 				},
 				{
+					"backtrace" : 25,
+					"path" : "D:/OnlineEduPlatform/module_login"
+				},
+				{
 					"backtrace" : 2,
 					"isSystem" : true,
 					"path" : "D:/Qt/6.11.1/mingw_64/include/QtWidgets"
@@ -304,7 +308,9 @@
 				5,
 				6,
 				7,
-				8
+				8,
+				9,
+				10
 			]
 		}
 	],
@@ -409,21 +415,23 @@
 				5,
 				6,
 				7,
-				8
+				8,
+				9,
+				10
 			]
 		},
 		{
 			"name" : "",
 			"sourceIndexes" : 
 			[
-				9
+				11
 			]
 		},
 		{
 			"name" : "CMake Rules",
 			"sourceIndexes" : 
 			[
-				10
+				12
 			]
 		}
 	],
@@ -482,6 +490,18 @@
 			"backtrace" : 1,
 			"compileGroupIndex" : 0,
 			"path" : "database/dao_danmu.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "module_login/login_verify.cpp",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 1,
+			"compileGroupIndex" : 0,
+			"path" : "module_login/login_window.cpp",
 			"sourceGroupIndex" : 0
 		},
 		{

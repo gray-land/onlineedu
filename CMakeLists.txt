@@ -25,6 +25,8 @@ add_executable(OnlineEduPlatform
     database/dao_course.cpp
     database/dao_homework.cpp
     database/dao_danmu.cpp
+    module_login/login_verify.cpp
+    module_login/login_window.cpp
 )
 
 target_link_libraries(OnlineEduPlatform PRIVATE
@@ -35,4 +37,5 @@ target_link_libraries(OnlineEduPlatform PRIVATE
 target_include_directories(OnlineEduPlatform PRIVATE
     ${CMAKE_CURRENT_SOURCE_DIR}/base_tool
     ${CMAKE_CURRENT_SOURCE_DIR}/database
+    ${CMAKE_CURRENT_SOURCE_DIR}/module_login
 )

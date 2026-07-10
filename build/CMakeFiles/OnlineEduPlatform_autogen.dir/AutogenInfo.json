@@ -374,6 +374,18 @@
 			"MU",
 			"BL3K65LMA5/moc_db_manager.cpp",
 			null
+		],
+		[
+			"D:/OnlineEduPlatform/module_login/login_verify.h",
+			"MU",
+			"3KXCMP2CNS/moc_login_verify.cpp",
+			null
+		],
+		[
+			"D:/OnlineEduPlatform/module_login/login_window.h",
+			"MU",
+			"3KXCMP2CNS/moc_login_window.cpp",
+			null
 		]
 	],
 	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
@@ -406,6 +418,7 @@
 		"D:/OnlineEduPlatform",
 		"D:/OnlineEduPlatform/base_tool",
 		"D:/OnlineEduPlatform/database",
+		"D:/OnlineEduPlatform/module_login",
 		"D:/Qt/6.11.1/mingw_64/include/QtWidgets",
 		"D:/Qt/6.11.1/mingw_64/include",
 		"D:/Qt/6.11.1/mingw_64/include/QtCore",
@@ -459,7 +472,9 @@
 		[ "D:/OnlineEduPlatform/database/dao_homework.cpp", "MU", null ],
 		[ "D:/OnlineEduPlatform/database/dao_user.cpp", "MU", null ],
 		[ "D:/OnlineEduPlatform/database/db_manager.cpp", "MU", null ],
-		[ "D:/OnlineEduPlatform/main.cpp", "MU", null ]
+		[ "D:/OnlineEduPlatform/main.cpp", "MU", null ],
+		[ "D:/OnlineEduPlatform/module_login/login_verify.cpp", "MU", null ],
+		[ "D:/OnlineEduPlatform/module_login/login_window.cpp", "MU", null ]
 	],
 	"UIC_OPTIONS" : [],
 	"UIC_SEARCH_PATHS" : [],

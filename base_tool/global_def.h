@@ -4,9 +4,9 @@
 #include <QString>
 
 enum class UserRole {
-    Teacher,
-    Student,
-    Admin
+    Student = 0,
+    Admin = 1,
+    Teacher = 2
 };
 
 enum class MsgType {

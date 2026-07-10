@@ -53,7 +53,7 @@ build CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilatio
   DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
   DEP_FILE = CMakeFiles\OnlineEduPlatform.dir\OnlineEduPlatform_autogen\mocs_compilation.cpp.obj.d
   FLAGS = -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17
-  INCLUDES = -ID:/OnlineEduPlatform/build -ID:/OnlineEduPlatform -ID:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/include -ID:/OnlineEduPlatform/base_tool -ID:/OnlineEduPlatform/database -isystem D:/Qt/6.11.1/mingw_64/include/QtWidgets -isystem D:/Qt/6.11.1/mingw_64/include -isystem D:/Qt/6.11.1/mingw_64/include/QtCore -isystem D:/Qt/6.11.1/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.11.1/mingw_64/include/QtGui -isystem D:/Qt/6.11.1/mingw_64/include/QtSql
+  INCLUDES = -ID:/OnlineEduPlatform/build -ID:/OnlineEduPlatform -ID:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/include -ID:/OnlineEduPlatform/base_tool -ID:/OnlineEduPlatform/database -ID:/OnlineEduPlatform/module_login -isystem D:/Qt/6.11.1/mingw_64/include/QtWidgets -isystem D:/Qt/6.11.1/mingw_64/include -isystem D:/Qt/6.11.1/mingw_64/include/QtCore -isystem D:/Qt/6.11.1/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.11.1/mingw_64/include/QtGui -isystem D:/Qt/6.11.1/mingw_64/include/QtSql
   OBJECT_DIR = CMakeFiles\OnlineEduPlatform.dir
   OBJECT_FILE_DIR = CMakeFiles\OnlineEduPlatform.dir\OnlineEduPlatform_autogen
 
@@ -61,7 +61,7 @@ build CMakeFiles/OnlineEduPlatform.dir/main.cpp.obj: CXX_COMPILER__OnlineEduPlat
   DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
   DEP_FILE = CMakeFiles\OnlineEduPlatform.dir\main.cpp.obj.d
   FLAGS = -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17
-  INCLUDES = -ID:/OnlineEduPlatform/build -ID:/OnlineEduPlatform -ID:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/include -ID:/OnlineEduPlatform/base_tool -ID:/OnlineEduPlatform/database -isystem D:/Qt/6.11.1/mingw_64/include/QtWidgets -isystem D:/Qt/6.11.1/mingw_64/include -isystem D:/Qt/6.11.1/mingw_64/include/QtCore -isystem D:/Qt/6.11.1/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.11.1/mingw_64/include/QtGui -isystem D:/Qt/6.11.1/mingw_64/include/QtSql
+  INCLUDES = -ID:/OnlineEduPlatform/build -ID:/OnlineEduPlatform -ID:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/include -ID:/OnlineEduPlatform/base_tool -ID:/OnlineEduPlatform/database -ID:/OnlineEduPlatform/module_login -isystem D:/Qt/6.11.1/mingw_64/include/QtWidgets -isystem D:/Qt/6.11.1/mingw_64/include -isystem D:/Qt/6.11.1/mingw_64/include/QtCore -isystem D:/Qt/6.11.1/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.11.1/mingw_64/include/QtGui -isystem D:/Qt/6.11.1/mingw_64/include/QtSql
   OBJECT_DIR = CMakeFiles\OnlineEduPlatform.dir
   OBJECT_FILE_DIR = CMakeFiles\OnlineEduPlatform.dir
 
@@ -69,7 +69,7 @@ build CMakeFiles/OnlineEduPlatform.dir/base_tool/file_util.cpp.obj: CXX_COMPILER
   DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
   DEP_FILE = CMakeFiles\OnlineEduPlatform.dir\base_tool\file_util.cpp.obj.d
   FLAGS = -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17
-  INCLUDES = -ID:/OnlineEduPlatform/build -ID:/OnlineEduPlatform -ID:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/include -ID:/OnlineEduPlatform/base_tool -ID:/OnlineEduPlatform/database -isystem D:/Qt/6.11.1/mingw_64/include/QtWidgets -isystem D:/Qt/6.11.1/mingw_64/include -isystem D:/Qt/6.11.1/mingw_64/include/QtCore -isystem D:/Qt/6.11.1/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.11.1/mingw_64/include/QtGui -isystem D:/Qt/6.11.1/mingw_64/include/QtSql
+  INCLUDES = -ID:/OnlineEduPlatform/build -ID:/OnlineEduPlatform -ID:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/include -ID:/OnlineEduPlatform/base_tool -ID:/OnlineEduPlatform/database -ID:/OnlineEduPlatform/module_login -isystem D:/Qt/6.11.1/mingw_64/include/QtWidgets -isystem D:/Qt/6.11.1/mingw_64/include -isystem D:/Qt/6.11.1/mingw_64/include/QtCore -isystem D:/Qt/6.11.1/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.11.1/mingw_64/include/QtGui -isystem D:/Qt/6.11.1/mingw_64/include/QtSql
   OBJECT_DIR = CMakeFiles\OnlineEduPlatform.dir
   OBJECT_FILE_DIR = CMakeFiles\OnlineEduPlatform.dir\base_tool
 
@@ -77,7 +77,7 @@ build CMakeFiles/OnlineEduPlatform.dir/base_tool/msg_encode.cpp.obj: CXX_COMPILE
   DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
   DEP_FILE = CMakeFiles\OnlineEduPlatform.dir\base_tool\msg_encode.cpp.obj.d
   FLAGS = -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17
-  INCLUDES = -ID:/OnlineEduPlatform/build -ID:/OnlineEduPlatform -ID:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/include -ID:/OnlineEduPlatform/base_tool -ID:/OnlineEduPlatform/database -isystem D:/Qt/6.11.1/mingw_64/include/QtWidgets -isystem D:/Qt/6.11.1/mingw_64/include -isystem D:/Qt/6.11.1/mingw_64/include/QtCore -isystem D:/Qt/6.11.1/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.11.1/mingw_64/include/QtGui -isystem D:/Qt/6.11.1/mingw_64/include/QtSql
+  INCLUDES = -ID:/OnlineEduPlatform/build -ID:/OnlineEduPlatform -ID:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/include -ID:/OnlineEduPlatform/base_tool -ID:/OnlineEduPlatform/database -ID:/OnlineEduPlatform/module_login -isystem D:/Qt/6.11.1/mingw_64/include/QtWidgets -isystem D:/Qt/6.11.1/mingw_64/include -isystem D:/Qt/6.11.1/mingw_64/include/QtCore -isystem D:/Qt/6.11.1/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.11.1/mingw_64/include/QtGui -isystem D:/Qt/6.11.1/mingw_64/include/QtSql
   OBJECT_DIR = CMakeFiles\OnlineEduPlatform.dir
   OBJECT_FILE_DIR = CMakeFiles\OnlineEduPlatform.dir\base_tool
 
@@ -85,7 +85,7 @@ build CMakeFiles/OnlineEduPlatform.dir/database/db_manager.cpp.obj: CXX_COMPILER
   DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
   DEP_FILE = CMakeFiles\OnlineEduPlatform.dir\database\db_manager.cpp.obj.d
   FLAGS = -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17
-  INCLUDES = -ID:/OnlineEduPlatform/build -ID:/OnlineEduPlatform -ID:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/include -ID:/OnlineEduPlatform/base_tool -ID:/OnlineEduPlatform/database -isystem D:/Qt/6.11.1/mingw_64/include/QtWidgets -isystem D:/Qt/6.11.1/mingw_64/include -isystem D:/Qt/6.11.1/mingw_64/include/QtCore -isystem D:/Qt/6.11.1/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.11.1/mingw_64/include/QtGui -isystem D:/Qt/6.11.1/mingw_64/include/QtSql
+  INCLUDES = -ID:/OnlineEduPlatform/build -ID:/OnlineEduPlatform -ID:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/include -ID:/OnlineEduPlatform/base_tool -ID:/OnlineEduPlatform/database -ID:/OnlineEduPlatform/module_login -isystem D:/Qt/6.11.1/mingw_64/include/QtWidgets -isystem D:/Qt/6.11.1/mingw_64/include -isystem D:/Qt/6.11.1/mingw_64/include/QtCore -isystem D:/Qt/6.11.1/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.11.1/mingw_64/include/QtGui -isystem D:/Qt/6.11.1/mingw_64/include/QtSql
   OBJECT_DIR = CMakeFiles\OnlineEduPlatform.dir
   OBJECT_FILE_DIR = CMakeFiles\OnlineEduPlatform.dir\database
 
@@ -93,7 +93,7 @@ build CMakeFiles/OnlineEduPlatform.dir/database/dao_user.cpp.obj: CXX_COMPILER__
   DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
   DEP_FILE = CMakeFiles\OnlineEduPlatform.dir\database\dao_user.cpp.obj.d
   FLAGS = -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17
-  INCLUDES = -ID:/OnlineEduPlatform/build -ID:/OnlineEduPlatform -ID:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/include -ID:/OnlineEduPlatform/base_tool -ID:/OnlineEduPlatform/database -isystem D:/Qt/6.11.1/mingw_64/include/QtWidgets -isystem D:/Qt/6.11.1/mingw_64/include -isystem D:/Qt/6.11.1/mingw_64/include/QtCore -isystem D:/Qt/6.11.1/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.11.1/mingw_64/include/QtGui -isystem D:/Qt/6.11.1/mingw_64/include/QtSql
+  INCLUDES = -ID:/OnlineEduPlatform/build -ID:/OnlineEduPlatform -ID:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/include -ID:/OnlineEduPlatform/base_tool -ID:/OnlineEduPlatform/database -ID:/OnlineEduPlatform/module_login -isystem D:/Qt/6.11.1/mingw_64/include/QtWidgets -isystem D:/Qt/6.11.1/mingw_64/include -isystem D:/Qt/6.11.1/mingw_64/include/QtCore -isystem D:/Qt/6.11.1/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.11.1/mingw_64/include/QtGui -isystem D:/Qt/6.11.1/mingw_64/include/QtSql
   OBJECT_DIR = CMakeFiles\OnlineEduPlatform.dir
   OBJECT_FILE_DIR = CMakeFiles\OnlineEduPlatform.dir\database
 
@@ -101,7 +101,7 @@ build CMakeFiles/OnlineEduPlatform.dir/database/dao_course.cpp.obj: CXX_COMPILER
   DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
   DEP_FILE = CMakeFiles\OnlineEduPlatform.dir\database\dao_course.cpp.obj.d
   FLAGS = -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17
-  INCLUDES = -ID:/OnlineEduPlatform/build -ID:/OnlineEduPlatform -ID:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/include -ID:/OnlineEduPlatform/base_tool -ID:/OnlineEduPlatform/database -isystem D:/Qt/6.11.1/mingw_64/include/QtWidgets -isystem D:/Qt/6.11.1/mingw_64/include -isystem D:/Qt/6.11.1/mingw_64/include/QtCore -isystem D:/Qt/6.11.1/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.11.1/mingw_64/include/QtGui -isystem D:/Qt/6.11.1/mingw_64/include/QtSql
+  INCLUDES = -ID:/OnlineEduPlatform/build -ID:/OnlineEduPlatform -ID:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/include -ID:/OnlineEduPlatform/base_tool -ID:/OnlineEduPlatform/database -ID:/OnlineEduPlatform/module_login -isystem D:/Qt/6.11.1/mingw_64/include/QtWidgets -isystem D:/Qt/6.11.1/mingw_64/include -isystem D:/Qt/6.11.1/mingw_64/include/QtCore -isystem D:/Qt/6.11.1/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.11.1/mingw_64/include/QtGui -isystem D:/Qt/6.11.1/mingw_64/include/QtSql
   OBJECT_DIR = CMakeFiles\OnlineEduPlatform.dir
   OBJECT_FILE_DIR = CMakeFiles\OnlineEduPlatform.dir\database
 
@@ -109,7 +109,7 @@ build CMakeFiles/OnlineEduPlatform.dir/database/dao_homework.cpp.obj: CXX_COMPIL
   DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
   DEP_FILE = CMakeFiles\OnlineEduPlatform.dir\database\dao_homework.cpp.obj.d
   FLAGS = -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17
-  INCLUDES = -ID:/OnlineEduPlatform/build -ID:/OnlineEduPlatform -ID:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/include -ID:/OnlineEduPlatform/base_tool -ID:/OnlineEduPlatform/database -isystem D:/Qt/6.11.1/mingw_64/include/QtWidgets -isystem D:/Qt/6.11.1/mingw_64/include -isystem D:/Qt/6.11.1/mingw_64/include/QtCore -isystem D:/Qt/6.11.1/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.11.1/mingw_64/include/QtGui -isystem D:/Qt/6.11.1/mingw_64/include/QtSql
+  INCLUDES = -ID:/OnlineEduPlatform/build -ID:/OnlineEduPlatform -ID:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/include -ID:/OnlineEduPlatform/base_tool -ID:/OnlineEduPlatform/database -ID:/OnlineEduPlatform/module_login -isystem D:/Qt/6.11.1/mingw_64/include/QtWidgets -isystem D:/Qt/6.11.1/mingw_64/include -isystem D:/Qt/6.11.1/mingw_64/include/QtCore -isystem D:/Qt/6.11.1/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.11.1/mingw_64/include/QtGui -isystem D:/Qt/6.11.1/mingw_64/include/QtSql
   OBJECT_DIR = CMakeFiles\OnlineEduPlatform.dir
   OBJECT_FILE_DIR = CMakeFiles\OnlineEduPlatform.dir\database
 
@@ -117,9 +117,25 @@ build CMakeFiles/OnlineEduPlatform.dir/database/dao_danmu.cpp.obj: CXX_COMPILER_
   DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
   DEP_FILE = CMakeFiles\OnlineEduPlatform.dir\database\dao_danmu.cpp.obj.d
   FLAGS = -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17
-  INCLUDES = -ID:/OnlineEduPlatform/build -ID:/OnlineEduPlatform -ID:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/include -ID:/OnlineEduPlatform/base_tool -ID:/OnlineEduPlatform/database -isystem D:/Qt/6.11.1/mingw_64/include/QtWidgets -isystem D:/Qt/6.11.1/mingw_64/include -isystem D:/Qt/6.11.1/mingw_64/include/QtCore -isystem D:/Qt/6.11.1/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.11.1/mingw_64/include/QtGui -isystem D:/Qt/6.11.1/mingw_64/include/QtSql
+  INCLUDES = -ID:/OnlineEduPlatform/build -ID:/OnlineEduPlatform -ID:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/include -ID:/OnlineEduPlatform/base_tool -ID:/OnlineEduPlatform/database -ID:/OnlineEduPlatform/module_login -isystem D:/Qt/6.11.1/mingw_64/include/QtWidgets -isystem D:/Qt/6.11.1/mingw_64/include -isystem D:/Qt/6.11.1/mingw_64/include/QtCore -isystem D:/Qt/6.11.1/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.11.1/mingw_64/include/QtGui -isystem D:/Qt/6.11.1/mingw_64/include/QtSql
   OBJECT_DIR = CMakeFiles\OnlineEduPlatform.dir
   OBJECT_FILE_DIR = CMakeFiles\OnlineEduPlatform.dir\database
+
+build CMakeFiles/OnlineEduPlatform.dir/module_login/login_verify.cpp.obj: CXX_COMPILER__OnlineEduPlatform_unscanned_Debug D$:/OnlineEduPlatform/module_login/login_verify.cpp || cmake_object_order_depends_target_OnlineEduPlatform
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\OnlineEduPlatform.dir\module_login\login_verify.cpp.obj.d
+  FLAGS = -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17
+  INCLUDES = -ID:/OnlineEduPlatform/build -ID:/OnlineEduPlatform -ID:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/include -ID:/OnlineEduPlatform/base_tool -ID:/OnlineEduPlatform/database -ID:/OnlineEduPlatform/module_login -isystem D:/Qt/6.11.1/mingw_64/include/QtWidgets -isystem D:/Qt/6.11.1/mingw_64/include -isystem D:/Qt/6.11.1/mingw_64/include/QtCore -isystem D:/Qt/6.11.1/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.11.1/mingw_64/include/QtGui -isystem D:/Qt/6.11.1/mingw_64/include/QtSql
+  OBJECT_DIR = CMakeFiles\OnlineEduPlatform.dir
+  OBJECT_FILE_DIR = CMakeFiles\OnlineEduPlatform.dir\module_login
+
+build CMakeFiles/OnlineEduPlatform.dir/module_login/login_window.cpp.obj: CXX_COMPILER__OnlineEduPlatform_unscanned_Debug D$:/OnlineEduPlatform/module_login/login_window.cpp || cmake_object_order_depends_target_OnlineEduPlatform
+  DEFINES = -DMINGW_HAS_SECURE_API=1 -DQT_CORE_LIB -DQT_GUI_LIB -DQT_SQL_LIB -DQT_WIDGETS_LIB -DUNICODE -DWIN32 -DWIN64 -D_ENABLE_EXTENDED_ALIGNED_STORAGE -D_UNICODE -D_WIN64
+  DEP_FILE = CMakeFiles\OnlineEduPlatform.dir\module_login\login_window.cpp.obj.d
+  FLAGS = -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g -std=gnu++17
+  INCLUDES = -ID:/OnlineEduPlatform/build -ID:/OnlineEduPlatform -ID:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/include -ID:/OnlineEduPlatform/base_tool -ID:/OnlineEduPlatform/database -ID:/OnlineEduPlatform/module_login -isystem D:/Qt/6.11.1/mingw_64/include/QtWidgets -isystem D:/Qt/6.11.1/mingw_64/include -isystem D:/Qt/6.11.1/mingw_64/include/QtCore -isystem D:/Qt/6.11.1/mingw_64/mkspecs/win32-g++ -isystem D:/Qt/6.11.1/mingw_64/include/QtGui -isystem D:/Qt/6.11.1/mingw_64/include/QtSql
+  OBJECT_DIR = CMakeFiles\OnlineEduPlatform.dir
+  OBJECT_FILE_DIR = CMakeFiles\OnlineEduPlatform.dir\module_login
 
 
 # =============================================================================
@@ -129,7 +145,7 @@ build CMakeFiles/OnlineEduPlatform.dir/database/dao_danmu.cpp.obj: CXX_COMPILER_
 #############################################
 # Link the executable OnlineEduPlatform.exe
 
-build OnlineEduPlatform.exe: CXX_EXECUTABLE_LINKER__OnlineEduPlatform_Debug CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.obj CMakeFiles/OnlineEduPlatform.dir/main.cpp.obj CMakeFiles/OnlineEduPlatform.dir/base_tool/file_util.cpp.obj CMakeFiles/OnlineEduPlatform.dir/base_tool/msg_encode.cpp.obj CMakeFiles/OnlineEduPlatform.dir/database/db_manager.cpp.obj CMakeFiles/OnlineEduPlatform.dir/database/dao_user.cpp.obj CMakeFiles/OnlineEduPlatform.dir/database/dao_course.cpp.obj CMakeFiles/OnlineEduPlatform.dir/database/dao_homework.cpp.obj CMakeFiles/OnlineEduPlatform.dir/database/dao_danmu.cpp.obj | D$:/Qt/6.11.1/mingw_64/lib/libQt6Widgets.a D$:/Qt/6.11.1/mingw_64/lib/libQt6Sql.a D$:/Qt/6.11.1/mingw_64/lib/libQt6Gui.a D$:/Qt/6.11.1/mingw_64/lib/libQt6Core.a || OnlineEduPlatform_autogen OnlineEduPlatform_autogen_timestamp_deps
+build OnlineEduPlatform.exe: CXX_EXECUTABLE_LINKER__OnlineEduPlatform_Debug CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.obj CMakeFiles/OnlineEduPlatform.dir/main.cpp.obj CMakeFiles/OnlineEduPlatform.dir/base_tool/file_util.cpp.obj CMakeFiles/OnlineEduPlatform.dir/base_tool/msg_encode.cpp.obj CMakeFiles/OnlineEduPlatform.dir/database/db_manager.cpp.obj CMakeFiles/OnlineEduPlatform.dir/database/dao_user.cpp.obj CMakeFiles/OnlineEduPlatform.dir/database/dao_course.cpp.obj CMakeFiles/OnlineEduPlatform.dir/database/dao_homework.cpp.obj CMakeFiles/OnlineEduPlatform.dir/database/dao_danmu.cpp.obj CMakeFiles/OnlineEduPlatform.dir/module_login/login_verify.cpp.obj CMakeFiles/OnlineEduPlatform.dir/module_login/login_window.cpp.obj | D$:/Qt/6.11.1/mingw_64/lib/libQt6Widgets.a D$:/Qt/6.11.1/mingw_64/lib/libQt6Sql.a D$:/Qt/6.11.1/mingw_64/lib/libQt6Gui.a D$:/Qt/6.11.1/mingw_64/lib/libQt6Core.a || OnlineEduPlatform_autogen OnlineEduPlatform_autogen_timestamp_deps
   FLAGS = -DQT_QML_DEBUG -DQT_DECLARATIVE_DEBUG -g
   LINK_LIBRARIES = D:/Qt/6.11.1/mingw_64/lib/libQt6Widgets.a  D:/Qt/6.11.1/mingw_64/lib/libQt6Sql.a  D:/Qt/6.11.1/mingw_64/lib/libQt6Gui.a  -ld3d11  -ldxgi  -ldxguid  -ld3d12  D:/Qt/6.11.1/mingw_64/lib/libQt6Core.a  -lmpr  -luserenv  -lkernel32 -luser32 -lgdi32 -lwinspool -lshell32 -lole32 -loleaut32 -luuid -lcomdlg32 -ladvapi32
   OBJECT_DIR = CMakeFiles\OnlineEduPlatform.dir
