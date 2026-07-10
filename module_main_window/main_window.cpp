@@ -3,6 +3,8 @@
 #include "course_service.h"
 #include "course_create_dialog.h"
 #include "dao_course.h"
+#include "homework_submit_dialog.h"
+#include "homework_correct_dialog.h"
 #include <QMessageBox>
 #include <QTableWidgetItem>
 
@@ -18,6 +20,8 @@ MainWindow::MainWindow(QWidget *parent) :
     connect(ui->approveBtn, &QPushButton::clicked, this, &MainWindow::on_approveBtn_clicked);
     connect(ui->rejectBtn, &QPushButton::clicked, this, &MainWindow::on_rejectBtn_clicked);
     connect(ui->refreshBtn, &QPushButton::clicked, this, &MainWindow::on_refreshBtn_clicked);
+    connect(ui->submitHomeworkBtn, &QPushButton::clicked, this, &MainWindow::on_submitHomeworkBtn_clicked);
+    connect(ui->correctHomeworkBtn, &QPushButton::clicked, this, &MainWindow::on_correctHomeworkBtn_clicked);
 }
 
 MainWindow::~MainWindow() {
@@ -56,6 +60,8 @@ void MainWindow::updateButtonsVisibility() {
     ui->deleteBtn->setVisible(isTeacher);
     ui->approveBtn->setVisible(isAdmin);
     ui->rejectBtn->setVisible(isAdmin);
+    ui->submitHomeworkBtn->setVisible(isStudent);
+    ui->correctHomeworkBtn->setVisible(isTeacher);
 }
 
 void MainWindow::loadCourses() {
@@ -193,4 +199,16 @@ void MainWindow::on_rejectBtn_clicked() {
 
 void MainWindow::on_refreshBtn_clicked() {
     loadCourses();
+}
+
+void MainWindow::on_submitHomeworkBtn_clicked() {
+    HomeworkSubmitDialog dialog(this);
+    dialog.setStudentId(m_user.user_id);
+    dialog.exec();
+}
+
+void MainWindow::on_correctHomeworkBtn_clicked() {
+    HomeworkCorrectDialog dialog(this);
+    dialog.setTeacherId(m_user.user_id);
+    dialog.exec();
 }

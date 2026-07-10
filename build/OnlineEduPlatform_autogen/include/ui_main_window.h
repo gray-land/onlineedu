@@ -38,13 +38,15 @@ public:
     QPushButton *deleteBtn;
     QPushButton *approveBtn;
     QPushButton *rejectBtn;
+    QPushButton *submitHomeworkBtn;
+    QPushButton *correctHomeworkBtn;
     QTableWidget *courseTable;
 
     void setupUi(QMainWindow *MainWindow)
     {
         if (MainWindow->objectName().isEmpty())
             MainWindow->setObjectName("MainWindow");
-        MainWindow->resize(800, 600);
+        MainWindow->resize(900, 600);
         centralWidget = new QWidget(MainWindow);
         centralWidget->setObjectName("centralWidget");
         verticalLayout = new QVBoxLayout(centralWidget);
@@ -95,6 +97,16 @@ public:
 
         horizontalLayout_2->addWidget(rejectBtn);
 
+        submitHomeworkBtn = new QPushButton(centralWidget);
+        submitHomeworkBtn->setObjectName("submitHomeworkBtn");
+
+        horizontalLayout_2->addWidget(submitHomeworkBtn);
+
+        correctHomeworkBtn = new QPushButton(centralWidget);
+        correctHomeworkBtn->setObjectName("correctHomeworkBtn");
+
+        horizontalLayout_2->addWidget(correctHomeworkBtn);
+
 
         verticalLayout->addLayout(horizontalLayout_2);
 
@@ -122,6 +134,8 @@ public:
         deleteBtn->setText(QCoreApplication::translate("MainWindow", "\345\210\240\351\231\244", nullptr));
         approveBtn->setText(QCoreApplication::translate("MainWindow", "\345\256\241\346\240\270\351\200\232\350\277\207", nullptr));
         rejectBtn->setText(QCoreApplication::translate("MainWindow", "\351\251\263\345\233\236", nullptr));
+        submitHomeworkBtn->setText(QCoreApplication::translate("MainWindow", "\346\217\220\344\272\244\344\275\234\344\270\232", nullptr));
+        correctHomeworkBtn->setText(QCoreApplication::translate("MainWindow", "\344\275\234\344\270\232\346\211\271\346\224\271", nullptr));
     } // retranslateUi
 
 };

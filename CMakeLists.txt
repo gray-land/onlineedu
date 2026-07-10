@@ -30,6 +30,9 @@ add_executable(OnlineEduPlatform
     module_course_mgr/course_service.cpp
     module_course_mgr/course_create_dialog.cpp
     module_main_window/main_window.cpp
+    module_homework/homework_submit_dialog.cpp
+    module_homework/homework_correct_service.cpp
+    module_homework/homework_correct_dialog.cpp
 )
 
 target_link_libraries(OnlineEduPlatform PRIVATE
@@ -43,4 +46,5 @@ target_include_directories(OnlineEduPlatform PRIVATE
     ${CMAKE_CURRENT_SOURCE_DIR}/module_login
     ${CMAKE_CURRENT_SOURCE_DIR}/module_course_mgr
     ${CMAKE_CURRENT_SOURCE_DIR}/module_main_window
+    ${CMAKE_CURRENT_SOURCE_DIR}/module_homework
 )

@@ -25,6 +25,12 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/OnlineEduPlatform/module_course_mgr/course_create_dialog.h \
 	D:/OnlineEduPlatform/module_course_mgr/course_service.cpp \
 	D:/OnlineEduPlatform/module_course_mgr/course_service.h \
+	D:/OnlineEduPlatform/module_homework/homework_correct_dialog.cpp \
+	D:/OnlineEduPlatform/module_homework/homework_correct_dialog.h \
+	D:/OnlineEduPlatform/module_homework/homework_correct_service.cpp \
+	D:/OnlineEduPlatform/module_homework/homework_correct_service.h \
+	D:/OnlineEduPlatform/module_homework/homework_submit_dialog.cpp \
+	D:/OnlineEduPlatform/module_homework/homework_submit_dialog.h \
 	D:/OnlineEduPlatform/module_login/login_verify.cpp \
 	D:/OnlineEduPlatform/module_login/login_verify.h \
 	D:/OnlineEduPlatform/module_login/login_window.cpp \
@@ -245,6 +251,7 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6/QtPublicToolHelpers.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6/QtPublicWalkLibsHelpers.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6/QtPublicWindowsHelpers.cmake \
+	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6/qt.toolchain.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Core/Qt6CoreAdditionalTargetInfo.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Core/Qt6CoreConfig.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Core/Qt6CoreConfigExtras.cmake \
@@ -659,6 +666,8 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/vadefs.h \
 	D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h \
 	D:/OnlineEduPlatform/module_course_mgr/course_create_dialog.ui \
+	D:/OnlineEduPlatform/module_homework/homework_correct_dialog.ui \
+	D:/OnlineEduPlatform/module_homework/homework_submit_dialog.ui \
 	D:/OnlineEduPlatform/module_login/login_window.ui \
 	D:/OnlineEduPlatform/module_main_window/main_window.ui \
 	D:/Qt/Tools/CMake_64/bin/cmake.exe

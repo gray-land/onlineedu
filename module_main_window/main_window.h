@@ -23,6 +23,8 @@ private slots:
     void on_approveBtn_clicked();
     void on_rejectBtn_clicked();
     void on_refreshBtn_clicked();
+    void on_submitHomeworkBtn_clicked();
+    void on_correctHomeworkBtn_clicked();
 
 private:
     void loadCourses();

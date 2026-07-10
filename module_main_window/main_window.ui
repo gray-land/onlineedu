@@ -6,7 +6,7 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>800</width>
+    <width>900</width>
     <height>600</height>
    </rect>
   </property>
@@ -80,6 +80,20 @@
        <widget class="QPushButton" name="rejectBtn">
         <property name="text">
          <string>驳回</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="submitHomeworkBtn">
+        <property name="text">
+         <string>提交作业</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="correctHomeworkBtn">
+        <property name="text">
+         <string>作业批改</string>
         </property>
        </widget>
       </item>
