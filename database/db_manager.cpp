@@ -1,6 +1,7 @@
 #include "db_manager.h"
 #include <QSqlDatabase>
 #include <QSqlError>
+#include <QDebug>
 
 DbManager::DbManager() : m_connected(false) {
 }
@@ -17,23 +18,49 @@ DbManager& DbManager::getInstance() {
 bool DbManager::initConnection(const QString& host, const QString& dbName,
                                const QString& user, const QString& password,
                                int port) {
-    QSqlDatabase db = QSqlDatabase::addDatabase("QMYSQL");
-    db.setHostName(host);
-    db.setDatabaseName(dbName);
-    db.setUserName(user);
-    db.setPassword(password);
-    db.setPort(port);
+    qDebug() << "Available Qt SQL drivers:" << QSqlDatabase::drivers();
 
-    if (db.open()) {
-        m_connected = true;
-        return true;
+    if (QSqlDatabase::contains(QSqlDatabase::defaultConnection)) {
+        QSqlDatabase db = QSqlDatabase::database(QSqlDatabase::defaultConnection);
+        if (db.isOpen()) {
+            m_connected = true;
+            return true;
+        }
     }
+
+    QStringList driverNames = {
+        "MySQL ODBC 8.4 Unicode Driver",
+    };
+
+    for (const QString& driver : driverNames) {
+        QSqlDatabase db = QSqlDatabase::addDatabase("QODBC");
+        QString dsn = QString("DRIVER={%1};SERVER=%2;DATABASE=%3;UID=%4;PWD=%5;PORT=%6;")
+                          .arg(driver).arg(host).arg(dbName).arg(user).arg(password).arg(port);
+        db.setDatabaseName(dsn);
+
+        qDebug() << "Trying ODBC driver:" << driver;
+
+        if (db.open()) {
+            m_connected = true;
+            qDebug() << "Database connected successfully via ODBC with driver:" << driver;
+            return true;
+        }
+
+        qWarning() << "Failed to connect with driver" << driver << ":" << db.lastError().text();
+        QSqlDatabase::removeDatabase(QSqlDatabase::defaultConnection);
+    }
+
     m_connected = false;
+    qWarning() << "All ODBC drivers failed. Please install MySQL Connector/ODBC from MySQL website.";
     return false;
 }
 
 void DbManager::closeConnection() {
-    QSqlDatabase::removeDatabase(QSqlDatabase::defaultConnection);
+    if (QSqlDatabase::contains(QSqlDatabase::defaultConnection)) {
+        QSqlDatabase db = QSqlDatabase::database(QSqlDatabase::defaultConnection);
+        db.close();
+        QSqlDatabase::removeDatabase(QSqlDatabase::defaultConnection);
+    }
     m_connected = false;
 }
 
