@@ -837,7 +837,11 @@ D:/OnlineEduPlatform/module_course_mgr/course_create_dialog.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/time.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/vadefs.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h
-D:/OnlineEduPlatform/database/dao_course.h
+D:/OnlineEduPlatform/database/dao_danmu.h
+D:/OnlineEduPlatform/module_interact_qml/qml_engine_wrap.cpp
+D:/OnlineEduPlatform/module_course_mgr/course_create_dialog.cpp
+ uic:ui_course_create_dialog.h
+D:/OnlineEduPlatform/base_tool/msg_encode.cpp
 D:/OnlineEduPlatform/module_interact_qml/interact_dialog.h
  mmc:Q_OBJECT
  mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
@@ -1298,11 +1302,7 @@ D:/OnlineEduPlatform/module_interact_qml/interact_dialog.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/time.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/vadefs.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h
-D:/OnlineEduPlatform/base_tool/msg_encode.cpp
-D:/OnlineEduPlatform/module_interact_qml/qml_engine_wrap.cpp
-D:/OnlineEduPlatform/module_course_mgr/course_create_dialog.cpp
- uic:ui_course_create_dialog.h
-D:/OnlineEduPlatform/database/dao_danmu.h
+D:/OnlineEduPlatform/database/dao_course.h
 D:/OnlineEduPlatform/database/dao_homework.h
 D:/OnlineEduPlatform/database/db_manager.h
 D:/OnlineEduPlatform/database/dao_user.h
@@ -1685,8 +1685,8 @@ D:/OnlineEduPlatform/module_homework/homework_correct_dialog.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/time.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/vadefs.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h
-D:/OnlineEduPlatform/module_homework/homework_correct_service.h
 D:/OnlineEduPlatform/base_tool/file_util.cpp
+D:/OnlineEduPlatform/module_homework/homework_correct_service.h
 D:/OnlineEduPlatform/module_homework/homework_submit_dialog.h
  mmc:Q_OBJECT
  mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
@@ -2065,6 +2065,8 @@ D:/OnlineEduPlatform/module_homework/homework_submit_dialog.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/time.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/vadefs.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h
+D:/OnlineEduPlatform/module_homework/homework_correct_dialog.cpp
+ uic:ui_homework_correct_dialog.h
 D:/OnlineEduPlatform/module_homework/homework_view_dialog.h
  mmc:Q_OBJECT
  mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
@@ -2443,9 +2445,8 @@ D:/OnlineEduPlatform/module_homework/homework_view_dialog.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/time.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/vadefs.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h
-D:/OnlineEduPlatform/module_homework/homework_correct_dialog.cpp
- uic:ui_homework_correct_dialog.h
 D:/OnlineEduPlatform/module_login/login_verify.h
+D:/OnlineEduPlatform/database/dao_user.cpp
 D:/OnlineEduPlatform/module_login/login_window.h
  mmc:Q_OBJECT
  mdp:D:/OnlineEduPlatform/base_tool/global_def.h
@@ -2826,7 +2827,6 @@ D:/OnlineEduPlatform/module_login/login_window.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/time.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/vadefs.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h
-D:/OnlineEduPlatform/database/dao_user.cpp
 D:/OnlineEduPlatform/module_main_window/main_window.h
  mmc:Q_OBJECT
  mdp:D:/OnlineEduPlatform/base_tool/global_def.h
@@ -3208,9 +3208,9 @@ D:/OnlineEduPlatform/module_main_window/main_window.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/time.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/vadefs.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h
-D:/OnlineEduPlatform/database/dao_course.cpp
 D:/OnlineEduPlatform/module_interact_qml/interact_dialog.cpp
  uic:ui_interact_dialog.h
+D:/OnlineEduPlatform/database/dao_course.cpp
 D:/OnlineEduPlatform/database/dao_danmu.cpp
 D:/OnlineEduPlatform/database/dao_homework.cpp
 D:/OnlineEduPlatform/database/db_manager.cpp

@@ -1,0 +1,2 @@
+D:\Qt\Tools\mingw1310_64\bin\ar.exe qc libthread_pool.a CMakeFiles/thread_pool.dir/thread_pool_autogen/mocs_compilation.cpp.obj CMakeFiles/thread_pool.dir/thread_pool.cpp.obj CMakeFiles/thread_pool.dir/db_task.cpp.obj CMakeFiles/thread_pool.dir/net_task.cpp.obj CMakeFiles/thread_pool.dir/file_task.cpp.obj
+D:\Qt\Tools\mingw1310_64\bin\ranlib.exe libthread_pool.a

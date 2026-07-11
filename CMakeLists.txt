@@ -20,6 +20,7 @@ find_package(Qt6 REQUIRED COMPONENTS
 )
 
 add_subdirectory(module_network)
+add_subdirectory(thread_pool)
 
 add_executable(OnlineEduPlatform
     main.cpp
@@ -51,6 +52,7 @@ target_link_libraries(OnlineEduPlatform PRIVATE
     Qt6::QuickWidgets
     Qt6::Network
     network
+    thread_pool
 )
 
 target_include_directories(OnlineEduPlatform PRIVATE
@@ -62,4 +64,5 @@ target_include_directories(OnlineEduPlatform PRIVATE
     ${CMAKE_CURRENT_SOURCE_DIR}/module_homework
     ${CMAKE_CURRENT_SOURCE_DIR}/module_interact_qml
     ${CMAKE_CURRENT_SOURCE_DIR}/module_network
+    ${CMAKE_CURRENT_SOURCE_DIR}/thread_pool
 )

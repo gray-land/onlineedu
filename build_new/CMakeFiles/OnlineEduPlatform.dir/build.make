@@ -442,14 +442,15 @@ OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/qml_
 OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/interact_dialog.cpp.obj
 OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.cpp.obj
 OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/build.make
-OnlineEduPlatform.exe: D:/Qt/6.11.1/mingw_64/lib/libQt6Sql.a
 OnlineEduPlatform.exe: D:/Qt/6.11.1/mingw_64/lib/libQt6QuickWidgets.a
 OnlineEduPlatform.exe: module_network/libnetwork.a
+OnlineEduPlatform.exe: thread_pool/libthread_pool.a
 OnlineEduPlatform.exe: D:/Qt/6.11.1/mingw_64/lib/libQt6Widgets.a
 OnlineEduPlatform.exe: D:/Qt/6.11.1/mingw_64/lib/libQt6Quick.a
 OnlineEduPlatform.exe: D:/Qt/6.11.1/mingw_64/lib/libQt6OpenGL.a
 OnlineEduPlatform.exe: D:/Qt/6.11.1/mingw_64/lib/libQt6Gui.a
 OnlineEduPlatform.exe: D:/Qt/6.11.1/mingw_64/lib/libQt6Qml.a
+OnlineEduPlatform.exe: D:/Qt/6.11.1/mingw_64/lib/libQt6Sql.a
 OnlineEduPlatform.exe: D:/Qt/6.11.1/mingw_64/lib/libQt6Network.a
 OnlineEduPlatform.exe: D:/Qt/6.11.1/mingw_64/lib/libQt6Core.a
 OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/linkLibs.rsp
