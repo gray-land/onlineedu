@@ -1,6 +1,6 @@
 CMakeFiles/OnlineEduPlatform.dir/module_login/login_window.cpp.obj: \
- D:\OnlineEduPlatform\module_login\login_window.cpp \
- D:\OnlineEduPlatform\module_login\login_window.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_login\login_window.cpp \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_login\login_window.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QDialog \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialog.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtwidgetsglobal.h \
@@ -385,9 +385,9 @@ CMakeFiles/OnlineEduPlatform.dir/module_login/login_window.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qsizepolicy.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qcursor.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qbitmap.h \
- D:/OnlineEduPlatform/base_tool/global_def.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/base_tool/global_def.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
- D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/include/ui_login_window.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build/OnlineEduPlatform_autogen/include/ui_login_window.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QVariant \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QApplication \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qapplication.h \
@@ -439,7 +439,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_login/login_window.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlayout.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlayoutitem.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qgridlayout.h \
- D:\OnlineEduPlatform\module_login\login_verify.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_login\login_verify.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QMessageBox \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qmessagebox.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialogbuttonbox.h

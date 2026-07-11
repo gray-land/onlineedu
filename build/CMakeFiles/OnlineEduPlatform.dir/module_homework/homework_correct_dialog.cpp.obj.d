@@ -1,6 +1,6 @@
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_dialog.cpp.obj: \
- D:\OnlineEduPlatform\module_homework\homework_correct_dialog.cpp \
- D:\OnlineEduPlatform\module_homework\homework_correct_dialog.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_homework\homework_correct_dialog.cpp \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_homework\homework_correct_dialog.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QDialog \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialog.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtwidgetsglobal.h \
@@ -385,7 +385,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_dialog.cpp.obj
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qsizepolicy.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qcursor.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qbitmap.h \
- D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/include/ui_homework_correct_dialog.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build/OnlineEduPlatform_autogen/include/ui_homework_correct_dialog.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QVariant \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QApplication \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qapplication.h \
@@ -446,8 +446,8 @@ CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_dialog.cpp.obj
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtablewidget.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtableview.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QVBoxLayout \
- D:\OnlineEduPlatform\module_homework\homework_correct_service.h \
- D:/OnlineEduPlatform/base_tool/global_def.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_homework\homework_correct_service.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/base_tool/global_def.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QList \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QMessageBox \

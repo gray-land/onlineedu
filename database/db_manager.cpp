@@ -29,10 +29,26 @@ bool DbManager::initConnection(const QString& host, const QString& dbName,
     }
 
     QStringList driverNames = {
+        "MySQL ODBC 9.7 Unicode Driver",
+        "MySQL ODBC 9.7 ANSI Driver",
         "MySQL ODBC 8.4 Unicode Driver",
+        "MySQL ODBC 8.0 Unicode Driver",
+        "MySQL ODBC 8.0 ANSI Driver",
+        "MySQL ODBC 5.3 Unicode Driver",
+        "MySQL ODBC 5.3 ANSI Driver",
+        "MySQL ODBC 5.2 Unicode Driver",
+        "MySQL ODBC 5.2 ANSI Driver",
+        "MySQL ODBC 5.1 Unicode Driver",
+        "MySQL ODBC 5.1 ANSI Driver",
+        "MySQL ODBC 3.51 Driver",
+        "MySQL",
     };
 
     for (const QString& driver : driverNames) {
+        if (QSqlDatabase::contains(QSqlDatabase::defaultConnection)) {
+            QSqlDatabase::removeDatabase(QSqlDatabase::defaultConnection);
+        }
+
         QSqlDatabase db = QSqlDatabase::addDatabase("QODBC");
         QString dsn = QString("DRIVER={%1};SERVER=%2;DATABASE=%3;UID=%4;PWD=%5;PORT=%6;")
                           .arg(driver).arg(host).arg(dbName).arg(user).arg(password).arg(port);
@@ -47,7 +63,6 @@ bool DbManager::initConnection(const QString& host, const QString& dbName,
         }
 
         qWarning() << "Failed to connect with driver" << driver << ":" << db.lastError().text();
-        QSqlDatabase::removeDatabase(QSqlDatabase::defaultConnection);
     }
 
     m_connected = false;

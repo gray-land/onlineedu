@@ -32,6 +32,8 @@ public:
     QLabel *welcomeLabel;
     QSpacerItem *horizontalSpacer;
     QPushButton *refreshBtn;
+    QPushButton *liveClassBtn;
+    QPushButton *watchLiveBtn;
     QHBoxLayout *horizontalLayout_2;
     QVBoxLayout *verticalLayout_teacher;
     QLabel *teacherLabel;
@@ -78,6 +80,16 @@ public:
         refreshBtn->setObjectName("refreshBtn");
 
         horizontalLayout->addWidget(refreshBtn);
+
+        liveClassBtn = new QPushButton(centralWidget);
+        liveClassBtn->setObjectName("liveClassBtn");
+
+        horizontalLayout->addWidget(liveClassBtn);
+
+        watchLiveBtn = new QPushButton(centralWidget);
+        watchLiveBtn->setObjectName("watchLiveBtn");
+
+        horizontalLayout->addWidget(watchLiveBtn);
 
 
         verticalLayout->addLayout(horizontalLayout);
@@ -182,7 +194,7 @@ public:
 
         courseTable = new QTableWidget(centralWidget);
         courseTable->setObjectName("courseTable");
-        courseTable->setColumnCount(7);
+        courseTable->setColumnCount(8);
         courseTable->setRowCount(0);
 
         verticalLayout->addWidget(courseTable);
@@ -199,6 +211,8 @@ public:
         MainWindow->setWindowTitle(QCoreApplication::translate("MainWindow", "\345\234\250\347\272\277\346\225\231\350\202\262\345\271\263\345\217\260", nullptr));
         welcomeLabel->setText(QCoreApplication::translate("MainWindow", "\346\254\242\350\277\216\344\275\277\347\224\250\345\234\250\347\272\277\346\225\231\350\202\262\345\271\263\345\217\260", nullptr));
         refreshBtn->setText(QCoreApplication::translate("MainWindow", "\345\210\267\346\226\260", nullptr));
+        liveClassBtn->setText(QCoreApplication::translate("MainWindow", "\345\274\200\345\220\257\347\233\264\346\222\255\350\257\276\345\240\202", nullptr));
+        watchLiveBtn->setText(QCoreApplication::translate("MainWindow", "\350\277\233\345\205\245\350\257\276\345\240\202\350\247\202\347\234\213\347\233\264\346\222\255", nullptr));
         teacherLabel->setText(QCoreApplication::translate("MainWindow", "\350\257\276\347\250\213\347\256\241\347\220\206", nullptr));
         createBtn->setText(QCoreApplication::translate("MainWindow", "\346\226\260\345\273\272\350\257\276\347\250\213", nullptr));
         editBtn->setText(QCoreApplication::translate("MainWindow", "\344\277\256\346\224\271", nullptr));

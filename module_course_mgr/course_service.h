@@ -17,6 +17,7 @@ public:
     bool approveCourse(int course_id);
     bool rejectCourse(int course_id);
     CourseInfo getCourseById(int course_id);
+    bool updateCourseVideoPath(int course_id, const QString& video_path);
 };
 
 #endif // COURSE_SERVICE_H

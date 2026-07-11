@@ -1,7 +1,7 @@
 CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_service.cpp.obj: \
- D:\OnlineEduPlatform\module_course_mgr\course_service.cpp \
- D:\OnlineEduPlatform\module_course_mgr\course_service.h \
- D:/OnlineEduPlatform/base_tool/global_def.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_course_mgr\course_service.cpp \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_course_mgr\course_service.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/base_tool/global_def.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qstring.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qchar.h \
@@ -295,4 +295,4 @@ CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_service.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qalgorithms.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qstringmatcher.h \
- D:/OnlineEduPlatform/database/dao_course.h
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/dao_course.h

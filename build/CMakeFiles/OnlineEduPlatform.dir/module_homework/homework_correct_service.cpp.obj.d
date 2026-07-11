@@ -1,7 +1,7 @@
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_service.cpp.obj: \
- D:\OnlineEduPlatform\module_homework\homework_correct_service.cpp \
- D:\OnlineEduPlatform\module_homework\homework_correct_service.h \
- D:/OnlineEduPlatform/base_tool/global_def.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_homework\homework_correct_service.cpp \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_homework\homework_correct_service.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/base_tool/global_def.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qstring.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qchar.h \
@@ -295,7 +295,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_service.cpp.ob
  D:/Qt/6.11.1/mingw_64/include/QtCore/qalgorithms.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qstringmatcher.h \
- D:/OnlineEduPlatform/database/dao_homework.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/dao_homework.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/QDesktopServices \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qdesktopservices.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qtguiglobal.h \

@@ -1,5 +1,5 @@
 CMakeFiles/OnlineEduPlatform.dir/main.cpp.obj: \
- D:\OnlineEduPlatform\main.cpp \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\main.cpp \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QApplication \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qapplication.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtwidgetsglobal.h \
@@ -400,13 +400,14 @@ CMakeFiles/OnlineEduPlatform.dir/main.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qfontvariableaxis.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qsizepolicy.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialogbuttonbox.h \
- D:/OnlineEduPlatform/database/db_manager.h \
- D:/OnlineEduPlatform/database/db_config.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/db_manager.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/db_config.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
- D:/OnlineEduPlatform/module_login/login_window.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/base_tool/global_def.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_login/login_window.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QDialog \
- D:/OnlineEduPlatform/base_tool/global_def.h \
- D:/OnlineEduPlatform/module_main_window/main_window.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_main_window/main_window.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QMainWindow \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qmainwindow.h \
- D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtabwidget.h
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtabwidget.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_main_window/live_stream_dialog.h

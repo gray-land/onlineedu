@@ -3,6 +3,7 @@
 
 #include <QMainWindow>
 #include "global_def.h"
+#include "live_stream_dialog.h"
 
 namespace Ui {
 class MainWindow;
@@ -26,11 +27,17 @@ private slots:
     void on_submitHomeworkBtn_clicked();
     void on_correctHomeworkBtn_clicked();
     void on_viewHomeworkBtn_clicked();
+    void on_liveClassBtn_clicked();
+    void on_watchLiveBtn_clicked();
+    void on_playbackBtn_clicked();
 
 private:
     void loadCourses();
     void setupTable();
     void updateButtonsVisibility();
+    void openLiveStreamDialog(LiveStreamDialog::StreamMode mode,
+                              const QString &source = QString(),
+                              int teacherId = -1);
 
     Ui::MainWindow *ui;
     UserInfo m_user;

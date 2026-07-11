@@ -6,8 +6,11 @@
 #include "homework_submit_dialog.h"
 #include "homework_correct_dialog.h"
 #include "homework_view_dialog.h"
+#include "live_stream_dialog.h"
 #include <QMessageBox>
 #include <QTableWidgetItem>
+#include <QPushButton>
+#include <QFileDialog>
 
 MainWindow::MainWindow(QWidget *parent) :
     QMainWindow(parent),
@@ -24,6 +27,8 @@ MainWindow::MainWindow(QWidget *parent) :
     connect(ui->submitHomeworkBtn, &QPushButton::clicked, this, &MainWindow::on_submitHomeworkBtn_clicked);
     connect(ui->correctHomeworkBtn, &QPushButton::clicked, this, &MainWindow::on_correctHomeworkBtn_clicked);
     connect(ui->viewHomeworkBtn, &QPushButton::clicked, this, &MainWindow::on_viewHomeworkBtn_clicked);
+    connect(ui->liveClassBtn, &QPushButton::clicked, this, &MainWindow::on_liveClassBtn_clicked);
+    connect(ui->watchLiveBtn, &QPushButton::clicked, this, &MainWindow::on_watchLiveBtn_clicked);
 }
 
 MainWindow::~MainWindow() {
@@ -46,7 +51,7 @@ void MainWindow::setUserInfo(const UserInfo& user) {
 }
 
 void MainWindow::setupTable() {
-    QStringList headers = {"课程ID", "课程名称", "教师ID", "描述", "价格", "课时", "状态"};
+    QStringList headers = {"课程ID", "课程名称", "教师ID", "描述", "价格", "课时", "状态", "操作"};
     ui->courseTable->setHorizontalHeaderLabels(headers);
     ui->courseTable->setSelectionBehavior(QAbstractItemView::SelectRows);
     ui->courseTable->setEditTriggers(QAbstractItemView::NoEditTriggers);
@@ -70,6 +75,8 @@ void MainWindow::updateButtonsVisibility() {
     ui->studentLabel->setVisible(isStudent);
     ui->submitHomeworkBtn->setVisible(isStudent);
     ui->viewHomeworkBtn->setVisible(isStudent);
+
+    ui->liveClassBtn->setVisible(isTeacher);
 }
 
 void MainWindow::loadCourses() {
@@ -105,6 +112,12 @@ void MainWindow::loadCourses() {
         default: statusText = "未知"; break;
         }
         ui->courseTable->setItem(row, 6, new QTableWidgetItem(statusText));
+
+        QPushButton *playbackBtn = new QPushButton("回放录播", ui->courseTable);
+        playbackBtn->setProperty("courseId", course.course_id);
+        connect(playbackBtn, &QPushButton::clicked,
+                this, &MainWindow::on_playbackBtn_clicked);
+        ui->courseTable->setCellWidget(row, 7, playbackBtn);
     }
 }
 
@@ -224,5 +237,56 @@ void MainWindow::on_correctHomeworkBtn_clicked() {
 void MainWindow::on_viewHomeworkBtn_clicked() {
     HomeworkViewDialog dialog(this);
     dialog.setStudentId(m_user.user_id);
+    dialog.exec();
+}
+
+void MainWindow::on_liveClassBtn_clicked() {
+    if (m_user.role != UserRole::Teacher) {
+        QMessageBox::warning(this, "无权限", "只有教师可以开启直播课堂");
+        return;
+    }
+    openLiveStreamDialog(LiveStreamDialog::TeacherLiveMode, QString(), m_user.user_id);
+}
+
+void MainWindow::on_watchLiveBtn_clicked() {
+    // 实际项目中应从配置或数据库读取直播流地址
+    QString streamUrl = "http://example.com/live/stream.m3u8";
+    openLiveStreamDialog(LiveStreamDialog::StudentWatchMode, streamUrl);
+}
+
+void MainWindow::on_playbackBtn_clicked() {
+    QPushButton *btn = qobject_cast<QPushButton*>(sender());
+    if (!btn) {
+        return;
+    }
+
+    int courseId = btn->property("courseId").toInt();
+
+    CourseService service;
+    CourseInfo course = service.getCourseById(courseId);
+    if (course.course_id == 0) {
+        QMessageBox::warning(this, "提示", "课程不存在");
+        return;
+    }
+
+    QString filePath = course.video_path;
+    if (filePath.isEmpty()) {
+        // 数据库中没有录播路径时，允许手动选择文件
+        filePath = QFileDialog::getOpenFileName(this,
+            QString("选择课程 %1 的录播文件").arg(courseId),
+            QDir::currentPath(),
+            "视频文件 (*.mp4 *.avi *.mkv);;所有文件 (*)");
+
+        if (filePath.isEmpty()) {
+            return;
+        }
+    }
+
+    openLiveStreamDialog(LiveStreamDialog::PlaybackMode, filePath);
+}
+
+void MainWindow::openLiveStreamDialog(LiveStreamDialog::StreamMode mode,
+                                      const QString &source, int teacherId) {
+    LiveStreamDialog dialog(m_user.role, mode, teacherId, source, this);
     dialog.exec();
 }

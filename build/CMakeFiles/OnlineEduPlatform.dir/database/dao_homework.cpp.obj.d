@@ -1,7 +1,7 @@
 CMakeFiles/OnlineEduPlatform.dir/database/dao_homework.cpp.obj: \
- D:\OnlineEduPlatform\database\dao_homework.cpp \
- D:\OnlineEduPlatform\database\dao_homework.h \
- D:/OnlineEduPlatform/base_tool/global_def.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\database\dao_homework.cpp \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\database\dao_homework.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/base_tool/global_def.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qstring.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qchar.h \

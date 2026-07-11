@@ -44,6 +44,20 @@
         </property>
        </widget>
       </item>
+      <item>
+       <widget class="QPushButton" name="liveClassBtn">
+        <property name="text">
+         <string>开启直播课堂</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="watchLiveBtn">
+        <property name="text">
+         <string>进入课堂观看直播</string>
+        </property>
+       </widget>
+      </item>
      </layout>
     </item>
     <item>
@@ -180,7 +194,7 @@
     <item>
      <widget class="QTableWidget" name="courseTable">
       <property name="columnCount">
-       <number>7</number>
+       <number>8</number>
       </property>
       <property name="rowCount">
        <number>0</number>

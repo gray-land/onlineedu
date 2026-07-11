@@ -1,6 +1,7 @@
-D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/OSI5QIQUMW/moc_main_window.cpp: D:/OnlineEduPlatform/module_main_window/main_window.h \
-  D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h \
-  D:/OnlineEduPlatform/base_tool/global_def.h \
+D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build/OnlineEduPlatform_autogen/OSI5QIQUMW/moc_main_window.cpp: D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_main_window/main_window.h \
+  D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build/OnlineEduPlatform_autogen/moc_predefs.h \
+  D:/OnlineEduPlatform/OnlineEduPlatForm_Z/base_tool/global_def.h \
+  D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_main_window/live_stream_dialog.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h \
@@ -156,7 +157,9 @@ D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/OSI5QIQUMW/moc_main_window.
   D:/Qt/6.11.1/mingw_64/include/QtGui/qtransform.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qwindowdefs.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qwindowdefs_win.h \
+  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QDialog \
   D:/Qt/6.11.1/mingw_64/include/QtWidgets/QMainWindow \
+  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialog.h \
   D:/Qt/6.11.1/mingw_64/include/QtWidgets/qmainwindow.h \
   D:/Qt/6.11.1/mingw_64/include/QtWidgets/qsizepolicy.h \
   D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtabwidget.h \

@@ -64,3 +64,8 @@ CourseInfo CourseService::getCourseById(int course_id) {
     DaoCourse dao;
     return dao.queryCourseById(course_id);
 }
+
+bool CourseService::updateCourseVideoPath(int course_id, const QString& video_path) {
+    DaoCourse dao;
+    return dao.updateCourseVideoPath(course_id, video_path);
+}

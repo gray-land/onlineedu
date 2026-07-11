@@ -2,20 +2,16 @@
     "version": "0.2.0",
     "configurations": [
         {
-            "name": "Qt启动",
-            "type": "cppvsdbg",
+            "name": "Qt启动 (GDB)",
+            "type": "gdb",
             "request": "launch",
-            "program": "${workspaceFolder}/build/OnlineEduPlatform.exe",
-            "args": [],
-            "stopAtEntry": false,
+            "target": "${workspaceFolder}/build/OnlineEduPlatform.exe",
             "cwd": "${workspaceFolder}/build",
-            "environment": [
-                {
-                    "name": "PATH",
-                    "value": "D:\\Qt\\6.11.1\\mingw_64\\bin;${env:PATH}"
-                }
-            ],
-            "externalConsole": false,
+            "gdbpath": "D:\\Qt\\Tools\\mingw1310_64\\bin\\gdb.exe",
+            "env": {
+                "PATH": "D:\\Qt\\6.11.1\\mingw_64\\bin;D:\\Qt\\Tools\\mingw1310_64\\bin;${env:PATH}"
+            },
+            "valuesFormatting": "parseText",
             "preLaunchTask": "cmake build"
         }
     ]

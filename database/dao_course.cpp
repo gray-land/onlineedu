@@ -4,12 +4,13 @@
 bool DaoCourse::addCourse(const CourseInfo& course) {
     QSqlQuery query;
     query.prepare("INSERT INTO t_course (course_name, teacher_id, course_desc, "
-                  "cover_img, price, total_hour, status) "
-                  "VALUES (?, ?, ?, ?, ?, ?, ?)");
+                  "cover_img, video_path, price, total_hour, status) "
+                  "VALUES (?, ?, ?, ?, ?, ?, ?, ?)");
     query.addBindValue(course.course_name);
     query.addBindValue(course.teacher_id);
     query.addBindValue(course.course_desc);
     query.addBindValue(course.cover_img);
+    query.addBindValue(course.video_path);
     query.addBindValue(course.price);
     query.addBindValue(course.total_hour);
     query.addBindValue(course.status);
@@ -19,7 +20,7 @@ bool DaoCourse::addCourse(const CourseInfo& course) {
 QList<CourseInfo> DaoCourse::queryCourseList() {
     QList<CourseInfo> list;
     QSqlQuery query("SELECT course_id, course_name, teacher_id, course_desc, "
-                    "cover_img, price, total_hour, status FROM t_course");
+                    "cover_img, video_path, price, total_hour, status FROM t_course");
     while (query.next()) {
         CourseInfo course;
         course.course_id = query.value(0).toInt();
@@ -27,9 +28,10 @@ QList<CourseInfo> DaoCourse::queryCourseList() {
         course.teacher_id = query.value(2).toInt();
         course.course_desc = query.value(3).toString();
         course.cover_img = query.value(4).toString();
-        course.price = query.value(5).toDouble();
-        course.total_hour = query.value(6).toInt();
-        course.status = query.value(7).toInt();
+        course.video_path = query.value(5).toString();
+        course.price = query.value(6).toDouble();
+        course.total_hour = query.value(7).toInt();
+        course.status = query.value(8).toInt();
         list.append(course);
     }
     return list;
@@ -39,7 +41,7 @@ QList<CourseInfo> DaoCourse::queryCourseByTeacher(int teacher_id) {
     QList<CourseInfo> list;
     QSqlQuery query;
     query.prepare("SELECT course_id, course_name, teacher_id, course_desc, "
-                  "cover_img, price, total_hour, status "
+                  "cover_img, video_path, price, total_hour, status "
                   "FROM t_course WHERE teacher_id = ?");
     query.addBindValue(teacher_id);
     if (query.exec()) {
@@ -50,9 +52,10 @@ QList<CourseInfo> DaoCourse::queryCourseByTeacher(int teacher_id) {
             course.teacher_id = query.value(2).toInt();
             course.course_desc = query.value(3).toString();
             course.cover_img = query.value(4).toString();
-            course.price = query.value(5).toDouble();
-            course.total_hour = query.value(6).toInt();
-            course.status = query.value(7).toInt();
+            course.video_path = query.value(5).toString();
+            course.price = query.value(6).toDouble();
+            course.total_hour = query.value(7).toInt();
+            course.status = query.value(8).toInt();
             list.append(course);
         }
     }
@@ -63,7 +66,7 @@ CourseInfo DaoCourse::queryCourseById(int course_id) {
     CourseInfo course;
     QSqlQuery query;
     query.prepare("SELECT course_id, course_name, teacher_id, course_desc, "
-                  "cover_img, price, total_hour, status "
+                  "cover_img, video_path, price, total_hour, status "
                   "FROM t_course WHERE course_id = ?");
     query.addBindValue(course_id);
     if (query.exec() && query.next()) {
@@ -72,9 +75,10 @@ CourseInfo DaoCourse::queryCourseById(int course_id) {
         course.teacher_id = query.value(2).toInt();
         course.course_desc = query.value(3).toString();
         course.cover_img = query.value(4).toString();
-        course.price = query.value(5).toDouble();
-        course.total_hour = query.value(6).toInt();
-        course.status = query.value(7).toInt();
+        course.video_path = query.value(5).toString();
+        course.price = query.value(6).toDouble();
+        course.total_hour = query.value(7).toInt();
+        course.status = query.value(8).toInt();
     }
     return course;
 }
@@ -90,11 +94,12 @@ bool DaoCourse::bindTeacher(int course_id, int teacher_id) {
 bool DaoCourse::updateCourse(const CourseInfo& course) {
     QSqlQuery query;
     query.prepare("UPDATE t_course SET course_name = ?, course_desc = ?, "
-                  "cover_img = ?, price = ?, total_hour = ?, status = ? "
+                  "cover_img = ?, video_path = ?, price = ?, total_hour = ?, status = ? "
                   "WHERE course_id = ?");
     query.addBindValue(course.course_name);
     query.addBindValue(course.course_desc);
     query.addBindValue(course.cover_img);
+    query.addBindValue(course.video_path);
     query.addBindValue(course.price);
     query.addBindValue(course.total_hour);
     query.addBindValue(course.status);
@@ -117,11 +122,19 @@ bool DaoCourse::updateCourseStatus(int course_id, int status) {
     return query.exec();
 }
 
+bool DaoCourse::updateCourseVideoPath(int course_id, const QString& video_path) {
+    QSqlQuery query;
+    query.prepare("UPDATE t_course SET video_path = ? WHERE course_id = ?");
+    query.addBindValue(video_path);
+    query.addBindValue(course_id);
+    return query.exec();
+}
+
 QList<CourseInfo> DaoCourse::queryApprovedCourses() {
     QList<CourseInfo> list;
     QSqlQuery query;
     query.prepare("SELECT course_id, course_name, teacher_id, course_desc, "
-                  "cover_img, price, total_hour, status "
+                  "cover_img, video_path, price, total_hour, status "
                   "FROM t_course WHERE status = 1");
     if (query.exec()) {
         while (query.next()) {
@@ -131,9 +144,10 @@ QList<CourseInfo> DaoCourse::queryApprovedCourses() {
             course.teacher_id = query.value(2).toInt();
             course.course_desc = query.value(3).toString();
             course.cover_img = query.value(4).toString();
-            course.price = query.value(5).toDouble();
-            course.total_hour = query.value(6).toInt();
-            course.status = query.value(7).toInt();
+            course.video_path = query.value(5).toString();
+            course.price = query.value(6).toDouble();
+            course.total_hour = query.value(7).toInt();
+            course.status = query.value(8).toInt();
             list.append(course);
         }
     }

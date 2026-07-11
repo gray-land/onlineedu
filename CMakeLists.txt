@@ -11,9 +11,19 @@ set(CMAKE_AUTORCC ON)
 
 set(Qt6_DIR "D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6" CACHE PATH "Qt6 installation directory")
 
+set(MYSQL_DIR "C:/Program Files/MySQL/MySQL Server 8.4" CACHE PATH "MySQL installation directory")
+
 find_package(Qt6 REQUIRED COMPONENTS
+    Core
+    Gui
     Widgets
     Sql
+    Multimedia
+    MultimediaWidgets
+)
+
+file(GLOB ALL_UI_FILES
+    ${CMAKE_SOURCE_DIR}/module_*/*.ui
 )
 
 add_executable(OnlineEduPlatform
@@ -30,22 +40,39 @@ add_executable(OnlineEduPlatform
     module_course_mgr/course_service.cpp
     module_course_mgr/course_create_dialog.cpp
     module_main_window/main_window.cpp
+    module_main_window/live_stream_dialog.cpp
     module_homework/homework_submit_dialog.cpp
     module_homework/homework_correct_service.cpp
     module_homework/homework_correct_dialog.cpp
     module_homework/homework_view_dialog.cpp
-)
-
-target_link_libraries(OnlineEduPlatform PRIVATE
-    Qt6::Widgets
-    Qt6::Sql
+    media_stream/audio_video_capture.cpp
+    media_stream/stream_recorder.cpp
+    media_stream/stream_player.cpp
+    ${ALL_UI_FILES}
 )
 
 target_include_directories(OnlineEduPlatform PRIVATE
+    ${CMAKE_CURRENT_SOURCE_DIR}
     ${CMAKE_CURRENT_SOURCE_DIR}/base_tool
     ${CMAKE_CURRENT_SOURCE_DIR}/database
     ${CMAKE_CURRENT_SOURCE_DIR}/module_login
     ${CMAKE_CURRENT_SOURCE_DIR}/module_course_mgr
     ${CMAKE_CURRENT_SOURCE_DIR}/module_main_window
     ${CMAKE_CURRENT_SOURCE_DIR}/module_homework
+    ${CMAKE_CURRENT_SOURCE_DIR}/media_stream
+    ${MYSQL_DIR}/include
+)
+
+target_link_directories(OnlineEduPlatform PRIVATE
+    ${MYSQL_DIR}/lib
+)
+
+target_link_libraries(OnlineEduPlatform PRIVATE
+    Qt6::Core
+    Qt6::Gui
+    Qt6::Widgets
+    Qt6::Sql
+    Qt6::Multimedia
+    Qt6::MultimediaWidgets
+    libmysql
 )

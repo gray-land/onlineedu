@@ -1,6 +1,6 @@
-D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/3KXCMP2CNS/moc_login_window.cpp: D:/OnlineEduPlatform/module_login/login_window.h \
-  D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h \
-  D:/OnlineEduPlatform/base_tool/global_def.h \
+D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build/OnlineEduPlatform_autogen/3KXCMP2CNS/moc_login_window.cpp: D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_login/login_window.h \
+  D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build/OnlineEduPlatform_autogen/moc_predefs.h \
+  D:/OnlineEduPlatform/OnlineEduPlatForm_Z/base_tool/global_def.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h \
