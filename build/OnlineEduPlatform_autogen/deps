@@ -338,6 +338,7 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6/QtPublicToolHelpers.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6/QtPublicWalkLibsHelpers.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6/QtPublicWindowsHelpers.cmake \
+	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6/qt.toolchain.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Concurrent/Qt6ConcurrentAdditionalTargetInfo.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Concurrent/Qt6ConcurrentConfig.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Concurrent/Qt6ConcurrentConfigVersion.cmake \

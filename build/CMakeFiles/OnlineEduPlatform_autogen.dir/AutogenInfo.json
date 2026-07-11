@@ -9,8 +9,10 @@
 	[
 		"D:/OnlineEduPlatform/CMakeLists.txt",
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineSystem.cmake",
+		"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6/qt.toolchain.cmake",
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeSystem.cmake.in",
 		"D:/OnlineEduPlatform/build/CMakeFiles/3.30.5/CMakeSystem.cmake",
+		"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6/qt.toolchain.cmake",
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeNinjaFindMake.cmake",
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeSystemSpecificInitialize.cmake",
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-Initialize.cmake",
@@ -1424,7 +1426,6 @@
 		"QT_CORE_LIB",
 		"QT_GUI_LIB",
 		"QT_NETWORK_LIB",
-		"QT_NO_DEBUG",
 		"QT_OPENGL_LIB",
 		"QT_QMLINTEGRATION_LIB",
 		"QT_QML_LIB",

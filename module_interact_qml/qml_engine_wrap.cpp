@@ -53,6 +53,10 @@ void QmlEngineWrap::loadWhiteboardWithDanmu() {
     QString qmlPath = "qrc:/module_interact_qml/qml_whiteboard_with_danmu.qml";
     m_quickWidget->setSource(QUrl(qmlPath));
 
+    for (const QQmlError& error : m_quickWidget->errors()) {
+        qDebug() << "QmlEngineWrap: QML Error:" << error.toString();
+    }
+
     if (m_quickWidget->status() == QQuickWidget::Ready) {
         QQuickItem* root = m_quickWidget->rootObject();
         if (root) {

@@ -1,6 +1,5 @@
 import QtQuick 2.15
 import QtQuick.Controls 2.15
-import QtQuick.Dialogs 1.3
 
 Rectangle {
     id: root
@@ -13,6 +12,10 @@ Rectangle {
 
     function addDanmu(text) {
         danmuArea.addDanmu(text)
+    }
+
+    Component.onCompleted: {
+        console.log("QML loaded successfully")
     }
 
     Rectangle {
@@ -110,8 +113,8 @@ Rectangle {
                     ctx.stroke()
                 }
 
-                for (var k = 0; k < paths.length; k++) {
-                    var path = paths[k]
+                for (var k = 0; k < whiteboardArea.paths.length; k++) {
+                    var path = whiteboardArea.paths[k]
                     ctx.beginPath()
                     ctx.strokeStyle = path.color
                     ctx.lineWidth = path.width
@@ -124,15 +127,17 @@ Rectangle {
                     ctx.stroke()
                 }
 
-                if (currentPath.points.length > 0) {
+                if (whiteboardArea.currentPoints.length > 0) {
                     ctx.beginPath()
-                    ctx.strokeStyle = currentPath.color
-                    ctx.lineWidth = currentPath.width
+                    var drawColor = whiteboardArea.isEraser ? "#ffffff" : whiteboardArea.penColor
+                    var drawWidth = whiteboardArea.isEraser ? whiteboardArea.penWidth * 3 : whiteboardArea.penWidth
+                    ctx.strokeStyle = drawColor
+                    ctx.lineWidth = drawWidth
                     ctx.lineCap = "round"
                     ctx.lineJoin = "round"
-                    ctx.moveTo(currentPath.points[0].x, currentPath.points[0].y)
-                    for (var m = 1; m < currentPath.points.length; m++) {
-                        ctx.lineTo(currentPath.points[m].x, currentPath.points[m].y)
+                    ctx.moveTo(whiteboardArea.currentPoints[0].x, whiteboardArea.currentPoints[0].y)
+                    for (var m = 1; m < whiteboardArea.currentPoints.length; m++) {
+                        ctx.lineTo(whiteboardArea.currentPoints[m].x, whiteboardArea.currentPoints[m].y)
                     }
                     ctx.stroke()
                 }
@@ -140,39 +145,37 @@ Rectangle {
         }
 
         property var paths: []
-        property var currentPath: {
-            color: "#000000"
-            width: 3
-            points: []
-        }
-
+        property var currentPoints: []
         property color penColor: "#000000"
         property int penWidth: 3
+        property bool isEraser: false
 
         MouseArea {
             anchors.fill: canvas
             onPressed: {
-                currentPath = {
-                    color: penColor,
-                    width: penWidth,
-                    points: [{x: mouse.x, y: mouse.y}]
+                if (whiteboardArea.isEraser) {
+                    whiteboardArea.currentPoints = [{x: mouse.x, y: mouse.y}]
+                } else {
+                    whiteboardArea.currentPoints = [{x: mouse.x, y: mouse.y}]
                 }
             }
             onPositionChanged: {
-                if (currentPath.points.length > 0) {
-                    currentPath.points.push({x: mouse.x, y: mouse.y})
+                if (whiteboardArea.currentPoints.length > 0) {
+                    whiteboardArea.currentPoints = whiteboardArea.currentPoints.concat([{x: mouse.x, y: mouse.y}])
                     canvas.requestPaint()
                 }
             }
             onReleased: {
-                if (currentPath.points.length > 1) {
-                    paths.push(currentPath)
+                if (whiteboardArea.currentPoints.length > 1) {
+                    var drawColor = whiteboardArea.isEraser ? "#ffffff" : whiteboardArea.penColor
+                    var drawWidth = whiteboardArea.isEraser ? whiteboardArea.penWidth * 3 : whiteboardArea.penWidth
+                    whiteboardArea.paths = whiteboardArea.paths.concat([{
+                        color: drawColor,
+                        width: drawWidth,
+                        points: whiteboardArea.currentPoints
+                    }])
                 }
-                currentPath = {
-                    color: penColor,
-                    width: penWidth,
-                    points: []
-                }
+                whiteboardArea.currentPoints = []
                 canvas.requestPaint()
             }
         }
@@ -186,34 +189,104 @@ Rectangle {
             Button {
                 text: "清空"
                 onClicked: {
-                    paths = []
+                    whiteboardArea.paths = []
+                    whiteboardArea.currentPoints = []
                     canvas.requestPaint()
+                }
+            }
+
+            Button {
+                text: whiteboardArea.isEraser ? "擦除中" : "橡皮擦"
+                onClicked: {
+                    whiteboardArea.isEraser = !whiteboardArea.isEraser
+                }
+            }
+
+            Text {
+                text: "颜色:"
+                font.pixelSize: 14
+                anchors.verticalCenter: parent.verticalCenter
+            }
+
+            Rectangle {
+                width: 24
+                height: 24
+                color: "#000000"
+                border.color: whiteboardArea.penColor === "#000000" ? "#ff0000" : "#888"
+                border.width: 2
+                MouseArea {
+                    anchors.fill: parent
+                    onClicked: whiteboardArea.penColor = "#000000"
                 }
             }
 
             Rectangle {
                 width: 24
                 height: 24
-                color: penColor
-                border.color: "#888"
-                border.width: 1
+                color: "#ff0000"
+                border.color: whiteboardArea.penColor === "#ff0000" ? "#ff0000" : "#888"
+                border.width: 2
                 MouseArea {
                     anchors.fill: parent
-                    onClicked: colorDialog.open()
+                    onClicked: whiteboardArea.penColor = "#ff0000"
                 }
             }
 
-            SpinBox {
-                value: penWidth
+            Rectangle {
+                width: 24
+                height: 24
+                color: "#00ff00"
+                border.color: whiteboardArea.penColor === "#00ff00" ? "#ff0000" : "#888"
+                border.width: 2
+                MouseArea {
+                    anchors.fill: parent
+                    onClicked: whiteboardArea.penColor = "#00ff00"
+                }
+            }
+
+            Rectangle {
+                width: 24
+                height: 24
+                color: "#0000ff"
+                border.color: whiteboardArea.penColor === "#0000ff" ? "#ff0000" : "#888"
+                border.width: 2
+                MouseArea {
+                    anchors.fill: parent
+                    onClicked: whiteboardArea.penColor = "#0000ff"
+                }
+            }
+
+            Rectangle {
+                width: 24
+                height: 24
+                color: "#ffff00"
+                border.color: whiteboardArea.penColor === "#ffff00" ? "#ff0000" : "#888"
+                border.width: 2
+                MouseArea {
+                    anchors.fill: parent
+                    onClicked: whiteboardArea.penColor = "#ffff00"
+                }
+            }
+
+            Text {
+                text: "粗细:"
+                font.pixelSize: 14
+                anchors.verticalCenter: parent.verticalCenter
+            }
+
+            Slider {
+                width: 100
                 from: 1
                 to: 20
-                onValueChanged: penWidth = value
+                value: whiteboardArea.penWidth
+                onValueChanged: whiteboardArea.penWidth = value
             }
-        }
 
-        ColorDialog {
-            id: colorDialog
-            onAccepted: penColor = colorDialog.color
+            Text {
+                text: whiteboardArea.penWidth
+                font.pixelSize: 14
+                anchors.verticalCenter: parent.verticalCenter
+            }
         }
     }
 }
