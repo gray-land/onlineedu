@@ -1,0 +1,7 @@
+build/
+*.user
+*.pro.user
+*.autosave
+.DS_Store
+*.log
+database/db_config.bat
