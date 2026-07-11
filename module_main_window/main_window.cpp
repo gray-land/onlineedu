@@ -6,6 +6,7 @@
 #include "homework_submit_dialog.h"
 #include "homework_correct_dialog.h"
 #include "homework_view_dialog.h"
+#include "interact_dialog.h"
 #include <QMessageBox>
 #include <QTableWidgetItem>
 
@@ -14,16 +15,6 @@ MainWindow::MainWindow(QWidget *parent) :
     ui(new Ui::MainWindow) {
     ui->setupUi(this);
     setupTable();
-
-    connect(ui->createBtn, &QPushButton::clicked, this, &MainWindow::on_createBtn_clicked);
-    connect(ui->editBtn, &QPushButton::clicked, this, &MainWindow::on_editBtn_clicked);
-    connect(ui->deleteBtn, &QPushButton::clicked, this, &MainWindow::on_deleteBtn_clicked);
-    connect(ui->approveBtn, &QPushButton::clicked, this, &MainWindow::on_approveBtn_clicked);
-    connect(ui->rejectBtn, &QPushButton::clicked, this, &MainWindow::on_rejectBtn_clicked);
-    connect(ui->refreshBtn, &QPushButton::clicked, this, &MainWindow::on_refreshBtn_clicked);
-    connect(ui->submitHomeworkBtn, &QPushButton::clicked, this, &MainWindow::on_submitHomeworkBtn_clicked);
-    connect(ui->correctHomeworkBtn, &QPushButton::clicked, this, &MainWindow::on_correctHomeworkBtn_clicked);
-    connect(ui->viewHomeworkBtn, &QPushButton::clicked, this, &MainWindow::on_viewHomeworkBtn_clicked);
 }
 
 MainWindow::~MainWindow() {
@@ -70,6 +61,7 @@ void MainWindow::updateButtonsVisibility() {
     ui->studentLabel->setVisible(isStudent);
     ui->submitHomeworkBtn->setVisible(isStudent);
     ui->viewHomeworkBtn->setVisible(isStudent);
+    ui->interactBtn->setVisible(true);
 }
 
 void MainWindow::loadCourses() {
@@ -224,5 +216,10 @@ void MainWindow::on_correctHomeworkBtn_clicked() {
 void MainWindow::on_viewHomeworkBtn_clicked() {
     HomeworkViewDialog dialog(this);
     dialog.setStudentId(m_user.user_id);
+    dialog.exec();
+}
+
+void MainWindow::on_interactBtn_clicked() {
+    InteractDialog dialog(this);
     dialog.exec();
 }

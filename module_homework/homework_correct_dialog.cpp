@@ -9,9 +9,6 @@ HomeworkCorrectDialog::HomeworkCorrectDialog(QWidget *parent) :
     ui(new Ui::HomeworkCorrectDialog),
     m_teaId(0) {
     ui->setupUi(this);
-    connect(ui->openFileBtn, &QPushButton::clicked, this, &HomeworkCorrectDialog::on_openFileBtn_clicked);
-    connect(ui->submitBtn, &QPushButton::clicked, this, &HomeworkCorrectDialog::on_submitBtn_clicked);
-    connect(ui->closeBtn, &QPushButton::clicked, this, &HomeworkCorrectDialog::on_closeBtn_clicked);
 
     QStringList headers = {"作业ID", "课程ID", "标题", "内容", "提交时间", "学生ID", "分数", "评语"};
     ui->homeworkTable->setHorizontalHeaderLabels(headers);

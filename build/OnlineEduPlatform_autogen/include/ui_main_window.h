@@ -52,6 +52,7 @@ public:
     QHBoxLayout *studentBtnLayout;
     QPushButton *submitHomeworkBtn;
     QPushButton *viewHomeworkBtn;
+    QPushButton *interactBtn;
     QTableWidget *courseTable;
 
     void setupUi(QMainWindow *MainWindow)
@@ -171,6 +172,11 @@ public:
 
         studentBtnLayout->addWidget(viewHomeworkBtn);
 
+        interactBtn = new QPushButton(centralWidget);
+        interactBtn->setObjectName("interactBtn");
+
+        studentBtnLayout->addWidget(interactBtn);
+
 
         verticalLayout_student->addLayout(studentBtnLayout);
 
@@ -210,6 +216,7 @@ public:
         studentLabel->setText(QCoreApplication::translate("MainWindow", "\344\275\234\344\270\232\347\256\241\347\220\206", nullptr));
         submitHomeworkBtn->setText(QCoreApplication::translate("MainWindow", "\346\217\220\344\272\244\344\275\234\344\270\232", nullptr));
         viewHomeworkBtn->setText(QCoreApplication::translate("MainWindow", "\346\237\245\347\234\213\344\275\234\344\270\232", nullptr));
+        interactBtn->setText(QCoreApplication::translate("MainWindow", "\344\272\222\345\212\250\346\250\241\345\235\227", nullptr));
     } // retranslateUi
 
 };

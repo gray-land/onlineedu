@@ -9,7 +9,6 @@ HomeworkViewDialog::HomeworkViewDialog(QWidget *parent) :
     ui(new Ui::HomeworkViewDialog),
     m_stuId(0) {
     ui->setupUi(this);
-    connect(ui->closeBtn, &QPushButton::clicked, this, &HomeworkViewDialog::on_closeBtn_clicked);
 
     QStringList headers = {"作业ID", "课程名称", "作业标题", "提交时间", "分数", "评语", "状态"};
     ui->homeworkTable->setHorizontalHeaderLabels(headers);

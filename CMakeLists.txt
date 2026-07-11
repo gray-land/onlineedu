@@ -1,3 +1,4 @@
+
 cmake_minimum_required(VERSION 3.20)
 project(OnlineEduPlatform)
 
@@ -14,6 +15,8 @@ set(Qt6_DIR "D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6" CACHE PATH "Qt6 installation d
 find_package(Qt6 REQUIRED COMPONENTS
     Widgets
     Sql
+    Quick
+    QuickWidgets
 )
 
 add_executable(OnlineEduPlatform
@@ -34,11 +37,16 @@ add_executable(OnlineEduPlatform
     module_homework/homework_correct_service.cpp
     module_homework/homework_correct_dialog.cpp
     module_homework/homework_view_dialog.cpp
+    module_interact_qml/qml_engine_wrap.cpp
+    module_interact_qml/interact_dialog.cpp
+    module_interact_qml/qml_resources.qrc
 )
 
 target_link_libraries(OnlineEduPlatform PRIVATE
     Qt6::Widgets
     Qt6::Sql
+    Qt6::Quick
+    Qt6::QuickWidgets
 )
 
 target_include_directories(OnlineEduPlatform PRIVATE
@@ -48,4 +56,6 @@ target_include_directories(OnlineEduPlatform PRIVATE
     ${CMAKE_CURRENT_SOURCE_DIR}/module_course_mgr
     ${CMAKE_CURRENT_SOURCE_DIR}/module_main_window
     ${CMAKE_CURRENT_SOURCE_DIR}/module_homework
+    ${CMAKE_CURRENT_SOURCE_DIR}/module_interact_qml
 )
+

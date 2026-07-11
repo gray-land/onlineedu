@@ -11,9 +11,6 @@ HomeworkSubmitDialog::HomeworkSubmitDialog(QWidget *parent) :
     ui(new Ui::HomeworkSubmitDialog),
     m_stuId(0) {
     ui->setupUi(this);
-    connect(ui->browseBtn, &QPushButton::clicked, this, &HomeworkSubmitDialog::on_browseBtn_clicked);
-    connect(ui->submitBtn, &QPushButton::clicked, this, &HomeworkSubmitDialog::on_submitBtn_clicked);
-    connect(ui->cancelBtn, &QPushButton::clicked, this, &HomeworkSubmitDialog::on_cancelBtn_clicked);
 
     CourseService service;
     QList<CourseInfo> courses = service.getStuCourseList();

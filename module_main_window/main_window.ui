@@ -171,6 +171,13 @@
             </property>
            </widget>
           </item>
+          <item>
+           <widget class="QPushButton" name="interactBtn">
+            <property name="text">
+             <string>互动模块</string>
+            </property>
+           </widget>
+          </item>
          </layout>
         </item>
        </layout>

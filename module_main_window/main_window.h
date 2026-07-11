@@ -26,6 +26,7 @@ private slots:
     void on_submitHomeworkBtn_clicked();
     void on_correctHomeworkBtn_clicked();
     void on_viewHomeworkBtn_clicked();
+    void on_interactBtn_clicked();
 
 private:
     void loadCourses();

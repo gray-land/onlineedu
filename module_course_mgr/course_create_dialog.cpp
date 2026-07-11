@@ -8,8 +8,6 @@ CourseCreateDialog::CourseCreateDialog(QWidget *parent) :
     ui(new Ui::CourseCreateDialog),
     m_teacherId(0) {
     ui->setupUi(this);
-    connect(ui->submitBtn, &QPushButton::clicked, this, &CourseCreateDialog::on_submitBtn_clicked);
-    connect(ui->cancelBtn, &QPushButton::clicked, this, &CourseCreateDialog::on_cancelBtn_clicked);
 }
 
 CourseCreateDialog::~CourseCreateDialog() {
