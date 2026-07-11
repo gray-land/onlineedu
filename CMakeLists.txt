@@ -33,6 +33,7 @@ add_executable(OnlineEduPlatform
     module_homework/homework_submit_dialog.cpp
     module_homework/homework_correct_service.cpp
     module_homework/homework_correct_dialog.cpp
+    module_homework/homework_view_dialog.cpp
 )
 
 target_link_libraries(OnlineEduPlatform PRIVATE

@@ -5,6 +5,7 @@
 #include "dao_course.h"
 #include "homework_submit_dialog.h"
 #include "homework_correct_dialog.h"
+#include "homework_view_dialog.h"
 #include <QMessageBox>
 #include <QTableWidgetItem>
 
@@ -22,6 +23,7 @@ MainWindow::MainWindow(QWidget *parent) :
     connect(ui->refreshBtn, &QPushButton::clicked, this, &MainWindow::on_refreshBtn_clicked);
     connect(ui->submitHomeworkBtn, &QPushButton::clicked, this, &MainWindow::on_submitHomeworkBtn_clicked);
     connect(ui->correctHomeworkBtn, &QPushButton::clicked, this, &MainWindow::on_correctHomeworkBtn_clicked);
+    connect(ui->viewHomeworkBtn, &QPushButton::clicked, this, &MainWindow::on_viewHomeworkBtn_clicked);
 }
 
 MainWindow::~MainWindow() {
@@ -55,13 +57,19 @@ void MainWindow::updateButtonsVisibility() {
     bool isAdmin = (m_user.role == UserRole::Admin);
     bool isStudent = (m_user.role == UserRole::Student);
 
+    ui->teacherLabel->setVisible(isTeacher);
     ui->createBtn->setVisible(isTeacher);
     ui->editBtn->setVisible(isTeacher);
     ui->deleteBtn->setVisible(isTeacher);
+    ui->correctHomeworkBtn->setVisible(isTeacher);
+
+    ui->adminLabel->setVisible(isAdmin);
     ui->approveBtn->setVisible(isAdmin);
     ui->rejectBtn->setVisible(isAdmin);
+
+    ui->studentLabel->setVisible(isStudent);
     ui->submitHomeworkBtn->setVisible(isStudent);
-    ui->correctHomeworkBtn->setVisible(isTeacher);
+    ui->viewHomeworkBtn->setVisible(isStudent);
 }
 
 void MainWindow::loadCourses() {
@@ -210,5 +218,11 @@ void MainWindow::on_submitHomeworkBtn_clicked() {
 void MainWindow::on_correctHomeworkBtn_clicked() {
     HomeworkCorrectDialog dialog(this);
     dialog.setTeacherId(m_user.user_id);
+    dialog.exec();
+}
+
+void MainWindow::on_viewHomeworkBtn_clicked() {
+    HomeworkViewDialog dialog(this);
+    dialog.setStudentId(m_user.user_id);
     dialog.exec();
 }

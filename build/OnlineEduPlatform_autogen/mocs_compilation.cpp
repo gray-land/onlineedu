@@ -2,5 +2,6 @@
 #include "OBSDIKARC4/moc_course_create_dialog.cpp"
 #include "7FPLGM2OW3/moc_homework_correct_dialog.cpp"
 #include "7FPLGM2OW3/moc_homework_submit_dialog.cpp"
+#include "7FPLGM2OW3/moc_homework_view_dialog.cpp"
 #include "3KXCMP2CNS/moc_login_window.cpp"
 #include "OSI5QIQUMW/moc_main_window.cpp"

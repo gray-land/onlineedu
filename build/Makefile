@@ -418,6 +418,102 @@ module_course_mgr/course_service.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_service.cpp.s
 .PHONY : module_course_mgr/course_service.cpp.s
 
+module_homework/homework_correct_dialog.obj: module_homework/homework_correct_dialog.cpp.obj
+.PHONY : module_homework/homework_correct_dialog.obj
+
+# target to build an object file
+module_homework/homework_correct_dialog.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_dialog.cpp.obj
+.PHONY : module_homework/homework_correct_dialog.cpp.obj
+
+module_homework/homework_correct_dialog.i: module_homework/homework_correct_dialog.cpp.i
+.PHONY : module_homework/homework_correct_dialog.i
+
+# target to preprocess a source file
+module_homework/homework_correct_dialog.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_dialog.cpp.i
+.PHONY : module_homework/homework_correct_dialog.cpp.i
+
+module_homework/homework_correct_dialog.s: module_homework/homework_correct_dialog.cpp.s
+.PHONY : module_homework/homework_correct_dialog.s
+
+# target to generate assembly for a file
+module_homework/homework_correct_dialog.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_dialog.cpp.s
+.PHONY : module_homework/homework_correct_dialog.cpp.s
+
+module_homework/homework_correct_service.obj: module_homework/homework_correct_service.cpp.obj
+.PHONY : module_homework/homework_correct_service.obj
+
+# target to build an object file
+module_homework/homework_correct_service.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_service.cpp.obj
+.PHONY : module_homework/homework_correct_service.cpp.obj
+
+module_homework/homework_correct_service.i: module_homework/homework_correct_service.cpp.i
+.PHONY : module_homework/homework_correct_service.i
+
+# target to preprocess a source file
+module_homework/homework_correct_service.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_service.cpp.i
+.PHONY : module_homework/homework_correct_service.cpp.i
+
+module_homework/homework_correct_service.s: module_homework/homework_correct_service.cpp.s
+.PHONY : module_homework/homework_correct_service.s
+
+# target to generate assembly for a file
+module_homework/homework_correct_service.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_service.cpp.s
+.PHONY : module_homework/homework_correct_service.cpp.s
+
+module_homework/homework_submit_dialog.obj: module_homework/homework_submit_dialog.cpp.obj
+.PHONY : module_homework/homework_submit_dialog.obj
+
+# target to build an object file
+module_homework/homework_submit_dialog.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_submit_dialog.cpp.obj
+.PHONY : module_homework/homework_submit_dialog.cpp.obj
+
+module_homework/homework_submit_dialog.i: module_homework/homework_submit_dialog.cpp.i
+.PHONY : module_homework/homework_submit_dialog.i
+
+# target to preprocess a source file
+module_homework/homework_submit_dialog.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_submit_dialog.cpp.i
+.PHONY : module_homework/homework_submit_dialog.cpp.i
+
+module_homework/homework_submit_dialog.s: module_homework/homework_submit_dialog.cpp.s
+.PHONY : module_homework/homework_submit_dialog.s
+
+# target to generate assembly for a file
+module_homework/homework_submit_dialog.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_submit_dialog.cpp.s
+.PHONY : module_homework/homework_submit_dialog.cpp.s
+
+module_homework/homework_view_dialog.obj: module_homework/homework_view_dialog.cpp.obj
+.PHONY : module_homework/homework_view_dialog.obj
+
+# target to build an object file
+module_homework/homework_view_dialog.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_view_dialog.cpp.obj
+.PHONY : module_homework/homework_view_dialog.cpp.obj
+
+module_homework/homework_view_dialog.i: module_homework/homework_view_dialog.cpp.i
+.PHONY : module_homework/homework_view_dialog.i
+
+# target to preprocess a source file
+module_homework/homework_view_dialog.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_view_dialog.cpp.i
+.PHONY : module_homework/homework_view_dialog.cpp.i
+
+module_homework/homework_view_dialog.s: module_homework/homework_view_dialog.cpp.s
+.PHONY : module_homework/homework_view_dialog.s
+
+# target to generate assembly for a file
+module_homework/homework_view_dialog.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_view_dialog.cpp.s
+.PHONY : module_homework/homework_view_dialog.cpp.s
+
 module_login/login_verify.obj: module_login/login_verify.cpp.obj
 .PHONY : module_login/login_verify.obj
 
@@ -534,6 +630,18 @@ help:
 	@echo ... module_course_mgr/course_service.obj
 	@echo ... module_course_mgr/course_service.i
 	@echo ... module_course_mgr/course_service.s
+	@echo ... module_homework/homework_correct_dialog.obj
+	@echo ... module_homework/homework_correct_dialog.i
+	@echo ... module_homework/homework_correct_dialog.s
+	@echo ... module_homework/homework_correct_service.obj
+	@echo ... module_homework/homework_correct_service.i
+	@echo ... module_homework/homework_correct_service.s
+	@echo ... module_homework/homework_submit_dialog.obj
+	@echo ... module_homework/homework_submit_dialog.i
+	@echo ... module_homework/homework_submit_dialog.s
+	@echo ... module_homework/homework_view_dialog.obj
+	@echo ... module_homework/homework_view_dialog.i
+	@echo ... module_homework/homework_view_dialog.s
 	@echo ... module_login/login_verify.obj
 	@echo ... module_login/login_verify.i
 	@echo ... module_login/login_verify.s

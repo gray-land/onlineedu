@@ -49,53 +49,131 @@
     <item>
      <layout class="QHBoxLayout" name="horizontalLayout_2">
       <item>
-       <widget class="QPushButton" name="createBtn">
-        <property name="text">
-         <string>新建课程</string>
-        </property>
-       </widget>
+       <layout class="QVBoxLayout" name="verticalLayout_teacher">
+        <item>
+         <widget class="QLabel" name="teacherLabel">
+          <property name="text">
+           <string>课程管理</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="teacherBtnLayout">
+          <item>
+           <widget class="QPushButton" name="createBtn">
+            <property name="text">
+             <string>新建课程</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="editBtn">
+            <property name="text">
+             <string>修改</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="deleteBtn">
+            <property name="text">
+             <string>删除</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="correctHomeworkBtn">
+            <property name="text">
+             <string>作业批改</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+       </layout>
       </item>
       <item>
-       <widget class="QPushButton" name="editBtn">
-        <property name="text">
-         <string>修改</string>
+       <spacer name="horizontalSpacer_2">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
         </property>
-       </widget>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>40</width>
+          <height>20</height>
+         </size>
+        </property>
+       </spacer>
       </item>
       <item>
-       <widget class="QPushButton" name="deleteBtn">
-        <property name="text">
-         <string>删除</string>
-        </property>
-       </widget>
+       <layout class="QVBoxLayout" name="verticalLayout_admin">
+        <item>
+         <widget class="QLabel" name="adminLabel">
+          <property name="text">
+           <string>审核管理</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="adminBtnLayout">
+          <item>
+           <widget class="QPushButton" name="approveBtn">
+            <property name="text">
+             <string>审核通过</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="rejectBtn">
+            <property name="text">
+             <string>驳回</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+       </layout>
       </item>
       <item>
-       <widget class="QPushButton" name="approveBtn">
-        <property name="text">
-         <string>审核通过</string>
+       <spacer name="horizontalSpacer_3">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
         </property>
-       </widget>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>40</width>
+          <height>20</height>
+         </size>
+        </property>
+       </spacer>
       </item>
       <item>
-       <widget class="QPushButton" name="rejectBtn">
-        <property name="text">
-         <string>驳回</string>
-        </property>
-       </widget>
-      </item>
-      <item>
-       <widget class="QPushButton" name="submitHomeworkBtn">
-        <property name="text">
-         <string>提交作业</string>
-        </property>
-       </widget>
-      </item>
-      <item>
-       <widget class="QPushButton" name="correctHomeworkBtn">
-        <property name="text">
-         <string>作业批改</string>
-        </property>
-       </widget>
+       <layout class="QVBoxLayout" name="verticalLayout_student">
+        <item>
+         <widget class="QLabel" name="studentLabel">
+          <property name="text">
+           <string>作业管理</string>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="studentBtnLayout">
+          <item>
+           <widget class="QPushButton" name="submitHomeworkBtn">
+            <property name="text">
+             <string>提交作业</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="viewHomeworkBtn">
+            <property name="text">
+             <string>查看作业</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+       </layout>
       </item>
      </layout>
     </item>
