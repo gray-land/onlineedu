@@ -3,14 +3,14 @@
 #include <QVBoxLayout>
 #include <QQmlEngine>
 #include <QDebug>
+#include "tcp_client.h"
 
-QmlEngineWrap::QmlEngineWrap(QWidget *parent) : QWidget(parent) {
+QmlEngineWrap::QmlEngineWrap(QWidget *parent) : QWidget(parent), m_tcpClient(nullptr) {
     QVBoxLayout* layout = new QVBoxLayout(this);
     layout->setContentsMargins(0, 0, 0, 0);
 
     m_quickWidget = new QQuickWidget(this);
     m_quickWidget->setResizeMode(QQuickWidget::SizeRootObjectToView);
-    m_quickWidget->setAttribute(Qt::WA_AlwaysStackOnTop);
 
     m_qmlContext = m_quickWidget->rootContext();
     m_qmlContext->setContextProperty("qmlEngine", this);
@@ -110,10 +110,42 @@ void QmlEngineWrap::syncWhiteboardData(const QString& data) {
     Q_UNUSED(data);
 }
 
+void QmlEngineWrap::setTcpClient(TcpClient* client) {
+    m_tcpClient = client;
+    if (m_tcpClient) {
+        qDebug() << "QmlEngineWrap: TcpClient connected!";
+        connect(m_tcpClient, &TcpClient::danmakuReceived,
+                this, &QmlEngineWrap::onDanmuFromServer);
+        connect(m_tcpClient, &TcpClient::connected, []() {
+            qDebug() << "QmlEngineWrap: Network connected!";
+        });
+        connect(m_tcpClient, &TcpClient::disconnected, []() {
+            qDebug() << "QmlEngineWrap: Network disconnected!";
+        });
+        connect(m_tcpClient, &TcpClient::connectionError, [](const QString& error) {
+            qDebug() << "QmlEngineWrap: Network error:" << error;
+        });
+    }
+}
+
 void QmlEngineWrap::onDanmuSendRequested(const QString& text) {
     emit danmuReceived(text);
+    sendDanmu(text);
+    if (m_tcpClient) {
+        qDebug() << "QmlEngineWrap: Sending danmu via network:" << text;
+        m_tcpClient->sendDanmaku(text);
+    } else {
+        qDebug() << "QmlEngineWrap: No TcpClient, sending locally";
+    }
 }
 
 void QmlEngineWrap::onWhiteboardDataChanged(const QString& data) {
     emit whiteboardSyncData(data);
+}
+
+void QmlEngineWrap::onDanmuFromServer(const QString& nickname, const QString& content, const QString& color) {
+    Q_UNUSED(nickname);
+    Q_UNUSED(color);
+    qDebug() << "QmlEngineWrap: Received danmu from server:" << content;
+    sendDanmu(content);
 }

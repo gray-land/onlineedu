@@ -837,11 +837,10 @@ D:/OnlineEduPlatform/module_course_mgr/course_create_dialog.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/time.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/vadefs.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h
-D:/OnlineEduPlatform/database/dao_danmu.h
-D:/OnlineEduPlatform/module_interact_qml/qml_engine_wrap.cpp
 D:/OnlineEduPlatform/module_course_mgr/course_create_dialog.cpp
  uic:ui_course_create_dialog.h
-D:/OnlineEduPlatform/base_tool/msg_encode.cpp
+D:/OnlineEduPlatform/module_interact_qml/qml_engine_wrap.cpp
+D:/OnlineEduPlatform/database/dao_course.h
 D:/OnlineEduPlatform/module_interact_qml/interact_dialog.h
  mmc:Q_OBJECT
  mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
@@ -1302,7 +1301,8 @@ D:/OnlineEduPlatform/module_interact_qml/interact_dialog.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/time.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/vadefs.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h
-D:/OnlineEduPlatform/database/dao_course.h
+D:/OnlineEduPlatform/base_tool/msg_encode.cpp
+D:/OnlineEduPlatform/database/dao_danmu.h
 D:/OnlineEduPlatform/database/dao_homework.h
 D:/OnlineEduPlatform/database/db_manager.h
 D:/OnlineEduPlatform/database/dao_user.h

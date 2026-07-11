@@ -1,4 +1,3 @@
-
 cmake_minimum_required(VERSION 3.20)
 project(OnlineEduPlatform)
 
@@ -17,7 +16,10 @@ find_package(Qt6 REQUIRED COMPONENTS
     Sql
     Quick
     QuickWidgets
+    Network
 )
+
+add_subdirectory(module_network)
 
 add_executable(OnlineEduPlatform
     main.cpp
@@ -47,6 +49,8 @@ target_link_libraries(OnlineEduPlatform PRIVATE
     Qt6::Sql
     Qt6::Quick
     Qt6::QuickWidgets
+    Qt6::Network
+    network
 )
 
 target_include_directories(OnlineEduPlatform PRIVATE
@@ -57,5 +61,5 @@ target_include_directories(OnlineEduPlatform PRIVATE
     ${CMAKE_CURRENT_SOURCE_DIR}/module_main_window
     ${CMAKE_CURRENT_SOURCE_DIR}/module_homework
     ${CMAKE_CURRENT_SOURCE_DIR}/module_interact_qml
+    ${CMAKE_CURRENT_SOURCE_DIR}/module_network
 )
-

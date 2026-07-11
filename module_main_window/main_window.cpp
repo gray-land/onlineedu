@@ -7,14 +7,23 @@
 #include "homework_correct_dialog.h"
 #include "homework_view_dialog.h"
 #include "interact_dialog.h"
+#include "tcp_server.h"
 #include <QMessageBox>
 #include <QTableWidgetItem>
 
 MainWindow::MainWindow(QWidget *parent) :
     QMainWindow(parent),
-    ui(new Ui::MainWindow) {
+    ui(new Ui::MainWindow),
+    m_tcpServer(nullptr) {
     ui->setupUi(this);
     setupTable();
+
+    m_tcpServer = new TcpServer(this);
+    if (m_tcpServer->start()) {
+        qDebug() << "[MainWindow] TCP server started successfully";
+    } else {
+        qDebug() << "[MainWindow] TCP server failed to start";
+    }
 }
 
 MainWindow::~MainWindow() {

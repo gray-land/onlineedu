@@ -4,6 +4,8 @@
 #include <QMainWindow>
 #include "global_def.h"
 
+class TcpServer;
+
 namespace Ui {
 class MainWindow;
 }
@@ -35,6 +37,7 @@ private:
 
     Ui::MainWindow *ui;
     UserInfo m_user;
+    TcpServer* m_tcpServer;
 };
 
 #endif // MAIN_WINDOW_H

@@ -4,6 +4,8 @@
 #include <QDialog>
 #include "qml_engine_wrap.h"
 
+class TcpClient;
+
 namespace Ui {
 class InteractDialog;
 }
@@ -18,10 +20,13 @@ public:
 private slots:
     void on_sendDanmuBtn_clicked();
     void on_danmuReceived(const QString& text);
+    void on_connectBtn_clicked();
+    void on_disconnectBtn_clicked();
 
 private:
     Ui::InteractDialog *ui;
     QmlEngineWrap* m_qmlEngine;
+    TcpClient* m_tcpClient;
 };
 
 #endif // INTERACT_DIALOG_H
