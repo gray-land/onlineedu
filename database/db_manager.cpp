@@ -29,24 +29,28 @@ bool DbManager::initConnection(const QString& host, const QString& dbName,
     }
 
     QStringList driverNames = {
+        "MySQL ODBC 9.7 Unicode Driver",
         "MySQL ODBC 8.4 Unicode Driver",
+        "MySQL ODBC 8.0 Unicode Driver",
     };
 
     for (const QString& driver : driverNames) {
-        QSqlDatabase db = QSqlDatabase::addDatabase("QODBC");
-        QString dsn = QString("DRIVER={%1};SERVER=%2;DATABASE=%3;UID=%4;PWD=%5;PORT=%6;")
-                          .arg(driver).arg(host).arg(dbName).arg(user).arg(password).arg(port);
-        db.setDatabaseName(dsn);
+        {
+            QSqlDatabase db = QSqlDatabase::addDatabase("QODBC");
+            QString dsn = QString("DRIVER={%1};SERVER=%2;DATABASE=%3;UID=%4;PWD=%5;PORT=%6;")
+                              .arg(driver).arg(host).arg(dbName).arg(user).arg(password).arg(port);
+            db.setDatabaseName(dsn);
 
-        qDebug() << "Trying ODBC driver:" << driver;
+            qDebug() << "Trying ODBC driver:" << driver;
 
-        if (db.open()) {
-            m_connected = true;
-            qDebug() << "Database connected successfully via ODBC with driver:" << driver;
-            return true;
+            if (db.open()) {
+                m_connected = true;
+                qDebug() << "Database connected successfully via ODBC with driver:" << driver;
+                return true;
+            }
+
+            qWarning() << "Failed to connect with driver" << driver << ":" << db.lastError().text();
         }
-
-        qWarning() << "Failed to connect with driver" << driver << ":" << db.lastError().text();
         QSqlDatabase::removeDatabase(QSqlDatabase::defaultConnection);
     }
 

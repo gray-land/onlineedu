@@ -56,10 +56,10 @@ RM = D:\Qt\Tools\CMake_64\bin\cmake.exe -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = D:\OnlineEduPlatform
+CMAKE_SOURCE_DIR = D:\Qt\QT
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = D:\OnlineEduPlatform\build
+CMAKE_BINARY_DIR = D:\Qt\QT\build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -86,9 +86,9 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start D:\OnlineEduPlatform\build\CMakeFiles D:\OnlineEduPlatform\build\\CMakeFiles\progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start D:\Qt\QT\build\CMakeFiles D:\Qt\QT\build\\CMakeFiles\progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start D:\OnlineEduPlatform\build\CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start D:\Qt\QT\build\CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -129,6 +129,19 @@ OnlineEduPlatform/fast:
 .PHONY : OnlineEduPlatform/fast
 
 #=============================================================================
+# Target rules for targets named test_network
+
+# Build rule for target.
+test_network: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 test_network
+.PHONY : test_network
+
+# fast build rule for target.
+test_network/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_network.dir\build.make CMakeFiles/test_network.dir/build
+.PHONY : test_network/fast
+
+#=============================================================================
 # Target rules for targets named OnlineEduPlatform_autogen_timestamp_deps
 
 # Build rule for target.
@@ -153,6 +166,71 @@ OnlineEduPlatform_autogen: cmake_check_build_system
 OnlineEduPlatform_autogen/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform_autogen.dir\build.make CMakeFiles/OnlineEduPlatform_autogen.dir/build
 .PHONY : OnlineEduPlatform_autogen/fast
+
+#=============================================================================
+# Target rules for targets named test_network_autogen_timestamp_deps
+
+# Build rule for target.
+test_network_autogen_timestamp_deps: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 test_network_autogen_timestamp_deps
+.PHONY : test_network_autogen_timestamp_deps
+
+# fast build rule for target.
+test_network_autogen_timestamp_deps/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_network_autogen_timestamp_deps.dir\build.make CMakeFiles/test_network_autogen_timestamp_deps.dir/build
+.PHONY : test_network_autogen_timestamp_deps/fast
+
+#=============================================================================
+# Target rules for targets named test_network_autogen
+
+# Build rule for target.
+test_network_autogen: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 test_network_autogen
+.PHONY : test_network_autogen
+
+# fast build rule for target.
+test_network_autogen/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_network_autogen.dir\build.make CMakeFiles/test_network_autogen.dir/build
+.PHONY : test_network_autogen/fast
+
+#=============================================================================
+# Target rules for targets named network
+
+# Build rule for target.
+network: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 network
+.PHONY : network
+
+# fast build rule for target.
+network/fast:
+	$(MAKE) $(MAKESILENT) -f module_network\CMakeFiles\network.dir\build.make module_network/CMakeFiles/network.dir/build
+.PHONY : network/fast
+
+#=============================================================================
+# Target rules for targets named network_autogen_timestamp_deps
+
+# Build rule for target.
+network_autogen_timestamp_deps: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 network_autogen_timestamp_deps
+.PHONY : network_autogen_timestamp_deps
+
+# fast build rule for target.
+network_autogen_timestamp_deps/fast:
+	$(MAKE) $(MAKESILENT) -f module_network\CMakeFiles\network_autogen_timestamp_deps.dir\build.make module_network/CMakeFiles/network_autogen_timestamp_deps.dir/build
+.PHONY : network_autogen_timestamp_deps/fast
+
+#=============================================================================
+# Target rules for targets named network_autogen
+
+# Build rule for target.
+network_autogen: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 network_autogen
+.PHONY : network_autogen
+
+# fast build rule for target.
+network_autogen/fast:
+	$(MAKE) $(MAKESILENT) -f module_network\CMakeFiles\network_autogen.dir\build.make module_network/CMakeFiles/network_autogen.dir/build
+.PHONY : network_autogen/fast
 
 OnlineEduPlatform_autogen/mocs_compilation.obj: OnlineEduPlatform_autogen/mocs_compilation.cpp.obj
 .PHONY : OnlineEduPlatform_autogen/mocs_compilation.obj
@@ -418,6 +496,78 @@ module_course_mgr/course_service.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_service.cpp.s
 .PHONY : module_course_mgr/course_service.cpp.s
 
+module_homework/homework_correct_dialog.obj: module_homework/homework_correct_dialog.cpp.obj
+.PHONY : module_homework/homework_correct_dialog.obj
+
+# target to build an object file
+module_homework/homework_correct_dialog.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_dialog.cpp.obj
+.PHONY : module_homework/homework_correct_dialog.cpp.obj
+
+module_homework/homework_correct_dialog.i: module_homework/homework_correct_dialog.cpp.i
+.PHONY : module_homework/homework_correct_dialog.i
+
+# target to preprocess a source file
+module_homework/homework_correct_dialog.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_dialog.cpp.i
+.PHONY : module_homework/homework_correct_dialog.cpp.i
+
+module_homework/homework_correct_dialog.s: module_homework/homework_correct_dialog.cpp.s
+.PHONY : module_homework/homework_correct_dialog.s
+
+# target to generate assembly for a file
+module_homework/homework_correct_dialog.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_dialog.cpp.s
+.PHONY : module_homework/homework_correct_dialog.cpp.s
+
+module_homework/homework_correct_service.obj: module_homework/homework_correct_service.cpp.obj
+.PHONY : module_homework/homework_correct_service.obj
+
+# target to build an object file
+module_homework/homework_correct_service.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_service.cpp.obj
+.PHONY : module_homework/homework_correct_service.cpp.obj
+
+module_homework/homework_correct_service.i: module_homework/homework_correct_service.cpp.i
+.PHONY : module_homework/homework_correct_service.i
+
+# target to preprocess a source file
+module_homework/homework_correct_service.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_service.cpp.i
+.PHONY : module_homework/homework_correct_service.cpp.i
+
+module_homework/homework_correct_service.s: module_homework/homework_correct_service.cpp.s
+.PHONY : module_homework/homework_correct_service.s
+
+# target to generate assembly for a file
+module_homework/homework_correct_service.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_service.cpp.s
+.PHONY : module_homework/homework_correct_service.cpp.s
+
+module_homework/homework_submit_dialog.obj: module_homework/homework_submit_dialog.cpp.obj
+.PHONY : module_homework/homework_submit_dialog.obj
+
+# target to build an object file
+module_homework/homework_submit_dialog.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_submit_dialog.cpp.obj
+.PHONY : module_homework/homework_submit_dialog.cpp.obj
+
+module_homework/homework_submit_dialog.i: module_homework/homework_submit_dialog.cpp.i
+.PHONY : module_homework/homework_submit_dialog.i
+
+# target to preprocess a source file
+module_homework/homework_submit_dialog.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_submit_dialog.cpp.i
+.PHONY : module_homework/homework_submit_dialog.cpp.i
+
+module_homework/homework_submit_dialog.s: module_homework/homework_submit_dialog.cpp.s
+.PHONY : module_homework/homework_submit_dialog.s
+
+# target to generate assembly for a file
+module_homework/homework_submit_dialog.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_submit_dialog.cpp.s
+.PHONY : module_homework/homework_submit_dialog.cpp.s
+
 module_login/login_verify.obj: module_login/login_verify.cpp.obj
 .PHONY : module_login/login_verify.obj
 
@@ -490,6 +640,54 @@ module_main_window/main_window.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.s
 .PHONY : module_main_window/main_window.cpp.s
 
+test_network.obj: test_network.cpp.obj
+.PHONY : test_network.obj
+
+# target to build an object file
+test_network.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_network.dir\build.make CMakeFiles/test_network.dir/test_network.cpp.obj
+.PHONY : test_network.cpp.obj
+
+test_network.i: test_network.cpp.i
+.PHONY : test_network.i
+
+# target to preprocess a source file
+test_network.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_network.dir\build.make CMakeFiles/test_network.dir/test_network.cpp.i
+.PHONY : test_network.cpp.i
+
+test_network.s: test_network.cpp.s
+.PHONY : test_network.s
+
+# target to generate assembly for a file
+test_network.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_network.dir\build.make CMakeFiles/test_network.dir/test_network.cpp.s
+.PHONY : test_network.cpp.s
+
+test_network_autogen/mocs_compilation.obj: test_network_autogen/mocs_compilation.cpp.obj
+.PHONY : test_network_autogen/mocs_compilation.obj
+
+# target to build an object file
+test_network_autogen/mocs_compilation.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_network.dir\build.make CMakeFiles/test_network.dir/test_network_autogen/mocs_compilation.cpp.obj
+.PHONY : test_network_autogen/mocs_compilation.cpp.obj
+
+test_network_autogen/mocs_compilation.i: test_network_autogen/mocs_compilation.cpp.i
+.PHONY : test_network_autogen/mocs_compilation.i
+
+# target to preprocess a source file
+test_network_autogen/mocs_compilation.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_network.dir\build.make CMakeFiles/test_network.dir/test_network_autogen/mocs_compilation.cpp.i
+.PHONY : test_network_autogen/mocs_compilation.cpp.i
+
+test_network_autogen/mocs_compilation.s: test_network_autogen/mocs_compilation.cpp.s
+.PHONY : test_network_autogen/mocs_compilation.s
+
+# target to generate assembly for a file
+test_network_autogen/mocs_compilation.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\test_network.dir\build.make CMakeFiles/test_network.dir/test_network_autogen/mocs_compilation.cpp.s
+.PHONY : test_network_autogen/mocs_compilation.cpp.s
+
 # Help Target
 help:
 	@echo The following are some of the valid targets for this Makefile:
@@ -500,7 +698,13 @@ help:
 	@echo ... rebuild_cache
 	@echo ... OnlineEduPlatform_autogen
 	@echo ... OnlineEduPlatform_autogen_timestamp_deps
+	@echo ... network_autogen
+	@echo ... network_autogen_timestamp_deps
+	@echo ... test_network_autogen
+	@echo ... test_network_autogen_timestamp_deps
 	@echo ... OnlineEduPlatform
+	@echo ... network
+	@echo ... test_network
 	@echo ... OnlineEduPlatform_autogen/mocs_compilation.obj
 	@echo ... OnlineEduPlatform_autogen/mocs_compilation.i
 	@echo ... OnlineEduPlatform_autogen/mocs_compilation.s
@@ -534,6 +738,15 @@ help:
 	@echo ... module_course_mgr/course_service.obj
 	@echo ... module_course_mgr/course_service.i
 	@echo ... module_course_mgr/course_service.s
+	@echo ... module_homework/homework_correct_dialog.obj
+	@echo ... module_homework/homework_correct_dialog.i
+	@echo ... module_homework/homework_correct_dialog.s
+	@echo ... module_homework/homework_correct_service.obj
+	@echo ... module_homework/homework_correct_service.i
+	@echo ... module_homework/homework_correct_service.s
+	@echo ... module_homework/homework_submit_dialog.obj
+	@echo ... module_homework/homework_submit_dialog.i
+	@echo ... module_homework/homework_submit_dialog.s
 	@echo ... module_login/login_verify.obj
 	@echo ... module_login/login_verify.i
 	@echo ... module_login/login_verify.s
@@ -543,6 +756,12 @@ help:
 	@echo ... module_main_window/main_window.obj
 	@echo ... module_main_window/main_window.i
 	@echo ... module_main_window/main_window.s
+	@echo ... test_network.obj
+	@echo ... test_network.i
+	@echo ... test_network.s
+	@echo ... test_network_autogen/mocs_compilation.obj
+	@echo ... test_network_autogen/mocs_compilation.i
+	@echo ... test_network_autogen/mocs_compilation.s
 .PHONY : help
 
 

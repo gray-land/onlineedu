@@ -1,6 +1,5 @@
-D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/OSI5QIQUMW/moc_main_window.cpp: D:/OnlineEduPlatform/module_main_window/main_window.h \
-  D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h \
-  D:/OnlineEduPlatform/base_tool/global_def.h \
+D:/Qt/QT/build/OnlineEduPlatform_autogen/OSI5QIQUMW/moc_main_window.cpp: D:/Qt/QT/module_main_window/main_window.h \
+  D:/Qt/QT/build/OnlineEduPlatform_autogen/moc_predefs.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h \
@@ -164,6 +163,7 @@ D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/OSI5QIQUMW/moc_main_window.
   D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtwidgetsexports.h \
   D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtwidgetsglobal.h \
   D:/Qt/6.11.1/mingw_64/include/QtWidgets/qwidget.h \
+  D:/Qt/QT/base_tool/global_def.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/algorithm \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/array \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/atomic \

@@ -1,0 +1,151 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"childIndexes" : 
+					[
+						1
+					],
+					"jsonFile" : "directory-.-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						6,
+						7,
+						8
+					]
+				},
+				{
+					"build" : "module_network",
+					"jsonFile" : "directory-module_network-54a4f4823759de8514d0.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"parentIndex" : 0,
+					"projectIndex" : 0,
+					"source" : "module_network",
+					"targetIndexes" : 
+					[
+						3,
+						4,
+						5
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0,
+						1
+					],
+					"name" : "OnlineEduPlatform",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7,
+						8
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "OnlineEduPlatform::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-OnlineEduPlatform-a2b225ae695cd57e41b6.json",
+					"name" : "OnlineEduPlatform",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "OnlineEduPlatform_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-OnlineEduPlatform_autogen-1e0f0009977dfdaffcb7.json",
+					"name" : "OnlineEduPlatform_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "OnlineEduPlatform_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-OnlineEduPlatform_autogen_timestamp_deps-51749ca3f14c81b6d27e.json",
+					"name" : "OnlineEduPlatform_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "network::@6e8da73b2a054ac10375",
+					"jsonFile" : "target-network-3a20ed96cb59293ded78.json",
+					"name" : "network",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "network_autogen::@6e8da73b2a054ac10375",
+					"jsonFile" : "target-network_autogen-acb19b68f1a7d986fc41.json",
+					"name" : "network_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 1,
+					"id" : "network_autogen_timestamp_deps::@6e8da73b2a054ac10375",
+					"jsonFile" : "target-network_autogen_timestamp_deps-96f74f6984d80b0354c0.json",
+					"name" : "network_autogen_timestamp_deps",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_network::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_network-ac928497a5505fb8b798.json",
+					"name" : "test_network",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_network_autogen::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_network_autogen-3caea5f24b2f754af560.json",
+					"name" : "test_network_autogen",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "test_network_autogen_timestamp_deps::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-test_network_autogen_timestamp_deps-feaf3444550c7ba313e8.json",
+					"name" : "test_network_autogen_timestamp_deps",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "D:/Qt/QT/build",
+		"source" : "D:/Qt/QT"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 7
+	}
+}

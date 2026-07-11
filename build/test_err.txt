@@ -1,0 +1,53 @@
+
+===== module_network 功能测试开始 =====
+
+[TcpServer] started — stream: 1935 message: 1936
+  [PASS] 服务器启动 (端口 1935/1936)
+  [PASS] 服务器状态 isRunning()
+[TcpClient] message channel connected
+[TcpClient] stream channel connected
+  [PASS] 客户端A 连接成功 (双通道)
+  [PASS] 客户端A isConnected()
+[TcpClient] message channel connected
+[TcpClient] stream channel connected
+  [PASS] 客户端B 连接成功 (双通道)
+  [PASS] 客户端B isConnected()
+  [FAIL] 服务器记录 2 个客户端
+  [PASS] 客户端A nickname == Alice
+  [PASS] 客户端A roomId == room_001
+  [FAIL] 客户端A 收到 RoomInfo 或服务器已记录
+[TcpServer] stream socket connected: "::ffff:127.0.0.1"
+[TcpServer] stream socket connected: "::ffff:127.0.0.1"
+[TcpServer] message socket connected: "::ffff:127.0.0.1"
+[TcpServer] message socket connected: "::ffff:127.0.0.1"
+  [PASS] 客户端B nickname == Bob
+[TcpServer] "Bob" joined room "room_001"
+[TcpServer] stream_bind: no matching client for nickname: "Alice"
+[TcpServer] stream socket bound to client: "Bob"
+[TcpServer] "Alice" joined room "room_001"
+  [PASS] 客户端B 收到弹幕
+  [PASS] 弹幕内容正确
+  [PASS] 弹幕颜色正确
+[TcpServer] push started: "stream_live_001" by "Alice"
+  [PASS] 客户端A isPusher() == true
+  [PASS] 客户端A 推流已确认或 streamId 已设置
+[TcpServer] pull started: "stream_live_001" by "Bob"
+  [PASS] 客户端B 拉流已确认或 streamId 已设置
+  [FAIL] 客户端B 收到二进制流帧
+[TcpServer] invalid handshake on stream socket, ignoring
+  [PASS] 客户端A stopPush() 后 isPusher() == false
+  [PASS] 客户端B stopPull() 后 streamId 为空
+[TcpClient] unknown cmd: "push_stop"
+[TcpServer] client removed: "Alice"
+[TcpClient] message channel disconnected
+[TcpClient] message channel disconnected
+[TcpServer] client removed: "Bob"
+  [PASS] 客户端A 已断开
+  [PASS] 客户端B 已断开
+[TcpServer] stopped
+  [PASS] 服务器已停止
+
+===== 测试结束 =====
+"通过: 20   失败: 3   总计: 23"
+=====================================
+

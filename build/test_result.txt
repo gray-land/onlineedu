@@ -1,0 +1,182 @@
+********* Start testing of TestNetwork *********
+Config: Using QtTest library 6.11.1, Qt 6.11.1 (x86_64-little_endian-llp64 shared (dynamic) release build; by GCC 13.1.0), windows 11
+INFO   : TestNetwork::initTestCase() entering
+PASS   : TestNetwork::initTestCase()
+INFO   : TestNetwork::testServerStartStop() entering
+INFO   : TestNetwork::testServerStartStop() QVERIFY(!server.isRunning())
+D:\Qt\QT\test_network.cpp(38) : message location
+QDEBUG : TestNetwork::testServerStartStop() [TcpServer] started — stream: 1935 message: 1936
+INFO   : TestNetwork::testServerStartStop() QVERIFY(started)
+D:\Qt\QT\test_network.cpp(41) : message location
+INFO   : TestNetwork::testServerStartStop() QVERIFY(server.isRunning())
+D:\Qt\QT\test_network.cpp(42) : message location
+INFO   : TestNetwork::testServerStartStop() QCOMPARE(server.clientCount(), 0)
+D:\Qt\QT\test_network.cpp(43) : message location
+QDEBUG : TestNetwork::testServerStartStop() [TcpServer] stopped
+INFO   : TestNetwork::testServerStartStop() QVERIFY(!server.isRunning())
+D:\Qt\QT\test_network.cpp(46) : message location
+QDEBUG : TestNetwork::testServerStartStop() [PASS] testServerStartStop
+PASS   : TestNetwork::testServerStartStop()
+INFO   : TestNetwork::testClientConnect() entering
+QDEBUG : TestNetwork::testClientConnect() [TcpServer] started — stream: 1935 message: 1936
+INFO   : TestNetwork::testClientConnect() QVERIFY(server.start())
+D:\Qt\QT\test_network.cpp(54) : message location
+QDEBUG : TestNetwork::testClientConnect() [TcpClient] message channel connected
+QDEBUG : TestNetwork::testClientConnect() [TcpClient] stream channel connected
+INFO   : TestNetwork::testClientConnect() QVERIFY(ok)
+D:\Qt\QT\test_network.cpp(60) : message location
+INFO   : TestNetwork::testClientConnect() QVERIFY(client.isConnected())
+D:\Qt\QT\test_network.cpp(61) : message location
+QDEBUG : TestNetwork::testClientConnect() [TcpServer] stream socket connected: "::ffff:127.0.0.1"
+QDEBUG : TestNetwork::testClientConnect() [TcpServer] message socket connected: "::ffff:127.0.0.1"
+INFO   : TestNetwork::testClientConnect() QCOMPARE(spyConnected.count(), 1)
+D:\Qt\QT\test_network.cpp(64) : message location
+INFO   : TestNetwork::testClientConnect() QCOMPARE(server.clientCount(), 1)
+D:\Qt\QT\test_network.cpp(65) : message location
+QDEBUG : TestNetwork::testClientConnect() [TcpClient] message channel disconnected
+QDEBUG : TestNetwork::testClientConnect() [TcpServer] client removed: ""
+INFO   : TestNetwork::testClientConnect() QVERIFY(!client.isConnected())
+D:\Qt\QT\test_network.cpp(69) : message location
+QDEBUG : TestNetwork::testClientConnect() [TcpServer] stopped
+QDEBUG : TestNetwork::testClientConnect() [PASS] testClientConnect
+PASS   : TestNetwork::testClientConnect()
+INFO   : TestNetwork::testJoinRoomAndBroadcast() entering
+QDEBUG : TestNetwork::testJoinRoomAndBroadcast() [TcpServer] started — stream: 1935 message: 1936
+INFO   : TestNetwork::testJoinRoomAndBroadcast() QVERIFY(server.start())
+D:\Qt\QT\test_network.cpp(79) : message location
+QDEBUG : TestNetwork::testJoinRoomAndBroadcast() [TcpClient] message channel connected
+QDEBUG : TestNetwork::testJoinRoomAndBroadcast() [TcpClient] stream channel connected
+INFO   : TestNetwork::testJoinRoomAndBroadcast() QVERIFY(clientA.connectToServer("127.0.0.1"))
+D:\Qt\QT\test_network.cpp(86) : message location
+QDEBUG : TestNetwork::testJoinRoomAndBroadcast() [TcpServer] stream socket connected: "::ffff:127.0.0.1"
+QDEBUG : TestNetwork::testJoinRoomAndBroadcast() [TcpServer] message socket connected: "::ffff:127.0.0.1"
+QDEBUG : TestNetwork::testJoinRoomAndBroadcast() [TcpServer] "Alice" joined room "room1"
+QDEBUG : TestNetwork::testJoinRoomAndBroadcast() [TcpServer] stream socket bound to client: "Alice"
+QDEBUG : TestNetwork::testJoinRoomAndBroadcast() [TcpClient] message channel connected
+QDEBUG : TestNetwork::testJoinRoomAndBroadcast() [TcpClient] stream channel connected
+INFO   : TestNetwork::testJoinRoomAndBroadcast() QVERIFY(clientB.connectToServer("127.0.0.1"))
+D:\Qt\QT\test_network.cpp(97) : message location
+QDEBUG : TestNetwork::testJoinRoomAndBroadcast() [TcpServer] message socket connected: "::ffff:127.0.0.1"
+QDEBUG : TestNetwork::testJoinRoomAndBroadcast() [TcpServer] stream socket connected: "::ffff:127.0.0.1"
+QDEBUG : TestNetwork::testJoinRoomAndBroadcast() [TcpServer] "Bob" joined room "room1"
+QDEBUG : TestNetwork::testJoinRoomAndBroadcast() [TcpServer] stream socket bound to client: "Bob"
+INFO   : TestNetwork::testJoinRoomAndBroadcast() QCOMPARE(server.clientCount(), 2)
+D:\Qt\QT\test_network.cpp(104) : message location
+INFO   : TestNetwork::testJoinRoomAndBroadcast() QVERIFY(spyDmB.count() >= 1)
+D:\Qt\QT\test_network.cpp(111) : message location
+INFO   : TestNetwork::testJoinRoomAndBroadcast() QCOMPARE(args.at(0).toString(), QString("Alice"))
+D:\Qt\QT\test_network.cpp(113) : message location
+INFO   : TestNetwork::testJoinRoomAndBroadcast() QCOMPARE(args.at(1).toString(), QString("Hello!"))
+D:\Qt\QT\test_network.cpp(114) : message location
+INFO   : TestNetwork::testJoinRoomAndBroadcast() QCOMPARE(args.at(2).toString(), QString("#FF0000"))
+D:\Qt\QT\test_network.cpp(115) : message location
+INFO   : TestNetwork::testJoinRoomAndBroadcast() QVERIFY(spyDmA.count() >= 1)
+D:\Qt\QT\test_network.cpp(118) : message location
+QDEBUG : TestNetwork::testJoinRoomAndBroadcast() [TcpClient] message channel disconnected
+QDEBUG : TestNetwork::testJoinRoomAndBroadcast() [TcpClient] message channel disconnected
+QDEBUG : TestNetwork::testJoinRoomAndBroadcast() [TcpServer] client removed: "Alice"
+QDEBUG : TestNetwork::testJoinRoomAndBroadcast() [TcpServer] client removed: "Bob"
+QDEBUG : TestNetwork::testJoinRoomAndBroadcast() [TcpServer] stopped
+QDEBUG : TestNetwork::testJoinRoomAndBroadcast() [PASS] testJoinRoomAndBroadcast
+PASS   : TestNetwork::testJoinRoomAndBroadcast()
+INFO   : TestNetwork::testPushPullStream() entering
+QDEBUG : TestNetwork::testPushPullStream() [TcpServer] started — stream: 1935 message: 1936
+INFO   : TestNetwork::testPushPullStream() QVERIFY(server.start())
+D:\Qt\QT\test_network.cpp(131) : message location
+QDEBUG : TestNetwork::testPushPullStream() [TcpClient] message channel connected
+QDEBUG : TestNetwork::testPushPullStream() [TcpClient] stream channel connected
+INFO   : TestNetwork::testPushPullStream() QVERIFY(pusher.connectToServer("127.0.0.1"))
+D:\Qt\QT\test_network.cpp(136) : message location
+QDEBUG : TestNetwork::testPushPullStream() [TcpServer] message socket connected: "::ffff:127.0.0.1"
+QDEBUG : TestNetwork::testPushPullStream() [TcpServer] stream socket connected: "::ffff:127.0.0.1"
+QDEBUG : TestNetwork::testPushPullStream() [TcpServer] "Pusher" joined room "room1"
+QDEBUG : TestNetwork::testPushPullStream() [TcpServer] stream socket bound to client: "Pusher"
+QDEBUG : TestNetwork::testPushPullStream() [TcpServer] push started: "stream_001" by "Pusher"
+INFO   : TestNetwork::testPushPullStream() QVERIFY(spyPushAck.count() >= 1)
+D:\Qt\QT\test_network.cpp(145) : message location
+INFO   : TestNetwork::testPushPullStream() QCOMPARE(pushArgs.at(0).toString(), QString("stream_001"))
+D:\Qt\QT\test_network.cpp(147) : message location
+INFO   : TestNetwork::testPushPullStream() QCOMPARE(pushArgs.at(1).toString(), QString("ok"))
+D:\Qt\QT\test_network.cpp(148) : message location
+INFO   : TestNetwork::testPushPullStream() QVERIFY(pusher.isPusher())
+D:\Qt\QT\test_network.cpp(149) : message location
+QDEBUG : TestNetwork::testPushPullStream() [TcpClient] message channel connected
+QDEBUG : TestNetwork::testPushPullStream() [TcpClient] stream channel connected
+INFO   : TestNetwork::testPushPullStream() QVERIFY(puller.connectToServer("127.0.0.1"))
+D:\Qt\QT\test_network.cpp(155) : message location
+QDEBUG : TestNetwork::testPushPullStream() [TcpServer] message socket connected: "::ffff:127.0.0.1"
+QDEBUG : TestNetwork::testPushPullStream() [TcpServer] stream socket connected: "::ffff:127.0.0.1"
+QDEBUG : TestNetwork::testPushPullStream() [TcpServer] "Puller" joined room "room1"
+QDEBUG : TestNetwork::testPushPullStream() [TcpServer] stream socket bound to client: "Puller"
+QDEBUG : TestNetwork::testPushPullStream() [TcpServer] pull started: "stream_001" by "Puller"
+INFO   : TestNetwork::testPushPullStream() QVERIFY(spyPullAck.count() >= 1)
+D:\Qt\QT\test_network.cpp(163) : message location
+INFO   : TestNetwork::testPushPullStream() QCOMPARE(pullArgs.at(0).toString(), QString("stream_001"))
+D:\Qt\QT\test_network.cpp(165) : message location
+INFO   : TestNetwork::testPushPullStream() QCOMPARE(pullArgs.at(1).toString(), QString("ok"))
+D:\Qt\QT\test_network.cpp(166) : message location
+INFO   : TestNetwork::testPushPullStream() QVERIFY(!pusher.isPusher())
+D:\Qt\QT\test_network.cpp(171) : message location
+QDEBUG : TestNetwork::testPushPullStream() [TcpClient] message channel disconnected
+QDEBUG : TestNetwork::testPushPullStream() [TcpClient] message channel disconnected
+QDEBUG : TestNetwork::testPushPullStream() [TcpServer] client removed: "Pusher"
+QDEBUG : TestNetwork::testPushPullStream() [TcpServer] client removed: "Puller"
+QDEBUG : TestNetwork::testPushPullStream() [TcpServer] stopped
+QDEBUG : TestNetwork::testPushPullStream() [PASS] testPushPullStream
+PASS   : TestNetwork::testPushPullStream()
+INFO   : TestNetwork::testHeartbeat() entering
+QDEBUG : TestNetwork::testHeartbeat() [TcpServer] started — stream: 1935 message: 1936
+INFO   : TestNetwork::testHeartbeat() QVERIFY(server.start())
+D:\Qt\QT\test_network.cpp(188) : message location
+QDEBUG : TestNetwork::testHeartbeat() [TcpClient] message channel connected
+QDEBUG : TestNetwork::testHeartbeat() [TcpClient] stream channel connected
+INFO   : TestNetwork::testHeartbeat() QVERIFY(client.connectToServer("127.0.0.1"))
+D:\Qt\QT\test_network.cpp(191) : message location
+QDEBUG : TestNetwork::testHeartbeat() [TcpServer] message socket connected: "::ffff:127.0.0.1"
+QDEBUG : TestNetwork::testHeartbeat() [TcpServer] stream socket connected: "::ffff:127.0.0.1"
+INFO   : TestNetwork::testHeartbeat() QCOMPARE(spyErr.count(), 0)
+D:\Qt\QT\test_network.cpp(204) : message location
+QDEBUG : TestNetwork::testHeartbeat() [TcpClient] message channel disconnected
+QDEBUG : TestNetwork::testHeartbeat() [TcpServer] client removed: ""
+QDEBUG : TestNetwork::testHeartbeat() [TcpServer] stopped
+QDEBUG : TestNetwork::testHeartbeat() [PASS] testHeartbeat
+PASS   : TestNetwork::testHeartbeat()
+INFO   : TestNetwork::testStreamBindAndFrame() entering
+QDEBUG : TestNetwork::testStreamBindAndFrame() [TcpServer] started — stream: 1935 message: 1936
+INFO   : TestNetwork::testStreamBindAndFrame() QVERIFY(server.start())
+D:\Qt\QT\test_network.cpp(216) : message location
+QDEBUG : TestNetwork::testStreamBindAndFrame() [TcpClient] message channel connected
+QDEBUG : TestNetwork::testStreamBindAndFrame() [TcpClient] stream channel connected
+INFO   : TestNetwork::testStreamBindAndFrame() QVERIFY(pusher.connectToServer("127.0.0.1"))
+D:\Qt\QT\test_network.cpp(221) : message location
+QDEBUG : TestNetwork::testStreamBindAndFrame() [TcpServer] message socket connected: "::ffff:127.0.0.1"
+QDEBUG : TestNetwork::testStreamBindAndFrame() [TcpServer] stream socket connected: "::ffff:127.0.0.1"
+QDEBUG : TestNetwork::testStreamBindAndFrame() [TcpServer] "Streamer" joined room "room1"
+QDEBUG : TestNetwork::testStreamBindAndFrame() [TcpServer] stream socket bound to client: "Streamer"
+QDEBUG : TestNetwork::testStreamBindAndFrame() [TcpServer] push started: "live_01" by "Streamer"
+INFO   : TestNetwork::testStreamBindAndFrame() QVERIFY(spyPushAck.count() >= 1)
+D:\Qt\QT\test_network.cpp(228) : message location
+QDEBUG : TestNetwork::testStreamBindAndFrame() [TcpClient] message channel connected
+QDEBUG : TestNetwork::testStreamBindAndFrame() [TcpClient] stream channel connected
+INFO   : TestNetwork::testStreamBindAndFrame() QVERIFY(viewer.connectToServer("127.0.0.1"))
+D:\Qt\QT\test_network.cpp(234) : message location
+QDEBUG : TestNetwork::testStreamBindAndFrame() [TcpServer] message socket connected: "::ffff:127.0.0.1"
+QDEBUG : TestNetwork::testStreamBindAndFrame() [TcpServer] stream socket connected: "::ffff:127.0.0.1"
+QDEBUG : TestNetwork::testStreamBindAndFrame() [TcpServer] "Viewer" joined room "room1"
+QDEBUG : TestNetwork::testStreamBindAndFrame() [TcpServer] stream socket bound to client: "Viewer"
+QDEBUG : TestNetwork::testStreamBindAndFrame() [TcpServer] pull started: "live_01" by "Viewer"
+INFO   : TestNetwork::testStreamBindAndFrame() QVERIFY(spyPullAck.count() >= 1)
+D:\Qt\QT\test_network.cpp(241) : message location
+INFO   : TestNetwork::testStreamBindAndFrame() QCOMPARE(received, testFrame)
+D:\Qt\QT\test_network.cpp(251) : message location
+QDEBUG : TestNetwork::testStreamBindAndFrame() [PASS] testStreamBindAndFrame — 帧转发成功
+QDEBUG : TestNetwork::testStreamBindAndFrame() [TcpClient] message channel disconnected
+QDEBUG : TestNetwork::testStreamBindAndFrame() [TcpClient] message channel disconnected
+QDEBUG : TestNetwork::testStreamBindAndFrame() [TcpServer] client removed: "Streamer"
+QDEBUG : TestNetwork::testStreamBindAndFrame() [TcpServer] client removed: "Viewer"
+QDEBUG : TestNetwork::testStreamBindAndFrame() [TcpServer] stopped
+PASS   : TestNetwork::testStreamBindAndFrame()
+INFO   : TestNetwork::cleanupTestCase() entering
+PASS   : TestNetwork::cleanupTestCase()
+Totals: 8 passed, 0 failed, 0 skipped, 0 blacklisted, 5176ms
+********* Finished testing of TestNetwork *********

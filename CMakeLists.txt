@@ -14,7 +14,12 @@ set(Qt6_DIR "D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6" CACHE PATH "Qt6 installation d
 find_package(Qt6 REQUIRED COMPONENTS
     Widgets
     Sql
+    Core
+    Network
+    Test
 )
+
+add_subdirectory(module_network)
 
 add_executable(OnlineEduPlatform
     main.cpp
@@ -38,6 +43,7 @@ add_executable(OnlineEduPlatform
 target_link_libraries(OnlineEduPlatform PRIVATE
     Qt6::Widgets
     Qt6::Sql
+    network
 )
 
 target_include_directories(OnlineEduPlatform PRIVATE
@@ -48,3 +54,6 @@ target_include_directories(OnlineEduPlatform PRIVATE
     ${CMAKE_CURRENT_SOURCE_DIR}/module_main_window
     ${CMAKE_CURRENT_SOURCE_DIR}/module_homework
 )
+
+add_executable(test_network test_network.cpp)
+target_link_libraries(test_network PRIVATE Qt6::Core Qt6::Network Qt6::Test network)
