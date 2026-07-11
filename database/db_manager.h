@@ -1,6 +1,8 @@
 #ifndef DB_MANAGER_H
 #define DB_MANAGER_H
 
+#include "db_config.h"
+
 #include <QString>
 
 class DbManager {

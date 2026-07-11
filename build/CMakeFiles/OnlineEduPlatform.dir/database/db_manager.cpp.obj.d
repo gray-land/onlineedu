@@ -1,6 +1,7 @@
 CMakeFiles/OnlineEduPlatform.dir/database/db_manager.cpp.obj: \
  D:\OnlineEduPlatform\database\db_manager.cpp \
  D:\OnlineEduPlatform\database\db_manager.h \
+ D:\OnlineEduPlatform\database\db_config.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qstring.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qchar.h \

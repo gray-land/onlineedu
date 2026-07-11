@@ -401,6 +401,7 @@ CMakeFiles/OnlineEduPlatform.dir/main.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qsizepolicy.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialogbuttonbox.h \
  D:/OnlineEduPlatform/database/db_manager.h \
+ D:/OnlineEduPlatform/database/db_config.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
  D:/OnlineEduPlatform/module_login/login_window.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QDialog \
