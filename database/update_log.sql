@@ -6,3 +6,6 @@
 
 -- 版本 2026-07-11 初始创建
 -- 无增量更新，预留占位
+
+-- 版本 2026-07-11 增加课程录播视频路径字段
+ALTER TABLE t_course ADD COLUMN video_path VARCHAR(255) NULL COMMENT '录播视频文件路径';

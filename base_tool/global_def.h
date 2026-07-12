@@ -30,6 +30,7 @@ struct CourseInfo {
     int teacher_id;
     QString course_desc;
     QString cover_img;
+    QString video_path;
     double price;
     int total_hour;
     int status;

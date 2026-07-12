@@ -99,7 +99,7 @@
 	"MOC_PATH_PREFIX" : false,
 	"MOC_PREDEFS_CMD" : 
 	[
-		"D:/Qt/Tools/mingw1310_64/bin/g++.exe",
+		"D:/Qt/Tools/mingw1310_64/bin/c++.exe",
 		"-std=gnu++17",
 		"-dM",
 		"-E",

@@ -403,10 +403,11 @@ CMakeFiles/OnlineEduPlatform.dir/main.cpp.obj: \
  D:/OnlineEduPlatform/database/db_manager.h \
  D:/OnlineEduPlatform/database/db_config.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
- D:/OnlineEduPlatform/module_login/login_window.h \
- D:/Qt/6.11.1/mingw_64/include/QtWidgets/QDialog \
  D:/OnlineEduPlatform/base_tool/global_def.h \
- D:/OnlineEduPlatform/module_main_window/main_window.h \
+ D:\OnlineEduPlatform\module_login/login_window.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QDialog \
+ D:\OnlineEduPlatform\module_main_window/main_window.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QMainWindow \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qmainwindow.h \
- D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtabwidget.h
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtabwidget.h \
+ D:\OnlineEduPlatform\module_main_window/live_stream_dialog.h

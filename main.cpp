@@ -1,15 +1,15 @@
 #include <QApplication>
 #include <QMessageBox>
 #include "db_manager.h"
-#include "login_window.h"
-#include "main_window.h"
-
+#include "global_def.h"
+#include "module_login/login_window.h"
+#include "module_main_window/main_window.h"
 int main(int argc, char *argv[])
 {
     QApplication app(argc, argv);
 
     bool dbConnected = DbManager::getInstance().initConnection(
-        "localhost", "onlineedu", "root", "Zhou!0421", 3306);
+        "192.168.18.179", "onlineedu", "user", "1", 3306);
     if (!dbConnected) {
         QMessageBox::warning(nullptr, "数据库连接失败", 
             "无法连接到MySQL数据库，请检查：\n"
@@ -18,19 +18,24 @@ int main(int argc, char *argv[])
             "3. 数据库连接参数是否正确");
     }
 
-    LoginWindow loginWindow;
-    if (loginWindow.exec() != QDialog::Accepted) {
-        DbManager::getInstance().closeConnection();
-        return 0;
+    int result = 0;
+    bool needRelogin = true;
+
+    while (needRelogin) {
+        needRelogin = false;
+
+        LoginWindow loginWindow;
+        if (loginWindow.exec() != QDialog::Accepted) {
+            break;
+        }
+
+        UserInfo loginUser = loginWindow.getLoginUser();
+
+        MainWindow mainWin;
+        mainWin.setUserInfo(loginUser);
+        mainWin.show();
+        result = app.exec();
     }
-
-    UserInfo loginUser = loginWindow.getLoginUser();
-
-    MainWindow mainWindow;
-    mainWindow.setUserInfo(loginUser);
-    mainWindow.show();
-
-    int result = app.exec();
 
     DbManager::getInstance().closeConnection();
 

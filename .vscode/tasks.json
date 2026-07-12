@@ -73,7 +73,11 @@
             },
             "problemMatcher": [
                 "$gcc"
-            ]
+            ],
+            "presentation": {
+                "reveal": "always",
+                "close": true
+            }
         },
         {
             "label": "run app",

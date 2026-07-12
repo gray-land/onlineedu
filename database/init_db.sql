@@ -23,6 +23,7 @@ CREATE TABLE IF NOT EXISTS t_course (
   teacher_id INT NOT NULL,
   course_desc TEXT,
   cover_img VARCHAR(255),
+  video_path VARCHAR(255),
   price DECIMAL(10,2) DEFAULT 0,
   total_hour INT DEFAULT 0,
   create_time DATETIME DEFAULT CURRENT_TIMESTAMP,

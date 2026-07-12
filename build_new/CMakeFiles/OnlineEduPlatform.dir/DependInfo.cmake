@@ -18,6 +18,9 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "D:/OnlineEduPlatform/database/dao_user.cpp" "CMakeFiles/OnlineEduPlatform.dir/database/dao_user.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/database/dao_user.cpp.obj.d"
   "D:/OnlineEduPlatform/database/db_manager.cpp" "CMakeFiles/OnlineEduPlatform.dir/database/db_manager.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/database/db_manager.cpp.obj.d"
   "D:/OnlineEduPlatform/main.cpp" "CMakeFiles/OnlineEduPlatform.dir/main.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/main.cpp.obj.d"
+  "D:/OnlineEduPlatform/media_stream/audio_video_capture.cpp" "CMakeFiles/OnlineEduPlatform.dir/media_stream/audio_video_capture.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/media_stream/audio_video_capture.cpp.obj.d"
+  "D:/OnlineEduPlatform/media_stream/stream_player.cpp" "CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_player.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_player.cpp.obj.d"
+  "D:/OnlineEduPlatform/media_stream/stream_recorder.cpp" "CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_recorder.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_recorder.cpp.obj.d"
   "D:/OnlineEduPlatform/module_course_mgr/course_create_dialog.cpp" "CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_create_dialog.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_create_dialog.cpp.obj.d"
   "D:/OnlineEduPlatform/module_course_mgr/course_service.cpp" "CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_service.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_service.cpp.obj.d"
   "D:/OnlineEduPlatform/module_homework/homework_correct_dialog.cpp" "CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_dialog.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_dialog.cpp.obj.d"
@@ -28,6 +31,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "D:/OnlineEduPlatform/module_interact_qml/qml_engine_wrap.cpp" "CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/qml_engine_wrap.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/qml_engine_wrap.cpp.obj.d"
   "D:/OnlineEduPlatform/module_login/login_verify.cpp" "CMakeFiles/OnlineEduPlatform.dir/module_login/login_verify.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/module_login/login_verify.cpp.obj.d"
   "D:/OnlineEduPlatform/module_login/login_window.cpp" "CMakeFiles/OnlineEduPlatform.dir/module_login/login_window.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/module_login/login_window.cpp.obj.d"
+  "D:/OnlineEduPlatform/module_main_window/live_stream_dialog.cpp" "CMakeFiles/OnlineEduPlatform.dir/module_main_window/live_stream_dialog.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/module_main_window/live_stream_dialog.cpp.obj.d"
   "D:/OnlineEduPlatform/module_main_window/main_window.cpp" "CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj.d"
   )
 

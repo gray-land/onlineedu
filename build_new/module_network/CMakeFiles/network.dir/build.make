@@ -73,45 +73,45 @@ module_network/CMakeFiles/network.dir/network_autogen/mocs_compilation.cpp.obj: 
 module_network/CMakeFiles/network.dir/network_autogen/mocs_compilation.cpp.obj: module_network/network_autogen/mocs_compilation.cpp
 module_network/CMakeFiles/network.dir/network_autogen/mocs_compilation.cpp.obj: module_network/CMakeFiles/network.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build_new\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object module_network/CMakeFiles/network.dir/network_autogen/mocs_compilation.cpp.obj"
-	cd /d D:\OnlineEduPlatform\build_new\module_network && D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT module_network/CMakeFiles/network.dir/network_autogen/mocs_compilation.cpp.obj -MF CMakeFiles\network.dir\network_autogen\mocs_compilation.cpp.obj.d -o CMakeFiles\network.dir\network_autogen\mocs_compilation.cpp.obj -c D:\OnlineEduPlatform\build_new\module_network\network_autogen\mocs_compilation.cpp
+	cd /d D:\OnlineEduPlatform\build_new\module_network && D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT module_network/CMakeFiles/network.dir/network_autogen/mocs_compilation.cpp.obj -MF CMakeFiles\network.dir\network_autogen\mocs_compilation.cpp.obj.d -o CMakeFiles\network.dir\network_autogen\mocs_compilation.cpp.obj -c D:\OnlineEduPlatform\build_new\module_network\network_autogen\mocs_compilation.cpp
 
 module_network/CMakeFiles/network.dir/network_autogen/mocs_compilation.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/network.dir/network_autogen/mocs_compilation.cpp.i"
-	cd /d D:\OnlineEduPlatform\build_new\module_network && D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\OnlineEduPlatform\build_new\module_network\network_autogen\mocs_compilation.cpp > CMakeFiles\network.dir\network_autogen\mocs_compilation.cpp.i
+	cd /d D:\OnlineEduPlatform\build_new\module_network && D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\OnlineEduPlatform\build_new\module_network\network_autogen\mocs_compilation.cpp > CMakeFiles\network.dir\network_autogen\mocs_compilation.cpp.i
 
 module_network/CMakeFiles/network.dir/network_autogen/mocs_compilation.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/network.dir/network_autogen/mocs_compilation.cpp.s"
-	cd /d D:\OnlineEduPlatform\build_new\module_network && D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\OnlineEduPlatform\build_new\module_network\network_autogen\mocs_compilation.cpp -o CMakeFiles\network.dir\network_autogen\mocs_compilation.cpp.s
+	cd /d D:\OnlineEduPlatform\build_new\module_network && D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\OnlineEduPlatform\build_new\module_network\network_autogen\mocs_compilation.cpp -o CMakeFiles\network.dir\network_autogen\mocs_compilation.cpp.s
 
 module_network/CMakeFiles/network.dir/tcp_server.cpp.obj: module_network/CMakeFiles/network.dir/flags.make
 module_network/CMakeFiles/network.dir/tcp_server.cpp.obj: module_network/CMakeFiles/network.dir/includes_CXX.rsp
 module_network/CMakeFiles/network.dir/tcp_server.cpp.obj: D:/OnlineEduPlatform/module_network/tcp_server.cpp
 module_network/CMakeFiles/network.dir/tcp_server.cpp.obj: module_network/CMakeFiles/network.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build_new\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object module_network/CMakeFiles/network.dir/tcp_server.cpp.obj"
-	cd /d D:\OnlineEduPlatform\build_new\module_network && D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT module_network/CMakeFiles/network.dir/tcp_server.cpp.obj -MF CMakeFiles\network.dir\tcp_server.cpp.obj.d -o CMakeFiles\network.dir\tcp_server.cpp.obj -c D:\OnlineEduPlatform\module_network\tcp_server.cpp
+	cd /d D:\OnlineEduPlatform\build_new\module_network && D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT module_network/CMakeFiles/network.dir/tcp_server.cpp.obj -MF CMakeFiles\network.dir\tcp_server.cpp.obj.d -o CMakeFiles\network.dir\tcp_server.cpp.obj -c D:\OnlineEduPlatform\module_network\tcp_server.cpp
 
 module_network/CMakeFiles/network.dir/tcp_server.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/network.dir/tcp_server.cpp.i"
-	cd /d D:\OnlineEduPlatform\build_new\module_network && D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\OnlineEduPlatform\module_network\tcp_server.cpp > CMakeFiles\network.dir\tcp_server.cpp.i
+	cd /d D:\OnlineEduPlatform\build_new\module_network && D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\OnlineEduPlatform\module_network\tcp_server.cpp > CMakeFiles\network.dir\tcp_server.cpp.i
 
 module_network/CMakeFiles/network.dir/tcp_server.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/network.dir/tcp_server.cpp.s"
-	cd /d D:\OnlineEduPlatform\build_new\module_network && D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\OnlineEduPlatform\module_network\tcp_server.cpp -o CMakeFiles\network.dir\tcp_server.cpp.s
+	cd /d D:\OnlineEduPlatform\build_new\module_network && D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\OnlineEduPlatform\module_network\tcp_server.cpp -o CMakeFiles\network.dir\tcp_server.cpp.s
 
 module_network/CMakeFiles/network.dir/tcp_client.cpp.obj: module_network/CMakeFiles/network.dir/flags.make
 module_network/CMakeFiles/network.dir/tcp_client.cpp.obj: module_network/CMakeFiles/network.dir/includes_CXX.rsp
 module_network/CMakeFiles/network.dir/tcp_client.cpp.obj: D:/OnlineEduPlatform/module_network/tcp_client.cpp
 module_network/CMakeFiles/network.dir/tcp_client.cpp.obj: module_network/CMakeFiles/network.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build_new\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object module_network/CMakeFiles/network.dir/tcp_client.cpp.obj"
-	cd /d D:\OnlineEduPlatform\build_new\module_network && D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT module_network/CMakeFiles/network.dir/tcp_client.cpp.obj -MF CMakeFiles\network.dir\tcp_client.cpp.obj.d -o CMakeFiles\network.dir\tcp_client.cpp.obj -c D:\OnlineEduPlatform\module_network\tcp_client.cpp
+	cd /d D:\OnlineEduPlatform\build_new\module_network && D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT module_network/CMakeFiles/network.dir/tcp_client.cpp.obj -MF CMakeFiles\network.dir\tcp_client.cpp.obj.d -o CMakeFiles\network.dir\tcp_client.cpp.obj -c D:\OnlineEduPlatform\module_network\tcp_client.cpp
 
 module_network/CMakeFiles/network.dir/tcp_client.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/network.dir/tcp_client.cpp.i"
-	cd /d D:\OnlineEduPlatform\build_new\module_network && D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\OnlineEduPlatform\module_network\tcp_client.cpp > CMakeFiles\network.dir\tcp_client.cpp.i
+	cd /d D:\OnlineEduPlatform\build_new\module_network && D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\OnlineEduPlatform\module_network\tcp_client.cpp > CMakeFiles\network.dir\tcp_client.cpp.i
 
 module_network/CMakeFiles/network.dir/tcp_client.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/network.dir/tcp_client.cpp.s"
-	cd /d D:\OnlineEduPlatform\build_new\module_network && D:\Qt\Tools\mingw1310_64\bin\g++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\OnlineEduPlatform\module_network\tcp_client.cpp -o CMakeFiles\network.dir\tcp_client.cpp.s
+	cd /d D:\OnlineEduPlatform\build_new\module_network && D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\OnlineEduPlatform\module_network\tcp_client.cpp -o CMakeFiles\network.dir\tcp_client.cpp.s
 
 # Object files for target network
 network_OBJECTS = \

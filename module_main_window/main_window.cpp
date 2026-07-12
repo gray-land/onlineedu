@@ -8,8 +8,11 @@
 #include "homework_view_dialog.h"
 #include "interact_dialog.h"
 #include "tcp_server.h"
+#include "live_stream_dialog.h"
 #include <QMessageBox>
 #include <QTableWidgetItem>
+#include <QPushButton>
+#include <QFileDialog>
 
 MainWindow::MainWindow(QWidget *parent) :
     QMainWindow(parent),
@@ -24,6 +27,18 @@ MainWindow::MainWindow(QWidget *parent) :
     } else {
         qDebug() << "[MainWindow] TCP server failed to start";
     }
+
+    connect(ui->createBtn, &QPushButton::clicked, this, &MainWindow::on_createBtn_clicked);
+    connect(ui->editBtn, &QPushButton::clicked, this, &MainWindow::on_editBtn_clicked);
+    connect(ui->deleteBtn, &QPushButton::clicked, this, &MainWindow::on_deleteBtn_clicked);
+    connect(ui->approveBtn, &QPushButton::clicked, this, &MainWindow::on_approveBtn_clicked);
+    connect(ui->rejectBtn, &QPushButton::clicked, this, &MainWindow::on_rejectBtn_clicked);
+    connect(ui->refreshBtn, &QPushButton::clicked, this, &MainWindow::on_refreshBtn_clicked);
+    connect(ui->submitHomeworkBtn, &QPushButton::clicked, this, &MainWindow::on_submitHomeworkBtn_clicked);
+    connect(ui->correctHomeworkBtn, &QPushButton::clicked, this, &MainWindow::on_correctHomeworkBtn_clicked);
+    connect(ui->viewHomeworkBtn, &QPushButton::clicked, this, &MainWindow::on_viewHomeworkBtn_clicked);
+    connect(ui->liveClassBtn, &QPushButton::clicked, this, &MainWindow::on_liveClassBtn_clicked);
+    connect(ui->watchLiveBtn, &QPushButton::clicked, this, &MainWindow::on_watchLiveBtn_clicked);
 }
 
 MainWindow::~MainWindow() {
@@ -46,7 +61,7 @@ void MainWindow::setUserInfo(const UserInfo& user) {
 }
 
 void MainWindow::setupTable() {
-    QStringList headers = {"课程ID", "课程名称", "教师ID", "描述", "价格", "课时", "状态"};
+    QStringList headers = {"课程ID", "课程名称", "教师ID", "描述", "价格", "课时", "状态", "操作"};
     ui->courseTable->setHorizontalHeaderLabels(headers);
     ui->courseTable->setSelectionBehavior(QAbstractItemView::SelectRows);
     ui->courseTable->setEditTriggers(QAbstractItemView::NoEditTriggers);
@@ -70,7 +85,10 @@ void MainWindow::updateButtonsVisibility() {
     ui->studentLabel->setVisible(isStudent);
     ui->submitHomeworkBtn->setVisible(isStudent);
     ui->viewHomeworkBtn->setVisible(isStudent);
+
     ui->interactBtn->setVisible(true);
+
+    ui->liveClassBtn->setVisible(isTeacher);
 }
 
 void MainWindow::loadCourses() {
@@ -106,6 +124,12 @@ void MainWindow::loadCourses() {
         default: statusText = "未知"; break;
         }
         ui->courseTable->setItem(row, 6, new QTableWidgetItem(statusText));
+
+        QPushButton *playbackBtn = new QPushButton("回放录播", ui->courseTable);
+        playbackBtn->setProperty("courseId", course.course_id);
+        connect(playbackBtn, &QPushButton::clicked,
+                this, &MainWindow::on_playbackBtn_clicked);
+        ui->courseTable->setCellWidget(row, 7, playbackBtn);
     }
 }
 
@@ -150,7 +174,7 @@ void MainWindow::on_deleteBtn_clicked() {
     int courseId = ui->courseTable->item(row, 0)->text().toInt();
     QString courseName = ui->courseTable->item(row, 1)->text();
 
-    if (QMessageBox::question(this, "确认删除", 
+    if (QMessageBox::question(this, "确认删除",
         QString("确定要删除课程「%1」吗？").arg(courseName)) == QMessageBox::Yes) {
         CourseService service;
         if (service.deleteCourse(courseId)) {
@@ -172,7 +196,7 @@ void MainWindow::on_approveBtn_clicked() {
     int courseId = ui->courseTable->item(row, 0)->text().toInt();
     QString courseName = ui->courseTable->item(row, 1)->text();
 
-    if (QMessageBox::question(this, "确认审核", 
+    if (QMessageBox::question(this, "确认审核",
         QString("确定要审核通过课程「%1」吗？").arg(courseName)) == QMessageBox::Yes) {
         CourseService service;
         if (service.approveCourse(courseId)) {
@@ -194,7 +218,7 @@ void MainWindow::on_rejectBtn_clicked() {
     int courseId = ui->courseTable->item(row, 0)->text().toInt();
     QString courseName = ui->courseTable->item(row, 1)->text();
 
-    if (QMessageBox::question(this, "确认驳回", 
+    if (QMessageBox::question(this, "确认驳回",
         QString("确定要驳回课程「%1」吗？").arg(courseName)) == QMessageBox::Yes) {
         CourseService service;
         if (service.rejectCourse(courseId)) {
@@ -230,5 +254,54 @@ void MainWindow::on_viewHomeworkBtn_clicked() {
 
 void MainWindow::on_interactBtn_clicked() {
     InteractDialog dialog(this);
+    dialog.exec();
+}
+
+void MainWindow::on_liveClassBtn_clicked() {
+    if (m_user.role != UserRole::Teacher) {
+        QMessageBox::warning(this, "无权限", "只有教师可以开启直播课堂");
+        return;
+    }
+    openLiveStreamDialog(LiveStreamDialog::TeacherLiveMode, QString(), m_user.user_id);
+}
+
+void MainWindow::on_watchLiveBtn_clicked() {
+    QString streamUrl = "http://example.com/live/stream.m3u8";
+    openLiveStreamDialog(LiveStreamDialog::StudentWatchMode, streamUrl);
+}
+
+void MainWindow::on_playbackBtn_clicked() {
+    QPushButton *btn = qobject_cast<QPushButton*>(sender());
+    if (!btn) {
+        return;
+    }
+
+    int courseId = btn->property("courseId").toInt();
+
+    CourseService service;
+    CourseInfo course = service.getCourseById(courseId);
+    if (course.course_id == 0) {
+        QMessageBox::warning(this, "提示", "课程不存在");
+        return;
+    }
+
+    QString filePath = course.video_path;
+    if (filePath.isEmpty()) {
+        filePath = QFileDialog::getOpenFileName(this,
+            QString("选择课程 %1 的录播文件").arg(courseId),
+            QDir::currentPath(),
+            "视频文件 (*.mp4 *.avi *.mkv);;所有文件 (*)");
+
+        if (filePath.isEmpty()) {
+            return;
+        }
+    }
+
+    openLiveStreamDialog(LiveStreamDialog::PlaybackMode, filePath);
+}
+
+void MainWindow::openLiveStreamDialog(LiveStreamDialog::StreamMode mode,
+                                      const QString &source, int teacherId) {
+    LiveStreamDialog dialog(m_user.role, mode, teacherId, source, this);
     dialog.exec();
 }

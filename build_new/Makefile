@@ -472,6 +472,78 @@ main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/main.cpp.s
 .PHONY : main.cpp.s
 
+media_stream/audio_video_capture.obj: media_stream/audio_video_capture.cpp.obj
+.PHONY : media_stream/audio_video_capture.obj
+
+# target to build an object file
+media_stream/audio_video_capture.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/media_stream/audio_video_capture.cpp.obj
+.PHONY : media_stream/audio_video_capture.cpp.obj
+
+media_stream/audio_video_capture.i: media_stream/audio_video_capture.cpp.i
+.PHONY : media_stream/audio_video_capture.i
+
+# target to preprocess a source file
+media_stream/audio_video_capture.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/media_stream/audio_video_capture.cpp.i
+.PHONY : media_stream/audio_video_capture.cpp.i
+
+media_stream/audio_video_capture.s: media_stream/audio_video_capture.cpp.s
+.PHONY : media_stream/audio_video_capture.s
+
+# target to generate assembly for a file
+media_stream/audio_video_capture.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/media_stream/audio_video_capture.cpp.s
+.PHONY : media_stream/audio_video_capture.cpp.s
+
+media_stream/stream_player.obj: media_stream/stream_player.cpp.obj
+.PHONY : media_stream/stream_player.obj
+
+# target to build an object file
+media_stream/stream_player.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_player.cpp.obj
+.PHONY : media_stream/stream_player.cpp.obj
+
+media_stream/stream_player.i: media_stream/stream_player.cpp.i
+.PHONY : media_stream/stream_player.i
+
+# target to preprocess a source file
+media_stream/stream_player.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_player.cpp.i
+.PHONY : media_stream/stream_player.cpp.i
+
+media_stream/stream_player.s: media_stream/stream_player.cpp.s
+.PHONY : media_stream/stream_player.s
+
+# target to generate assembly for a file
+media_stream/stream_player.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_player.cpp.s
+.PHONY : media_stream/stream_player.cpp.s
+
+media_stream/stream_recorder.obj: media_stream/stream_recorder.cpp.obj
+.PHONY : media_stream/stream_recorder.obj
+
+# target to build an object file
+media_stream/stream_recorder.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_recorder.cpp.obj
+.PHONY : media_stream/stream_recorder.cpp.obj
+
+media_stream/stream_recorder.i: media_stream/stream_recorder.cpp.i
+.PHONY : media_stream/stream_recorder.i
+
+# target to preprocess a source file
+media_stream/stream_recorder.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_recorder.cpp.i
+.PHONY : media_stream/stream_recorder.cpp.i
+
+media_stream/stream_recorder.s: media_stream/stream_recorder.cpp.s
+.PHONY : media_stream/stream_recorder.s
+
+# target to generate assembly for a file
+media_stream/stream_recorder.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_recorder.cpp.s
+.PHONY : media_stream/stream_recorder.cpp.s
+
 module_course_mgr/course_create_dialog.obj: module_course_mgr/course_create_dialog.cpp.obj
 .PHONY : module_course_mgr/course_create_dialog.obj
 
@@ -712,6 +784,30 @@ module_login/login_window.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_login/login_window.cpp.s
 .PHONY : module_login/login_window.cpp.s
 
+module_main_window/live_stream_dialog.obj: module_main_window/live_stream_dialog.cpp.obj
+.PHONY : module_main_window/live_stream_dialog.obj
+
+# target to build an object file
+module_main_window/live_stream_dialog.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_main_window/live_stream_dialog.cpp.obj
+.PHONY : module_main_window/live_stream_dialog.cpp.obj
+
+module_main_window/live_stream_dialog.i: module_main_window/live_stream_dialog.cpp.i
+.PHONY : module_main_window/live_stream_dialog.i
+
+# target to preprocess a source file
+module_main_window/live_stream_dialog.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_main_window/live_stream_dialog.cpp.i
+.PHONY : module_main_window/live_stream_dialog.cpp.i
+
+module_main_window/live_stream_dialog.s: module_main_window/live_stream_dialog.cpp.s
+.PHONY : module_main_window/live_stream_dialog.s
+
+# target to generate assembly for a file
+module_main_window/live_stream_dialog.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_main_window/live_stream_dialog.cpp.s
+.PHONY : module_main_window/live_stream_dialog.cpp.s
+
 module_main_window/main_window.obj: module_main_window/main_window.cpp.obj
 .PHONY : module_main_window/main_window.obj
 
@@ -783,6 +879,15 @@ help:
 	@echo ... main.obj
 	@echo ... main.i
 	@echo ... main.s
+	@echo ... media_stream/audio_video_capture.obj
+	@echo ... media_stream/audio_video_capture.i
+	@echo ... media_stream/audio_video_capture.s
+	@echo ... media_stream/stream_player.obj
+	@echo ... media_stream/stream_player.i
+	@echo ... media_stream/stream_player.s
+	@echo ... media_stream/stream_recorder.obj
+	@echo ... media_stream/stream_recorder.i
+	@echo ... media_stream/stream_recorder.s
 	@echo ... module_course_mgr/course_create_dialog.obj
 	@echo ... module_course_mgr/course_create_dialog.i
 	@echo ... module_course_mgr/course_create_dialog.s
@@ -813,6 +918,9 @@ help:
 	@echo ... module_login/login_window.obj
 	@echo ... module_login/login_window.i
 	@echo ... module_login/login_window.s
+	@echo ... module_main_window/live_stream_dialog.obj
+	@echo ... module_main_window/live_stream_dialog.i
+	@echo ... module_main_window/live_stream_dialog.s
 	@echo ... module_main_window/main_window.obj
 	@echo ... module_main_window/main_window.i
 	@echo ... module_main_window/main_window.s
