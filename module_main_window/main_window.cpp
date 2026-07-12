@@ -27,18 +27,6 @@ MainWindow::MainWindow(QWidget *parent) :
     } else {
         qDebug() << "[MainWindow] TCP server failed to start";
     }
-
-    connect(ui->createBtn, &QPushButton::clicked, this, &MainWindow::on_createBtn_clicked);
-    connect(ui->editBtn, &QPushButton::clicked, this, &MainWindow::on_editBtn_clicked);
-    connect(ui->deleteBtn, &QPushButton::clicked, this, &MainWindow::on_deleteBtn_clicked);
-    connect(ui->approveBtn, &QPushButton::clicked, this, &MainWindow::on_approveBtn_clicked);
-    connect(ui->rejectBtn, &QPushButton::clicked, this, &MainWindow::on_rejectBtn_clicked);
-    connect(ui->refreshBtn, &QPushButton::clicked, this, &MainWindow::on_refreshBtn_clicked);
-    connect(ui->submitHomeworkBtn, &QPushButton::clicked, this, &MainWindow::on_submitHomeworkBtn_clicked);
-    connect(ui->correctHomeworkBtn, &QPushButton::clicked, this, &MainWindow::on_correctHomeworkBtn_clicked);
-    connect(ui->viewHomeworkBtn, &QPushButton::clicked, this, &MainWindow::on_viewHomeworkBtn_clicked);
-    connect(ui->liveClassBtn, &QPushButton::clicked, this, &MainWindow::on_liveClassBtn_clicked);
-    connect(ui->watchLiveBtn, &QPushButton::clicked, this, &MainWindow::on_watchLiveBtn_clicked);
 }
 
 MainWindow::~MainWindow() {

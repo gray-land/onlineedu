@@ -7,7 +7,6 @@ LoginWindow::LoginWindow(QWidget *parent) :
     QDialog(parent),
     ui(new Ui::LoginWindow) {
     ui->setupUi(this);
-    connect(ui->loginBtn, &QPushButton::clicked, this, &LoginWindow::on_loginBtn_clicked);
 }
 
 LoginWindow::~LoginWindow() {
