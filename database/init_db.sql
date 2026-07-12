@@ -37,11 +37,44 @@ CREATE TABLE IF NOT EXISTS t_homework (
   hw_title VARCHAR(64) NOT NULL,
   hw_content TEXT,
   deadline DATETIME,
+  allow_late TINYINT DEFAULT 0 COMMENT '0不允许迟交 1允许迟交',
+  grade_mode TINYINT DEFAULT 0 COMMENT '0手动批改 1系统归档无需批改',
+  status TINYINT DEFAULT 0 COMMENT '0待发布 1已发布 2已撤回 3已归档',
   stu_id INT,
-  file_path VARCHAR(255),
   submit_time DATETIME DEFAULT CURRENT_TIMESTAMP,
+  is_late TINYINT DEFAULT 0 COMMENT '0正常提交 1迟交',
   score TINYINT,
-  comment VARCHAR(512)
+  score_level VARCHAR(10) COMMENT '等级评级 A/B/C/D',
+  comment VARCHAR(1024),
+  correct_time DATETIME,
+  create_time DATETIME DEFAULT CURRENT_TIMESTAMP,
+  update_time DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS t_homework_file (
+  file_id INT AUTO_INCREMENT PRIMARY KEY,
+  hw_id INT NOT NULL,
+  file_name VARCHAR(255) NOT NULL,
+  file_path VARCHAR(512) NOT NULL,
+  file_size BIGINT DEFAULT 0,
+  file_type VARCHAR(32) COMMENT '文件类型',
+  upload_time DATETIME DEFAULT CURRENT_TIMESTAMP,
+  uploader_id INT COMMENT '上传者ID',
+  uploader_type TINYINT DEFAULT 0 COMMENT '0学生 1教师',
+  is_correction TINYINT DEFAULT 0 COMMENT '0作业附件 1批改附件'
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS t_operation_log (
+  log_id INT AUTO_INCREMENT PRIMARY KEY,
+  user_id INT NOT NULL,
+  user_name VARCHAR(32),
+  user_role TINYINT NOT NULL,
+  operation_type VARCHAR(32) NOT NULL COMMENT '操作类型',
+  operation_target VARCHAR(64) COMMENT '操作目标',
+  target_id INT COMMENT '目标ID',
+  operation_detail TEXT COMMENT '操作详情',
+  operation_time DATETIME DEFAULT CURRENT_TIMESTAMP,
+  ip_address VARCHAR(45) COMMENT 'IP地址'
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
 CREATE TABLE IF NOT EXISTS t_danmu (

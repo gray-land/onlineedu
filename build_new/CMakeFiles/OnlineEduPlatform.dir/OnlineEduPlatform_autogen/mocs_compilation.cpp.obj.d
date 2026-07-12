@@ -436,6 +436,12 @@ CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialog.h \
  D:\OnlineEduPlatform\build_new\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_homework_correct_dialog.cpp \
  D:/OnlineEduPlatform/module_homework/homework_correct_dialog.h \
+ D:\OnlineEduPlatform\build_new\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_homework_create_dialog.cpp \
+ D:/OnlineEduPlatform/module_homework/homework_create_dialog.h \
+ D:\OnlineEduPlatform\build_new\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_homework_detail_dialog.cpp \
+ D:/OnlineEduPlatform/module_homework/homework_detail_dialog.h \
+ D:\OnlineEduPlatform\build_new\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_homework_manage_dialog.cpp \
+ D:/OnlineEduPlatform/module_homework/homework_manage_dialog.h \
  D:\OnlineEduPlatform\build_new\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_homework_submit_dialog.cpp \
  D:/OnlineEduPlatform/module_homework/homework_submit_dialog.h \
  D:\OnlineEduPlatform\build_new\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_homework_view_dialog.cpp \

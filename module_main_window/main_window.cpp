@@ -6,6 +6,7 @@
 #include "homework_submit_dialog.h"
 #include "homework_correct_dialog.h"
 #include "homework_view_dialog.h"
+#include "homework_manage_dialog.h"
 #include "interact_dialog.h"
 #include "tcp_server.h"
 #include "live_stream_dialog.h"
@@ -65,6 +66,7 @@ void MainWindow::updateButtonsVisibility() {
     ui->editBtn->setVisible(isTeacher);
     ui->deleteBtn->setVisible(isTeacher);
     ui->correctHomeworkBtn->setVisible(isTeacher);
+    ui->manageHomeworkBtn->setVisible(isTeacher);
 
     ui->adminLabel->setVisible(isAdmin);
     ui->approveBtn->setVisible(isAdmin);
@@ -230,6 +232,12 @@ void MainWindow::on_submitHomeworkBtn_clicked() {
 
 void MainWindow::on_correctHomeworkBtn_clicked() {
     HomeworkCorrectDialog dialog(this);
+    dialog.setTeacherId(m_user.user_id);
+    dialog.exec();
+}
+
+void MainWindow::on_manageHomeworkBtn_clicked() {
+    HomeworkManageDialog dialog(this);
     dialog.setTeacherId(m_user.user_id);
     dialog.exec();
 }

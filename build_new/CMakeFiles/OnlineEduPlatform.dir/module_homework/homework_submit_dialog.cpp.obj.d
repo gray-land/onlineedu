@@ -489,4 +489,11 @@ CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_submit_dialog.cpp.obj:
  D:/Qt/6.11.1/mingw_64/include/QtCore/qtimezone.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QMessageBox \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qmessagebox.h \
- D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialogbuttonbox.h
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialogbuttonbox.h \
+ D:/Qt/6.11.1/mingw_64/include/QtSql/QSqlQuery \
+ D:/Qt/6.11.1/mingw_64/include/QtSql/qsqlquery.h \
+ D:/Qt/6.11.1/mingw_64/include/QtSql/qtsqlglobal.h \
+ D:/Qt/6.11.1/mingw_64/include/QtSql/qtsql-config.h \
+ D:/Qt/6.11.1/mingw_64/include/QtSql/qtsqlexports.h \
+ D:/Qt/6.11.1/mingw_64/include/QtSql/qsqldatabase.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qmetaobject.h

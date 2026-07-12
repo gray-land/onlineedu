@@ -452,6 +452,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj: \
  D:/OnlineEduPlatform/module_homework/homework_submit_dialog.h \
  D:/OnlineEduPlatform/module_homework/homework_correct_dialog.h \
  D:/OnlineEduPlatform/module_homework/homework_view_dialog.h \
+ D:/OnlineEduPlatform/module_homework/homework_manage_dialog.h \
  D:/OnlineEduPlatform/module_interact_qml/interact_dialog.h \
  D:/OnlineEduPlatform/module_interact_qml/qml_engine_wrap.h \
  D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/QQuickWidget \

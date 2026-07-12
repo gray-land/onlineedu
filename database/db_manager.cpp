@@ -3,6 +3,47 @@
 #include <QSqlError>
 #include <QDebug>
 
+QString DbManager::escapeString(const QString& str) {
+    QString escaped = str;
+    escaped.replace("'", "''");
+    escaped.replace("\\", "\\\\");
+    return escaped;
+}
+
+bool DbManager::execSQL(const QString& sql) {
+    QSqlDatabase db = QSqlDatabase::database();
+    QSqlQuery query(db);
+    bool result = query.exec(sql);
+    if (!result) {
+        qDebug() << "[DB] SQL failed:" << sql.left(100) << "Error:" << query.lastError().text();
+    }
+    query.finish();
+    return result;
+}
+
+QSqlQuery DbManager::execSQLWithResult(const QString& sql) {
+    QSqlDatabase db = QSqlDatabase::database();
+    QSqlQuery query(db);
+    if (!query.exec(sql)) {
+        qDebug() << "[DB] SQL failed:" << sql.left(100) << "Error:" << query.lastError().text();
+    }
+    return query;
+}
+
+QVariant DbManager::getLastInsertId() {
+    QSqlDatabase db = QSqlDatabase::database();
+    QSqlQuery query(db);
+    if (query.exec("SELECT LAST_INSERT_ID()")) {
+        if (query.next()) {
+            QVariant id = query.value(0);
+            query.finish();
+            return id;
+        }
+    }
+    query.finish();
+    return QVariant();
+}
+
 DbManager::DbManager() : m_connected(false) {
 }
 

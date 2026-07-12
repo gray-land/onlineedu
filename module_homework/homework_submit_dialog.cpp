@@ -5,6 +5,7 @@
 #include "dao_homework.h"
 #include <QFileDialog>
 #include <QMessageBox>
+#include <QSqlQuery>
 
 HomeworkSubmitDialog::HomeworkSubmitDialog(QWidget *parent) :
     QDialog(parent),
@@ -65,11 +66,33 @@ void HomeworkSubmitDialog::on_submitBtn_clicked() {
     homework.hw_title = title;
     homework.hw_content = content;
     homework.stu_id = m_stuId;
-    homework.file_path = filePath;
-    homework.score = 0;
+    homework.status = 1;
 
     DaoHomework daoHomework;
-    if (daoHomework.submitHomework(homework)) {
+    bool success = daoHomework.submitHomework(homework);
+    
+    if (success && !filePath.isEmpty()) {
+        QSqlQuery query(QSqlDatabase::database());
+        query.exec("SELECT LAST_INSERT_ID()");
+        if (query.next()) {
+            int newHwId = query.value(0).toInt();
+            
+            QFileInfo fileInfo(filePath);
+            HomeworkFileInfo file;
+            file.hw_id = newHwId;
+            file.file_name = fileInfo.fileName();
+            file.file_path = filePath;
+            file.file_size = fileInfo.size();
+            file.file_type = "其他文件";
+            file.uploader_id = m_stuId;
+            file.uploader_type = 0;
+            file.is_correction = 0;
+            
+            daoHomework.addHomeworkFile(file);
+        }
+    }
+
+    if (success) {
         QMessageBox::information(this, "成功", "作业提交成功");
         accept();
     } else {
