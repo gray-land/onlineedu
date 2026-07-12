@@ -23,6 +23,7 @@ public:
     static bool execSQL(const QString& sql);
     static QSqlQuery execSQLWithResult(const QString& sql);
     static QVariant getLastInsertId();
+    static bool executeUpdateLog();
 
 private:
     DbManager();

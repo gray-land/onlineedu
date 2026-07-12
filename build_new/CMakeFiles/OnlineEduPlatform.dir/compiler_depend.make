@@ -1237,6 +1237,7 @@ CMakeFiles/OnlineEduPlatform.dir/database/dao_course.cpp.obj: D:/OnlineEduPlatfo
   D:/OnlineEduPlatform/base_tool/global_def.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QList \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/QVariant \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20functional.h \
@@ -1586,11 +1587,14 @@ CMakeFiles/OnlineEduPlatform.dir/database/dao_course.cpp.obj: D:/OnlineEduPlatfo
   D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/time.h \
   D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/vadefs.h \
   D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h \
-  D:/OnlineEduPlatform/database/dao_course.h
+  D:/OnlineEduPlatform/database/dao_course.h \
+  D:/OnlineEduPlatform/database/db_config.h \
+  D:/OnlineEduPlatform/database/db_manager.h
 
 CMakeFiles/OnlineEduPlatform.dir/database/dao_danmu.cpp.obj: D:/OnlineEduPlatform/database/dao_danmu.cpp \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QList \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/QVariant \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20functional.h \
@@ -1940,12 +1944,15 @@ CMakeFiles/OnlineEduPlatform.dir/database/dao_danmu.cpp.obj: D:/OnlineEduPlatfor
   D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/time.h \
   D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/vadefs.h \
   D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h \
-  D:/OnlineEduPlatform/database/dao_danmu.h
+  D:/OnlineEduPlatform/database/dao_danmu.h \
+  D:/OnlineEduPlatform/database/db_config.h \
+  D:/OnlineEduPlatform/database/db_manager.h
 
 CMakeFiles/OnlineEduPlatform.dir/database/dao_homework.cpp.obj: D:/OnlineEduPlatform/database/dao_homework.cpp \
   D:/OnlineEduPlatform/base_tool/global_def.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QList \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/QVariant \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20functional.h \
@@ -2295,12 +2302,15 @@ CMakeFiles/OnlineEduPlatform.dir/database/dao_homework.cpp.obj: D:/OnlineEduPlat
   D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/time.h \
   D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/vadefs.h \
   D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h \
-  D:/OnlineEduPlatform/database/dao_homework.h
+  D:/OnlineEduPlatform/database/dao_homework.h \
+  D:/OnlineEduPlatform/database/db_config.h \
+  D:/OnlineEduPlatform/database/db_manager.h
 
 CMakeFiles/OnlineEduPlatform.dir/database/dao_operation_log.cpp.obj: D:/OnlineEduPlatform/database/dao_operation_log.cpp \
   D:/OnlineEduPlatform/base_tool/global_def.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QList \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/QVariant \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20functional.h \
@@ -2650,11 +2660,14 @@ CMakeFiles/OnlineEduPlatform.dir/database/dao_operation_log.cpp.obj: D:/OnlineEd
   D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/time.h \
   D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/vadefs.h \
   D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h \
-  D:/OnlineEduPlatform/database/dao_operation_log.h
+  D:/OnlineEduPlatform/database/dao_operation_log.h \
+  D:/OnlineEduPlatform/database/db_config.h \
+  D:/OnlineEduPlatform/database/db_manager.h
 
 CMakeFiles/OnlineEduPlatform.dir/database/dao_user.cpp.obj: D:/OnlineEduPlatform/database/dao_user.cpp \
   D:/OnlineEduPlatform/base_tool/global_def.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/QVariant \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20functional.h \
@@ -2776,10 +2789,8 @@ CMakeFiles/OnlineEduPlatform.dir/database/dao_user.cpp.obj: D:/OnlineEduPlatform
   D:/Qt/6.11.1/mingw_64/include/QtCore/qxptype_traits.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qyieldcpu.h \
   D:/Qt/6.11.1/mingw_64/include/QtSql/QSqlDatabase \
-  D:/Qt/6.11.1/mingw_64/include/QtSql/QSqlError \
   D:/Qt/6.11.1/mingw_64/include/QtSql/QSqlQuery \
   D:/Qt/6.11.1/mingw_64/include/QtSql/qsqldatabase.h \
-  D:/Qt/6.11.1/mingw_64/include/QtSql/qsqlerror.h \
   D:/Qt/6.11.1/mingw_64/include/QtSql/qsqlquery.h \
   D:/Qt/6.11.1/mingw_64/include/QtSql/qtsql-config.h \
   D:/Qt/6.11.1/mingw_64/include/QtSql/qtsqlexports.h \
@@ -3006,11 +3017,14 @@ CMakeFiles/OnlineEduPlatform.dir/database/dao_user.cpp.obj: D:/OnlineEduPlatform
   D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/time.h \
   D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/vadefs.h \
   D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h \
-  D:/OnlineEduPlatform/database/dao_user.h
+  D:/OnlineEduPlatform/database/dao_user.h \
+  D:/OnlineEduPlatform/database/db_config.h \
+  D:/OnlineEduPlatform/database/db_manager.h
 
 CMakeFiles/OnlineEduPlatform.dir/database/db_manager.cpp.obj: D:/OnlineEduPlatform/database/db_manager.cpp \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QDebug \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/QVariant \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20functional.h \
@@ -3133,8 +3147,10 @@ CMakeFiles/OnlineEduPlatform.dir/database/db_manager.cpp.obj: D:/OnlineEduPlatfo
   D:/Qt/6.11.1/mingw_64/include/QtCore/qyieldcpu.h \
   D:/Qt/6.11.1/mingw_64/include/QtSql/QSqlDatabase \
   D:/Qt/6.11.1/mingw_64/include/QtSql/QSqlError \
+  D:/Qt/6.11.1/mingw_64/include/QtSql/QSqlQuery \
   D:/Qt/6.11.1/mingw_64/include/QtSql/qsqldatabase.h \
   D:/Qt/6.11.1/mingw_64/include/QtSql/qsqlerror.h \
+  D:/Qt/6.11.1/mingw_64/include/QtSql/qsqlquery.h \
   D:/Qt/6.11.1/mingw_64/include/QtSql/qtsql-config.h \
   D:/Qt/6.11.1/mingw_64/include/QtSql/qtsqlexports.h \
   D:/Qt/6.11.1/mingw_64/include/QtSql/qtsqlglobal.h \
@@ -3368,6 +3384,7 @@ CMakeFiles/OnlineEduPlatform.dir/main.cpp.obj: D:/OnlineEduPlatform/main.cpp \
   D:/OnlineEduPlatform/database/db_config.h \
   D:/OnlineEduPlatform/database/db_manager.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/QVariant \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20functional.h \
@@ -3439,6 +3456,7 @@ CMakeFiles/OnlineEduPlatform.dir/main.cpp.obj: D:/OnlineEduPlatform/main.cpp \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qmargins.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qmath.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qmetacontainer.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qmetaobject.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qmetatype.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qminmax.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qnamespace.h \
@@ -3534,6 +3552,12 @@ CMakeFiles/OnlineEduPlatform.dir/main.cpp.obj: D:/OnlineEduPlatform/main.cpp \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qtransform.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qwindowdefs.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qwindowdefs_win.h \
+  D:/Qt/6.11.1/mingw_64/include/QtSql/QSqlQuery \
+  D:/Qt/6.11.1/mingw_64/include/QtSql/qsqldatabase.h \
+  D:/Qt/6.11.1/mingw_64/include/QtSql/qsqlquery.h \
+  D:/Qt/6.11.1/mingw_64/include/QtSql/qtsql-config.h \
+  D:/Qt/6.11.1/mingw_64/include/QtSql/qtsqlexports.h \
+  D:/Qt/6.11.1/mingw_64/include/QtSql/qtsqlglobal.h \
   D:/Qt/6.11.1/mingw_64/include/QtWidgets/QApplication \
   D:/Qt/6.11.1/mingw_64/include/QtWidgets/QDialog \
   D:/Qt/6.11.1/mingw_64/include/QtWidgets/QMainWindow \
@@ -13616,17 +13640,17 @@ D:/OnlineEduPlatform/base_tool/msg_encode.h:
 
 D:/OnlineEduPlatform/database/dao_course.cpp:
 
+D:/Qt/6.11.1/mingw_64/include/QtCore/QVariant:
+
 D:/Qt/6.11.1/mingw_64/include/QtSql/QSqlQuery:
 
 D:/Qt/6.11.1/mingw_64/include/QtSql/qtsql-config.h:
 
 D:/Qt/6.11.1/mingw_64/include/QtSql/qtsqlglobal.h:
 
+D:/OnlineEduPlatform/database/db_manager.h:
+
 D:/OnlineEduPlatform/database/dao_homework.cpp:
-
-D:/Qt/6.11.1/mingw_64/include/QtQml/qqmlengine.h:
-
-D:/Qt/6.11.1/mingw_64/include/QtSql/qsqlerror.h:
 
 D:/OnlineEduPlatform/database/dao_user.h:
 
@@ -13634,7 +13658,9 @@ D:/OnlineEduPlatform/database/db_manager.cpp:
 
 D:/Qt/6.11.1/mingw_64/include/QtCore/QDebug:
 
-D:/OnlineEduPlatform/database/db_manager.h:
+D:/Qt/6.11.1/mingw_64/include/QtQml/qqmlengine.h:
+
+D:/Qt/6.11.1/mingw_64/include/QtSql/qsqlerror.h:
 
 D:/Qt/6.11.1/mingw_64/include/QtQml/qqmlcomponent.h:
 
@@ -13651,8 +13677,6 @@ D:/OnlineEduPlatform/media_stream/stream_player.cpp:
 D:/OnlineEduPlatform/module_course_mgr/course_create_dialog.cpp:
 
 OnlineEduPlatform_autogen/include/ui_course_create_dialog.h:
-
-D:/Qt/6.11.1/mingw_64/include/QtCore/QVariant:
 
 D:/Qt/6.11.1/mingw_64/include/QtGui/qtextoption.h:
 

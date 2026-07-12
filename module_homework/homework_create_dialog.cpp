@@ -19,9 +19,6 @@ HomeworkCreateDialog::HomeworkCreateDialog(QWidget *parent) :
     ui->gradeModeCombo->addItem("系统归档无需批改", 1);
 
     ui->deadlineDateTime->setDateTime(QDateTime::currentDateTime().addDays(7));
-
-    connect(ui->submitBtn, &QPushButton::clicked, this, &HomeworkCreateDialog::on_submitBtn_clicked);
-    connect(ui->publishBtn, &QPushButton::clicked, this, &HomeworkCreateDialog::on_publishBtn_clicked);
 }
 
 HomeworkCreateDialog::~HomeworkCreateDialog() {

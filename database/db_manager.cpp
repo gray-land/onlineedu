@@ -10,6 +10,47 @@ QString DbManager::escapeString(const QString& str) {
     return escaped;
 }
 
+bool DbManager::executeUpdateLog() {
+    qDebug() << "[DB] Executing update_log.sql...";
+    QSqlDatabase db = QSqlDatabase::database();
+    
+    QStringList alters = {
+        "ALTER TABLE t_homework ADD COLUMN allow_late TINYINT DEFAULT 0",
+        "ALTER TABLE t_homework ADD COLUMN grade_mode TINYINT DEFAULT 0",
+        "ALTER TABLE t_homework ADD COLUMN status TINYINT DEFAULT 0",
+        "ALTER TABLE t_homework ADD COLUMN is_late TINYINT DEFAULT 0",
+        "ALTER TABLE t_homework ADD COLUMN score_level VARCHAR(10)",
+        "ALTER TABLE t_homework ADD COLUMN correct_time DATETIME",
+        "ALTER TABLE t_homework ADD COLUMN create_time DATETIME DEFAULT CURRENT_TIMESTAMP",
+        "ALTER TABLE t_homework ADD COLUMN update_time DATETIME DEFAULT CURRENT_TIMESTAMP"
+    };
+    
+    for (const QString& sql : alters) {
+        QSqlQuery query(db);
+        bool ok = query.exec(sql);
+        if (!ok) {
+            qDebug() << "[DB] ALTER failed:" << sql.left(50) << "Error:" << query.lastError().text();
+        } else {
+            qDebug() << "[DB] ALTER success:" << sql.left(50);
+        }
+        query.finish();
+    }
+    
+    QSqlQuery checkQuery(db);
+    if (checkQuery.exec("DESCRIBE t_homework")) {
+        qDebug() << "[DB] t_homework table structure:";
+        while (checkQuery.next()) {
+            qDebug() << "[DB]   " << checkQuery.value(0).toString() << " " << checkQuery.value(1).toString();
+        }
+    } else {
+        qDebug() << "[DB] Failed to describe t_homework:" << checkQuery.lastError().text();
+    }
+    checkQuery.finish();
+    
+    qDebug() << "[DB] update_log.sql executed";
+    return true;
+}
+
 bool DbManager::execSQL(const QString& sql) {
     QSqlDatabase db = QSqlDatabase::database();
     QSqlQuery query(db);
@@ -100,6 +141,7 @@ bool DbManager::initConnection(const QString& host, const QString& dbName,
         if (db.open()) {
             m_connected = true;
             qDebug() << "Database connected successfully via ODBC with driver:" << driver;
+            executeUpdateLog();
             return true;
         }
 
