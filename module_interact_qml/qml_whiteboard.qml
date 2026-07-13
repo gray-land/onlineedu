@@ -50,7 +50,7 @@ Rectangle {
                 }
             }
 
-            if (currentPath.points.length > 0) {
+            if (currentPath.type !== "eraser" && currentPath.points.length > 0) {
                 ctx.beginPath()
                 ctx.strokeStyle = currentPath.strokeColor
                 ctx.lineWidth = currentPath.strokeWidth
@@ -68,6 +68,20 @@ Rectangle {
                     }
                     ctx.stroke()
                 }
+            }
+
+            // 橡皮擦实时预览（半透明红色显示擦除区域）
+            if (currentPath.type === "eraser" && currentPath.points.length > 0) {
+                ctx.beginPath()
+                ctx.strokeStyle = "rgba(255, 0, 0, 0.35)"
+                ctx.lineWidth = currentPath.strokeWidth
+                ctx.lineCap = "round"
+                ctx.lineJoin = "round"
+                ctx.moveTo(currentPath.points[0].x, currentPath.points[0].y)
+                for (var k = 1; k < currentPath.points.length; k++) {
+                    ctx.lineTo(currentPath.points[k].x, currentPath.points[k].y)
+                }
+                ctx.stroke()
             }
         }
     }
@@ -89,6 +103,33 @@ Rectangle {
     }
 
     property point startPoint: Qt.point(0, 0)
+
+    // 判断笔迹是否被橡皮擦覆盖（碰撞检测）
+    function isPathHitByEraser(path, eraserPoints, threshold) {
+        for (var i = 0; i < eraserPoints.length; i++) {
+            var ex = eraserPoints[i].x
+            var ey = eraserPoints[i].y
+            if (path.type === "rect") {
+                if (ex >= path.x - threshold && ex <= path.x + path.width + threshold &&
+                    ey >= path.y - threshold && ey <= path.y + path.height + threshold)
+                    return true
+            } else if (path.type === "text") {
+                // 文本近似碰撞区域（宽200高30）
+                if (ex >= path.x - threshold && ex <= path.x + 200 + threshold &&
+                    ey >= path.y - 30 - threshold && ey <= path.y + threshold)
+                    return true
+            } else {
+                // 笔迹碰撞检测：橡皮擦路径上的任意点与笔迹路径上的任意点距离小于阈值
+                for (var j = 0; j < path.points.length; j++) {
+                    var dx = path.points[j].x - ex
+                    var dy = path.points[j].y - ey
+                    if (dx * dx + dy * dy < threshold * threshold)
+                        return true
+                }
+            }
+        }
+        return false
+    }
 
     TextInput {
         id: textInput
@@ -231,7 +272,17 @@ Rectangle {
         }
 
         onReleased: {
-            if (currentTool !== root.ToolType.Text && currentPath.points.length > 0) {
+            if (currentTool === root.ToolType.Eraser && currentPath.points.length > 0) {
+                // 橡皮擦：移除被擦除路径覆盖的笔迹，不添加白色路径
+                var remaining = []
+                var threshold = currentPath.strokeWidth / 2 + 2
+                for (var i = 0; i < paths.length; i++) {
+                    if (!isPathHitByEraser(paths[i], currentPath.points, threshold)) {
+                        remaining.push(paths[i])
+                    }
+                }
+                paths = remaining
+            } else if (currentTool !== root.ToolType.Text && currentPath.points.length > 0) {
                 paths.push(currentPath)
             }
             currentPath = {

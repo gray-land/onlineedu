@@ -129,7 +129,7 @@ Rectangle {
 
                 if (whiteboardArea.currentPoints.length > 0) {
                     ctx.beginPath()
-                    var drawColor = whiteboardArea.isEraser ? "#ffffff" : whiteboardArea.penColor
+                    var drawColor = whiteboardArea.isEraser ? "rgba(255, 0, 0, 0.35)" : String(whiteboardArea.penColor)
                     var drawWidth = whiteboardArea.isEraser ? whiteboardArea.penWidth * 3 : whiteboardArea.penWidth
                     ctx.strokeStyle = drawColor
                     ctx.lineWidth = drawWidth
@@ -150,6 +150,31 @@ Rectangle {
         property int penWidth: 3
         property bool isEraser: false
 
+        // 判断笔迹是否被橡皮擦覆盖（碰撞检测）
+        function isPathHitByEraser(path, eraserPoints, threshold) {
+            for (var i = 0; i < eraserPoints.length; i++) {
+                var ex = eraserPoints[i].x
+                var ey = eraserPoints[i].y
+                if (path.type === "rect") {
+                    if (ex >= path.x - threshold && ex <= path.x + path.width + threshold &&
+                        ey >= path.y - threshold && ey <= path.y + path.height + threshold)
+                        return true
+                } else if (path.type === "text") {
+                    if (ex >= path.x - threshold && ex <= path.x + 200 + threshold &&
+                        ey >= path.y - 30 - threshold && ey <= path.y + threshold)
+                        return true
+                } else {
+                    for (var j = 0; j < path.points.length; j++) {
+                        var dx = path.points[j].x - ex
+                        var dy = path.points[j].y - ey
+                        if (dx * dx + dy * dy < threshold * threshold)
+                            return true
+                    }
+                }
+            }
+            return false
+        }
+
         MouseArea {
             anchors.fill: canvas
             onPressed: {
@@ -167,16 +192,28 @@ Rectangle {
             }
             onReleased: {
                 if (whiteboardArea.currentPoints.length > 1) {
-                    // String() 强制转为纯字符串，切断 color 类型对源属性的隐式绑定
-                    var drawColor = whiteboardArea.isEraser ? "#ffffff" : String(whiteboardArea.penColor)
-                    var drawWidth = whiteboardArea.isEraser ? whiteboardArea.penWidth * 3 : whiteboardArea.penWidth
-                    // 使用 strokeColor/strokeWidth 避免与 QML color 类型属性名冲突
-                    // 使用 slice() 深拷贝当前点阵，防止后续 currentPoints 重置影响已保存的路径数据
-                    whiteboardArea.paths = whiteboardArea.paths.concat([{
-                        strokeColor: drawColor,
-                        strokeWidth: drawWidth,
-                        points: whiteboardArea.currentPoints.slice()
-                    }])
+                    if (whiteboardArea.isEraser) {
+                        // 橡皮擦：移除被擦除路径覆盖的笔迹，不添加白色路径
+                        var remaining = []
+                        var threshold = whiteboardArea.penWidth * 3 / 2 + 2
+                        for (var i = 0; i < whiteboardArea.paths.length; i++) {
+                            if (!whiteboardArea.isPathHitByEraser(whiteboardArea.paths[i], whiteboardArea.currentPoints, threshold)) {
+                                remaining.push(whiteboardArea.paths[i])
+                            }
+                        }
+                        whiteboardArea.paths = remaining
+                    } else {
+                        // String() 强制转为纯字符串，切断 color 类型对源属性的隐式绑定
+                        var drawColor = String(whiteboardArea.penColor)
+                        var drawWidth = whiteboardArea.penWidth
+                        // 使用 strokeColor/strokeWidth 避免与 QML color 类型属性名冲突
+                        // 使用 slice() 深拷贝当前点阵，防止后续 currentPoints 重置影响已保存的路径数据
+                        whiteboardArea.paths = whiteboardArea.paths.concat([{
+                            strokeColor: drawColor,
+                            strokeWidth: drawWidth,
+                            points: whiteboardArea.currentPoints.slice()
+                        }])
+                    }
                 }
                 whiteboardArea.currentPoints = []
                 canvas.requestPaint()
