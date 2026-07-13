@@ -25,10 +25,6 @@ find_package(Qt6 REQUIRED COMPONENTS
     MultimediaWidgets
 )
 
-file(GLOB ALL_UI_FILES
-    ${CMAKE_SOURCE_DIR}/module_*/*.ui
-)
-
 add_subdirectory(module_network)
 add_subdirectory(thread_pool)
 
@@ -58,13 +54,15 @@ add_executable(OnlineEduPlatform
     module_homework/homework_detail_dialog.cpp
     module_homework/student_homework_overview_dialog.cpp
     module_homework/student_homework_detail_dialog.cpp
-    module_interact_qml/qml_engine_wrap.cpp
     module_interact_qml/interact_dialog.cpp
+    module_interact_qml/qml_engine_wrap.cpp
     module_interact_qml/qml_resources.qrc
     media_stream/audio_video_capture.cpp
     media_stream/stream_recorder.cpp
     media_stream/stream_player.cpp
-    ${ALL_UI_FILES}
+    module_student_ui/student_mainwindow.cpp
+    module_student_ui/student_biz_logic.cpp
+    module_student_ui/live_session_dialog.cpp
 )
 
 target_link_libraries(OnlineEduPlatform PRIVATE
@@ -93,9 +91,21 @@ target_include_directories(OnlineEduPlatform PRIVATE
     ${CMAKE_CURRENT_SOURCE_DIR}/module_network
     ${CMAKE_CURRENT_SOURCE_DIR}/thread_pool
     ${CMAKE_CURRENT_SOURCE_DIR}/media_stream
+    ${CMAKE_CURRENT_SOURCE_DIR}/module_student_ui
     ${MYSQL_DIR}/include
 )
 
 target_link_directories(OnlineEduPlatform PRIVATE
     ${MYSQL_DIR}/lib
 )
+
+if(WIN32)
+    set(QT_BIN_DIR "${Qt6_DIR}/../../../bin")
+    add_custom_command(TARGET OnlineEduPlatform POST_BUILD
+        COMMAND ${QT_BIN_DIR}/windeployqt.exe
+                "$<TARGET_FILE:OnlineEduPlatform>"
+                --qmldir "${CMAKE_CURRENT_SOURCE_DIR}/module_interact_qml"
+                --no-translations
+        COMMENT "Running windeployqt to deploy Qt runtime dependencies..."
+    )
+endif()
