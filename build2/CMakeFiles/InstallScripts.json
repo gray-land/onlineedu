@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/Qt/QT4.0/build2/cmake_install.cmake",
+		"D:/Qt/QT4.0/build2/module_network/cmake_install.cmake",
+		"D:/Qt/QT4.0/build2/thread_pool/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

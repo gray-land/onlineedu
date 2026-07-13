@@ -1,0 +1,13 @@
+{
+    "name": "Qt启动 (GDB)",
+    "type": "gdb",
+    "request": "launch",
+    "target": "${workspaceFolder}/build/OnlineEduPlatform.exe",
+    "cwd": "${workspaceFolder}/build",
+    "gdbpath": "D:\\Qt\\Tools\\mingw1310_64\\bin\\gdb.exe",
+    "env": {
+        "PATH": "D:\\Qt\\6.11.1\\mingw_64\\bin;D:\\Qt\\Tools\\mingw1310_64\\bin;${env:PATH}"
+    },
+    "valuesFormatting": "parseText",
+    "preLaunchTask": "cmake build"
+}

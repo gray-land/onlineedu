@@ -1,0 +1,69 @@
+#include <QApplication>
+#include <QMessageBox>
+#include <QDebug>
+#include "db_manager.h"
+#include "db_config.h"
+#include "global_def.h"
+#include "module_login/login_window.h"
+#include "module_main_window/main_window.h"
+#include "module_student_ui/student_mainwindow.h"
+
+int main(int argc, char *argv[])
+{
+    QApplication app(argc, argv);
+
+    bool dbConnected = DbManager::getInstance().initConnection(
+        "192.168.18.179", "onlineedu", "user", "1", 3306);
+    if (!dbConnected) {
+        QMessageBox::warning(nullptr, "数据库连接失败",
+            "无法连接到MySQL数据库，请检查：\n"
+            "1. MySQL服务是否已启动\n"
+            "2. MySQL Connector/ODBC是否已安装\n"
+            "3. 数据库连接参数是否正确");
+    }
+
+    int result = 0;
+    bool needRelogin = true;
+
+    while (needRelogin) {
+        needRelogin = false;
+
+        LoginWindow loginWindow;
+        if (loginWindow.exec() != QDialog::Accepted) {
+            break;
+        }
+
+        UserInfo loginUser = loginWindow.getLoginUser();
+        qDebug() << "[Main] Login successful - user_id:" << loginUser.user_id 
+                 << "username:" << loginUser.username 
+                 << "role:" << static_cast<int>(loginUser.role)
+                 << "isStudent:" << (loginUser.role == UserRole::Student);
+
+        if (loginUser.role == UserRole::Student) {
+            qDebug() << "[Main] Opening StudentMainWindow...";
+            QMessageBox::information(nullptr, "登录成功", 
+                QString("欢迎, %1!\n角色: 学生\n即将打开学生端界面").arg(loginUser.real_name));
+            StudentMainWindow studentWindow;
+            studentWindow.setUserInfo(loginUser);
+            QObject::connect(&studentWindow, &StudentMainWindow::logoutRequested, [&]() {
+                needRelogin = true;
+                QApplication::quit();
+            });
+            studentWindow.show();
+            qDebug() << "[Main] StudentMainWindow shown successfully";
+            result = app.exec();
+        } else {
+            qDebug() << "[Main] Opening MainWindow (teacher/admin)...";
+            QMessageBox::information(nullptr, "登录成功", 
+                QString("欢迎, %1!\n角色: %2\n即将打开教师/管理员端界面").arg(loginUser.real_name)
+                .arg(loginUser.role == UserRole::Teacher ? "教师" : "管理员"));
+            MainWindow mainWin;
+            mainWin.setUserInfo(loginUser);
+            mainWin.show();
+            result = app.exec();
+        }
+    }
+
+    DbManager::getInstance().closeConnection();
+    return result;
+}

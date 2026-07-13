@@ -1,0 +1,8 @@
+<!DOCTYPE RCC>
+<RCC version="1.0">
+    <qresource prefix="/module_interact_qml">
+        <file>qml_whiteboard.qml</file>
+        <file>qml_danmu_area.qml</file>
+        <file>qml_whiteboard_with_danmu.qml</file>
+    </qresource>
+</RCC>

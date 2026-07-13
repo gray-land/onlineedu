@@ -1,0 +1,12 @@
+thread_pool_autogen/timestamp: \
+	D:/Qt/QT4.0/thread_pool/CMakeLists.txt \
+	D:/Qt/QT4.0/thread_pool/db_task.cpp \
+	D:/Qt/QT4.0/thread_pool/db_task.h \
+	D:/Qt/QT4.0/thread_pool/file_task.cpp \
+	D:/Qt/QT4.0/thread_pool/file_task.h \
+	D:/Qt/QT4.0/thread_pool/net_task.cpp \
+	D:/Qt/QT4.0/thread_pool/net_task.h \
+	D:/Qt/QT4.0/thread_pool/task_base.h \
+	D:/Qt/QT4.0/thread_pool/thread_pool.cpp \
+	D:/Qt/QT4.0/thread_pool/thread_pool.h \
+	D:/Program\ Files/CMake/bin/cmake.exe

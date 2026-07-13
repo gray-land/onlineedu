@@ -1,0 +1,28 @@
+{
+    "configurations": [
+        {
+            "name": "Qt-MinGW",
+            "intelliSenseMode": "windows-gcc-x64",
+            "compilerPath": "D:/Qt/Tools/mingw1310_64/bin/g++.exe",
+            "cStandard": "c17",
+            "cppStandard": "c++17",
+            "includePath": [
+                "${workspaceFolder}/**",
+                "D:/Qt/6.5.0/mingw_64/include",
+                "D:/Qt/6.5.0/mingw_64/include/QtCore",
+                "D:/Qt/6.5.0/mingw_64/include/QtGui",
+                "D:/Qt/6.5.0/mingw_64/include/QtWidgets"
+            ],
+            "defines": [
+                "QT_CORE_LIB",
+                "QT_GUI_LIB",
+                "QT_SQL_LIB",
+                "QT_WIDGETS_LIB",
+                "QT_MULTIMEDIA_LIB",
+                "QT_MULTIMEDIAWIDGETS_LIB"
+            ],
+            "configurationProvider": "ms-vscode.cmake-tools"
+        }
+    ],
+    "version": 4
+}

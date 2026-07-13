@@ -1,0 +1,2 @@
+D:\Qt\Tools\mingw1310_64\bin\ar.exe qc libnetwork.a CMakeFiles/network.dir/network_autogen/mocs_compilation.cpp.obj CMakeFiles/network.dir/tcp_server.cpp.obj CMakeFiles/network.dir/tcp_client.cpp.obj
+D:\Qt\Tools\mingw1310_64\bin\ranlib.exe libnetwork.a
