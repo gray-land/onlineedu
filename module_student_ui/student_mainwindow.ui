@@ -140,7 +140,7 @@
      </layout>
     </item>
 
-    <!-- ③ 课程列表 -->
+    <!-- ③ 课程列表（占满剩余空间） -->
     <item>
      <widget class="QTableWidget" name="courseTable">
       <property name="columnCount">
@@ -148,85 +148,6 @@
       </property>
       <property name="rowCount">
        <number>0</number>
-      </property>
-      <property name="maximumHeight">
-       <number>200</number>
-      </property>
-     </widget>
-    </item>
-
-    <!-- ④ 中心区域：QML白板 + 直播画面 -->
-    <item>
-     <layout class="QHBoxLayout" name="centerLayout">
-      <item>
-       <widget class="QWidget" name="qmlContainer">
-        <layout class="QVBoxLayout" name="qmlContainerLayout"/>
-       </widget>
-      </item>
-      <item>
-       <widget class="QWidget" name="liveContainer">
-        <layout class="QVBoxLayout" name="liveContainerLayout">
-         <item>
-          <widget class="QLabel" name="playerTitleLabel">
-           <property name="text">
-            <string>直播 / 白板</string>
-           </property>
-           <property name="alignment">
-            <set>Qt::AlignCenter</set>
-           </property>
-          </widget>
-         </item>
-        </layout>
-       </widget>
-      </item>
-     </layout>
-    </item>
-
-    <!-- ⑤ 弹幕输入 + 日志 -->
-    <item>
-     <layout class="QHBoxLayout" name="danmuLayout">
-      <item>
-       <widget class="QPushButton" name="connectServerBtn">
-        <property name="text">
-         <string>连接服务器</string>
-        </property>
-       </widget>
-      </item>
-      <item>
-       <widget class="QPushButton" name="disconnectServerBtn">
-        <property name="text">
-         <string>断开连接</string>
-        </property>
-        <property name="enabled">
-         <bool>false</bool>
-        </property>
-       </widget>
-      </item>
-      <item>
-       <widget class="QLineEdit" name="danmuInput">
-        <property name="placeholderText">
-         <string>输入弹幕内容...</string>
-        </property>
-       </widget>
-      </item>
-      <item>
-       <widget class="QPushButton" name="sendDanmuBtn">
-        <property name="text">
-         <string>发送弹幕</string>
-        </property>
-       </widget>
-      </item>
-     </layout>
-    </item>
-
-    <!-- 日志输出 -->
-    <item>
-     <widget class="QPlainTextEdit" name="danmuLog">
-      <property name="readOnly">
-       <bool>true</bool>
-      </property>
-      <property name="maximumHeight">
-       <number>80</number>
       </property>
      </widget>
     </item>

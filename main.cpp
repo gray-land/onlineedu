@@ -12,8 +12,6 @@ int main(int argc, char *argv[])
     bool dbConnected = DbManager::getInstance().initConnection(
         "localhost", "onlineedu", "root", "Zhou!0421", 3306);
 
-
-        
     if (!dbConnected) {
         QMessageBox::warning(nullptr, "数据库连接失败",
             "无法连接到MySQL数据库，请检查：\n"
@@ -22,30 +20,39 @@ int main(int argc, char *argv[])
             "3. 数据库连接参数是否正确");
     }
 
-    LoginWindow loginWindow;
-    if (loginWindow.exec() != QDialog::Accepted) {
-        DbManager::getInstance().closeConnection();
-        return 0;
-    }
+    while (true) {
+        LoginWindow loginWindow;
+        if (loginWindow.exec() != QDialog::Accepted) {
+            break;  // 用户取消登录，退出程序
+        }
 
-    UserInfo loginUser = loginWindow.getLoginUser();
+        UserInfo loginUser = loginWindow.getLoginUser();
+        bool isLogout = false;
 
-    int result;
-    if (loginUser.role == UserRole::Student) {
-        StudentMainWindow studentWindow;
-        studentWindow.setUserInfo(loginUser);
-        studentWindow.show();
-        result = app.exec();
-    } else {
-        MainWindow mainWindow;
-        mainWindow.setUserInfo(loginUser);
-        mainWindow.show();
-        result = app.exec();
+        if (loginUser.role == UserRole::Student) {
+            StudentMainWindow studentWindow;
+            studentWindow.setUserInfo(loginUser);
+            QObject::connect(&studentWindow, &StudentMainWindow::logoutRequested, [&]() {
+                isLogout = true;
+                QApplication::quit();
+            });
+            studentWindow.show();
+            app.exec();
+        } else {
+            MainWindow mainWindow;
+            mainWindow.setUserInfo(loginUser);
+            mainWindow.show();
+            app.exec();
+        }
+
+        if (!isLogout) {
+            break;  // 非退出登录（关闭窗口），直接退出程序
+        }
+        // isLogout == true → 继续循环，重新弹出登录窗口
     }
 
     DbManager::getInstance().closeConnection();
-
-    return result;
+    return 0;
 }
 #include <QApplication>
 #include <QMessageBox>

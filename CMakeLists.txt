@@ -51,6 +51,7 @@ add_executable(OnlineEduPlatform
     module_interact_qml/qml_resources.qrc
     module_student_ui/student_mainwindow.cpp
     module_student_ui/student_biz_logic.cpp
+    module_student_ui/live_session_dialog.cpp
 )
 
 target_link_libraries(OnlineEduPlatform PRIVATE
