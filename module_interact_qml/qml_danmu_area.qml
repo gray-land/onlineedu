@@ -47,6 +47,7 @@ Rectangle {
 
             Text {
                 id: danmuText
+                x: danmuItem.currentX
                 text: model.text
                 color: model.color
                 font.pixelSize: model.fontSize

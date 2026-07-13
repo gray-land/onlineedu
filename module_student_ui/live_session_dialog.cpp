@@ -53,21 +53,21 @@ void LiveSessionDialog::setupUi() {
     headerLayout->addStretch();
     mainLayout->addLayout(headerLayout);
 
-    // ── Center: QML whiteboard (left) + live player (right) ──
+    // ── Center: QML danmu area (top) + live player (bottom) ──
     QWidget* centerWidget = new QWidget(this);
-    QHBoxLayout* centerLayout = new QHBoxLayout(centerWidget);
+    QVBoxLayout* centerLayout = new QVBoxLayout(centerWidget);
     centerLayout->setContentsMargins(0, 0, 0, 0);
 
-    // Left: QML whiteboard + danmu area
-    QWidget* qmlContainer = new QWidget(centerWidget);
-    QVBoxLayout* qmlLayout = new QVBoxLayout(qmlContainer);
-    qmlLayout->setContentsMargins(0, 0, 0, 0);
-    m_qmlEngine = new QmlEngineWrap(qmlContainer);
-    m_qmlEngine->loadWhiteboardWithDanmu();
-    qmlLayout->addWidget(m_qmlEngine);
-    centerLayout->addWidget(qmlContainer, 3);
+    // Top: QML danmu area (no whiteboard)
+    QWidget* danmuContainer = new QWidget(centerWidget);
+    QVBoxLayout* danmuLayout = new QVBoxLayout(danmuContainer);
+    danmuLayout->setContentsMargins(0, 0, 0, 0);
+    m_qmlEngine = new QmlEngineWrap(danmuContainer);
+    m_qmlEngine->loadDanmuArea();
+    danmuLayout->addWidget(m_qmlEngine);
+    centerLayout->addWidget(danmuContainer, 2);
 
-    // Right: live player placeholder
+    // Bottom: live player placeholder
     QWidget* liveContainer = new QWidget(centerWidget);
     QVBoxLayout* liveLayout = new QVBoxLayout(liveContainer);
     m_playerTitleLabel = new QLabel("直播画面", liveContainer);
@@ -75,7 +75,7 @@ void LiveSessionDialog::setupUi() {
     m_playerTitleLabel->setStyleSheet(
         "font-size: 14px; color: gray; background-color: #f0f0f0;");
     liveLayout->addWidget(m_playerTitleLabel);
-    centerLayout->addWidget(liveContainer, 2);
+    centerLayout->addWidget(liveContainer, 3);
 
     mainLayout->addWidget(centerWidget, 1);
 
@@ -141,6 +141,16 @@ void LiveSessionDialog::setupConnections() {
     // Pass TcpClient to QML engine for danmu rendering
     m_qmlEngine->setTcpClient(client);
 
+    // Send danmu button
+    connect(m_sendDanmuBtn, &QPushButton::clicked,
+            this, &LiveSessionDialog::on_sendDanmuBtn_clicked);
+
+    // Connect / Disconnect buttons
+    connect(m_connectServerBtn, &QPushButton::clicked,
+            this, &LiveSessionDialog::on_connectServerBtn_clicked);
+    connect(m_disconnectServerBtn, &QPushButton::clicked,
+            this, &LiveSessionDialog::on_disconnectServerBtn_clicked);
+
     // Enter key in danmu input
     connect(m_danmuInput, &QLineEdit::returnPressed,
             this, &LiveSessionDialog::on_sendDanmuBtn_clicked);
@@ -171,6 +181,9 @@ void LiveSessionDialog::on_sendDanmuBtn_clicked() {
         return;
 
     m_bizLogic->sendDanmu(text);
+
+    // Display danmu locally in QML area (even if network is unavailable)
+    m_qmlEngine->sendDanmu(text);
 
     QString displayName = m_user.real_name.isEmpty()
                               ? m_user.username
