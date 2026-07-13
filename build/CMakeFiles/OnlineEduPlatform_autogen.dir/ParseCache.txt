@@ -2,9 +2,10 @@
 D:/OnlineEduPlatform/module_course_mgr/course_service.cpp
 D:/OnlineEduPlatform/media_stream/stream_player.h
  mmc:Q_OBJECT
- mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/media_stream/stream_player.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QObject
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QString
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QUrl
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h
@@ -163,6 +164,7 @@ D:/OnlineEduPlatform/media_stream/stream_player.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qwindowdefs_win.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QAudioOutput
  mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaPlayer
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QVideoSink
  mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudio.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudiooutput.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediaplayer.h
@@ -170,6 +172,7 @@ D:/OnlineEduPlatform/media_stream/stream_player.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimedia-config.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimediaexports.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimediaglobal.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qvideosink.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/QVideoWidget
  mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qtmultimediawidgetsexports.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qtmultimediawidgetsglobal.h
@@ -393,9 +396,10 @@ D:/OnlineEduPlatform/media_stream/stream_player.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/vadefs.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h
 D:/OnlineEduPlatform/base_tool/file_util.h
+D:/OnlineEduPlatform/database/dao_record_file.h
 D:/OnlineEduPlatform/module_interact_qml/qml_engine_wrap.h
  mmc:Q_OBJECT
- mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/module_interact_qml/qml_engine_wrap.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QEvent
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QList
@@ -852,7 +856,7 @@ D:/OnlineEduPlatform/module_interact_qml/qml_engine_wrap.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h
 D:/OnlineEduPlatform/module_course_mgr/course_create_dialog.h
  mmc:Q_OBJECT
- mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/module_course_mgr/course_create_dialog.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h
@@ -1230,9 +1234,12 @@ D:/OnlineEduPlatform/module_course_mgr/course_create_dialog.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h
 D:/OnlineEduPlatform/media_stream/audio_video_capture.h
  mmc:Q_OBJECT
- mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/media_stream/audio_video_capture.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QList
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QObject
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QSize
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QString
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q20functional.h
@@ -1243,6 +1250,7 @@ D:/OnlineEduPlatform/media_stream/audio_video_capture.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q23type_traits.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q23utility.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qalgorithms.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qalloc.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qanystringview.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qarraydata.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qarraydataops.h
@@ -1267,8 +1275,11 @@ D:/OnlineEduPlatform/media_stream/audio_video_capture.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qcontainerfwd.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qcontainerinfo.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qcontainertools_impl.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qcontiguouscache.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qdarwinhelpers.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qdatastream.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qdebug.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qendian.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qexceptionhandling.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qflags.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qfloat16.h
@@ -1278,6 +1289,7 @@ D:/OnlineEduPlatform/media_stream/audio_video_capture.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qgenericatomic.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qglobal.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qglobalstatic.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qhash.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qhashfunctions.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qiodevicebase.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qiterable.h
@@ -1287,6 +1299,7 @@ D:/OnlineEduPlatform/media_stream/audio_video_capture.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qlist.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qlogging.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qmalloc.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qmap.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qmargins.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qmath.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qmetacontainer.h
@@ -1306,7 +1319,11 @@ D:/OnlineEduPlatform/media_stream/audio_video_capture.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qrefcount.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qscopedpointer.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qscopeguard.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qset.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qshareddata.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qshareddata_impl.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qsharedpointer.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qsharedpointer_impl.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qsize.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qspan.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qstdlibdetection.h
@@ -1333,6 +1350,7 @@ D:/OnlineEduPlatform/media_stream/audio_video_capture.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qtdeprecationdefinitions.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qtdeprecationmarkers.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qtenvironmentvariables.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qtextstream.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qtformat_impl.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qtmetamacros.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qtnoop.h
@@ -1345,13 +1363,27 @@ D:/OnlineEduPlatform/media_stream/audio_video_capture.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qtypeinfo.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qtypes.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qutf8stringview.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qvariant.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qvarlengtharray.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qversiontagging.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qxptype_traits.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qyieldcpu.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qaction.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qbitmap.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qbrush.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qcolor.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qcursor.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qfont.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qfontinfo.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qfontmetrics.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qfontvariableaxis.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qicon.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qimage.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qkeysequence.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qpaintdevice.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qpalette.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qpixelformat.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qpixmap.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qpolygon.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qregion.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qrgb.h
@@ -1368,7 +1400,7 @@ D:/OnlineEduPlatform/media_stream/audio_video_capture.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QCameraDevice
  mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaCaptureSession
  mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaDevices
- mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QVideoFrame
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QVideoSink
  mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudio.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudiodevice.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudioformat.h
@@ -1384,6 +1416,16 @@ D:/OnlineEduPlatform/media_stream/audio_video_capture.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtvideo.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qvideoframe.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qvideoframeformat.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qvideosink.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/QVideoWidget
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qtmultimediawidgetsexports.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qtmultimediawidgetsglobal.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qvideowidget.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtWidgets/qsizepolicy.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtwidgets-config.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtwidgetsexports.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtwidgetsglobal.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtWidgets/qwidget.h
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/algorithm
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/array
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/atomic
@@ -1454,10 +1496,12 @@ D:/OnlineEduPlatform/media_stream/audio_video_capture.h
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_list.h
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_map.h
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_multimap.h
+ mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_multiset.h
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_numeric.h
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_pair.h
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_raw_storage_iter.h
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_relops.h
+ mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_set.h
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_tempbuf.h
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_tree.h
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_uninitialized.h
@@ -1470,6 +1514,7 @@ D:/OnlineEduPlatform/media_stream/audio_video_capture.h
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/uniform_int_dist.h
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/unique_ptr.h
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/unordered_map.h
+ mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/unordered_set.h
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/uses_allocator.h
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/uses_allocator_args.h
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/utility.h
@@ -1478,6 +1523,7 @@ D:/OnlineEduPlatform/media_stream/audio_video_capture.h
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cctype
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cerrno
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/chrono
+ mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/climits
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/clocale
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cmath
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/compare
@@ -1515,6 +1561,7 @@ D:/OnlineEduPlatform/media_stream/audio_video_capture.h
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/pstl/glue_numeric_defs.h
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/pstl/pstl_config.h
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ratio
+ mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/set
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/stdexcept
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/stdlib.h
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/streambuf
@@ -1537,6 +1584,7 @@ D:/OnlineEduPlatform/media_stream/audio_video_capture.h
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/type_traits
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/typeinfo
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/unordered_map
+ mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/unordered_set
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/utility
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/variant
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/vector
@@ -1600,7 +1648,7 @@ D:/OnlineEduPlatform/module_course_mgr/course_create_dialog.cpp
  uic:ui_course_create_dialog.h
 D:/OnlineEduPlatform/module_interact_qml/interact_dialog.h
  mmc:Q_OBJECT
- mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/module_interact_qml/interact_dialog.h
  mdp:D:/OnlineEduPlatform/module_interact_qml/qml_engine_wrap.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QEvent
@@ -2062,22 +2110,21 @@ D:/OnlineEduPlatform/media_stream/audio_video_capture.cpp
 D:/OnlineEduPlatform/database/dao_course.h
 D:/OnlineEduPlatform/base_tool/msg_encode.cpp
 D:/OnlineEduPlatform/database/dao_homework.h
+D:/OnlineEduPlatform/database/dao_user.h
+D:/OnlineEduPlatform/database/dao_live_stream.h
 D:/OnlineEduPlatform/database/dao_operation_log.h
 D:/OnlineEduPlatform/database/db_manager.h
-D:/OnlineEduPlatform/database/dao_user.h
-D:/OnlineEduPlatform/module_main_window/main_window.cpp
- uic:ui_main_window.h
 D:/OnlineEduPlatform/media_stream/stream_recorder.h
  mmc:Q_OBJECT
- mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
- mdp:D:/OnlineEduPlatform/media_stream/audio_video_capture.h
+ mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/media_stream/stream_recorder.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QObject
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QString
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QUrl
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QtGlobal
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q20functional.h
- mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q20iterator.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q20memory.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q20type_traits.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q20utility.h
@@ -2128,7 +2175,6 @@ D:/OnlineEduPlatform/media_stream/stream_recorder.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qiterable.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qiterator.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qlatin1stringview.h
- mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qline.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qlist.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qlogging.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qmalloc.h
@@ -2146,9 +2192,7 @@ D:/OnlineEduPlatform/media_stream/stream_recorder.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qobjectdefs_impl.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qoverload.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qpair.h
- mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qpoint.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qprocessordetection.h
- mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qrect.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qrefcount.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qscopedpointer.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qscopeguard.h
@@ -2158,7 +2202,6 @@ D:/OnlineEduPlatform/media_stream/stream_recorder.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qsharedpointer.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qsharedpointer_impl.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qsize.h
- mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qspan.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qstdlibdetection.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qstring.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qstringalgorithms.h
@@ -2202,47 +2245,17 @@ D:/OnlineEduPlatform/media_stream/stream_recorder.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qversiontagging.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qxptype_traits.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qyieldcpu.h
- mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qcolor.h
- mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qimage.h
- mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qpaintdevice.h
- mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qpixelformat.h
- mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qpolygon.h
- mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qregion.h
- mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qrgb.h
- mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qrgba64.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qtgui-config.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qtguiexports.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qtguiglobal.h
- mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qtransform.h
- mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qwindowdefs.h
- mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qwindowdefs_win.h
- mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QAudioDevice
- mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QAudioInput
- mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QCamera
- mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QCameraDevice
- mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaCaptureSession
- mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaDevices
  mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaFormat
  mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaRecorder
- mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QVideoFrame
- mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudio.h
- mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudiodevice.h
- mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudioformat.h
- mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudioinput.h
- mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qcamera.h
- mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qcameradevice.h
- mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediacapturesession.h
- mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediadevices.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediaformat.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediametadata.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediarecorder.h
- mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtaudio.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimedia-config.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimediaexports.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimediaglobal.h
- mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtvideo.h
- mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qvideoframe.h
- mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qvideoframeformat.h
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/algorithm
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/array
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/atomic
@@ -2336,7 +2349,6 @@ D:/OnlineEduPlatform/media_stream/stream_recorder.h
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/uses_allocator_args.h
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/utility.h
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/vector.tcc
- mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cassert
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cctype
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cerrno
  mdp:D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/chrono
@@ -2461,7 +2473,7 @@ D:/OnlineEduPlatform/module_homework/homework_manager_service.cpp
 D:/OnlineEduPlatform/module_student_ui/student_biz_logic.h
  mmc:Q_OBJECT
  mdp:D:/OnlineEduPlatform/base_tool/global_def.h
- mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/module_student_ui/student_biz_logic.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QList
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QObject
@@ -2778,7 +2790,7 @@ D:/OnlineEduPlatform/module_student_ui/student_biz_logic.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h
 D:/OnlineEduPlatform/module_homework/homework_correct_dialog.h
  mmc:Q_OBJECT
- mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/module_homework/homework_correct_dialog.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h
@@ -3159,7 +3171,7 @@ D:/OnlineEduPlatform/base_tool/file_util.cpp
 D:/OnlineEduPlatform/module_homework/homework_correct_service.h
 D:/OnlineEduPlatform/module_homework/homework_create_dialog.h
  mmc:Q_OBJECT
- mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/module_homework/homework_create_dialog.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h
@@ -3537,7 +3549,7 @@ D:/OnlineEduPlatform/module_homework/homework_create_dialog.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h
 D:/OnlineEduPlatform/module_homework/homework_detail_dialog.h
  mmc:Q_OBJECT
- mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/module_homework/homework_detail_dialog.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h
@@ -3935,7 +3947,7 @@ D:/OnlineEduPlatform/module_homework/homework_detail_dialog.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h
 D:/OnlineEduPlatform/module_homework/homework_manage_dialog.h
  mmc:Q_OBJECT
- mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/module_homework/homework_manage_dialog.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h
@@ -4318,7 +4330,7 @@ D:/OnlineEduPlatform/module_student_ui/student_mainwindow.cpp
  uic:ui_student_mainwindow.h
 D:/OnlineEduPlatform/module_homework/homework_submit_dialog.h
  mmc:Q_OBJECT
- mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/module_homework/homework_submit_dialog.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h
@@ -4694,12 +4706,11 @@ D:/OnlineEduPlatform/module_homework/homework_submit_dialog.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/time.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/vadefs.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h
-D:/OnlineEduPlatform/module_student_ui/student_biz_logic.cpp
 D:/OnlineEduPlatform/module_homework/homework_correct_dialog.cpp
  uic:ui_homework_correct_dialog.h
 D:/OnlineEduPlatform/module_homework/homework_view_dialog.h
  mmc:Q_OBJECT
- mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/module_homework/homework_view_dialog.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h
@@ -5078,7 +5089,7 @@ D:/OnlineEduPlatform/module_homework/homework_view_dialog.h
 D:/OnlineEduPlatform/module_homework/student_homework_detail_dialog.h
  mmc:Q_OBJECT
  mdp:D:/OnlineEduPlatform/base_tool/global_def.h
- mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/module_homework/student_homework_detail_dialog.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QString
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QTimer
@@ -5484,7 +5495,7 @@ D:/OnlineEduPlatform/module_homework/student_homework_detail_dialog.h
 D:/OnlineEduPlatform/module_homework/student_homework_overview_dialog.h
  mmc:Q_OBJECT
  mdp:D:/OnlineEduPlatform/base_tool/global_def.h
- mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/module_homework/student_homework_detail_dialog.h
  mdp:D:/OnlineEduPlatform/module_homework/student_homework_overview_dialog.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QDateTime
@@ -5896,10 +5907,11 @@ D:/OnlineEduPlatform/module_homework/student_homework_overview_dialog.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h
 D:/OnlineEduPlatform/module_login/login_verify.h
 D:/OnlineEduPlatform/database/dao_user.cpp
+D:/OnlineEduPlatform/database/dao_live_stream.cpp
 D:/OnlineEduPlatform/module_login/login_window.h
  mmc:Q_OBJECT
  mdp:D:/OnlineEduPlatform/base_tool/global_def.h
- mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/module_login/login_window.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QString
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h
@@ -6279,8 +6291,13 @@ D:/OnlineEduPlatform/module_login/login_window.h
 D:/OnlineEduPlatform/module_main_window/live_stream_dialog.h
  mmc:Q_OBJECT
  mdp:D:/OnlineEduPlatform/base_tool/global_def.h
- mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/module_main_window/live_stream_dialog.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QList
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QObject
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QRect
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QSize
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QSizeF
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QString
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h
@@ -6291,6 +6308,7 @@ D:/OnlineEduPlatform/module_main_window/live_stream_dialog.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q20utility.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q23type_traits.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q23utility.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qabstracteventdispatcher.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qalgorithms.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qalloc.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qanystringview.h
@@ -6301,6 +6319,7 @@ D:/OnlineEduPlatform/module_main_window/live_stream_dialog.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qatomic.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qatomic_cxx11.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qbasicatomic.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qbasictimer.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qbindingstorage.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qbytearray.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qbytearrayalgorithms.h
@@ -6318,10 +6337,15 @@ D:/OnlineEduPlatform/module_main_window/live_stream_dialog.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qcontainerinfo.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qcontainertools_impl.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qcontiguouscache.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qcoreapplication.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qcoreapplication_platform.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qcoreevent.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qdarwinhelpers.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qdatastream.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qdeadlinetimer.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qdebug.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qendian.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qeventloop.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qexceptionhandling.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qflags.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qfloat16.h
@@ -6333,12 +6357,14 @@ D:/OnlineEduPlatform/module_main_window/live_stream_dialog.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qglobalstatic.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qhash.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qhashfunctions.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qiodevice.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qiodevicebase.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qiterable.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qiterator.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qlatin1stringview.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qline.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qlist.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qlocale.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qlogging.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qmalloc.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qmap.h
@@ -6348,6 +6374,7 @@ D:/OnlineEduPlatform/module_main_window/live_stream_dialog.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qmetatype.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qminmax.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qnamespace.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qnativeinterface.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qnumeric.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qobject.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qobject_impl.h
@@ -6404,40 +6431,72 @@ D:/OnlineEduPlatform/module_main_window/live_stream_dialog.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qtversionchecks.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qtypeinfo.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qtypes.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qurl.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qutf8stringview.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qvariant.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qvarlengtharray.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qversiontagging.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qxptype_traits.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qyieldcpu.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/QResizeEvent
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/QTransform
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qaction.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qbitmap.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qbrush.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qcolor.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qcursor.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qevent.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qeventpoint.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qfont.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qfontinfo.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qfontmetrics.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qfontvariableaxis.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qguiapplication.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qguiapplication_platform.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qicon.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qimage.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qinputdevice.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qinputmethod.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qkeysequence.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qpaintdevice.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qpalette.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qpicture.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qpixelformat.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qpixmap.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qpointingdevice.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qpolygon.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qregion.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qrgb.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qrgba64.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qscreen.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qscreen_platform.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qtextdocument.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qtgui-config.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qtguiexports.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qtguiglobal.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qtransform.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qvector2d.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qvectornd.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qwindowdefs.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qwindowdefs_win.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QAudioOutput
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaPlayer
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudio.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudiooutput.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediaplayer.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtaudio.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimedia-config.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimediaexports.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimediaglobal.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/QVideoWidget
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qtmultimediawidgetsexports.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qtmultimediawidgetsglobal.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qvideowidget.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtWidgets/QDialog
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtWidgets/QLabel
  mdp:D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialog.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtWidgets/qframe.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlabel.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtWidgets/qsizepolicy.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtwidgets-config.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtwidgetsexports.h
@@ -6659,10 +6718,15 @@ D:/OnlineEduPlatform/module_main_window/live_stream_dialog.h
 D:/OnlineEduPlatform/module_main_window/main_window.h
  mmc:Q_OBJECT
  mdp:D:/OnlineEduPlatform/base_tool/global_def.h
- mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/module_main_window/live_stream_dialog.h
  mdp:D:/OnlineEduPlatform/module_main_window/main_window.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QDateTime
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QList
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QObject
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QRect
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QSize
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QSizeF
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QString
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QTimer
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h
@@ -6704,6 +6768,9 @@ D:/OnlineEduPlatform/module_main_window/main_window.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qcontainerinfo.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qcontainertools_impl.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qcontiguouscache.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qcoreapplication.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qcoreapplication_platform.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qcoreevent.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qdarwinhelpers.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qdatastream.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qdatetime.h
@@ -6722,6 +6789,7 @@ D:/OnlineEduPlatform/module_main_window/main_window.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qglobalstatic.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qhash.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qhashfunctions.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qiodevice.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qiodevicebase.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qiterable.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qiterator.h
@@ -6738,6 +6806,7 @@ D:/OnlineEduPlatform/module_main_window/main_window.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qmetatype.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qminmax.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qnamespace.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qnativeinterface.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qnumeric.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qobject.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qobject_impl.h
@@ -6795,41 +6864,73 @@ D:/OnlineEduPlatform/module_main_window/main_window.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qtversionchecks.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qtypeinfo.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qtypes.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qurl.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qutf8stringview.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qvariant.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qvarlengtharray.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qversiontagging.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qxptype_traits.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/qyieldcpu.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/QResizeEvent
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/QTransform
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qaction.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qbitmap.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qbrush.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qcolor.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qcursor.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qevent.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qeventpoint.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qfont.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qfontinfo.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qfontmetrics.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qfontvariableaxis.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qguiapplication.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qguiapplication_platform.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qicon.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qimage.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qinputdevice.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qinputmethod.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qkeysequence.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qpaintdevice.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qpalette.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qpicture.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qpixelformat.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qpixmap.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qpointingdevice.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qpolygon.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qregion.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qrgb.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qrgba64.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qscreen.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qscreen_platform.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qtextdocument.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qtgui-config.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qtguiexports.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qtguiglobal.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qtransform.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qvector2d.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qvectornd.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qwindowdefs.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtGui/qwindowdefs_win.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QAudioOutput
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaPlayer
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudio.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudiooutput.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediaplayer.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtaudio.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimedia-config.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimediaexports.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimediaglobal.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/QVideoWidget
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qtmultimediawidgetsexports.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qtmultimediawidgetsglobal.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qvideowidget.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtWidgets/QDialog
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtWidgets/QLabel
  mdp:D:/Qt/6.11.1/mingw_64/include/QtWidgets/QMainWindow
  mdp:D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialog.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtWidgets/qframe.h
+ mdp:D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlabel.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtWidgets/qmainwindow.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtWidgets/qsizepolicy.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtabwidget.h
@@ -7053,7 +7154,7 @@ D:/OnlineEduPlatform/module_main_window/main_window.h
 D:/OnlineEduPlatform/module_student_ui/live_session_dialog.h
  mmc:Q_OBJECT
  mdp:D:/OnlineEduPlatform/base_tool/global_def.h
- mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/module_student_ui/live_session_dialog.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QString
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h
@@ -7433,7 +7534,7 @@ D:/OnlineEduPlatform/module_student_ui/live_session_dialog.h
 D:/OnlineEduPlatform/module_student_ui/student_mainwindow.h
  mmc:Q_OBJECT
  mdp:D:/OnlineEduPlatform/base_tool/global_def.h
- mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/module_student_ui/student_mainwindow.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QString
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h
@@ -7817,6 +7918,7 @@ D:/OnlineEduPlatform/database/dao_course.cpp
 D:/OnlineEduPlatform/database/dao_danmu.cpp
 D:/OnlineEduPlatform/database/dao_homework.cpp
 D:/OnlineEduPlatform/database/dao_operation_log.cpp
+D:/OnlineEduPlatform/database/dao_record_file.cpp
 D:/OnlineEduPlatform/database/db_manager.cpp
 D:/OnlineEduPlatform/main.cpp
 D:/OnlineEduPlatform/media_stream/stream_recorder.cpp
@@ -7836,4 +7938,7 @@ D:/OnlineEduPlatform/module_login/login_window.cpp
  uic:ui_login_window.h
 D:/OnlineEduPlatform/module_main_window/live_stream_dialog.cpp
  uic:ui_live_stream_dialog.h
+D:/OnlineEduPlatform/module_main_window/main_window.cpp
+ uic:ui_main_window.h
 D:/OnlineEduPlatform/module_student_ui/live_session_dialog.cpp
+D:/OnlineEduPlatform/module_student_ui/student_biz_logic.cpp

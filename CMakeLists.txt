@@ -11,8 +11,6 @@ set(CMAKE_AUTORCC ON)
 
 set(Qt6_DIR "D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6" CACHE PATH "Qt6 installation directory")
 
-set(MYSQL_DIR "C:/Program Files/MySQL/MySQL Server 8.4" CACHE PATH "MySQL installation directory")
-
 find_package(Qt6 REQUIRED COMPONENTS
     Core
     Gui
@@ -38,6 +36,8 @@ add_executable(OnlineEduPlatform
     database/dao_homework.cpp
     database/dao_danmu.cpp
     database/dao_operation_log.cpp
+    database/dao_record_file.cpp
+    database/dao_live_stream.cpp
     module_login/login_verify.cpp
     module_login/login_window.cpp
     module_course_mgr/course_service.cpp
@@ -58,7 +58,9 @@ add_executable(OnlineEduPlatform
     module_interact_qml/qml_engine_wrap.cpp
     module_interact_qml/qml_resources.qrc
     media_stream/audio_video_capture.cpp
+    media_stream/stream_recorder.h
     media_stream/stream_recorder.cpp
+    media_stream/stream_player.h
     media_stream/stream_player.cpp
     module_student_ui/student_mainwindow.cpp
     module_student_ui/student_biz_logic.cpp

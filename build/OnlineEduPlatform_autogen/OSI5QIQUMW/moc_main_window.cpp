@@ -7,6 +7,7 @@
 *****************************************************************************/
 
 #include "../../../module_main_window/main_window.h"
+#include <QtGui/qtextcursor.h>
 #include <QtCore/qmetatype.h>
 
 #include <QtCore/qtmochelpers.h>
@@ -52,7 +53,7 @@ template <> constexpr inline auto MainWindow::qt_create_metaobjectdata<qt_meta_t
         "on_interactBtn_clicked",
         "on_liveClassBtn_clicked",
         "on_watchLiveBtn_clicked",
-        "on_playbackBtn_clicked",
+        "onPlaybackClicked",
         "checkNewCorrections"
     };
 
@@ -81,7 +82,7 @@ template <> constexpr inline auto MainWindow::qt_create_metaobjectdata<qt_meta_t
         QtMocHelpers::SlotData<void()>(12, 2, QMC::AccessPrivate, QMetaType::Void),
         // Slot 'on_watchLiveBtn_clicked'
         QtMocHelpers::SlotData<void()>(13, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'on_playbackBtn_clicked'
+        // Slot 'onPlaybackClicked'
         QtMocHelpers::SlotData<void()>(14, 2, QMC::AccessPrivate, QMetaType::Void),
         // Slot 'checkNewCorrections'
         QtMocHelpers::SlotData<void()>(15, 2, QMC::AccessPrivate, QMetaType::Void),
@@ -120,7 +121,7 @@ void MainWindow::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, 
         case 9: _t->on_interactBtn_clicked(); break;
         case 10: _t->on_liveClassBtn_clicked(); break;
         case 11: _t->on_watchLiveBtn_clicked(); break;
-        case 12: _t->on_playbackBtn_clicked(); break;
+        case 12: _t->onPlaybackClicked(); break;
         case 13: _t->checkNewCorrections(); break;
         default: ;
         }

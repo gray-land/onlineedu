@@ -122,4 +122,25 @@ struct NetPacket {
     QString receiver;
 };
 
+struct RecordFileInfo {
+    int record_id;
+    int course_id;
+    QString file_path;
+    qint64 file_size;
+    qint64 duration;
+    QString create_time;
+};
+
+struct LiveStreamInfo {
+    int live_id;
+    int course_id;
+    int teacher_id;
+    QString stream_url;
+    QString start_time;
+    QString end_time;
+    int viewer_count;
+    int status;
+    qint64 duration;
+};
+
 #endif // GLOBAL_DEF_H

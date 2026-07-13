@@ -39,12 +39,12 @@ endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("D:/OnlineEduPlatform/build/module_network/cmake_install.cmake")
+  include("D:/OnlineEduPlatform/build2/module_network/cmake_install.cmake")
 endif()
 
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   # Include the install script for the subdirectory.
-  include("D:/OnlineEduPlatform/build/thread_pool/cmake_install.cmake")
+  include("D:/OnlineEduPlatform/build2/thread_pool/cmake_install.cmake")
 endif()
 
 if(CMAKE_INSTALL_COMPONENT)
@@ -62,6 +62,6 @@ endif()
 if(NOT CMAKE_INSTALL_LOCAL_ONLY)
   string(REPLACE ";" "\n" CMAKE_INSTALL_MANIFEST_CONTENT
        "${CMAKE_INSTALL_MANIFEST_FILES}")
-  file(WRITE "D:/OnlineEduPlatform/build/${CMAKE_INSTALL_MANIFEST}"
+  file(WRITE "D:/OnlineEduPlatform/build2/${CMAKE_INSTALL_MANIFEST}"
      "${CMAKE_INSTALL_MANIFEST_CONTENT}")
 endif()

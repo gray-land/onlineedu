@@ -1,6 +1,8 @@
 CREATE DATABASE IF NOT EXISTS onlineedu DEFAULT CHARACTER SET utf8mb4;
 USE onlineedu;
 
+DROP TABLE IF EXISTS live_stream;
+DROP TABLE IF EXISTS record_file;
 DROP TABLE IF EXISTS t_danmu;
 DROP TABLE IF EXISTS t_homework_submit;
 DROP TABLE IF EXISTS t_homework_file;
@@ -114,6 +116,29 @@ CREATE TABLE IF NOT EXISTS t_danmu (
   send_time DATETIME DEFAULT CURRENT_TIMESTAMP,
   FOREIGN KEY (course_id) REFERENCES t_course(course_id),
   FOREIGN KEY (user_id) REFERENCES t_user(user_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS record_file (
+  record_id INT AUTO_INCREMENT PRIMARY KEY,
+  course_id INT NOT NULL,
+  file_path VARCHAR(500) NOT NULL,
+  file_size BIGINT NOT NULL,
+  duration BIGINT NOT NULL,
+  create_time DATETIME NOT NULL,
+  FOREIGN KEY (course_id) REFERENCES t_course(course_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
+
+CREATE TABLE IF NOT EXISTS live_stream (
+  live_id INT AUTO_INCREMENT PRIMARY KEY,
+  course_id INT NOT NULL,
+  teacher_id INT NOT NULL,
+  stream_url VARCHAR(500) NOT NULL,
+  start_time DATETIME NOT NULL,
+  end_time DATETIME,
+  viewer_count INT DEFAULT 0,
+  status INT DEFAULT 1,
+  duration BIGINT DEFAULT 0,
+  FOREIGN KEY (course_id) REFERENCES t_course(course_id)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
 INSERT IGNORE INTO t_user(username, password, real_name, role) VALUES

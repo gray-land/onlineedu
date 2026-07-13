@@ -1,5 +1,5 @@
-D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/3KXCMP2CNS/moc_login_window.cpp: D:/OnlineEduPlatform/module_login/login_window.h \
-  D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h \
+D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/3KXCMP2CNS/moc_login_window.cpp: D:/OnlineEduPlatform/module_login/login_window.h \
+  D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h \
   D:/OnlineEduPlatform/base_tool/global_def.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h \

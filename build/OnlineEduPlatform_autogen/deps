@@ -5,19 +5,23 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/OnlineEduPlatform/base_tool/global_def.h \
 	D:/OnlineEduPlatform/base_tool/msg_encode.cpp \
 	D:/OnlineEduPlatform/base_tool/msg_encode.h \
-	D:/OnlineEduPlatform/build/CMakeFiles/3.30.5/CMakeCCompiler.cmake \
-	D:/OnlineEduPlatform/build/CMakeFiles/3.30.5/CMakeCXXCompiler.cmake \
-	D:/OnlineEduPlatform/build/CMakeFiles/3.30.5/CMakeRCCompiler.cmake \
-	D:/OnlineEduPlatform/build/CMakeFiles/3.30.5/CMakeSystem.cmake \
-	D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h \
+	D:/OnlineEduPlatform/build2/CMakeFiles/3.30.5/CMakeCCompiler.cmake \
+	D:/OnlineEduPlatform/build2/CMakeFiles/3.30.5/CMakeCXXCompiler.cmake \
+	D:/OnlineEduPlatform/build2/CMakeFiles/3.30.5/CMakeRCCompiler.cmake \
+	D:/OnlineEduPlatform/build2/CMakeFiles/3.30.5/CMakeSystem.cmake \
+	D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h \
 	D:/OnlineEduPlatform/database/dao_course.cpp \
 	D:/OnlineEduPlatform/database/dao_course.h \
 	D:/OnlineEduPlatform/database/dao_danmu.cpp \
 	D:/OnlineEduPlatform/database/dao_danmu.h \
 	D:/OnlineEduPlatform/database/dao_homework.cpp \
 	D:/OnlineEduPlatform/database/dao_homework.h \
+	D:/OnlineEduPlatform/database/dao_live_stream.cpp \
+	D:/OnlineEduPlatform/database/dao_live_stream.h \
 	D:/OnlineEduPlatform/database/dao_operation_log.cpp \
 	D:/OnlineEduPlatform/database/dao_operation_log.h \
+	D:/OnlineEduPlatform/database/dao_record_file.cpp \
+	D:/OnlineEduPlatform/database/dao_record_file.h \
 	D:/OnlineEduPlatform/database/dao_user.cpp \
 	D:/OnlineEduPlatform/database/dao_user.h \
 	D:/OnlineEduPlatform/database/db_manager.cpp \
@@ -84,6 +88,7 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QTimer \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QUrl \
+	D:/Qt/6.11.1/mingw_64/include/QtCore/QtGlobal \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/q20functional.h \
@@ -236,6 +241,7 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qxptype_traits.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qyieldcpu.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/QMatrix4x4 \
+	D:/Qt/6.11.1/mingw_64/include/QtGui/QResizeEvent \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/QTransform \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qaction.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qbitmap.h \
@@ -259,6 +265,7 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qmatrix4x4.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qpaintdevice.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qpalette.h \
+	D:/Qt/6.11.1/mingw_64/include/QtGui/qpicture.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qpixelformat.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qpixmap.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qpointingdevice.h \
@@ -270,6 +277,7 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qscreen_platform.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qsurface.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qsurfaceformat.h \
+	D:/Qt/6.11.1/mingw_64/include/QtGui/qtextdocument.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qtgui-config.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qtguiexports.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qtguiglobal.h \
@@ -292,7 +300,7 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaFormat \
 	D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaPlayer \
 	D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaRecorder \
-	D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QVideoFrame \
+	D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QVideoSink \
 	D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudio.h \
 	D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudiodevice.h \
 	D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudioformat.h \
@@ -313,6 +321,7 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtvideo.h \
 	D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qvideoframe.h \
 	D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qvideoframeformat.h \
+	D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qvideosink.h \
 	D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/QVideoWidget \
 	D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qtmultimediawidgetsexports.h \
 	D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qtmultimediawidgetsglobal.h \
@@ -350,6 +359,7 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/qtquickwidgetsexports.h \
 	D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/qtquickwidgetsglobal.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/QDialog \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/QLabel \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/QListWidgetItem \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/QMainWindow \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/QTableWidget \
@@ -362,6 +372,7 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractspinbox.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialog.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qframe.h \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlabel.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlistview.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlistwidget.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qmainwindow.h \

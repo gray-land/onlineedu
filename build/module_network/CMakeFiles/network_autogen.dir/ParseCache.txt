@@ -2,7 +2,7 @@
 D:/OnlineEduPlatform/module_network/net_const.h
 D:/OnlineEduPlatform/module_network/tcp_client.h
  mmc:Q_OBJECT
- mdp:D:/OnlineEduPlatform/build/module_network/network_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build2/module_network/network_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/module_network/net_const.h
  mdp:D:/OnlineEduPlatform/module_network/tcp_client.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QByteArray
@@ -374,7 +374,7 @@ D:/OnlineEduPlatform/module_network/tcp_client.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h
 D:/OnlineEduPlatform/module_network/tcp_server.h
  mmc:Q_OBJECT
- mdp:D:/OnlineEduPlatform/build/module_network/network_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build2/module_network/network_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/module_network/net_const.h
  mdp:D:/OnlineEduPlatform/module_network/tcp_server.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QByteArray

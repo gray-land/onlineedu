@@ -8,39 +8,108 @@
 #include <QAudioDevice>
 #include <QMediaCaptureSession>
 #include <QMediaDevices>
-#include <QVideoFrame>
+#include <QVideoSink>
+#include <QVideoWidget>
+#include <QList>
+#include <QString>
+#include <QSize>
 
 class AudioVideoCapture : public QObject
 {
     Q_OBJECT
 
 public:
-    explicit AudioVideoCapture(QObject *parent = nullptr);
+    enum CaptureRole {
+        TeacherCapture,
+        StudentCapture
+    };
+
+    enum Resolution {
+        SD_640x480,
+        HD_1280x720,
+        FHD_1920x1080
+    };
+
+    enum CaptureState {
+        Idle,
+        Capturing,
+        DeviceOccupied,
+        DeviceOffline,
+        Error
+    };
+
+    explicit AudioVideoCapture(CaptureRole role, QObject *parent = nullptr);
     ~AudioVideoCapture();
+
+    static QList<QCameraDevice> getCameraDevices();
+    static QList<QAudioDevice> getAudioDevices();
 
     bool startCapture();
     void stopCapture();
-    bool isCapturing() const;
+    CaptureState captureState() const;
 
-    void setCameraDevice(const QCameraDevice &device);
-    void setAudioDevice(const QAudioDevice &device);
+    bool selectCameraDevice(const QString &deviceId);
+    bool selectAudioDevice(const QString &deviceId);
+
+    void setCameraEnabled(bool enabled);
+    bool isCameraEnabled() const;
+
+    void setMicrophoneEnabled(bool enabled);
+    bool isMicrophoneEnabled() const;
+
+    void setMicrophoneMuted(bool muted);
+    bool isMicrophoneMuted() const;
+
+    void setResolution(Resolution resolution);
+    Resolution currentResolution() const;
+
+    QVideoSink* videoSink() const;
+    void setVideoSink(QVideoSink *sink);
+    void setVideoOutput(QVideoWidget *widget);
 
     QMediaCaptureSession* captureSession();
 
+    qreal currentVolume() const;
+
 signals:
-    void videoFrameAvailable(const QVideoFrame &frame);
-    void captureStarted();
-    void captureStopped();
+    void captureStateChanged(CaptureState state);
+    void cameraEnabledChanged(bool enabled);
+    void microphoneEnabledChanged(bool enabled);
+    void microphoneMutedChanged(bool muted);
+    void resolutionChanged(Resolution resolution);
+    void volumeChanged(qreal volume);
     void errorOccurred(const QString &error);
+    void deviceRemoved(const QString &deviceName);
+    void deviceAdded(const QString &deviceName);
 
 private slots:
-    void onVideoFrameChanged();
+    void onVideoInputsChanged();
+    void onAudioInputsChanged();
+    void onCameraErrorOccurred(QCamera::Error error, const QString &errorString);
+    void updateVolumeLevel();
 
 private:
+    QSize resolutionToSize(Resolution resolution) const;
+    bool checkDeviceExists(const QString &deviceId, bool isVideo);
+
+    CaptureRole m_role;
+    CaptureState m_state;
+
     QCamera *m_camera;
     QAudioInput *m_audioInput;
     QMediaCaptureSession *m_captureSession;
-    bool m_isCapturing;
+    QVideoSink *m_videoSink;
+
+    QString m_selectedCameraId;
+    QString m_selectedAudioId;
+    Resolution m_resolution;
+
+    bool m_cameraEnabled;
+    bool m_microphoneEnabled;
+    bool m_microphoneMuted;
+
+    QString m_lastCameraDeviceName;
+    QString m_lastAudioDeviceName;
 };
 
 #endif // AUDIO_VIDEO_CAPTURE_H

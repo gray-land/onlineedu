@@ -1,5 +1,5 @@
-D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/OBSDIKARC4/moc_course_create_dialog.cpp: D:/OnlineEduPlatform/module_course_mgr/course_create_dialog.h \
-  D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h \
+D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/OBSDIKARC4/moc_course_create_dialog.cpp: D:/OnlineEduPlatform/module_course_mgr/course_create_dialog.h \
+  D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20functional.h \

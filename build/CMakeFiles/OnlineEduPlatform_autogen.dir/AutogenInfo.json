@@ -1,8 +1,8 @@
 {
 	"AUTOGEN_COMMAND_LINE_LENGTH_MAX" : 32000,
-	"BUILD_DIR" : "D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen",
-	"CMAKE_BINARY_DIR" : "D:/OnlineEduPlatform/build",
-	"CMAKE_CURRENT_BINARY_DIR" : "D:/OnlineEduPlatform/build",
+	"BUILD_DIR" : "D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen",
+	"CMAKE_BINARY_DIR" : "D:/OnlineEduPlatform/build2",
+	"CMAKE_CURRENT_BINARY_DIR" : "D:/OnlineEduPlatform/build2",
 	"CMAKE_CURRENT_SOURCE_DIR" : "D:/OnlineEduPlatform",
 	"CMAKE_EXECUTABLE" : "D:/Qt/Tools/CMake_64/bin/cmake.exe",
 	"CMAKE_LIST_FILES" : 
@@ -10,7 +10,7 @@
 		"D:/OnlineEduPlatform/CMakeLists.txt",
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineSystem.cmake",
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeSystem.cmake.in",
-		"D:/OnlineEduPlatform/build/CMakeFiles/3.30.5/CMakeSystem.cmake",
+		"D:/OnlineEduPlatform/build2/CMakeFiles/3.30.5/CMakeSystem.cmake",
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeMinGWFindMake.cmake",
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeSystemSpecificInitialize.cmake",
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-Initialize.cmake",
@@ -66,7 +66,7 @@
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeFindBinUtils.cmake",
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/GNU-FindBinUtils.cmake",
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCCompiler.cmake.in",
-		"D:/OnlineEduPlatform/build/CMakeFiles/3.30.5/CMakeCCompiler.cmake",
+		"D:/OnlineEduPlatform/build2/CMakeFiles/3.30.5/CMakeCCompiler.cmake",
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCXXCompiler.cmake",
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompiler.cmake",
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-Determine-CXX.cmake",
@@ -117,7 +117,7 @@
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeFindBinUtils.cmake",
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/GNU-FindBinUtils.cmake",
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCXXCompiler.cmake.in",
-		"D:/OnlineEduPlatform/build/CMakeFiles/3.30.5/CMakeCXXCompiler.cmake",
+		"D:/OnlineEduPlatform/build2/CMakeFiles/3.30.5/CMakeCXXCompiler.cmake",
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeSystemSpecificInformation.cmake",
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeGenericSystem.cmake",
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeInitializeConfigs.cmake",
@@ -132,7 +132,7 @@
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-GNU.cmake",
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineRCCompiler.cmake",
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeRCCompiler.cmake.in",
-		"D:/OnlineEduPlatform/build/CMakeFiles/3.30.5/CMakeRCCompiler.cmake",
+		"D:/OnlineEduPlatform/build2/CMakeFiles/3.30.5/CMakeRCCompiler.cmake",
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeRCInformation.cmake",
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-windres.cmake",
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeTestRCCompiler.cmake",
@@ -149,7 +149,7 @@
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerSupport.cmake",
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Internal/FeatureTesting.cmake",
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCCompiler.cmake.in",
-		"D:/OnlineEduPlatform/build/CMakeFiles/3.30.5/CMakeCCompiler.cmake",
+		"D:/OnlineEduPlatform/build2/CMakeFiles/3.30.5/CMakeCCompiler.cmake",
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-GNU-C-ABI.cmake",
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCXXInformation.cmake",
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeLanguageInformation.cmake",
@@ -170,7 +170,7 @@
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineCompilerSupport.cmake",
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Internal/FeatureTesting.cmake",
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCXXCompiler.cmake.in",
-		"D:/OnlineEduPlatform/build/CMakeFiles/3.30.5/CMakeCXXCompiler.cmake",
+		"D:/OnlineEduPlatform/build2/CMakeFiles/3.30.5/CMakeCXXCompiler.cmake",
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-GNU-CXX-ABI.cmake",
 		"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6/Qt6ConfigVersion.cmake",
 		"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6/Qt6ConfigVersionImpl.cmake",
@@ -1336,7 +1336,7 @@
 	],
 	"CMAKE_SOURCE_DIR" : "D:/OnlineEduPlatform",
 	"CROSS_CONFIG" : false,
-	"DEP_FILE" : "D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/deps",
+	"DEP_FILE" : "D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/deps",
 	"DEP_FILE_RULE_NAME" : "OnlineEduPlatform_autogen/timestamp",
 	"HEADERS" : 
 	[
@@ -1371,9 +1371,21 @@
 			null
 		],
 		[
+			"D:/OnlineEduPlatform/database/dao_live_stream.h",
+			"MU",
+			"BL3K65LMA5/moc_dao_live_stream.cpp",
+			null
+		],
+		[
 			"D:/OnlineEduPlatform/database/dao_operation_log.h",
 			"MU",
 			"BL3K65LMA5/moc_dao_operation_log.cpp",
+			null
+		],
+		[
+			"D:/OnlineEduPlatform/database/dao_record_file.h",
+			"MU",
+			"BL3K65LMA5/moc_dao_record_file.cpp",
 			null
 		],
 		[
@@ -1534,8 +1546,8 @@
 		]
 	],
 	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
-	"INCLUDE_DIR" : "D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/include",
-	"MOC_COMPILATION_FILE" : "D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/mocs_compilation.cpp",
+	"INCLUDE_DIR" : "D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/include",
+	"MOC_COMPILATION_FILE" : "D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/mocs_compilation.cpp",
 	"MOC_DEFINITIONS" : 
 	[
 		"MINGW_HAS_SECURE_API=1",
@@ -1568,7 +1580,7 @@
 	],
 	"MOC_INCLUDES" : 
 	[
-		"D:/OnlineEduPlatform/build",
+		"D:/OnlineEduPlatform/build2",
 		"D:/OnlineEduPlatform",
 		"D:/OnlineEduPlatform/base_tool",
 		"D:/OnlineEduPlatform/database",
@@ -1581,7 +1593,7 @@
 		"D:/OnlineEduPlatform/thread_pool",
 		"D:/OnlineEduPlatform/media_stream",
 		"D:/OnlineEduPlatform/module_student_ui",
-		"C:/Program Files/MySQL/MySQL Server 8.4/include",
+		"/include",
 		"D:/OnlineEduPlatform/base_tool",
 		"D:/OnlineEduPlatform/database",
 		"D:/OnlineEduPlatform/module_network",
@@ -1626,17 +1638,17 @@
 		"-c",
 		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp"
 	],
-	"MOC_PREDEFS_FILE" : "D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h",
+	"MOC_PREDEFS_FILE" : "D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h",
 	"MOC_RELAXED_MODE" : false,
 	"MOC_SKIP" : [],
 	"MULTI_CONFIG" : false,
 	"PARALLEL" : 20,
-	"PARSE_CACHE_FILE" : "D:/OnlineEduPlatform/build/CMakeFiles/OnlineEduPlatform_autogen.dir/ParseCache.txt",
+	"PARSE_CACHE_FILE" : "D:/OnlineEduPlatform/build2/CMakeFiles/OnlineEduPlatform_autogen.dir/ParseCache.txt",
 	"QT_MOC_EXECUTABLE" : "D:/Qt/6.11.1/mingw_64/bin/moc.exe",
 	"QT_UIC_EXECUTABLE" : "D:/Qt/6.11.1/mingw_64/bin/uic.exe",
 	"QT_VERSION_MAJOR" : 6,
 	"QT_VERSION_MINOR" : 11,
-	"SETTINGS_FILE" : "D:/OnlineEduPlatform/build/CMakeFiles/OnlineEduPlatform_autogen.dir/AutogenUsed.txt",
+	"SETTINGS_FILE" : "D:/OnlineEduPlatform/build2/CMakeFiles/OnlineEduPlatform_autogen.dir/AutogenUsed.txt",
 	"SOURCES" : 
 	[
 		[ "D:/OnlineEduPlatform/base_tool/file_util.cpp", "MU", null ],
@@ -1644,7 +1656,9 @@
 		[ "D:/OnlineEduPlatform/database/dao_course.cpp", "MU", null ],
 		[ "D:/OnlineEduPlatform/database/dao_danmu.cpp", "MU", null ],
 		[ "D:/OnlineEduPlatform/database/dao_homework.cpp", "MU", null ],
+		[ "D:/OnlineEduPlatform/database/dao_live_stream.cpp", "MU", null ],
 		[ "D:/OnlineEduPlatform/database/dao_operation_log.cpp", "MU", null ],
+		[ "D:/OnlineEduPlatform/database/dao_record_file.cpp", "MU", null ],
 		[ "D:/OnlineEduPlatform/database/dao_user.cpp", "MU", null ],
 		[ "D:/OnlineEduPlatform/database/db_manager.cpp", "MU", null ],
 		[ "D:/OnlineEduPlatform/main.cpp", "MU", null ],

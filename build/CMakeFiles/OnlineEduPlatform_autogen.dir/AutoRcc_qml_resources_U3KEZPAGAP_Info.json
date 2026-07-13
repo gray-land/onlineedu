@@ -1,26 +1,26 @@
 {
-	"BUILD_DIR" : "D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen",
-	"CMAKE_BINARY_DIR" : "D:/OnlineEduPlatform/build",
-	"CMAKE_CURRENT_BINARY_DIR" : "D:/OnlineEduPlatform/build",
+	"BUILD_DIR" : "D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen",
+	"CMAKE_BINARY_DIR" : "D:/OnlineEduPlatform/build2",
+	"CMAKE_CURRENT_BINARY_DIR" : "D:/OnlineEduPlatform/build2",
 	"CMAKE_CURRENT_SOURCE_DIR" : "D:/OnlineEduPlatform",
 	"CMAKE_SOURCE_DIR" : "D:/OnlineEduPlatform",
 	"CROSS_CONFIG" : false,
 	"GENERATOR" : "MinGW Makefiles",
-	"INCLUDE_DIR" : "D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/include",
+	"INCLUDE_DIR" : "D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/include",
 	"INPUTS" : 
 	[
 		"D:/OnlineEduPlatform/module_interact_qml/qml_whiteboard.qml",
 		"D:/OnlineEduPlatform/module_interact_qml/qml_whiteboard_with_danmu.qml",
 		"D:/OnlineEduPlatform/module_interact_qml/qml_danmu_area.qml"
 	],
-	"LOCK_FILE" : "D:/OnlineEduPlatform/build/CMakeFiles/OnlineEduPlatform_autogen.dir/AutoRcc_qml_resources_U3KEZPAGAP_Lock.lock",
+	"LOCK_FILE" : "D:/OnlineEduPlatform/build2/CMakeFiles/OnlineEduPlatform_autogen.dir/AutoRcc_qml_resources_U3KEZPAGAP_Lock.lock",
 	"MULTI_CONFIG" : false,
 	"OPTIONS" : [ "--no-zstd", "-name", "qml_resources" ],
 	"OUTPUT_CHECKSUM" : "U3KEZPAGAP",
 	"OUTPUT_NAME" : "qrc_qml_resources.cpp",
 	"RCC_EXECUTABLE" : "D:/Qt/6.11.1/mingw_64/bin/rcc.exe",
 	"RCC_LIST_OPTIONS" : [ "--list" ],
-	"SETTINGS_FILE" : "D:/OnlineEduPlatform/build/CMakeFiles/OnlineEduPlatform_autogen.dir/AutoRcc_qml_resources_U3KEZPAGAP_Used.txt",
+	"SETTINGS_FILE" : "D:/OnlineEduPlatform/build2/CMakeFiles/OnlineEduPlatform_autogen.dir/AutoRcc_qml_resources_U3KEZPAGAP_Used.txt",
 	"SOURCE" : "D:/OnlineEduPlatform/module_interact_qml/qml_resources.qrc",
 	"USE_BETTER_GRAPH" : true,
 	"VERBOSITY" : 0

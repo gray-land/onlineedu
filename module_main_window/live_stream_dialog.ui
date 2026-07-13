@@ -26,10 +26,35 @@
      <item>
       <widget class="QComboBox" name="courseComboBox"/>
      </item>
+     <item>
+      <widget class="QPushButton" name="importDocBtn">
+       <property name="text">
+        <string>导入文档</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QLabel" name="statusLabel">
+       <property name="text">
+        <string>准备就绪</string>
+       </property>
+       <property name="alignment">
+        <set>Qt::AlignRight|Qt::AlignVCenter</set>
+       </property>
+      </widget>
+     </item>
     </layout>
    </item>
    <item>
-    <widget class="QVideoWidget" name="videoWidget" native="true"/>
+    <widget class="QWidget" name="videoContainer" native="true">
+     <layout class="QVBoxLayout" name="videoLayout">
+      <property name="spacing">0</property>
+      <property name="margin">0</property>
+      <item>
+       <widget class="QVideoWidget" name="videoWidget" native="true"/>
+      </item>
+     </layout>
+    </widget>
    </item>
    <item>
     <layout class="QHBoxLayout" name="controlLayout">

@@ -2,6 +2,11 @@
 #define LIVE_STREAM_DIALOG_H
 
 #include <QDialog>
+#include <QMediaPlayer>
+#include <QAudioOutput>
+#include <QVideoWidget>
+#include <QLabel>
+#include <QResizeEvent>
 #include "global_def.h"
 
 namespace Ui {
@@ -10,16 +15,15 @@ class LiveStreamDialog;
 
 class AudioVideoCapture;
 class StreamRecorder;
-class StreamPlayer;
 
 class LiveStreamDialog : public QDialog {
     Q_OBJECT
 
 public:
     enum StreamMode {
-        TeacherLiveMode,    // 教师直播：采集 + 录制
-        StudentWatchMode,   // 学生观看：仅播放网络流
-        PlaybackMode        // 录播回放：播放本地文件
+        TeacherLiveMode,
+        StudentWatchMode,
+        PlaybackMode
     };
 
     explicit LiveStreamDialog(UserRole role, StreamMode mode,
@@ -32,10 +36,22 @@ private slots:
     void onToggleLiveClicked();
     void onToggleRecordClicked();
     void onCloseClicked();
+    void onImportDocClicked();
 
     void onCaptureError(const QString &error);
     void onRecorderError(const QString &error);
-    void onPlayerError(const QString &error);
+    void onPlayerError(QMediaPlayer::Error error);
+    void onRecordingCompleted(const QString& filePath, qint64 fileSize, qint64 duration);
+
+    void onMediaStatusChanged(QMediaPlayer::MediaStatus status);
+    void onPlaybackStateChanged(QMediaPlayer::PlaybackState state);
+
+    void updateViewerCount();
+    void monitorPlayerState();
+    void updatePipLayout();
+
+protected:
+    void resizeEvent(QResizeEvent *event) override;
 
 private:
     void setupUiByMode();
@@ -52,10 +68,20 @@ private:
 
     AudioVideoCapture *m_capture;
     StreamRecorder *m_recorder;
-    StreamPlayer *m_player;
+    QMediaPlayer *m_mediaPlayer;
+    QAudioOutput *m_audioOutput;
+
+    QVideoWidget *m_pipWidget;
+    QLabel *m_docLabel;
+    QString m_importedDocPath;
+    bool m_showingDoc;
 
     bool m_isLiving;
     bool m_isRecording;
+    int m_currentLiveId;
+    int m_viewerCount;
+    QTimer *m_viewerTimer;
+    QTimer *m_playerMonitorTimer;
 };
 
 #endif // LIVE_STREAM_DIALOG_H

@@ -17,6 +17,7 @@
 #include <QTableWidgetItem>
 #include <QPushButton>
 #include <QFileDialog>
+#include <QInputDialog>
 
 MainWindow::MainWindow(QWidget *parent) :
     QMainWindow(parent),
@@ -132,7 +133,7 @@ void MainWindow::loadCourses() {
         QPushButton *playbackBtn = new QPushButton("回放录播", ui->courseTable);
         playbackBtn->setProperty("courseId", course.course_id);
         connect(playbackBtn, &QPushButton::clicked,
-                this, &MainWindow::on_playbackBtn_clicked);
+                this, &MainWindow::onPlaybackClicked);
         ui->courseTable->setCellWidget(row, 7, playbackBtn);
     }
 }
@@ -152,7 +153,13 @@ void MainWindow::on_editBtn_clicked() {
         return;
     }
 
-    int courseId = ui->courseTable->item(row, 0)->text().toInt();
+    QTableWidgetItem *idItem = ui->courseTable->item(row, 0);
+    if (!idItem) {
+        QMessageBox::warning(this, "提示", "无法获取课程ID");
+        return;
+    }
+
+    int courseId = idItem->text().toInt();
     CourseService service;
     CourseInfo course = service.getCourseById(courseId);
 
@@ -175,8 +182,15 @@ void MainWindow::on_deleteBtn_clicked() {
         return;
     }
 
-    int courseId = ui->courseTable->item(row, 0)->text().toInt();
-    QString courseName = ui->courseTable->item(row, 1)->text();
+    QTableWidgetItem *idItem = ui->courseTable->item(row, 0);
+    QTableWidgetItem *nameItem = ui->courseTable->item(row, 1);
+    if (!idItem || !nameItem) {
+        QMessageBox::warning(this, "提示", "无法获取课程信息");
+        return;
+    }
+
+    int courseId = idItem->text().toInt();
+    QString courseName = nameItem->text();
 
     if (QMessageBox::question(this, "确认删除",
         QString("确定要删除课程「%1」吗？").arg(courseName)) == QMessageBox::Yes) {
@@ -197,8 +211,15 @@ void MainWindow::on_approveBtn_clicked() {
         return;
     }
 
-    int courseId = ui->courseTable->item(row, 0)->text().toInt();
-    QString courseName = ui->courseTable->item(row, 1)->text();
+    QTableWidgetItem *idItem = ui->courseTable->item(row, 0);
+    QTableWidgetItem *nameItem = ui->courseTable->item(row, 1);
+    if (!idItem || !nameItem) {
+        QMessageBox::warning(this, "提示", "无法获取课程信息");
+        return;
+    }
+
+    int courseId = idItem->text().toInt();
+    QString courseName = nameItem->text();
 
     if (QMessageBox::question(this, "确认审核",
         QString("确定要审核通过课程「%1」吗？").arg(courseName)) == QMessageBox::Yes) {
@@ -219,8 +240,15 @@ void MainWindow::on_rejectBtn_clicked() {
         return;
     }
 
-    int courseId = ui->courseTable->item(row, 0)->text().toInt();
-    QString courseName = ui->courseTable->item(row, 1)->text();
+    QTableWidgetItem *idItem = ui->courseTable->item(row, 0);
+    QTableWidgetItem *nameItem = ui->courseTable->item(row, 1);
+    if (!idItem || !nameItem) {
+        QMessageBox::warning(this, "提示", "无法获取课程信息");
+        return;
+    }
+
+    int courseId = idItem->text().toInt();
+    QString courseName = nameItem->text();
 
     if (QMessageBox::question(this, "确认驳回",
         QString("确定要驳回课程「%1」吗？").arg(courseName)) == QMessageBox::Yes) {
@@ -274,7 +302,7 @@ void MainWindow::on_watchLiveBtn_clicked() {
     openLiveStreamDialog(LiveStreamDialog::StudentWatchMode, streamUrl);
 }
 
-void MainWindow::on_playbackBtn_clicked() {
+void MainWindow::onPlaybackClicked() {
     QPushButton *btn = qobject_cast<QPushButton*>(sender());
     if (!btn) {
         return;
@@ -283,25 +311,34 @@ void MainWindow::on_playbackBtn_clicked() {
     int courseId = btn->property("courseId").toInt();
 
     CourseService service;
-    CourseInfo course = service.getCourseById(courseId);
-    if (course.course_id == 0) {
-        QMessageBox::warning(this, "提示", "课程不存在");
+    QList<RecordFileInfo> records = service.getCourseRecords(courseId);
+
+    if (records.isEmpty()) {
+        QMessageBox::information(this, "提示", "该课程暂无录播文件");
         return;
     }
 
-    QString filePath = course.video_path;
-    if (filePath.isEmpty()) {
-        filePath = QFileDialog::getOpenFileName(this,
-            QString("选择课程 %1 的录播文件").arg(courseId),
-            QDir::currentPath(),
-            "视频文件 (*.mp4 *.avi *.mkv);;所有文件 (*)");
-
-        if (filePath.isEmpty()) {
-            return;
-        }
+    QStringList fileNames;
+    QStringList filePaths;
+    for (const RecordFileInfo &record : records) {
+        QFileInfo fileInfo(record.file_path);
+        QString displayName = QString("%1 (%2)").arg(fileInfo.fileName()).arg(record.create_time);
+        fileNames.append(displayName);
+        filePaths.append(record.file_path);
     }
 
-    openLiveStreamDialog(LiveStreamDialog::PlaybackMode, filePath);
+    bool ok;
+    QString selected = QInputDialog::getItem(this, "选择录播文件",
+        QString("课程录播列表"), fileNames, 0, false, &ok);
+
+    if (!ok || selected.isEmpty()) {
+        return;
+    }
+
+    int index = fileNames.indexOf(selected);
+    if (index >= 0 && index < filePaths.size()) {
+        openLiveStreamDialog(LiveStreamDialog::PlaybackMode, filePaths[index]);
+    }
 }
 
 void MainWindow::openLiveStreamDialog(LiveStreamDialog::StreamMode mode,
