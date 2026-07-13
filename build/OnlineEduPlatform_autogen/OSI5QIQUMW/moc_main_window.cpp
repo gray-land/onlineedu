@@ -54,6 +54,10 @@ template <> constexpr inline auto MainWindow::qt_create_metaobjectdata<qt_meta_t
         "on_liveClassBtn_clicked",
         "on_watchLiveBtn_clicked",
         "onPlaybackClicked",
+        "onClassManageClicked",
+        "onToggleDanmakuClicked",
+        "on_manageTeacherBtn_clicked",
+        "on_profileBtn_clicked",
         "checkNewCorrections"
     };
 
@@ -84,8 +88,16 @@ template <> constexpr inline auto MainWindow::qt_create_metaobjectdata<qt_meta_t
         QtMocHelpers::SlotData<void()>(13, 2, QMC::AccessPrivate, QMetaType::Void),
         // Slot 'onPlaybackClicked'
         QtMocHelpers::SlotData<void()>(14, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'checkNewCorrections'
+        // Slot 'onClassManageClicked'
         QtMocHelpers::SlotData<void()>(15, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'onToggleDanmakuClicked'
+        QtMocHelpers::SlotData<void()>(16, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'on_manageTeacherBtn_clicked'
+        QtMocHelpers::SlotData<void()>(17, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'on_profileBtn_clicked'
+        QtMocHelpers::SlotData<void()>(18, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'checkNewCorrections'
+        QtMocHelpers::SlotData<void()>(19, 2, QMC::AccessPrivate, QMetaType::Void),
     };
     QtMocHelpers::UintData qt_properties {
     };
@@ -122,7 +134,11 @@ void MainWindow::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, 
         case 10: _t->on_liveClassBtn_clicked(); break;
         case 11: _t->on_watchLiveBtn_clicked(); break;
         case 12: _t->onPlaybackClicked(); break;
-        case 13: _t->checkNewCorrections(); break;
+        case 13: _t->onClassManageClicked(); break;
+        case 14: _t->onToggleDanmakuClicked(); break;
+        case 15: _t->on_manageTeacherBtn_clicked(); break;
+        case 16: _t->on_profileBtn_clicked(); break;
+        case 17: _t->checkNewCorrections(); break;
         default: ;
         }
     }
@@ -148,14 +164,14 @@ int MainWindow::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 14)
+        if (_id < 18)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 14;
+        _id -= 18;
     }
     if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 14)
+        if (_id < 18)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 14;
+        _id -= 18;
     }
     return _id;
 }

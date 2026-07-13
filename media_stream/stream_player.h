@@ -93,6 +93,7 @@ private:
     PlayerState m_state;
     PlayMode m_playMode;
     QString m_currentPath;
+    bool m_stoppedByUser = false;  // 防止 stop()→StoppedState→自动重启的死循环
 };
 
 #endif // STREAM_PLAYER_H

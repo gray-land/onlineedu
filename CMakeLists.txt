@@ -21,6 +21,7 @@ find_package(Qt6 REQUIRED COMPONENTS
     Network
     Multimedia
     MultimediaWidgets
+    Concurrent
 )
 
 add_subdirectory(module_network)
@@ -34,16 +35,21 @@ add_executable(OnlineEduPlatform
     database/dao_user.cpp
     database/dao_course.cpp
     database/dao_homework.cpp
+    database/dao_course_class.cpp
     database/dao_danmu.cpp
     database/dao_operation_log.cpp
     database/dao_record_file.cpp
     database/dao_live_stream.cpp
     module_login/login_verify.cpp
     module_login/login_window.cpp
+    module_login/register_dialog.cpp
+    module_login/profile_dialog.cpp
     module_course_mgr/course_service.cpp
     module_course_mgr/course_create_dialog.cpp
+    module_course_mgr/class_manage_dialog.cpp
     module_main_window/main_window.cpp
     module_main_window/live_stream_dialog.cpp
+    module_main_window/teacher_manage_dialog.cpp
     module_homework/homework_submit_dialog.cpp
     module_homework/homework_correct_service.cpp
     module_homework/homework_correct_dialog.cpp
@@ -63,6 +69,7 @@ add_executable(OnlineEduPlatform
     module_student_ui/student_mainwindow.cpp
     module_student_ui/student_biz_logic.cpp
     module_student_ui/live_session_dialog.cpp
+    module_student_ui/enroll_dialog.cpp
 )
 
 target_link_libraries(OnlineEduPlatform PRIVATE
@@ -75,6 +82,7 @@ target_link_libraries(OnlineEduPlatform PRIVATE
     Qt6::Network
     Qt6::Multimedia
     Qt6::MultimediaWidgets
+    Qt6::Concurrent
     network
     thread_pool
 )

@@ -14,7 +14,7 @@ HomeworkViewDialog::HomeworkViewDialog(QWidget *parent) :
     ui->homeworkTable->setHorizontalHeaderLabels(headers);
     ui->homeworkTable->setSelectionBehavior(QAbstractItemView::SelectRows);
     ui->homeworkTable->setEditTriggers(QAbstractItemView::NoEditTriggers);
-    ui->homeworkTable->horizontalHeader()->setStretchLastSection(true);
+    ui->homeworkTable->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
 }
 
 HomeworkViewDialog::~HomeworkViewDialog() {
@@ -51,7 +51,7 @@ void HomeworkViewDialog::loadHomeworkList() {
         ui->homeworkTable->setItem(row, 7, new QTableWidgetItem("已批改"));
     }
 
-    ui->homeworkTable->resizeColumnsToContents();
+    ui->homeworkTable->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
 }
 
 void HomeworkViewDialog::on_closeBtn_clicked() {

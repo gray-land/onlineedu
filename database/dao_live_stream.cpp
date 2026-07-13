@@ -12,6 +12,16 @@ bool DaoLiveStream::addLiveStream(const LiveStreamInfo& live) {
         return false;
     }
 
+    // 先关闭该课程所有未结束的旧直播记录（防止僵尸记录）
+    QSqlQuery closeQuery(db);
+    closeQuery.finish();
+    closeQuery.prepare("UPDATE live_stream SET status = 0, "
+                       "end_time = :end_time WHERE course_id = :course_id AND status = 1");
+    closeQuery.bindValue(":course_id", live.course_id);
+    closeQuery.bindValue(":end_time", QDateTime::currentDateTime().toString("yyyy-MM-dd HH:mm:ss"));
+    closeQuery.exec();
+    closeQuery.finish();
+
     QSqlQuery query(db);
     query.finish();
     query.prepare("INSERT INTO live_stream (course_id, teacher_id, stream_url, "
@@ -64,6 +74,55 @@ bool DaoLiveStream::updateLiveStream(const LiveStreamInfo& live) {
     }
 
     return query.numRowsAffected() > 0;
+}
+
+QSet<int> DaoLiveStream::queryActiveLiveCourseIds() {
+    QSet<int> ids;
+    QSqlDatabase db = QSqlDatabase::database();
+    if (!db.isOpen()) return ids;
+
+    QSqlQuery query(db);
+    query.finish();
+    query.exec("SELECT DISTINCT course_id FROM live_stream WHERE status = 1");
+    while (query.next()) {
+        ids.insert(query.value(0).toInt());
+    }
+    query.finish();
+    return ids;
+}
+
+bool DaoLiveStream::setDanmakuEnabled(int courseId, bool enabled) {
+    QSqlDatabase db = QSqlDatabase::database();
+    if (!db.isOpen()) return false;
+
+    QSqlQuery query(db);
+    query.finish();
+    query.prepare("UPDATE live_stream SET danmaku_enabled = ? "
+                  "WHERE course_id = ? AND status = 1");
+    query.addBindValue(enabled ? 1 : 0);
+    query.addBindValue(courseId);
+    bool ok = query.exec();
+    query.finish();
+    return ok && query.numRowsAffected() > 0;
+}
+
+bool DaoLiveStream::isDanmakuEnabled(int courseId) {
+    QSqlDatabase db = QSqlDatabase::database();
+    if (!db.isOpen()) return true;
+
+    QSqlQuery query(db);
+    query.finish();
+    query.prepare("SELECT danmaku_enabled FROM live_stream "
+                  "WHERE course_id = ? AND status = 1 "
+                  "ORDER BY start_time DESC LIMIT 1");
+    query.addBindValue(courseId);
+    if (query.exec() && query.next()) {
+        bool enabled = query.value(0).toInt() != 0;
+        query.finish();
+        return enabled;
+    }
+    query.finish();
+    return true;
 }
 
 bool DaoLiveStream::endLiveStream(int live_id, const QString& end_time, int viewer_count, qint64 duration) {

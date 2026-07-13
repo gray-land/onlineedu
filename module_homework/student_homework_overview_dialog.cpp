@@ -23,19 +23,19 @@ StudentHomeworkOverviewDialog::StudentHomeworkOverviewDialog(QWidget *parent) :
     ui->pendingTable->setHorizontalHeaderLabels(pendingHeaders);
     ui->pendingTable->setEditTriggers(QAbstractItemView::NoEditTriggers);
     ui->pendingTable->setSelectionBehavior(QAbstractItemView::SelectRows);
-    ui->pendingTable->horizontalHeader()->setStretchLastSection(true);
+    ui->pendingTable->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
 
     QStringList submittedHeaders = {"作业ID", "课程名称", "作业标题", "提交时间", "版本", "状态"};
     ui->submittedTable->setHorizontalHeaderLabels(submittedHeaders);
     ui->submittedTable->setEditTriggers(QAbstractItemView::NoEditTriggers);
     ui->submittedTable->setSelectionBehavior(QAbstractItemView::SelectRows);
-    ui->submittedTable->horizontalHeader()->setStretchLastSection(true);
+    ui->submittedTable->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
 
     QStringList correctedHeaders = {"作业ID", "课程名称", "作业标题", "提交时间", "分数", "等级", "评语", "批改时间"};
     ui->correctedTable->setHorizontalHeaderLabels(correctedHeaders);
     ui->correctedTable->setEditTriggers(QAbstractItemView::NoEditTriggers);
     ui->correctedTable->setSelectionBehavior(QAbstractItemView::SelectRows);
-    ui->correctedTable->horizontalHeader()->setStretchLastSection(true);
+    ui->correctedTable->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
 
     m_timer = new QTimer(this);
     connect(m_timer, &QTimer::timeout, this, &StudentHomeworkOverviewDialog::updateCountdown);
@@ -142,7 +142,7 @@ void StudentHomeworkOverviewDialog::loadPendingHomework() {
         ui->pendingTable->setItem(row, 5, new QTableWidgetItem(hw.allow_late == 1 ? "允许" : "不允许"));
     }
 
-    ui->pendingTable->resizeColumnsToContents();
+    ui->pendingTable->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
 }
 
 void StudentHomeworkOverviewDialog::loadSubmittedHomework() {
@@ -167,7 +167,7 @@ void StudentHomeworkOverviewDialog::loadSubmittedHomework() {
         ui->submittedTable->setItem(row, 5, new QTableWidgetItem(statusText));
     }
 
-    ui->submittedTable->resizeColumnsToContents();
+    ui->submittedTable->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
 }
 
 void StudentHomeworkOverviewDialog::loadCorrectedHomework() {
@@ -192,7 +192,7 @@ void StudentHomeworkOverviewDialog::loadCorrectedHomework() {
         ui->correctedTable->setItem(row, 7, new QTableWidgetItem(submit.correct_time));
     }
 
-    ui->correctedTable->resizeColumnsToContents();
+    ui->correctedTable->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
 }
 
 QDateTime StudentHomeworkOverviewDialog::parseDeadline(const QString& deadlineStr) {

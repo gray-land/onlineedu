@@ -85,6 +85,15 @@ void QmlEngineWrap::loadWhiteboardWithDanmu() {
     }
 }
 
+void QmlEngineWrap::loadDanmuOverlay() {
+    QString qmlPath = "qrc:/module_interact_qml/qml_danmu_overlay.qml";
+    m_quickWidget->setSource(QUrl(qmlPath));
+
+    for (const QQmlError& error : m_quickWidget->errors()) {
+        qDebug() << "QmlEngineWrap: QML Error:" << error.toString();
+    }
+}
+
 void QmlEngineWrap::sendDanmu(const QString& text) {
     QQuickItem* root = m_quickWidget->rootObject();
     if (!root) {

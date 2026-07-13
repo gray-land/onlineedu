@@ -207,6 +207,47 @@ void DbManager::checkAndFixTables() {
     }
     query.finish();
 
+    // ===== 教师白名单表 =====
+    query.exec("SHOW COLUMNS FROM teacher_whitelist LIKE 'id'");
+    if (!query.next()) {
+        qDebug() << "[DB] Creating teacher_whitelist table";
+        query.exec("CREATE TABLE IF NOT EXISTS teacher_whitelist ("
+                   "id INT AUTO_INCREMENT PRIMARY KEY, "
+                   "work_id VARCHAR(32) NOT NULL UNIQUE COMMENT '教师工号', "
+                   "department VARCHAR(64) COMMENT '所属院系', "
+                   "subject VARCHAR(64) COMMENT '授课科目', "
+                   "teacher_name VARCHAR(32) COMMENT '教师姓名', "
+                   "create_time DATETIME DEFAULT CURRENT_TIMESTAMP"
+                   ") ENGINE=InnoDB DEFAULT CHARSET=utf8mb4");
+        if (query.lastError().isValid()) {
+            qWarning() << "[DB] Failed to create teacher_whitelist:" << query.lastError().text();
+        } else {
+            qDebug() << "[DB] Created teacher_whitelist table successfully";
+        }
+    }
+    query.finish();
+
+    // ===== 补全已有用户表字段 =====
+    query.exec("SHOW COLUMNS FROM t_user LIKE 'student_id'");
+    if (!query.next()) {
+        qDebug() << "[DB] Adding missing columns to t_user";
+        query.exec("ALTER TABLE t_user ADD COLUMN student_id VARCHAR(32) DEFAULT NULL COMMENT '学号'");
+        query.exec("ALTER TABLE t_user ADD COLUMN class_name VARCHAR(64) DEFAULT NULL COMMENT '班级'");
+        query.exec("ALTER TABLE t_user ADD COLUMN enrollment_year VARCHAR(10) DEFAULT NULL COMMENT '入学年份'");
+        query.exec("ALTER TABLE t_user ADD COLUMN work_id VARCHAR(32) DEFAULT NULL COMMENT '教师工号'");
+        query.exec("ALTER TABLE t_user ADD COLUMN department VARCHAR(64) DEFAULT NULL COMMENT '所属院系'");
+        query.exec("ALTER TABLE t_user ADD COLUMN subject VARCHAR(64) DEFAULT NULL COMMENT '授课科目'");
+    }
+    query.finish();
+
+    // ===== 补全已有账号的角色标识 =====
+    qDebug() << "[DB] Fixing existing user roles identification";
+    // 确保管理员 role=1
+    query.exec("UPDATE t_user SET role = 1 WHERE username = 'admin' AND role != 1");
+    // 确保已有教师 role=2 (根据 work_id 不为空判断)
+    query.exec("UPDATE t_user SET role = 2 WHERE work_id IS NOT NULL AND work_id != '' AND role != 2 AND role != 1");
+    query.finish();
+
     query.exec("SHOW COLUMNS FROM t_operation_log LIKE 'log_id'");
     if (!query.next()) {
         qDebug() << "[DB] Creating t_operation_log table";
@@ -216,6 +257,77 @@ void DbManager::checkAndFixTables() {
         } else {
             qDebug() << "[DB] Created t_operation_log table successfully";
         }
+    }
+    query.finish();
+
+    // ===== 课程班级表 =====
+    // 先销毁可能存在的旧表（schema 不匹配时会导致后续查询失败）
+    query.exec("SHOW COLUMNS FROM course_class LIKE 'teacher_id'");
+    if (!query.next()) {
+        // 旧表缺少 teacher_id 列，需要重建
+        qDebug() << "[DB] Old course_class table schema mismatch, dropping and recreating";
+        query.finish();
+        query.exec("DROP TABLE IF EXISTS course_enrollment");
+        query.finish();
+        query.exec("DROP TABLE IF EXISTS course_class");
+        query.finish();
+    }
+    query.finish();
+
+    query.exec("SHOW COLUMNS FROM course_class LIKE 'class_id'");
+    if (!query.next()) {
+        qDebug() << "[DB] Creating course_class table";
+        query.exec("CREATE TABLE IF NOT EXISTS course_class ("
+                   "class_id INT AUTO_INCREMENT PRIMARY KEY, "
+                   "course_id INT NOT NULL, "
+                   "teacher_id INT NOT NULL, "
+                   "class_name VARCHAR(64) NOT NULL, "
+                   "invite_code VARCHAR(8) NOT NULL, "
+                   "create_time DATETIME DEFAULT CURRENT_TIMESTAMP, "
+                   "FOREIGN KEY (course_id) REFERENCES t_course(course_id)"
+                   ") ENGINE=InnoDB DEFAULT CHARSET=utf8mb4");
+        if (query.lastError().isValid()) {
+            qWarning() << "[DB] Failed to create course_class:" << query.lastError().text();
+        } else {
+            qDebug() << "[DB] Created course_class table successfully";
+        }
+    }
+    query.finish();
+
+    // ===== 选课登记表 =====
+    query.exec("SHOW COLUMNS FROM course_enrollment LIKE 'enroll_id'");
+    if (!query.next()) {
+        qDebug() << "[DB] Creating course_enrollment table";
+        query.exec("CREATE TABLE IF NOT EXISTS course_enrollment ("
+                   "enroll_id INT AUTO_INCREMENT PRIMARY KEY, "
+                   "class_id INT NOT NULL, "
+                   "stu_id INT NOT NULL, "
+                   "enroll_time DATETIME DEFAULT CURRENT_TIMESTAMP, "
+                   "UNIQUE KEY uk_class_stu (class_id, stu_id)"
+                   ") ENGINE=InnoDB DEFAULT CHARSET=utf8mb4");
+        if (query.lastError().isValid()) {
+            qWarning() << "[DB] Failed to create course_enrollment:" << query.lastError().text();
+        } else {
+            qDebug() << "[DB] Created course_enrollment table successfully";
+        }
+    }
+    query.finish();
+
+    qDebug() << "[DB] Cleaning up stale live stream records";
+    // 确保 live_stream 有 danmaku_enabled 字段
+    query.exec("SHOW COLUMNS FROM live_stream LIKE 'danmaku_enabled'");
+    if (!query.next()) {
+        qDebug() << "[DB] Adding danmaku_enabled column to live_stream";
+        query.finish();
+        query.exec("ALTER TABLE live_stream ADD COLUMN danmaku_enabled TINYINT DEFAULT 1");
+    }
+    query.finish();
+    query.exec("UPDATE live_stream SET status = 0, end_time = NOW() "
+               "WHERE status = 1");
+    if (query.lastError().isValid()) {
+        qWarning() << "[DB] Failed to clean stale live streams:" << query.lastError().text();
+    } else {
+        qDebug() << "[DB] Stale live streams cleaned";
     }
     query.finish();
 }

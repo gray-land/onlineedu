@@ -12,6 +12,11 @@ int main(int argc, char *argv[])
 {
     QApplication app(argc, argv);
 
+    // 全局样式：表格内容居中
+    app.setStyleSheet(
+        "QHeaderView::section { text-align: center; }"
+        "QTableWidget::item { text-align: center; }");
+
     bool dbConnected = DbManager::getInstance().initConnection(
         DB_HOST, DB_NAME, DB_USER, DB_PWD, DB_PORT);
     if (!dbConnected) {

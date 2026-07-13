@@ -4,6 +4,7 @@
 #include "global_def.h"
 #include <QString>
 #include <QList>
+#include <QSet>
 
 class DaoLiveStream {
 public:
@@ -16,6 +17,12 @@ public:
     QList<LiveStreamInfo> queryLiveByCourse(int course_id);
     QList<LiveStreamInfo> queryLiveByTeacher(int teacher_id);
     bool updateViewerCount(int live_id, int viewer_count);
+
+    // 查询所有正在直播的课程ID集合
+    QSet<int> queryActiveLiveCourseIds();
+    // 弹幕开关（全班级）
+    bool setDanmakuEnabled(int courseId, bool enabled);
+    bool isDanmakuEnabled(int courseId);
 };
 
 #endif // DAO_LIVE_STREAM_H

@@ -18,6 +18,7 @@ public:
 
 private slots:
     void on_loginBtn_clicked();
+    void on_registerBtn_clicked();
 
 signals:
     void loginSuccess(const UserInfo& user);

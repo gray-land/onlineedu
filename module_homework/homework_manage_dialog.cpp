@@ -20,7 +20,7 @@ HomeworkManageDialog::HomeworkManageDialog(QWidget *parent) :
     ui->homeworkTable->setHorizontalHeaderLabels(headers);
     ui->homeworkTable->setSelectionBehavior(QAbstractItemView::SelectRows);
     ui->homeworkTable->setEditTriggers(QAbstractItemView::NoEditTriggers);
-    ui->homeworkTable->horizontalHeader()->setStretchLastSection(true);
+    ui->homeworkTable->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
 }
 
 HomeworkManageDialog::~HomeworkManageDialog() {
@@ -60,7 +60,7 @@ void HomeworkManageDialog::loadHomeworkList() {
         ui->homeworkTable->setItem(row, 9, new QTableWidgetItem(QString::number(unsubmittedCount)));
     }
 
-    ui->homeworkTable->resizeColumnsToContents();
+    ui->homeworkTable->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
 }
 
 void HomeworkManageDialog::on_createBtn_clicked() {
@@ -293,6 +293,7 @@ void HomeworkManageDialog::on_publishedBtn_clicked() {
         ui->homeworkTable->setItem(row, 8, new QTableWidgetItem(QString::number(correctedCount)));
         ui->homeworkTable->setItem(row, 9, new QTableWidgetItem(QString::number(unsubmittedCount)));
     }
+    ui->homeworkTable->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
 }
 
 void HomeworkManageDialog::on_withdrawnBtn_clicked() {
@@ -322,6 +323,7 @@ void HomeworkManageDialog::on_withdrawnBtn_clicked() {
         ui->homeworkTable->setItem(row, 8, new QTableWidgetItem(QString::number(correctedCount)));
         ui->homeworkTable->setItem(row, 9, new QTableWidgetItem(QString::number(unsubmittedCount)));
     }
+    ui->homeworkTable->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
 }
 
 void HomeworkManageDialog::on_refreshBtn_clicked() {

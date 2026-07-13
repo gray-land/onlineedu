@@ -21,7 +21,7 @@ HomeworkDetailDialog::HomeworkDetailDialog(QWidget *parent) :
     ui->studentTable->setHorizontalHeaderLabels(headers);
     ui->studentTable->setSelectionBehavior(QAbstractItemView::SelectRows);
     ui->studentTable->setEditTriggers(QAbstractItemView::NoEditTriggers);
-    ui->studentTable->horizontalHeader()->setStretchLastSection(true);
+    ui->studentTable->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
 
     connect(ui->studentTable, &QTableWidget::itemClicked, this, &HomeworkDetailDialog::onStudentSelected);
 }
@@ -98,6 +98,7 @@ void HomeworkDetailDialog::loadStudentSubmitList() {
         }
         ui->studentTable->setItem(row, 6, new QTableWidgetItem(statusText));
     }
+    ui->studentTable->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
 }
 
 void HomeworkDetailDialog::onStudentSelected(QTableWidgetItem* item) {

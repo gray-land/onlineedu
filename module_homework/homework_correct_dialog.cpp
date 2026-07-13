@@ -18,7 +18,7 @@ HomeworkCorrectDialog::HomeworkCorrectDialog(QWidget *parent) :
 
     ui->homeworkTable->setSelectionBehavior(QAbstractItemView::SelectRows);
     ui->homeworkTable->setEditTriggers(QAbstractItemView::NoEditTriggers);
-    ui->homeworkTable->horizontalHeader()->setStretchLastSection(true);
+    ui->homeworkTable->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
 
     ui->gradeLevelCombo->addItem("A");
     ui->gradeLevelCombo->addItem("B");
@@ -74,6 +74,7 @@ void HomeworkCorrectDialog::loadTeacherHomeworkList() {
     }
 
     setWindowTitle(QString("教师作业列表 - 双击查看学生提交"));
+    ui->homeworkTable->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
 }
 
 void HomeworkCorrectDialog::loadStudentSubmissionList() {
@@ -116,6 +117,7 @@ void HomeworkCorrectDialog::loadStudentSubmissionList() {
 
     HomeworkInfo parentHw = service.getHomeworkDetail(m_parentHwId);
     setWindowTitle(QString("作业「%1」的学生提交列表").arg(parentHw.hw_title));
+    ui->homeworkTable->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
 }
 
 void HomeworkCorrectDialog::onTableDoubleClicked(const QModelIndex& index) {

@@ -1226,6 +1226,12 @@
 			null
 		],
 		[
+			"D:/OnlineEduPlatform/database/dao_course_class.h",
+			"MU",
+			"BL3K65LMA5/moc_dao_course_class.cpp",
+			null
+		],
+		[
 			"D:/OnlineEduPlatform/database/dao_danmu.h",
 			"MU",
 			"BL3K65LMA5/moc_dao_danmu.cpp",
@@ -1283,6 +1289,12 @@
 			"D:/OnlineEduPlatform/media_stream/stream_recorder.h",
 			"MU",
 			"M4TOTUKTOE/moc_stream_recorder.cpp",
+			null
+		],
+		[
+			"D:/OnlineEduPlatform/module_course_mgr/class_manage_dialog.h",
+			"MU",
+			"OBSDIKARC4/moc_class_manage_dialog.cpp",
 			null
 		],
 		[
@@ -1382,6 +1394,18 @@
 			null
 		],
 		[
+			"D:/OnlineEduPlatform/module_login/profile_dialog.h",
+			"MU",
+			"3KXCMP2CNS/moc_profile_dialog.cpp",
+			null
+		],
+		[
+			"D:/OnlineEduPlatform/module_login/register_dialog.h",
+			"MU",
+			"3KXCMP2CNS/moc_register_dialog.cpp",
+			null
+		],
+		[
 			"D:/OnlineEduPlatform/module_main_window/live_stream_dialog.h",
 			"MU",
 			"OSI5QIQUMW/moc_live_stream_dialog.cpp",
@@ -1391,6 +1415,18 @@
 			"D:/OnlineEduPlatform/module_main_window/main_window.h",
 			"MU",
 			"OSI5QIQUMW/moc_main_window.cpp",
+			null
+		],
+		[
+			"D:/OnlineEduPlatform/module_main_window/teacher_manage_dialog.h",
+			"MU",
+			"OSI5QIQUMW/moc_teacher_manage_dialog.cpp",
+			null
+		],
+		[
+			"D:/OnlineEduPlatform/module_student_ui/enroll_dialog.h",
+			"MU",
+			"AWYZ7DCZGB/moc_enroll_dialog.cpp",
 			null
 		],
 		[
@@ -1418,6 +1454,7 @@
 	"MOC_DEFINITIONS" : 
 	[
 		"MINGW_HAS_SECURE_API=1",
+		"QT_CONCURRENT_LIB",
 		"QT_CORE_LIB",
 		"QT_GUI_LIB",
 		"QT_MULTIMEDIAWIDGETS_LIB",
@@ -1477,6 +1514,7 @@
 		"D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets",
 		"D:/Qt/6.11.1/mingw_64/include/QtMultimedia",
 		"D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets",
+		"D:/Qt/6.11.1/mingw_64/include/QtConcurrent",
 		"D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++",
 		"D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32",
 		"D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/backward",
@@ -1520,6 +1558,7 @@
 		[ "D:/OnlineEduPlatform/base_tool/file_util.cpp", "MU", null ],
 		[ "D:/OnlineEduPlatform/base_tool/msg_encode.cpp", "MU", null ],
 		[ "D:/OnlineEduPlatform/database/dao_course.cpp", "MU", null ],
+		[ "D:/OnlineEduPlatform/database/dao_course_class.cpp", "MU", null ],
 		[ "D:/OnlineEduPlatform/database/dao_danmu.cpp", "MU", null ],
 		[ "D:/OnlineEduPlatform/database/dao_homework.cpp", "MU", null ],
 		[ "D:/OnlineEduPlatform/database/dao_live_stream.cpp", "MU", null ],
@@ -1535,6 +1574,11 @@
 		],
 		[ "D:/OnlineEduPlatform/media_stream/stream_player.cpp", "MU", null ],
 		[ "D:/OnlineEduPlatform/media_stream/stream_recorder.cpp", "MU", null ],
+		[
+			"D:/OnlineEduPlatform/module_course_mgr/class_manage_dialog.cpp",
+			"MU",
+			null
+		],
 		[
 			"D:/OnlineEduPlatform/module_course_mgr/course_create_dialog.cpp",
 			"MU",
@@ -1607,12 +1651,24 @@
 		],
 		[ "D:/OnlineEduPlatform/module_login/login_verify.cpp", "MU", null ],
 		[ "D:/OnlineEduPlatform/module_login/login_window.cpp", "MU", null ],
+		[ "D:/OnlineEduPlatform/module_login/profile_dialog.cpp", "MU", null ],
+		[ "D:/OnlineEduPlatform/module_login/register_dialog.cpp", "MU", null ],
 		[
 			"D:/OnlineEduPlatform/module_main_window/live_stream_dialog.cpp",
 			"MU",
 			null
 		],
 		[ "D:/OnlineEduPlatform/module_main_window/main_window.cpp", "MU", null ],
+		[
+			"D:/OnlineEduPlatform/module_main_window/teacher_manage_dialog.cpp",
+			"MU",
+			null
+		],
+		[
+			"D:/OnlineEduPlatform/module_student_ui/enroll_dialog.cpp",
+			"MU",
+			null
+		],
 		[
 			"D:/OnlineEduPlatform/module_student_ui/live_session_dialog.cpp",
 			"MU",

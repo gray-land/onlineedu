@@ -2,6 +2,7 @@
 #define STUDENT_MAINWINDOW_H
 
 #include <QMainWindow>
+#include <QSet>
 #include "global_def.h"
 
 class StudentBizLogic;
@@ -28,6 +29,8 @@ private slots:
     void on_watchReplayBtn_clicked();
     void on_refreshCourseBtn_clicked();
     void on_homeworkManageBtn_clicked();
+    void on_profileBtn_clicked();
+    void on_enrollBtn_clicked();
 
 private:
     void loadCourses();
@@ -36,6 +39,7 @@ private:
     Ui::StudentMainWindow *ui;
     UserInfo m_user;
     StudentBizLogic* m_bizLogic;
+    QSet<int> m_enrolledIds;  // 已选课程ID集合
 };
 
 #endif // STUDENT_MAINWINDOW_H

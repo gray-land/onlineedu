@@ -22,6 +22,13 @@ struct UserInfo {
     QString phone;
     UserRole role;
     int status;
+    // 扩展字段（个人中心使用）
+    QString student_id;       // 学号
+    QString class_name;       // 班级
+    QString enrollment_year;  // 入学年份
+    QString work_id;          // 教师工号
+    QString department;       // 院系
+    QString subject;          // 授课科目
 };
 
 struct CourseInfo {
@@ -146,6 +153,48 @@ struct LiveStreamInfo {
     int viewer_count;
     int status;
     qint64 duration;
+};
+
+struct TeacherWhitelistInfo {
+    int id;
+    QString work_id;
+    QString department;
+    QString subject;
+    QString teacher_name;
+    QString create_time;
+};
+
+struct RegisterResult {
+    bool success;
+    QString message;
+};
+
+enum class RegisterRole {
+    Student = 0,
+    Teacher = 2
+};
+
+// 课程班级
+struct CourseClassInfo {
+    int class_id;
+    int course_id;
+    int teacher_id;
+    QString class_name;
+    QString invite_code;   // 邀请码（纯数字）
+    int student_count;      // 已加入人数
+    QString create_time;
+};
+
+// 学生选课记录
+struct EnrollmentInfo {
+    int enroll_id;
+    int class_id;
+    int course_id;
+    int student_id;
+    QString enroll_time;
+    QString course_name;    // 联表查询用
+    QString teacher_name;
+    QString class_name;
 };
 
 #endif // GLOBAL_DEF_H

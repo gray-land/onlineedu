@@ -13,8 +13,13 @@
 #include "interact_dialog.h"
 #include "tcp_server.h"
 #include "live_stream_dialog.h"
+#include "teacher_manage_dialog.h"
+#include "profile_dialog.h"
+#include "class_manage_dialog.h"
+#include "dao_live_stream.h"
 #include <QMessageBox>
 #include <QTableWidgetItem>
+#include <QHeaderView>
 #include <QPushButton>
 #include <QFileDialog>
 #include <QInputDialog>
@@ -36,6 +41,20 @@ MainWindow::MainWindow(QWidget *parent) :
 
     m_notificationTimer = new QTimer(this);
     connect(m_notificationTimer, &QTimer::timeout, this, &MainWindow::checkNewCorrections);
+
+    // 管理员专属：添加"教师管理"按钮
+    QPushButton *manageTeacherBtn = new QPushButton("教师管理", this);
+    manageTeacherBtn->setObjectName("manageTeacherBtn");
+    connect(manageTeacherBtn, &QPushButton::clicked,
+            this, &MainWindow::on_manageTeacherBtn_clicked);
+    ui->adminBtnLayout->addWidget(manageTeacherBtn);
+
+    // 个人中心按钮（所有角色可见）
+    QPushButton *profileBtn = new QPushButton("个人中心", this);
+    profileBtn->setObjectName("profileBtn");
+    connect(profileBtn, &QPushButton::clicked,
+            this, &MainWindow::on_profileBtn_clicked);
+    ui->horizontalLayout->addWidget(profileBtn);
 }
 
 MainWindow::~MainWindow() {
@@ -70,6 +89,7 @@ void MainWindow::setupTable() {
     ui->courseTable->setHorizontalHeaderLabels(headers);
     ui->courseTable->setSelectionBehavior(QAbstractItemView::SelectRows);
     ui->courseTable->setEditTriggers(QAbstractItemView::NoEditTriggers);
+    ui->courseTable->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
 }
 
 void MainWindow::updateButtonsVisibility() {
@@ -87,6 +107,8 @@ void MainWindow::updateButtonsVisibility() {
     ui->adminLabel->setVisible(isAdmin);
     ui->approveBtn->setVisible(isAdmin);
     ui->rejectBtn->setVisible(isAdmin);
+    QPushButton *manageTeacherBtn = findChild<QPushButton*>("manageTeacherBtn");
+    if (manageTeacherBtn) manageTeacherBtn->setVisible(isAdmin);
 
     ui->studentLabel->setVisible(isStudent);
     ui->viewHomeworkBtn->setVisible(isStudent);
@@ -100,6 +122,25 @@ void MainWindow::loadCourses() {
     ui->courseTable->setRowCount(0);
     CourseService service;
     QList<CourseInfo> courses;
+
+    // 查询所有正在直播的课程ID (用于显示弹幕开关)
+    DaoLiveStream daoLive;
+    m_activeLiveCourseIds = daoLive.queryActiveLiveCourseIds();
+
+    // 批量查询教师姓名映射
+    QHash<int, QString> teacherNames;
+    {
+        QSqlDatabase db = QSqlDatabase::database();
+        if (db.isOpen()) {
+            QSqlQuery q(db);
+            q.finish();
+            q.exec("SELECT user_id, real_name FROM t_user WHERE role = 2");
+            while (q.next()) {
+                teacherNames[q.value(0).toInt()] = q.value(1).toString();
+            }
+            q.finish();
+        }
+    }
 
     if (m_user.role == UserRole::Teacher) {
         courses = service.getTeacherCourseList(m_user.user_id);
@@ -116,26 +157,77 @@ void MainWindow::loadCourses() {
 
         ui->courseTable->setItem(row, 0, new QTableWidgetItem(QString::number(course.course_id)));
         ui->courseTable->setItem(row, 1, new QTableWidgetItem(course.course_name));
-        ui->courseTable->setItem(row, 2, new QTableWidgetItem(QString::number(course.teacher_id)));
+        ui->courseTable->setItem(row, 2, new QTableWidgetItem(
+            teacherNames.value(course.teacher_id,
+                QString::number(course.teacher_id))));
         ui->courseTable->setItem(row, 3, new QTableWidgetItem(course.course_desc));
         ui->courseTable->setItem(row, 4, new QTableWidgetItem(QString::number(course.price, 'f', 2)));
         ui->courseTable->setItem(row, 5, new QTableWidgetItem(QString::number(course.total_hour)));
 
+        bool isLive = m_activeLiveCourseIds.contains(course.course_id);
         QString statusText;
-        switch (course.status) {
-        case 0: statusText = "待审核"; break;
-        case 1: statusText = "已上架"; break;
-        case 2: statusText = "已驳回"; break;
-        default: statusText = "未知"; break;
+        if (isLive) {
+            statusText = QStringLiteral("直播中");
+        } else {
+            switch (course.status) {
+            case 0: statusText = QStringLiteral("待审核"); break;
+            case 1: statusText = QStringLiteral("已上架"); break;
+            case 2: statusText = QStringLiteral("已驳回"); break;
+            default: statusText = QStringLiteral("未知"); break;
+            }
         }
-        ui->courseTable->setItem(row, 6, new QTableWidgetItem(statusText));
+        QTableWidgetItem* statusItem = new QTableWidgetItem(statusText);
+        if (isLive) {
+            statusItem->setForeground(QBrush(QColor("#F44336")));
+            QFont f = statusItem->font();
+            f.setBold(true);
+            statusItem->setFont(f);
+        }
+        ui->courseTable->setItem(row, 6, statusItem);
 
         QPushButton *playbackBtn = new QPushButton("回放录播", ui->courseTable);
         playbackBtn->setProperty("courseId", course.course_id);
         connect(playbackBtn, &QPushButton::clicked,
                 this, &MainWindow::onPlaybackClicked);
         ui->courseTable->setCellWidget(row, 7, playbackBtn);
+
+        // 教师专属列
+        if (m_user.role == UserRole::Teacher) {
+            // 列8: 管理班级
+            if (ui->courseTable->columnCount() <= 8) {
+                ui->courseTable->setColumnCount(9);
+                ui->courseTable->setHorizontalHeaderItem(8, new QTableWidgetItem("班级"));
+            }
+            QPushButton *classBtn = new QPushButton("管理班级", ui->courseTable);
+            classBtn->setProperty("courseId", course.course_id);
+            connect(classBtn, &QPushButton::clicked,
+                    this, &MainWindow::onClassManageClicked);
+            ui->courseTable->setCellWidget(row, 8, classBtn);
+
+            // 列9: 弹幕开关 (仅当课程正在直播时显示)
+            if (isLive) {
+                if (ui->courseTable->columnCount() <= 9) {
+                    ui->courseTable->setColumnCount(10);
+                    ui->courseTable->setHorizontalHeaderItem(9, new QTableWidgetItem("弹幕"));
+                }
+                bool danmakuOn = daoLive.isDanmakuEnabled(course.course_id);
+                QPushButton *danmuBtn = new QPushButton(
+                    danmakuOn ? "关闭弹幕" : "开启弹幕", ui->courseTable);
+                danmuBtn->setProperty("courseId", course.course_id);
+                danmuBtn->setStyleSheet(danmakuOn
+                    ? "QPushButton { background: #4CAF50; color: white; border: none;"
+                      "padding: 4px 8px; border-radius: 3px; font-size: 12px; }"
+                      "QPushButton:hover { background: #45a049; }"
+                    : "QPushButton { background: #FF9800; color: white; border: none;"
+                      "padding: 4px 8px; border-radius: 3px; font-size: 12px; }"
+                      "QPushButton:hover { background: #F57C00; }");
+                connect(danmuBtn, &QPushButton::clicked,
+                        this, &MainWindow::onToggleDanmakuClicked);
+                ui->courseTable->setCellWidget(row, 9, danmuBtn);
+            }
+        }
     }
+    ui->courseTable->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
 }
 
 void MainWindow::on_createBtn_clicked() {
@@ -341,10 +433,56 @@ void MainWindow::onPlaybackClicked() {
     }
 }
 
+void MainWindow::onClassManageClicked() {
+    QPushButton *btn = qobject_cast<QPushButton*>(sender());
+    if (!btn) return;
+
+    int courseId = btn->property("courseId").toInt();
+
+    // 从表格获取课程名
+    QString courseName;
+    for (int r = 0; r < ui->courseTable->rowCount(); r++) {
+        if (ui->courseTable->item(r, 0) &&
+            ui->courseTable->item(r, 0)->text().toInt() == courseId) {
+            courseName = ui->courseTable->item(r, 1)->text();
+            break;
+        }
+    }
+
+    ClassManageDialog dialog(courseId, courseName, m_user.user_id, this);
+    dialog.exec();
+    loadCourses();
+}
+
+void MainWindow::onToggleDanmakuClicked() {
+    QPushButton *btn = qobject_cast<QPushButton*>(sender());
+    if (!btn) return;
+
+    int courseId = btn->property("courseId").toInt();
+    DaoLiveStream daoLive;
+
+    bool currentState = daoLive.isDanmakuEnabled(courseId);
+    bool newState = !currentState;
+
+    if (daoLive.setDanmakuEnabled(courseId, newState)) {
+        btn->setText(newState ? "关闭弹幕" : "开启弹幕");
+        btn->setStyleSheet(newState
+            ? "QPushButton { background: #4CAF50; color: white; border: none;"
+              "padding: 4px 8px; border-radius: 3px; font-size: 12px; }"
+              "QPushButton:hover { background: #45a049; }"
+            : "QPushButton { background: #FF9800; color: white; border: none;"
+              "padding: 4px 8px; border-radius: 3px; font-size: 12px; }"
+              "QPushButton:hover { background: #F57C00; }");
+    } else {
+        QMessageBox::warning(this, "切换失败", "弹幕开关切换失败，请确保课程正在直播");
+    }
+}
+
 void MainWindow::openLiveStreamDialog(LiveStreamDialog::StreamMode mode,
                                       const QString &source, int teacherId) {
     LiveStreamDialog dialog(m_user.role, mode, teacherId, source, this);
     dialog.exec();
+    loadCourses();  // 直播结束后刷新课程表（显示直播状态/弹幕开关等）
 }
 
 void MainWindow::checkNewCorrections() {
@@ -381,6 +519,17 @@ void MainWindow::checkNewCorrections() {
     if (correctedCount > 0) {
         m_lastCheckTime = QDateTime::currentDateTime();
     }
+}
+
+void MainWindow::on_manageTeacherBtn_clicked() {
+    TeacherManageDialog dialog(this);
+    dialog.exec();
+}
+
+void MainWindow::on_profileBtn_clicked() {
+    ProfileDialog dialog(this);
+    dialog.setUserInfo(m_user);
+    dialog.exec();
 }
 
 void MainWindow::showNotificationBadge(bool hasNew) {

@@ -12,6 +12,8 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h \
 	D:/OnlineEduPlatform/database/dao_course.cpp \
 	D:/OnlineEduPlatform/database/dao_course.h \
+	D:/OnlineEduPlatform/database/dao_course_class.cpp \
+	D:/OnlineEduPlatform/database/dao_course_class.h \
 	D:/OnlineEduPlatform/database/dao_danmu.cpp \
 	D:/OnlineEduPlatform/database/dao_danmu.h \
 	D:/OnlineEduPlatform/database/dao_homework.cpp \
@@ -33,6 +35,8 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/OnlineEduPlatform/media_stream/stream_player.h \
 	D:/OnlineEduPlatform/media_stream/stream_recorder.cpp \
 	D:/OnlineEduPlatform/media_stream/stream_recorder.h \
+	D:/OnlineEduPlatform/module_course_mgr/class_manage_dialog.cpp \
+	D:/OnlineEduPlatform/module_course_mgr/class_manage_dialog.h \
 	D:/OnlineEduPlatform/module_course_mgr/course_create_dialog.cpp \
 	D:/OnlineEduPlatform/module_course_mgr/course_create_dialog.h \
 	D:/OnlineEduPlatform/module_course_mgr/course_service.cpp \
@@ -66,10 +70,18 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/OnlineEduPlatform/module_login/login_verify.h \
 	D:/OnlineEduPlatform/module_login/login_window.cpp \
 	D:/OnlineEduPlatform/module_login/login_window.h \
+	D:/OnlineEduPlatform/module_login/profile_dialog.cpp \
+	D:/OnlineEduPlatform/module_login/profile_dialog.h \
+	D:/OnlineEduPlatform/module_login/register_dialog.cpp \
+	D:/OnlineEduPlatform/module_login/register_dialog.h \
 	D:/OnlineEduPlatform/module_main_window/live_stream_dialog.cpp \
 	D:/OnlineEduPlatform/module_main_window/live_stream_dialog.h \
 	D:/OnlineEduPlatform/module_main_window/main_window.cpp \
 	D:/OnlineEduPlatform/module_main_window/main_window.h \
+	D:/OnlineEduPlatform/module_main_window/teacher_manage_dialog.cpp \
+	D:/OnlineEduPlatform/module_main_window/teacher_manage_dialog.h \
+	D:/OnlineEduPlatform/module_student_ui/enroll_dialog.cpp \
+	D:/OnlineEduPlatform/module_student_ui/enroll_dialog.h \
 	D:/OnlineEduPlatform/module_student_ui/live_session_dialog.cpp \
 	D:/OnlineEduPlatform/module_student_ui/live_session_dialog.h \
 	D:/OnlineEduPlatform/module_student_ui/student_biz_logic.cpp \
@@ -83,6 +95,7 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QRect \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QRectF \
+	D:/Qt/6.11.1/mingw_64/include/QtCore/QSet \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QSize \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QSizeF \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
@@ -265,6 +278,7 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qmatrix4x4.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qpaintdevice.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qpalette.h \
+	D:/Qt/6.11.1/mingw_64/include/QtGui/qpen.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qpicture.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qpixelformat.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qpixmap.h \
@@ -277,7 +291,10 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qscreen_platform.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qsurface.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qsurfaceformat.h \
+	D:/Qt/6.11.1/mingw_64/include/QtGui/qtextcursor.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qtextdocument.h \
+	D:/Qt/6.11.1/mingw_64/include/QtGui/qtextformat.h \
+	D:/Qt/6.11.1/mingw_64/include/QtGui/qtextoption.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qtgui-config.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qtguiexports.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qtguiglobal.h \
@@ -358,27 +375,39 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/qquickwidget.h \
 	D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/qtquickwidgetsexports.h \
 	D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/qtquickwidgetsglobal.h \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/QCheckBox \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/QComboBox \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/QDialog \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/QLabel \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/QLineEdit \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/QListWidgetItem \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/QMainWindow \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/QPushButton \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/QStackedWidget \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/QTabWidget \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/QTableWidget \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/QTableWidgetItem \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/QWidget \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractbutton.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractitemdelegate.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractitemview.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractscrollarea.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractslider.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractspinbox.h \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qcheckbox.h \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qcombobox.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialog.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qframe.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlabel.h \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlineedit.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlistview.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlistwidget.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qmainwindow.h \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qpushbutton.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qrubberband.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qsizepolicy.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qslider.h \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qstackedwidget.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qstyle.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qstyleoption.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtabbar.h \

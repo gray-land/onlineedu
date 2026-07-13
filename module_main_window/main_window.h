@@ -4,6 +4,7 @@
 #include <QMainWindow>
 #include <QTimer>
 #include <QDateTime>
+#include <QSet>
 #include "global_def.h"
 #include "live_stream_dialog.h"
 
@@ -35,6 +36,10 @@ private slots:
     void on_liveClassBtn_clicked();
     void on_watchLiveBtn_clicked();
     void onPlaybackClicked();
+    void onClassManageClicked();
+    void onToggleDanmakuClicked();
+    void on_manageTeacherBtn_clicked();
+    void on_profileBtn_clicked();
 
 private slots:
     void checkNewCorrections();
@@ -53,6 +58,7 @@ private:
     TcpServer* m_tcpServer;
     QTimer* m_notificationTimer;
     QDateTime m_lastCheckTime;
+    QSet<int> m_activeLiveCourseIds;
 };
 
 #endif // MAIN_WINDOW_H
