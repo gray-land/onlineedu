@@ -1,0 +1,239 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>StudentMainWindow</class>
+ <widget class="QMainWindow" name="StudentMainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1000</width>
+    <height>720</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>在线教育平台 - 学生端</string>
+  </property>
+  <widget class="QWidget" name="centralWidget">
+   <layout class="QVBoxLayout" name="verticalLayout">
+
+    <!-- ① 顶部状态栏 -->
+    <item>
+     <layout class="QHBoxLayout" name="statusLayout">
+      <item>
+       <widget class="QLabel" name="welcomeLabel">
+        <property name="text">
+         <string>欢迎使用在线教育平台</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <spacer name="statusSpacer">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>40</width>
+          <height>20</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QLabel" name="networkStatusLabel">
+        <property name="text">
+         <string>● 未连接</string>
+        </property>
+        <property name="styleSheet">
+         <string>color: gray; font-size: 12px;</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="logoutBtn">
+        <property name="text">
+         <string>退出登录</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+
+    <!-- ② 工具栏：课程 + 作业操作 -->
+    <item>
+     <layout class="QHBoxLayout" name="toolbarLayout">
+      <item>
+       <widget class="QLabel" name="courseLabel">
+        <property name="text">
+         <string>课程操作</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="enterLiveBtn">
+        <property name="text">
+         <string>进入直播</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="watchReplayBtn">
+        <property name="text">
+         <string>回看录播</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <spacer name="toolbarSpacer1">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>40</width>
+          <height>20</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QLabel" name="homeworkLabel">
+        <property name="text">
+         <string>作业管理</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="submitHomeworkBtn">
+        <property name="text">
+         <string>提交作业</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="viewHomeworkBtn">
+        <property name="text">
+         <string>查看作业</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <spacer name="toolbarSpacer2">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>40</width>
+          <height>20</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QPushButton" name="refreshCourseBtn">
+        <property name="text">
+         <string>刷新</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+
+    <!-- ③ 课程列表 -->
+    <item>
+     <widget class="QTableWidget" name="courseTable">
+      <property name="columnCount">
+       <number>4</number>
+      </property>
+      <property name="rowCount">
+       <number>0</number>
+      </property>
+      <property name="maximumHeight">
+       <number>200</number>
+      </property>
+     </widget>
+    </item>
+
+    <!-- ④ 中心区域：QML白板 + 直播画面 -->
+    <item>
+     <layout class="QHBoxLayout" name="centerLayout">
+      <item>
+       <widget class="QWidget" name="qmlContainer">
+        <layout class="QVBoxLayout" name="qmlContainerLayout"/>
+       </widget>
+      </item>
+      <item>
+       <widget class="QWidget" name="liveContainer">
+        <layout class="QVBoxLayout" name="liveContainerLayout">
+         <item>
+          <widget class="QLabel" name="playerTitleLabel">
+           <property name="text">
+            <string>直播 / 白板</string>
+           </property>
+           <property name="alignment">
+            <set>Qt::AlignCenter</set>
+           </property>
+          </widget>
+         </item>
+        </layout>
+       </widget>
+      </item>
+     </layout>
+    </item>
+
+    <!-- ⑤ 弹幕输入 + 日志 -->
+    <item>
+     <layout class="QHBoxLayout" name="danmuLayout">
+      <item>
+       <widget class="QPushButton" name="connectServerBtn">
+        <property name="text">
+         <string>连接服务器</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="disconnectServerBtn">
+        <property name="text">
+         <string>断开连接</string>
+        </property>
+        <property name="enabled">
+         <bool>false</bool>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLineEdit" name="danmuInput">
+        <property name="placeholderText">
+         <string>输入弹幕内容...</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QPushButton" name="sendDanmuBtn">
+        <property name="text">
+         <string>发送弹幕</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+
+    <!-- 日志输出 -->
+    <item>
+     <widget class="QPlainTextEdit" name="danmuLog">
+      <property name="readOnly">
+       <bool>true</bool>
+      </property>
+      <property name="maximumHeight">
+       <number>80</number>
+      </property>
+     </widget>
+    </item>
+
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

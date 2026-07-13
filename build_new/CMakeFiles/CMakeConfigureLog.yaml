@@ -4,6 +4,7 @@ events:
   -
     kind: "message-v1"
     backtrace:
+<<<<<<< HEAD
       - "D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeDetermineSystem.cmake:205 (message)"
       - "CMakeLists.txt:2 (project)"
     message: |
@@ -756,4 +757,10 @@ events:
         mingw32-make.exe[1]: Leaving directory 'D:/OnlineEduPlatform/build_new/CMakeFiles/CMakeScratch/TryCompile-jk9egq'
         
       exitCode: 0
+=======
+      - "D:/Program Files/CMake/share/cmake-4.0/Modules/CMakeDetermineSystem.cmake:205 (message)"
+      - "CMakeLists.txt:2 (project)"
+    message: |
+      The system is: Windows - 10.0.26100 - AMD64
+>>>>>>> 7f11d6e (学生端除查看录播功能已基本完善，后续缺少功能再补足)
 ...

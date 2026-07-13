@@ -1,0 +1,280 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>StudentMainWindow</class>
+ <widget class="QMainWindow" name="StudentMainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1100</width>
+    <height>720</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>学生端 - 在线教育平台</string>
+  </property>
+  <widget class="QWidget" name="centralWidget">
+   <layout class="QVBoxLayout" name="mainLayout">
+    <!-- ①顶部状态栏 -->
+    <item>
+     <layout class="QHBoxLayout" name="topBarLayout">
+      <item>
+       <widget class="QLabel" name="welcomeLabel">
+        <property name="text">
+         <string>欢迎, 学生</string>
+        </property>
+        <property name="font">
+         <font>
+          <pointsize>12</pointsize>
+          <bold>true</bold>
+         </font>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <widget class="QLabel" name="networkStatusLabel">
+        <property name="text">
+         <string>● 未连接</string>
+        </property>
+       </widget>
+      </item>
+      <item>
+       <spacer name="topSpacer">
+        <property name="orientation">
+         <enum>Qt::Horizontal</enum>
+        </property>
+        <property name="sizeHint" stdset="0">
+         <size>
+          <width>40</width>
+          <height>20</height>
+         </size>
+        </property>
+       </spacer>
+      </item>
+      <item>
+       <widget class="QPushButton" name="logoutBtn">
+        <property name="text">
+         <string>退出登录</string>
+        </property>
+       </widget>
+      </item>
+     </layout>
+    </item>
+    <!-- 分隔线 -->
+    <item>
+     <widget class="Line" name="topLine">
+      <property name="orientation">
+       <enum>Qt::Horizontal</enum>
+      </property>
+     </widget>
+    </item>
+    <!-- 主体区域：左侧课程/作业 + 右侧播放器 -->
+    <item>
+     <layout class="QHBoxLayout" name="bodyLayout">
+      <!-- 左侧面板 -->
+      <item>
+       <layout class="QVBoxLayout" name="leftPanelLayout">
+        <property name="sizeConstraint">
+         <enum>QLayout::SetMinimumSize</enum>
+        </property>
+        <!-- 课程列表标题 -->
+        <item>
+         <layout class="QHBoxLayout" name="courseTitleLayout">
+          <item>
+           <widget class="QLabel" name="courseTitleLabel">
+            <property name="text">
+             <string>我的课程</string>
+            </property>
+            <property name="font">
+             <font>
+              <pointsize>11</pointsize>
+              <bold>true</bold>
+             </font>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <spacer name="courseTitleSpacer">
+            <property name="orientation">
+             <enum>Qt::Horizontal</enum>
+            </property>
+            <property name="sizeHint" stdset="0">
+             <size>
+              <width>20</width>
+              <height>20</height>
+             </size>
+            </property>
+           </spacer>
+          </item>
+          <item>
+           <widget class="QPushButton" name="refreshCourseBtn">
+            <property name="text">
+             <string>刷新</string>
+            </property>
+            <property name="maximumWidth">
+             <number>60</number>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <!-- ②课程列表区 -->
+        <item>
+         <widget class="QTableWidget" name="courseTable">
+          <property name="columnCount">
+           <number>4</number>
+          </property>
+          <property name="rowCount">
+           <number>0</number>
+          </property>
+          <property name="selectionBehavior">
+           <enum>QAbstractItemView::SelectRows</enum>
+          </property>
+          <property name="editTriggers">
+           <set>QAbstractItemView::NoEditTriggers</set>
+          </property>
+         </widget>
+        </item>
+        <!-- 课程操作按钮 -->
+        <item>
+         <layout class="QHBoxLayout" name="courseBtnLayout">
+          <item>
+           <widget class="QPushButton" name="enterLiveBtn">
+            <property name="text">
+             <string>进入直播间</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="watchReplayBtn">
+            <property name="text">
+             <string>回看录播</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <!-- 分隔线 -->
+        <item>
+         <widget class="Line" name="leftLine">
+          <property name="orientation">
+           <enum>Qt::Horizontal</enum>
+          </property>
+         </widget>
+        </item>
+        <!-- ③作业入口 -->
+        <item>
+         <widget class="QLabel" name="homeworkTitleLabel">
+          <property name="text">
+           <string>作业管理</string>
+          </property>
+          <property name="font">
+           <font>
+            <pointsize>11</pointsize>
+            <bold>true</bold>
+           </font>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="homeworkBtnLayout">
+          <item>
+           <widget class="QPushButton" name="submitHomeworkBtn">
+            <property name="text">
+             <string>提交作业</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="viewHomeworkBtn">
+            <property name="text">
+             <string>查看作业</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </item>
+      <!-- 右侧中心区域 -->
+      <item>
+       <layout class="QVBoxLayout" name="centerLayout">
+        <!-- ④中心区域：直播播放器 + QML白板同步画面 -->
+        <item>
+         <widget class="QLabel" name="playerTitleLabel">
+          <property name="text">
+           <string>直播 / 白板</string>
+          </property>
+          <property name="font">
+           <font>
+            <pointsize>11</pointsize>
+            <bold>true</bold>
+           </font>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QWidget" name="qmlContainer">
+          <property name="sizePolicy">
+           <sizepolicy hsizetype="Expanding" vsizetype="Expanding">
+            <horstretch>1</horstretch>
+            <verstretch>1</verstretch>
+           </sizepolicy>
+          </property>
+          <layout class="QVBoxLayout" name="qmlContainerLayout">
+          </layout>
+         </widget>
+        </item>
+        <!-- 弹幕日志 -->
+        <item>
+         <widget class="QPlainTextEdit" name="danmuLog">
+          <property name="readOnly">
+           <bool>true</bool>
+          </property>
+          <property name="maximumHeight">
+           <number>80</number>
+          </property>
+          <property name="placeholderText">
+           <string>弹幕消息...</string>
+          </property>
+         </widget>
+        </item>
+        <!-- ⑤弹幕输入框 -->
+        <item>
+         <layout class="QHBoxLayout" name="danmuInputLayout">
+          <item>
+           <widget class="QLabel" name="danmuLabel">
+            <property name="text">
+             <string>弹幕:</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QLineEdit" name="danmuInput">
+            <property name="placeholderText">
+             <string>输入弹幕内容，按回车发送...</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="sendDanmuBtn">
+            <property name="text">
+             <string>发送</string>
+            </property>
+            <property name="maximumWidth">
+             <number>80</number>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+       </layout>
+      </item>
+     </layout>
+    </item>
+   </layout>
+  </widget>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
