@@ -44,22 +44,36 @@ struct HomeworkInfo {
     QString hw_content;
     QString deadline;
     int allow_late;
-    int grade_mode;
-    int status;
-    int stu_id;
-    QString submit_time;
-    int is_late;
-    int score;
-    QString score_level;
-    QString comment;
-    QString correct_time;
+    int correct_type;
+    int is_cancel;
     QString create_time;
     QString update_time;
+    QString course_name;
+};
+
+struct HomeworkSubmitInfo {
+    int submit_id;
+    int homework_id;
+    int stu_id;
+    QString content;
+    int version;
+    int is_late;
+    int score;
+    QString level;
+    QString teacher_comment;
+    QString submit_time;
+    QString correct_time;
+    int status;
+    QString stu_name;
+    QString hw_title;
+    QString deadline;
+    QString course_name;
 };
 
 struct HomeworkFileInfo {
     int file_id;
     int hw_id;
+    int submit_id;
     QString file_name;
     QString file_path;
     qint64 file_size;
@@ -90,9 +104,15 @@ enum class HomeworkStatus {
     Archived = 3
 };
 
-enum class GradeMode {
+enum class CorrectType {
     Manual = 0,
     AutoArchive = 1
+};
+
+enum class SubmitStatus {
+    Unsubmitted = 0,
+    Submitted = 1,
+    Corrected = 2
 };
 
 struct NetPacket {

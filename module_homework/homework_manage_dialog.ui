@@ -24,6 +24,13 @@
       </widget>
      </item>
      <item>
+      <widget class="QPushButton" name="publishBtn">
+       <property name="text">
+        <string>发布作业</string>
+       </property>
+      </widget>
+     </item>
+     <item>
       <widget class="QPushButton" name="editBtn">
        <property name="text">
         <string>编辑修改</string>

@@ -30,11 +30,15 @@ private slots:
 private:
     void loadHomeworkList();
     void loadHomeworkListByStatus(int status);
+    void loadTeacherHomeworkList();
+    void loadStudentSubmissionList();
+    void onTableDoubleClicked(const QModelIndex& index);
     QString getGradeModeText(int mode);
 
     Ui::HomeworkCorrectDialog *ui;
     int m_teaId;
     int m_hwId;
+    int m_parentHwId;
     int m_currentStatus;
 };
 

@@ -1,13 +1,15 @@
 #include "homework_manager_service.h"
 #include "dao_user.h"
+#include "db_manager.h"
 #include <QDateTime>
 #include <QFileInfo>
 #include <QDir>
 #include <QStandardPaths>
+#include <QSqlQuery>
 
 QVariant HomeworkManagerService::createHomework(int course_id, int tea_id, const QString& title,
                                                 const QString& content, const QString& deadline,
-                                                bool allow_late, int grade_mode) {
+                                                bool allow_late, int correct_type) {
     HomeworkInfo hw;
     hw.course_id = course_id;
     hw.tea_id = tea_id;
@@ -15,8 +17,8 @@ QVariant HomeworkManagerService::createHomework(int course_id, int tea_id, const
     hw.hw_content = content;
     hw.deadline = deadline;
     hw.allow_late = allow_late ? 1 : 0;
-    hw.grade_mode = grade_mode;
-    hw.status = 0;
+    hw.correct_type = correct_type;
+    hw.is_cancel = 0;
     
     DaoHomework dao;
     QVariant result = dao.createHomework(hw);
@@ -34,7 +36,7 @@ QVariant HomeworkManagerService::createHomework(int course_id, int tea_id, const
 
 bool HomeworkManagerService::updateHomework(int hw_id, const QString& title,
                                             const QString& content, const QString& deadline,
-                                            bool allow_late) {
+                                            bool allow_late, int correct_type) {
     DaoHomework dao;
     HomeworkInfo hw = dao.queryHomeworkById(hw_id);
     if (hw.hw_id == 0) return false;
@@ -43,7 +45,7 @@ bool HomeworkManagerService::updateHomework(int hw_id, const QString& title,
     hw.hw_content = content;
     hw.deadline = deadline;
     hw.allow_late = allow_late ? 1 : 0;
-    hw.status = 0;
+    hw.correct_type = correct_type;
     
     bool result = dao.updateHomework(hw);
     
@@ -57,24 +59,9 @@ bool HomeworkManagerService::updateHomework(int hw_id, const QString& title,
     return result;
 }
 
-bool HomeworkManagerService::publishHomework(int hw_id) {
-    DaoHomework dao;
-    bool result = dao.updateHomeworkStatus(hw_id, 1);
-    
-    if (result) {
-        HomeworkInfo hw = dao.queryHomeworkById(hw_id);
-        DaoUser daoUser;
-        UserInfo user = daoUser.queryUserInfo(hw.tea_id);
-        logOperation(hw.tea_id, user.real_name, static_cast<int>(user.role),
-                     "发布作业", "作业", hw_id, QString("发布作业：%1").arg(hw.hw_title));
-    }
-    
-    return result;
-}
-
 bool HomeworkManagerService::withdrawHomework(int hw_id) {
     DaoHomework dao;
-    bool result = dao.updateHomeworkStatus(hw_id, 2);
+    bool result = dao.withdrawHomework(hw_id);
     
     if (result) {
         HomeworkInfo hw = dao.queryHomeworkById(hw_id);
@@ -82,21 +69,6 @@ bool HomeworkManagerService::withdrawHomework(int hw_id) {
         UserInfo user = daoUser.queryUserInfo(hw.tea_id);
         logOperation(hw.tea_id, user.real_name, static_cast<int>(user.role),
                      "撤回作业", "作业", hw_id, QString("撤回作业：%1").arg(hw.hw_title));
-    }
-    
-    return result;
-}
-
-bool HomeworkManagerService::archiveHomework(int hw_id) {
-    DaoHomework dao;
-    bool result = dao.updateHomeworkStatus(hw_id, 3);
-    
-    if (result) {
-        HomeworkInfo hw = dao.queryHomeworkById(hw_id);
-        DaoUser daoUser;
-        UserInfo user = daoUser.queryUserInfo(hw.tea_id);
-        logOperation(hw.tea_id, user.real_name, static_cast<int>(user.role),
-                     "归档作业", "作业", hw_id, QString("归档作业：%1").arg(hw.hw_title));
     }
     
     return result;
@@ -112,6 +84,7 @@ bool HomeworkManagerService::addHomeworkFiles(int hw_id, const QStringList& file
         
         HomeworkFileInfo file;
         file.hw_id = hw_id;
+        file.submit_id = 0;
         file.file_name = fileInfo.fileName();
         file.file_path = filePath;
         file.file_size = fileInfo.size();
@@ -136,16 +109,20 @@ bool HomeworkManagerService::addHomeworkFiles(int hw_id, const QStringList& file
     return success;
 }
 
-bool HomeworkManagerService::addCorrectionFiles(int hw_id, int stu_id, const QStringList& filePaths, int teacher_id) {
-    DaoHomework dao;
+bool HomeworkManagerService::addCorrectionFiles(int submit_id, const QStringList& filePaths, int teacher_id) {
+    DaoHomeworkSubmit dao;
     bool success = true;
+    
+    DaoHomeworkSubmit daoSubmit;
+    HomeworkSubmitInfo submit = daoSubmit.querySubmitById(submit_id);
     
     for (const QString& filePath : filePaths) {
         QFileInfo fileInfo(filePath);
         if (!fileInfo.exists()) continue;
         
         HomeworkFileInfo file;
-        file.hw_id = hw_id;
+        file.hw_id = submit.homework_id;
+        file.submit_id = submit_id;
         file.file_name = fileInfo.fileName();
         file.file_path = filePath;
         file.file_size = fileInfo.size();
@@ -154,7 +131,7 @@ bool HomeworkManagerService::addCorrectionFiles(int hw_id, int stu_id, const QSt
         file.uploader_type = 1;
         file.is_correction = 1;
         
-        if (!dao.addHomeworkFile(file)) {
+        if (!dao.addSubmitFile(file)) {
             success = false;
             break;
         }
@@ -164,7 +141,7 @@ bool HomeworkManagerService::addCorrectionFiles(int hw_id, int stu_id, const QSt
         DaoUser daoUser;
         UserInfo user = daoUser.queryUserInfo(teacher_id);
         logOperation(teacher_id, user.real_name, static_cast<int>(user.role),
-                     "上传批改附件", "作业", hw_id, QString("上传批改附件%1个").arg(filePaths.size()));
+                     "上传批改附件", "作业提交", submit_id, QString("上传批改附件%1个").arg(filePaths.size()));
     }
     
     return success;
@@ -180,14 +157,14 @@ QList<HomeworkInfo> HomeworkManagerService::getTeacherHomeworkList(int tea_id) {
     return dao.queryHomeworkByTeacher(tea_id);
 }
 
-QList<HomeworkInfo> HomeworkManagerService::getPublishedHomework(int course_id) {
+QList<HomeworkInfo> HomeworkManagerService::getActiveHomeworkByTeacher(int tea_id) {
     DaoHomework dao;
-    return dao.queryPublishedHomework(course_id);
+    return dao.queryActiveHomeworkByTeacher(tea_id);
 }
 
-QList<HomeworkInfo> HomeworkManagerService::getHomeworkByStatus(int tea_id, int status) {
+QList<HomeworkInfo> HomeworkManagerService::getStudentAvailableHomework(int stu_id) {
     DaoHomework dao;
-    return dao.queryHomeworkByStatus(tea_id, status);
+    return dao.queryStudentAvailableHomework(stu_id);
 }
 
 HomeworkInfo HomeworkManagerService::getHomeworkDetail(int hw_id) {
@@ -195,29 +172,44 @@ HomeworkInfo HomeworkManagerService::getHomeworkDetail(int hw_id) {
     return dao.queryHomeworkById(hw_id);
 }
 
-QList<HomeworkInfo> HomeworkManagerService::getStudentSubmitStatus(int hw_id) {
-    DaoHomework dao;
-    return dao.queryStudentSubmitStatus(hw_id);
+QList<HomeworkSubmitInfo> HomeworkManagerService::getStudentSubmitStatus(int hw_id) {
+    DaoHomeworkSubmit dao;
+    return dao.querySubmitsByHomework(hw_id);
 }
 
-QList<HomeworkInfo> HomeworkManagerService::getUnsubmittedStudents(int hw_id) {
-    DaoHomework dao;
-    return dao.queryUnsubmittedStudents(hw_id);
+QList<HomeworkSubmitInfo> HomeworkManagerService::getPendingCorrection(int hw_id) {
+    DaoHomeworkSubmit dao;
+    return dao.queryPendingCorrection(hw_id);
 }
 
-QList<HomeworkInfo> HomeworkManagerService::getSubmittedHomework(int hw_id) {
-    DaoHomework dao;
-    return dao.querySubmittedHomework(hw_id);
+QList<HomeworkSubmitInfo> HomeworkManagerService::getCorrectedSubmits(int hw_id) {
+    DaoHomeworkSubmit dao;
+    return dao.queryCorrectedSubmits(hw_id);
 }
 
-QList<HomeworkInfo> HomeworkManagerService::getCorrectedHomework(int hw_id) {
-    DaoHomework dao;
-    return dao.queryCorrectedHomework(hw_id);
-}
-
-QList<HomeworkInfo> HomeworkManagerService::getLateSubmissions(int hw_id) {
-    DaoHomework dao;
+QList<HomeworkSubmitInfo> HomeworkManagerService::getLateSubmissions(int hw_id) {
+    DaoHomeworkSubmit dao;
     return dao.queryLateSubmissions(hw_id);
+}
+
+QList<HomeworkSubmitInfo> HomeworkManagerService::getTeacherPendingCorrection(int tea_id) {
+    DaoHomeworkSubmit dao;
+    return dao.queryTeacherPendingCorrection(tea_id);
+}
+
+QList<HomeworkSubmitInfo> HomeworkManagerService::getStudentSubmittedUncorrected(int stu_id) {
+    DaoHomeworkSubmit dao;
+    return dao.queryStudentSubmittedUncorrected(stu_id);
+}
+
+QList<HomeworkSubmitInfo> HomeworkManagerService::getStudentCorrected(int stu_id) {
+    DaoHomeworkSubmit dao;
+    return dao.queryStudentCorrected(stu_id);
+}
+
+QList<HomeworkSubmitInfo> HomeworkManagerService::getSubmissionsByHomeworkAndStudent(int homework_id, int stu_id) {
+    DaoHomeworkSubmit dao;
+    return dao.querySubmitsByHomeworkAndStudent(homework_id, stu_id);
 }
 
 QList<HomeworkFileInfo> HomeworkManagerService::getHomeworkFiles(int hw_id) {
@@ -225,58 +217,51 @@ QList<HomeworkFileInfo> HomeworkManagerService::getHomeworkFiles(int hw_id) {
     return dao.queryHomeworkFiles(hw_id);
 }
 
-QList<HomeworkFileInfo> HomeworkManagerService::getStudentSubmitFiles(int hw_id, int stu_id) {
-    DaoHomework dao;
-    return dao.queryStudentSubmitFiles(hw_id, stu_id);
+QList<HomeworkFileInfo> HomeworkManagerService::getSubmitFiles(int submit_id) {
+    DaoHomeworkSubmit dao;
+    return dao.querySubmitFiles(submit_id);
 }
 
-QList<HomeworkFileInfo> HomeworkManagerService::getCorrectionFiles(int hw_id, int stu_id) {
-    DaoHomework dao;
-    return dao.queryCorrectionFiles(hw_id, stu_id);
+QList<HomeworkFileInfo> HomeworkManagerService::getCorrectionFiles(int submit_id) {
+    DaoHomeworkSubmit dao;
+    return dao.queryCorrectionFiles(submit_id);
 }
 
-bool HomeworkManagerService::gradeHomework(int hw_id, int score, const QString& comment, const QString& score_level) {
-    DaoHomework dao;
-    bool result = dao.gradeHomework(hw_id, score, comment, score_level);
+QVariant HomeworkManagerService::submitHomework(int homework_id, int stu_id, const QString& content, int version, bool is_late) {
+    HomeworkSubmitInfo submit;
+    submit.homework_id = homework_id;
+    submit.stu_id = stu_id;
+    submit.content = content;
+    submit.version = version;
+    submit.is_late = is_late ? 1 : 0;
     
-    if (result) {
-        HomeworkInfo hw = dao.queryHomeworkById(hw_id);
+    DaoHomeworkSubmit dao;
+    QVariant result = dao.submitHomework(submit);
+    
+    if (result.isValid() && result.toInt() > 0) {
         DaoUser daoUser;
-        UserInfo user = daoUser.queryUserInfo(hw.tea_id);
-        QString detail = QString("批改作业：%1，得分：%2，等级：%3").arg(hw.hw_title).arg(score).arg(score_level);
-        logOperation(hw.tea_id, user.real_name, static_cast<int>(user.role),
-                     "批改作业", "作业", hw_id, detail);
+        UserInfo user = daoUser.queryUserInfo(stu_id);
+        logOperation(stu_id, user.real_name, static_cast<int>(user.role),
+                     "提交作业", "作业提交", result.toInt(), QString("提交作业版本%1").arg(version));
     }
     
     return result;
 }
 
-bool HomeworkManagerService::batchGradeHomework(int hw_id) {
-    DaoHomework dao;
-    bool result = dao.autoArchiveHomework(hw_id);
+bool HomeworkManagerService::gradeHomework(int submit_id, int score, const QString& comment, const QString& level) {
+    DaoHomeworkSubmit dao;
+    bool result = dao.gradeHomework(submit_id, score, comment, level);
     
     if (result) {
-        HomeworkInfo hw = dao.queryHomeworkById(hw_id);
+        HomeworkSubmitInfo submit = dao.querySubmitById(submit_id);
         DaoUser daoUser;
-        UserInfo user = daoUser.queryUserInfo(hw.tea_id);
-        logOperation(hw.tea_id, user.real_name, static_cast<int>(user.role),
-                     "批量批改", "作业", hw_id, QString("批量标记已批改：%1").arg(hw.hw_title));
+        UserInfo user = daoUser.queryUserInfo(submit.stu_id);
+        QString detail = QString("批改作业：%1，得分：%2，等级：%3").arg(submit.hw_title).arg(score).arg(level);
+        logOperation(submit.stu_id, user.real_name, static_cast<int>(user.role),
+                     "批改作业", "作业提交", submit_id, detail);
     }
     
     return result;
-}
-
-bool HomeworkManagerService::batchRemindUnsubmitted(int hw_id) {
-    DaoHomework dao;
-    QList<HomeworkInfo> unsubmitted = dao.queryUnsubmittedStudents(hw_id);
-    
-    HomeworkInfo hw = dao.queryHomeworkById(hw_id);
-    DaoUser daoUser;
-    UserInfo user = daoUser.queryUserInfo(hw.tea_id);
-    logOperation(hw.tea_id, user.real_name, static_cast<int>(user.role),
-                 "批量提醒", "作业", hw_id, QString("提醒%1名未提交学生").arg(unsubmitted.size()));
-    
-    return true;
 }
 
 int HomeworkManagerService::getSubmitCount(int hw_id) {
@@ -294,9 +279,24 @@ int HomeworkManagerService::getUnsubmittedCount(int hw_id) {
     return dao.getUnsubmittedCount(hw_id);
 }
 
+int HomeworkManagerService::getMaxVersion(int homework_id, int stu_id) {
+    DaoHomeworkSubmit dao;
+    return dao.getMaxVersion(homework_id, stu_id);
+}
+
 bool HomeworkManagerService::exportUnsubmittedList(int hw_id, const QString& filePath) {
-    DaoHomework dao;
-    QList<HomeworkInfo> unsubmitted = dao.queryUnsubmittedStudents(hw_id);
+    QString sql = QString("SELECT u.user_id, u.real_name FROM t_user u "
+                          "LEFT JOIN t_homework_submit s ON u.user_id = s.stu_id AND s.homework_id = %1 "
+                          "WHERE u.role = 0 AND s.submit_id IS NULL").arg(hw_id);
+    
+    QSqlQuery query = DbManager::execSQLWithResult(sql);
+    QList<QPair<int, QString>> unsubmitted;
+    while (query.next()) {
+        int stu_id = query.value(0).toInt();
+        QString real_name = query.value(1).toString();
+        unsubmitted.append(qMakePair(stu_id, real_name));
+    }
+    query.finish();
     
     QFile file(filePath);
     if (!file.open(QIODevice::WriteOnly | QIODevice::Text)) {
@@ -312,17 +312,41 @@ bool HomeworkManagerService::exportUnsubmittedList(int hw_id, const QString& fil
     for (int i = 0; i < unsubmitted.size(); ++i) {
         out << QString("%1. 学生ID: %2, 姓名: %3\n")
                .arg(i + 1)
-               .arg(unsubmitted[i].stu_id)
-               .arg(unsubmitted[i].hw_title);
+               .arg(unsubmitted[i].first)
+               .arg(unsubmitted[i].second);
     }
     
     file.close();
     return true;
 }
 
-bool HomeworkManagerService::downloadStudentFiles(int hw_id, int stu_id, const QString& destDir) {
+bool HomeworkManagerService::batchRemindUnsubmitted(int hw_id) {
+    QString sql = QString("SELECT u.user_id, u.real_name FROM t_user u "
+                          "LEFT JOIN t_homework_submit s ON u.user_id = s.stu_id AND s.homework_id = %1 "
+                          "WHERE u.role = 0 AND s.submit_id IS NULL").arg(hw_id);
+    
+    QSqlQuery query = DbManager::execSQLWithResult(sql);
+    QList<QPair<int, QString>> unsubmitted;
+    while (query.next()) {
+        int stu_id = query.value(0).toInt();
+        QString real_name = query.value(1).toString();
+        unsubmitted.append(qMakePair(stu_id, real_name));
+    }
+    query.finish();
+    
     DaoHomework dao;
-    QList<HomeworkFileInfo> files = dao.queryStudentSubmitFiles(hw_id, stu_id);
+    HomeworkInfo hw = dao.queryHomeworkById(hw_id);
+    DaoUser daoUser;
+    UserInfo user = daoUser.queryUserInfo(hw.tea_id);
+    logOperation(hw.tea_id, user.real_name, static_cast<int>(user.role),
+                 "批量提醒", "作业", hw_id, QString("提醒%1名未提交学生").arg(unsubmitted.size()));
+    
+    return true;
+}
+
+bool HomeworkManagerService::downloadStudentFiles(int submit_id, const QString& destDir) {
+    DaoHomeworkSubmit dao;
+    QList<HomeworkFileInfo> files = dao.querySubmitFiles(submit_id);
     
     QDir dir(destDir);
     if (!dir.exists()) {
@@ -343,8 +367,8 @@ bool HomeworkManagerService::downloadStudentFiles(int hw_id, int stu_id, const Q
 }
 
 bool HomeworkManagerService::downloadAllStudentFiles(int hw_id, const QString& destDir) {
-    DaoHomework dao;
-    QList<HomeworkInfo> submitted = dao.querySubmittedHomework(hw_id);
+    DaoHomeworkSubmit dao;
+    QList<HomeworkSubmitInfo> submitted = dao.querySubmitsByHomework(hw_id);
     
     QDir dir(destDir);
     if (!dir.exists()) {
@@ -353,9 +377,9 @@ bool HomeworkManagerService::downloadAllStudentFiles(int hw_id, const QString& d
         }
     }
     
-    for (const HomeworkInfo& hw : submitted) {
+    for (const HomeworkSubmitInfo& submit : submitted) {
         DaoUser daoUser;
-        UserInfo user = daoUser.queryUserInfo(hw.stu_id);
+        UserInfo user = daoUser.queryUserInfo(submit.stu_id);
         QString stuDir = destDir + "/" + user.real_name;
         
         QDir stuDirObj(stuDir);
@@ -363,7 +387,7 @@ bool HomeworkManagerService::downloadAllStudentFiles(int hw_id, const QString& d
             stuDirObj.mkpath(stuDir);
         }
         
-        downloadStudentFiles(hw_id, hw.stu_id, stuDir);
+        downloadStudentFiles(submit.submit_id, stuDir);
     }
     
     return true;

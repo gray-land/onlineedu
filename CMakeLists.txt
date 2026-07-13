@@ -56,6 +56,8 @@ add_executable(OnlineEduPlatform
     module_homework/homework_create_dialog.cpp
     module_homework/homework_manage_dialog.cpp
     module_homework/homework_detail_dialog.cpp
+    module_homework/student_homework_overview_dialog.cpp
+    module_homework/student_homework_detail_dialog.cpp
     module_interact_qml/qml_engine_wrap.cpp
     module_interact_qml/interact_dialog.cpp
     module_interact_qml/qml_resources.qrc

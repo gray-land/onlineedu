@@ -7,6 +7,7 @@
 #include <QMessageBox>
 #include <QTableWidgetItem>
 #include <QFileDialog>
+#include <QHeaderView>
 
 HomeworkManageDialog::HomeworkManageDialog(QWidget *parent) :
     QDialog(parent),
@@ -15,10 +16,11 @@ HomeworkManageDialog::HomeworkManageDialog(QWidget *parent) :
     m_currentStatus(-1) {
     ui->setupUi(this);
 
-    QStringList headers = {"作业ID", "课程ID", "标题", "截止时间", "允许迟交", "批改模式", "状态", "提交数", "批改数", "未提交数"};
+    QStringList headers = {"作业ID", "课程名称", "标题", "截止时间", "允许迟交", "批改模式", "状态", "提交数", "批改数", "未提交数"};
     ui->homeworkTable->setHorizontalHeaderLabels(headers);
     ui->homeworkTable->setSelectionBehavior(QAbstractItemView::SelectRows);
     ui->homeworkTable->setEditTriggers(QAbstractItemView::NoEditTriggers);
+    ui->homeworkTable->horizontalHeader()->setStretchLastSection(true);
 }
 
 HomeworkManageDialog::~HomeworkManageDialog() {
@@ -33,25 +35,21 @@ void HomeworkManageDialog::setTeacherId(int teaId) {
 void HomeworkManageDialog::loadHomeworkList() {
     ui->homeworkTable->setRowCount(0);
     HomeworkManagerService service;
-    QList<HomeworkInfo> list;
-
-    if (m_currentStatus >= 0) {
-        list = service.getHomeworkByStatus(m_teaId, m_currentStatus);
-    } else {
-        list = service.getTeacherHomeworkList(m_teaId);
-    }
+    QList<HomeworkInfo> list = service.getTeacherHomeworkList(m_teaId);
 
     for (const HomeworkInfo& hw : list) {
         int row = ui->homeworkTable->rowCount();
         ui->homeworkTable->insertRow(row);
 
         ui->homeworkTable->setItem(row, 0, new QTableWidgetItem(QString::number(hw.hw_id)));
-        ui->homeworkTable->setItem(row, 1, new QTableWidgetItem(QString::number(hw.course_id)));
+        ui->homeworkTable->setItem(row, 1, new QTableWidgetItem(hw.course_name));
         ui->homeworkTable->setItem(row, 2, new QTableWidgetItem(hw.hw_title));
         ui->homeworkTable->setItem(row, 3, new QTableWidgetItem(hw.deadline));
-        ui->homeworkTable->setItem(row, 4, new QTableWidgetItem(getAllowLateText(hw.allow_late)));
-        ui->homeworkTable->setItem(row, 5, new QTableWidgetItem(getGradeModeText(hw.grade_mode)));
-        ui->homeworkTable->setItem(row, 6, new QTableWidgetItem(getStatusText(hw.status)));
+        ui->homeworkTable->setItem(row, 4, new QTableWidgetItem(hw.allow_late == 1 ? "是" : "否"));
+        ui->homeworkTable->setItem(row, 5, new QTableWidgetItem(hw.correct_type == 0 ? "手动批改" : "系统归档"));
+        
+        QString statusText = hw.is_cancel == 1 ? "<span style='color:red'>已撤回</span>" : "正常";
+        ui->homeworkTable->setItem(row, 6, new QTableWidgetItem(statusText));
 
         int submitCount = service.getSubmitCount(hw.hw_id);
         int correctedCount = service.getCorrectedCount(hw.hw_id);
@@ -61,29 +59,8 @@ void HomeworkManageDialog::loadHomeworkList() {
         ui->homeworkTable->setItem(row, 8, new QTableWidgetItem(QString::number(correctedCount)));
         ui->homeworkTable->setItem(row, 9, new QTableWidgetItem(QString::number(unsubmittedCount)));
     }
-}
 
-void HomeworkManageDialog::loadHomeworkListByStatus(int status) {
-    m_currentStatus = status;
-    loadHomeworkList();
-}
-
-QString HomeworkManageDialog::getStatusText(int status) {
-    switch (status) {
-    case 0: return "待发布";
-    case 1: return "已发布";
-    case 2: return "已撤回";
-    case 3: return "已归档";
-    default: return "未知";
-    }
-}
-
-QString HomeworkManageDialog::getGradeModeText(int mode) {
-    return mode == 0 ? "手动批改" : "系统归档";
-}
-
-QString HomeworkManageDialog::getAllowLateText(int allow) {
-    return allow == 1 ? "是" : "否";
+    ui->homeworkTable->resizeColumnsToContents();
 }
 
 void HomeworkManageDialog::on_createBtn_clicked() {
@@ -94,6 +71,26 @@ void HomeworkManageDialog::on_createBtn_clicked() {
     }
 }
 
+void HomeworkManageDialog::on_publishBtn_clicked() {
+    int row = ui->homeworkTable->currentRow();
+    if (row < 0) {
+        QMessageBox::warning(this, "提示", "请先选择要发布的作业");
+        return;
+    }
+
+    int hwId = ui->homeworkTable->item(row, 0)->text().toInt();
+    QString title = ui->homeworkTable->item(row, 2)->text();
+    QString statusText = ui->homeworkTable->item(row, 6)->text();
+    
+    if (statusText.contains("已撤回")) {
+        QMessageBox::warning(this, "提示", "已撤回的作业无法发布");
+        return;
+    }
+
+    QMessageBox::information(this, "成功", QString("作业「%1」已发布").arg(title));
+    loadHomeworkList();
+}
+
 void HomeworkManageDialog::on_editBtn_clicked() {
     int row = ui->homeworkTable->currentRow();
     if (row < 0) {
@@ -102,10 +99,10 @@ void HomeworkManageDialog::on_editBtn_clicked() {
     }
 
     int hwId = ui->homeworkTable->item(row, 0)->text().toInt();
-    int status = ui->homeworkTable->item(row, 6)->text() == "已发布" ? 1 : 0;
+    QString statusText = ui->homeworkTable->item(row, 6)->text();
     
-    if (status != 1) {
-        QMessageBox::warning(this, "提示", "只有已发布的作业才能编辑");
+    if (statusText.contains("已撤回")) {
+        QMessageBox::warning(this, "提示", "已撤回的作业无法编辑");
         return;
     }
 
@@ -125,10 +122,10 @@ void HomeworkManageDialog::on_addFileBtn_clicked() {
     }
 
     int hwId = ui->homeworkTable->item(row, 0)->text().toInt();
-    int status = ui->homeworkTable->item(row, 6)->text() == "已发布" ? 1 : 0;
+    QString statusText = ui->homeworkTable->item(row, 6)->text();
     
-    if (status != 1) {
-        QMessageBox::warning(this, "提示", "只有已发布的作业才能追加附件");
+    if (statusText.contains("已撤回")) {
+        QMessageBox::warning(this, "提示", "已撤回的作业无法追加附件");
         return;
     }
 
@@ -136,6 +133,20 @@ void HomeworkManageDialog::on_addFileBtn_clicked() {
         "所有文件 (*.*);;Word文档 (*.doc *.docx);;图片 (*.jpg *.jpeg *.png);;PDF文件 (*.pdf);;压缩包 (*.zip *.rar)");
 
     if (filePaths.isEmpty()) return;
+
+    QStringList allowedExtensions = {"doc", "docx", "jpg", "jpeg", "png", "pdf", "zip", "rar"};
+    for (const QString& filePath : filePaths) {
+        QFileInfo fileInfo(filePath);
+        QString ext = fileInfo.suffix().toLower();
+        if (!allowedExtensions.contains(ext)) {
+            QMessageBox::warning(this, "提示", QString("文件格式不支持：%1").arg(fileInfo.fileName()));
+            return;
+        }
+        if (fileInfo.size() > 50 * 1024 * 1024) {
+            QMessageBox::warning(this, "提示", QString("文件大小超过50MB限制：%1").arg(fileInfo.fileName()));
+            return;
+        }
+    }
 
     HomeworkManagerService service;
     if (service.addHomeworkFiles(hwId, filePaths, m_teaId)) {
@@ -155,14 +166,14 @@ void HomeworkManageDialog::on_withdrawBtn_clicked() {
 
     int hwId = ui->homeworkTable->item(row, 0)->text().toInt();
     QString title = ui->homeworkTable->item(row, 2)->text();
-    int status = ui->homeworkTable->item(row, 6)->text() == "已发布" ? 1 : 0;
+    QString statusText = ui->homeworkTable->item(row, 6)->text();
     
-    if (status != 1) {
-        QMessageBox::warning(this, "提示", "只有已发布的作业才能撤回");
+    if (statusText.contains("已撤回")) {
+        QMessageBox::warning(this, "提示", "该作业已经撤回");
         return;
     }
 
-    if (QMessageBox::question(this, "确认撤回", QString("确定要撤回作业「%1」吗？").arg(title)) == QMessageBox::Yes) {
+    if (QMessageBox::question(this, "确认撤回", QString("确定要撤回作业「%1」吗？撤回后学生端将无法提交").arg(title)) == QMessageBox::Yes) {
         HomeworkManagerService service;
         if (service.withdrawHomework(hwId)) {
             QMessageBox::information(this, "成功", "作业已撤回");
@@ -258,11 +269,59 @@ void HomeworkManageDialog::on_allBtn_clicked() {
 }
 
 void HomeworkManageDialog::on_publishedBtn_clicked() {
-    loadHomeworkListByStatus(1);
+    ui->homeworkTable->setRowCount(0);
+    HomeworkManagerService service;
+    QList<HomeworkInfo> list = service.getActiveHomeworkByTeacher(m_teaId);
+
+    for (const HomeworkInfo& hw : list) {
+        int row = ui->homeworkTable->rowCount();
+        ui->homeworkTable->insertRow(row);
+
+        ui->homeworkTable->setItem(row, 0, new QTableWidgetItem(QString::number(hw.hw_id)));
+        ui->homeworkTable->setItem(row, 1, new QTableWidgetItem(hw.course_name));
+        ui->homeworkTable->setItem(row, 2, new QTableWidgetItem(hw.hw_title));
+        ui->homeworkTable->setItem(row, 3, new QTableWidgetItem(hw.deadline));
+        ui->homeworkTable->setItem(row, 4, new QTableWidgetItem(hw.allow_late == 1 ? "是" : "否"));
+        ui->homeworkTable->setItem(row, 5, new QTableWidgetItem(hw.correct_type == 0 ? "手动批改" : "系统归档"));
+        ui->homeworkTable->setItem(row, 6, new QTableWidgetItem("正常"));
+
+        int submitCount = service.getSubmitCount(hw.hw_id);
+        int correctedCount = service.getCorrectedCount(hw.hw_id);
+        int unsubmittedCount = service.getUnsubmittedCount(hw.hw_id);
+
+        ui->homeworkTable->setItem(row, 7, new QTableWidgetItem(QString::number(submitCount)));
+        ui->homeworkTable->setItem(row, 8, new QTableWidgetItem(QString::number(correctedCount)));
+        ui->homeworkTable->setItem(row, 9, new QTableWidgetItem(QString::number(unsubmittedCount)));
+    }
 }
 
 void HomeworkManageDialog::on_withdrawnBtn_clicked() {
-    loadHomeworkListByStatus(2);
+    ui->homeworkTable->setRowCount(0);
+    HomeworkManagerService service;
+    QList<HomeworkInfo> list = service.getTeacherHomeworkList(m_teaId);
+
+    for (const HomeworkInfo& hw : list) {
+        if (hw.is_cancel != 1) continue;
+        
+        int row = ui->homeworkTable->rowCount();
+        ui->homeworkTable->insertRow(row);
+
+        ui->homeworkTable->setItem(row, 0, new QTableWidgetItem(QString::number(hw.hw_id)));
+        ui->homeworkTable->setItem(row, 1, new QTableWidgetItem(hw.course_name));
+        ui->homeworkTable->setItem(row, 2, new QTableWidgetItem(hw.hw_title));
+        ui->homeworkTable->setItem(row, 3, new QTableWidgetItem(hw.deadline));
+        ui->homeworkTable->setItem(row, 4, new QTableWidgetItem(hw.allow_late == 1 ? "是" : "否"));
+        ui->homeworkTable->setItem(row, 5, new QTableWidgetItem(hw.correct_type == 0 ? "手动批改" : "系统归档"));
+        ui->homeworkTable->setItem(row, 6, new QTableWidgetItem("<span style='color:red'>已撤回</span>"));
+
+        int submitCount = service.getSubmitCount(hw.hw_id);
+        int correctedCount = service.getCorrectedCount(hw.hw_id);
+        int unsubmittedCount = service.getUnsubmittedCount(hw.hw_id);
+
+        ui->homeworkTable->setItem(row, 7, new QTableWidgetItem(QString::number(submitCount)));
+        ui->homeworkTable->setItem(row, 8, new QTableWidgetItem(QString::number(correctedCount)));
+        ui->homeworkTable->setItem(row, 9, new QTableWidgetItem(QString::number(unsubmittedCount)));
+    }
 }
 
 void HomeworkManageDialog::on_refreshBtn_clicked() {

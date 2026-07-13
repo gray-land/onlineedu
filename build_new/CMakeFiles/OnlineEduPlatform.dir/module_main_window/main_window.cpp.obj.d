@@ -386,6 +386,16 @@ CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qcursor.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qbitmap.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtabwidget.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QTimer \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qtimer.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qbasictimer.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qabstracteventdispatcher.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qeventloop.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qdeadlinetimer.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QDateTime \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qdatetime.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qcalendar.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qlocale.h \
  D:/OnlineEduPlatform/base_tool/global_def.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
  D:\OnlineEduPlatform\module_main_window\live_stream_dialog.h \
@@ -397,15 +407,10 @@ CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qapplication.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qcoreapplication.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qcoreevent.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qbasictimer.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qabstracteventdispatcher.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qeventloop.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qdeadlinetimer.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qnativeinterface.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qcoreapplication_platform.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qguiapplication.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qinputmethod.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qlocale.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qguiapplication_platform.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QHBoxLayout \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qboxlayout.h \
@@ -449,10 +454,27 @@ CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QList \
  D:/OnlineEduPlatform/module_course_mgr/course_create_dialog.h \
  D:/OnlineEduPlatform/database/dao_course.h \
+ D:/OnlineEduPlatform/database/dao_homework.h \
+ D:/OnlineEduPlatform/database/db_manager.h \
+ D:/OnlineEduPlatform/database/db_config.h \
+ D:/Qt/6.11.1/mingw_64/include/QtSql/QSqlQuery \
+ D:/Qt/6.11.1/mingw_64/include/QtSql/qsqlquery.h \
+ D:/Qt/6.11.1/mingw_64/include/QtSql/qtsqlglobal.h \
+ D:/Qt/6.11.1/mingw_64/include/QtSql/qtsql-config.h \
+ D:/Qt/6.11.1/mingw_64/include/QtSql/qtsqlexports.h \
+ D:/Qt/6.11.1/mingw_64/include/QtSql/qsqldatabase.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qmetaobject.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QVariant \
  D:/OnlineEduPlatform/module_homework/homework_submit_dialog.h \
  D:/OnlineEduPlatform/module_homework/homework_correct_dialog.h \
  D:/OnlineEduPlatform/module_homework/homework_view_dialog.h \
  D:/OnlineEduPlatform/module_homework/homework_manage_dialog.h \
+ D:/OnlineEduPlatform/module_homework/student_homework_overview_dialog.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QTableWidget \
+ D:/OnlineEduPlatform/module_homework/student_homework_detail_dialog.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QListWidgetItem \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlistwidget.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlistview.h \
  D:/OnlineEduPlatform/module_interact_qml/interact_dialog.h \
  D:/OnlineEduPlatform/module_interact_qml/qml_engine_wrap.h \
  D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/QQuickWidget \
@@ -505,11 +527,8 @@ CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtQml/qqmllist.h \
  D:/Qt/6.11.1/mingw_64/include/QtQml/qqmlparserstatus.h \
  D:/Qt/6.11.1/mingw_64/include/QtQml/qqmlpropertyvaluesource.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qdatetime.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qcalendar.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qmetasequence.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qiterable_impl.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qmetaobject.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qpointer.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qtyperevision.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qversionnumber.h \
@@ -545,8 +564,6 @@ CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QHash \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QSet \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QStringList \
- D:/Qt/6.11.1/mingw_64/include/QtCore/QTimer \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qtimer.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QByteArray \
  D:/OnlineEduPlatform/module_network/net_const.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QMessageBox \

@@ -2,6 +2,8 @@
 #define MAIN_WINDOW_H
 
 #include <QMainWindow>
+#include <QTimer>
+#include <QDateTime>
 #include "global_def.h"
 #include "live_stream_dialog.h"
 
@@ -26,7 +28,6 @@ private slots:
     void on_approveBtn_clicked();
     void on_rejectBtn_clicked();
     void on_refreshBtn_clicked();
-    void on_submitHomeworkBtn_clicked();
     void on_correctHomeworkBtn_clicked();
     void on_viewHomeworkBtn_clicked();
     void on_manageHomeworkBtn_clicked();
@@ -35,6 +36,9 @@ private slots:
     void on_watchLiveBtn_clicked();
     void on_playbackBtn_clicked();
 
+private slots:
+    void checkNewCorrections();
+
 private:
     void loadCourses();
     void setupTable();
@@ -42,10 +46,13 @@ private:
     void openLiveStreamDialog(LiveStreamDialog::StreamMode mode,
                               const QString &source = QString(),
                               int teacherId = -1);
+    void showNotificationBadge(bool hasNew);
 
     Ui::MainWindow *ui;
     UserInfo m_user;
     TcpServer* m_tcpServer;
+    QTimer* m_notificationTimer;
+    QDateTime m_lastCheckTime;
 };
 
 #endif // MAIN_WINDOW_H

@@ -13,47 +13,49 @@ class HomeworkManagerService {
 public:
     QVariant createHomework(int course_id, int tea_id, const QString& title, 
                             const QString& content, const QString& deadline,
-                            bool allow_late, int grade_mode);
+                            bool allow_late, int correct_type);
     
     bool updateHomework(int hw_id, const QString& title, const QString& content,
-                        const QString& deadline, bool allow_late);
+                        const QString& deadline, bool allow_late, int correct_type);
     
-    bool publishHomework(int hw_id);
     bool withdrawHomework(int hw_id);
-    bool archiveHomework(int hw_id);
     
     bool addHomeworkFiles(int hw_id, const QStringList& filePaths, int uploader_id);
-    bool addCorrectionFiles(int hw_id, int stu_id, const QStringList& filePaths, int teacher_id);
+    bool addCorrectionFiles(int submit_id, const QStringList& filePaths, int teacher_id);
     
     bool deleteHomeworkFile(int file_id);
     
     QList<HomeworkInfo> getTeacherHomeworkList(int tea_id);
-    QList<HomeworkInfo> getPublishedHomework(int course_id);
-    QList<HomeworkInfo> getHomeworkByStatus(int tea_id, int status);
+    QList<HomeworkInfo> getActiveHomeworkByTeacher(int tea_id);
+    QList<HomeworkInfo> getStudentAvailableHomework(int stu_id);
     
     HomeworkInfo getHomeworkDetail(int hw_id);
     
-    QList<HomeworkInfo> getStudentSubmitStatus(int hw_id);
-    QList<HomeworkInfo> getUnsubmittedStudents(int hw_id);
-    QList<HomeworkInfo> getSubmittedHomework(int hw_id);
-    QList<HomeworkInfo> getCorrectedHomework(int hw_id);
-    QList<HomeworkInfo> getLateSubmissions(int hw_id);
+    QList<HomeworkSubmitInfo> getStudentSubmitStatus(int hw_id);
+    QList<HomeworkSubmitInfo> getPendingCorrection(int hw_id);
+    QList<HomeworkSubmitInfo> getCorrectedSubmits(int hw_id);
+    QList<HomeworkSubmitInfo> getLateSubmissions(int hw_id);
+    QList<HomeworkSubmitInfo> getTeacherPendingCorrection(int tea_id);
+    QList<HomeworkSubmitInfo> getStudentSubmittedUncorrected(int stu_id);
+    QList<HomeworkSubmitInfo> getStudentCorrected(int stu_id);
+    QList<HomeworkSubmitInfo> getSubmissionsByHomeworkAndStudent(int homework_id, int stu_id);
     
     QList<HomeworkFileInfo> getHomeworkFiles(int hw_id);
-    QList<HomeworkFileInfo> getStudentSubmitFiles(int hw_id, int stu_id);
-    QList<HomeworkFileInfo> getCorrectionFiles(int hw_id, int stu_id);
+    QList<HomeworkFileInfo> getSubmitFiles(int submit_id);
+    QList<HomeworkFileInfo> getCorrectionFiles(int submit_id);
     
-    bool gradeHomework(int hw_id, int score, const QString& comment, const QString& score_level = "");
-    bool batchGradeHomework(int hw_id);
-    bool batchRemindUnsubmitted(int hw_id);
+    QVariant submitHomework(int homework_id, int stu_id, const QString& content, int version, bool is_late);
+    bool gradeHomework(int submit_id, int score, const QString& comment, const QString& level = "");
     
     int getSubmitCount(int hw_id);
     int getCorrectedCount(int hw_id);
     int getUnsubmittedCount(int hw_id);
+    int getMaxVersion(int homework_id, int stu_id);
     
     bool exportUnsubmittedList(int hw_id, const QString& filePath);
+    bool batchRemindUnsubmitted(int hw_id);
     
-    bool downloadStudentFiles(int hw_id, int stu_id, const QString& destDir);
+    bool downloadStudentFiles(int submit_id, const QString& destDir);
     bool downloadAllStudentFiles(int hw_id, const QString& destDir);
     
 private:

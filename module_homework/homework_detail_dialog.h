@@ -2,6 +2,7 @@
 #define HOMEWORK_DETAIL_DIALOG_H
 
 #include <QDialog>
+#include <QTableWidgetItem>
 
 namespace Ui {
 class HomeworkDetailDialog;
@@ -22,11 +23,13 @@ private slots:
     void on_downloadAllBtn_clicked();
     void on_downloadAllStudentsBtn_clicked();
     void on_closeBtn_clicked();
+    void onStudentSelected(QTableWidgetItem* item);
 
 private:
     void loadHomeworkInfo();
     void loadStudentSubmitList();
     void loadFileList();
+    void loadStudentFileList();
 
     Ui::HomeworkDetailDialog *ui;
     int m_teaId;

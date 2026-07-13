@@ -7,6 +7,7 @@
 #include <QFileDialog>
 #include <QDesktopServices>
 #include <QUrl>
+#include <QHeaderView>
 
 HomeworkDetailDialog::HomeworkDetailDialog(QWidget *parent) :
     QDialog(parent),
@@ -20,6 +21,9 @@ HomeworkDetailDialog::HomeworkDetailDialog(QWidget *parent) :
     ui->studentTable->setHorizontalHeaderLabels(headers);
     ui->studentTable->setSelectionBehavior(QAbstractItemView::SelectRows);
     ui->studentTable->setEditTriggers(QAbstractItemView::NoEditTriggers);
+    ui->studentTable->horizontalHeader()->setStretchLastSection(true);
+
+    connect(ui->studentTable, &QTableWidget::itemClicked, this, &HomeworkDetailDialog::onStudentSelected);
 }
 
 HomeworkDetailDialog::~HomeworkDetailDialog() {
@@ -46,7 +50,7 @@ void HomeworkDetailDialog::loadHomeworkInfo() {
     ui->contentEdit->setPlainText(hw.hw_content);
     ui->deadlineLabel->setText(QString("截止时间：%1").arg(hw.deadline));
     ui->allowLateLabel->setText(QString("允许迟交：%1").arg(hw.allow_late == 1 ? "是" : "否"));
-    ui->gradeModeLabel->setText(QString("批改模式：%1").arg(hw.grade_mode == 0 ? "手动批改" : "系统归档"));
+    ui->gradeModeLabel->setText(QString("批改模式：%1").arg(hw.correct_type == 0 ? "手动批改" : "系统归档"));
 
     int submitCount = service.getSubmitCount(m_hwId);
     int correctedCount = service.getCorrectedCount(m_hwId);
@@ -55,48 +59,68 @@ void HomeworkDetailDialog::loadHomeworkInfo() {
     ui->submitCountLabel->setText(QString("已提交：%1人").arg(submitCount));
     ui->correctedCountLabel->setText(QString("已批改：%1人").arg(correctedCount));
     ui->unsubmittedCountLabel->setText(QString("未提交：%1人").arg(unsubmittedCount));
+
+    QList<HomeworkFileInfo> files = service.getHomeworkFiles(m_hwId);
+    ui->fileList->clear();
+    for (const HomeworkFileInfo& file : files) {
+        if (file.is_correction == 0) {
+            ui->fileList->addItem(file.file_name);
+        }
+    }
 }
 
 void HomeworkDetailDialog::loadStudentSubmitList() {
     ui->studentTable->setRowCount(0);
     HomeworkManagerService service;
-    QList<HomeworkInfo> list = service.getStudentSubmitStatus(m_hwId);
+    QList<HomeworkSubmitInfo> list = service.getStudentSubmitStatus(m_hwId);
 
     DaoUser daoUser;
-    for (const HomeworkInfo& hw : list) {
-        if (hw.stu_id == 0) continue;
-
+    for (const HomeworkSubmitInfo& submit : list) {
         int row = ui->studentTable->rowCount();
         ui->studentTable->insertRow(row);
 
-        UserInfo stu = daoUser.queryUserInfo(hw.stu_id);
+        UserInfo stu = daoUser.queryUserInfo(submit.stu_id);
 
-        ui->studentTable->setItem(row, 0, new QTableWidgetItem(QString::number(hw.stu_id)));
+        ui->studentTable->setItem(row, 0, new QTableWidgetItem(QString::number(submit.stu_id)));
         ui->studentTable->setItem(row, 1, new QTableWidgetItem(stu.real_name));
-        ui->studentTable->setItem(row, 2, new QTableWidgetItem(hw.submit_time));
-        ui->studentTable->setItem(row, 3, new QTableWidgetItem(hw.is_late == 1 ? "是" : "否"));
-        ui->studentTable->setItem(row, 4, new QTableWidgetItem(hw.score > 0 ? QString::number(hw.score) : "-"));
-        ui->studentTable->setItem(row, 5, new QTableWidgetItem(hw.score_level.isEmpty() ? "-" : hw.score_level));
+        ui->studentTable->setItem(row, 2, new QTableWidgetItem(submit.submit_time));
+        ui->studentTable->setItem(row, 3, new QTableWidgetItem(submit.is_late == 1 ? "<span style='color:red'>迟交</span>" : "否"));
+        ui->studentTable->setItem(row, 4, new QTableWidgetItem(submit.score > 0 ? QString::number(submit.score) : "-"));
+        ui->studentTable->setItem(row, 5, new QTableWidgetItem(submit.level.isEmpty() ? "-" : submit.level));
         
         QString statusText;
-        if (hw.score > 0) {
+        if (submit.status == 2) {
             statusText = "已批改";
+        } else if (submit.status == 1) {
+            statusText = "待批改";
         } else {
-            statusText = hw.submit_time.isEmpty() ? "未提交" : "待批改";
+            statusText = "未提交";
         }
         ui->studentTable->setItem(row, 6, new QTableWidgetItem(statusText));
     }
 }
 
-void HomeworkDetailDialog::loadFileList() {
+void HomeworkDetailDialog::onStudentSelected(QTableWidgetItem* item) {
+    int row = item->row();
+    m_currentStuId = ui->studentTable->item(row, 0)->text().toInt();
+    loadStudentFileList();
+}
+
+void HomeworkDetailDialog::loadStudentFileList() {
     ui->fileList->clear();
-    if (m_currentStuId == 0) return;
+    if (m_currentStuId == 0) {
+        loadHomeworkInfo();
+        return;
+    }
 
     HomeworkManagerService service;
-    QList<HomeworkFileInfo> files = service.getStudentSubmitFiles(m_hwId, m_currentStuId);
-
-    for (const HomeworkFileInfo& file : files) {
-        ui->fileList->addItem(file.file_name);
+    QList<HomeworkSubmitInfo> submits = service.getSubmissionsByHomeworkAndStudent(m_hwId, m_currentStuId);
+    
+    for (const HomeworkSubmitInfo& submit : submits) {
+        QList<HomeworkFileInfo> files = service.getSubmitFiles(submit.submit_id);
+        for (const HomeworkFileInfo& file : files) {
+            ui->fileList->addItem(QString("[版本%1] %2").arg(submit.version).arg(file.file_name));
+        }
     }
 }
 
@@ -110,12 +134,15 @@ void HomeworkDetailDialog::on_viewFileBtn_clicked() {
     QString fileName = item->text();
     
     HomeworkManagerService service;
-    QList<HomeworkFileInfo> files = service.getStudentSubmitFiles(m_hwId, m_currentStuId);
+    QList<HomeworkSubmitInfo> submits = service.getSubmissionsByHomeworkAndStudent(m_hwId, m_currentStuId);
     
-    for (const HomeworkFileInfo& file : files) {
-        if (file.file_name == fileName) {
-            QDesktopServices::openUrl(QUrl::fromLocalFile(file.file_path));
-            return;
+    for (const HomeworkSubmitInfo& submit : submits) {
+        QList<HomeworkFileInfo> files = service.getSubmitFiles(submit.submit_id);
+        for (const HomeworkFileInfo& file : files) {
+            if (fileName.contains(file.file_name)) {
+                QDesktopServices::openUrl(QUrl::fromLocalFile(file.file_path));
+                return;
+            }
         }
     }
 
@@ -132,16 +159,19 @@ void HomeworkDetailDialog::on_downloadBtn_clicked() {
     QString fileName = item->text();
     
     HomeworkManagerService service;
-    QList<HomeworkFileInfo> files = service.getStudentSubmitFiles(m_hwId, m_currentStuId);
+    QList<HomeworkSubmitInfo> submits = service.getSubmissionsByHomeworkAndStudent(m_hwId, m_currentStuId);
     
-    for (const HomeworkFileInfo& file : files) {
-        if (file.file_name == fileName) {
-            QString destPath = QFileDialog::getSaveFileName(this, "保存文件", fileName);
-            if (!destPath.isEmpty()) {
-                QFile::copy(file.file_path, destPath);
-                QMessageBox::information(this, "成功", "文件下载成功");
+    for (const HomeworkSubmitInfo& submit : submits) {
+        QList<HomeworkFileInfo> files = service.getSubmitFiles(submit.submit_id);
+        for (const HomeworkFileInfo& file : files) {
+            if (fileName.contains(file.file_name)) {
+                QString destPath = QFileDialog::getSaveFileName(this, "保存文件", file.file_name);
+                if (!destPath.isEmpty()) {
+                    QFile::copy(file.file_path, destPath);
+                    QMessageBox::information(this, "成功", "文件下载成功");
+                }
+                return;
             }
-            return;
         }
     }
 
@@ -158,11 +188,13 @@ void HomeworkDetailDialog::on_downloadAllBtn_clicked() {
     if (destDir.isEmpty()) return;
 
     HomeworkManagerService service;
-    if (service.downloadStudentFiles(m_hwId, m_currentStuId, destDir)) {
-        QMessageBox::information(this, "成功", QString("文件已下载至：%1").arg(destDir));
-    } else {
-        QMessageBox::warning(this, "失败", "下载失败");
+    QList<HomeworkSubmitInfo> submits = service.getSubmissionsByHomeworkAndStudent(m_hwId, m_currentStuId);
+    
+    for (const HomeworkSubmitInfo& submit : submits) {
+        service.downloadStudentFiles(submit.submit_id, destDir);
     }
+    
+    QMessageBox::information(this, "成功", QString("文件已下载至：%1").arg(destDir));
 }
 
 void HomeworkDetailDialog::on_downloadAllStudentsBtn_clicked() {

@@ -808,6 +808,54 @@ module_homework/homework_view_dialog.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_view_dialog.cpp.s
 .PHONY : module_homework/homework_view_dialog.cpp.s
 
+module_homework/student_homework_detail_dialog.obj: module_homework/student_homework_detail_dialog.cpp.obj
+.PHONY : module_homework/student_homework_detail_dialog.obj
+
+# target to build an object file
+module_homework/student_homework_detail_dialog.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_homework/student_homework_detail_dialog.cpp.obj
+.PHONY : module_homework/student_homework_detail_dialog.cpp.obj
+
+module_homework/student_homework_detail_dialog.i: module_homework/student_homework_detail_dialog.cpp.i
+.PHONY : module_homework/student_homework_detail_dialog.i
+
+# target to preprocess a source file
+module_homework/student_homework_detail_dialog.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_homework/student_homework_detail_dialog.cpp.i
+.PHONY : module_homework/student_homework_detail_dialog.cpp.i
+
+module_homework/student_homework_detail_dialog.s: module_homework/student_homework_detail_dialog.cpp.s
+.PHONY : module_homework/student_homework_detail_dialog.s
+
+# target to generate assembly for a file
+module_homework/student_homework_detail_dialog.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_homework/student_homework_detail_dialog.cpp.s
+.PHONY : module_homework/student_homework_detail_dialog.cpp.s
+
+module_homework/student_homework_overview_dialog.obj: module_homework/student_homework_overview_dialog.cpp.obj
+.PHONY : module_homework/student_homework_overview_dialog.obj
+
+# target to build an object file
+module_homework/student_homework_overview_dialog.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_homework/student_homework_overview_dialog.cpp.obj
+.PHONY : module_homework/student_homework_overview_dialog.cpp.obj
+
+module_homework/student_homework_overview_dialog.i: module_homework/student_homework_overview_dialog.cpp.i
+.PHONY : module_homework/student_homework_overview_dialog.i
+
+# target to preprocess a source file
+module_homework/student_homework_overview_dialog.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_homework/student_homework_overview_dialog.cpp.i
+.PHONY : module_homework/student_homework_overview_dialog.cpp.i
+
+module_homework/student_homework_overview_dialog.s: module_homework/student_homework_overview_dialog.cpp.s
+.PHONY : module_homework/student_homework_overview_dialog.s
+
+# target to generate assembly for a file
+module_homework/student_homework_overview_dialog.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_homework/student_homework_overview_dialog.cpp.s
+.PHONY : module_homework/student_homework_overview_dialog.cpp.s
+
 module_interact_qml/interact_dialog.obj: module_interact_qml/interact_dialog.cpp.obj
 .PHONY : module_interact_qml/interact_dialog.obj
 
@@ -1041,6 +1089,12 @@ help:
 	@echo ... module_homework/homework_view_dialog.obj
 	@echo ... module_homework/homework_view_dialog.i
 	@echo ... module_homework/homework_view_dialog.s
+	@echo ... module_homework/student_homework_detail_dialog.obj
+	@echo ... module_homework/student_homework_detail_dialog.i
+	@echo ... module_homework/student_homework_detail_dialog.s
+	@echo ... module_homework/student_homework_overview_dialog.obj
+	@echo ... module_homework/student_homework_overview_dialog.i
+	@echo ... module_homework/student_homework_overview_dialog.s
 	@echo ... module_interact_qml/interact_dialog.obj
 	@echo ... module_interact_qml/interact_dialog.i
 	@echo ... module_interact_qml/interact_dialog.s

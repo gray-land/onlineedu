@@ -7,6 +7,8 @@ file(REMOVE_RECURSE
   "OnlineEduPlatform_autogen/include/module_homework/ui_homework_manage_dialog.h"
   "OnlineEduPlatform_autogen/include/module_homework/ui_homework_submit_dialog.h"
   "OnlineEduPlatform_autogen/include/module_homework/ui_homework_view_dialog.h"
+  "OnlineEduPlatform_autogen/include/module_homework/ui_student_homework_detail_dialog.h"
+  "OnlineEduPlatform_autogen/include/module_homework/ui_student_homework_overview_dialog.h"
   "OnlineEduPlatform_autogen/include/module_interact_qml/ui_interact_dialog.h"
   "OnlineEduPlatform_autogen/include/module_login/ui_login_window.h"
   "OnlineEduPlatform_autogen/include/module_main_window/ui_live_stream_dialog.h"

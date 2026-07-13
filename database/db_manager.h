@@ -23,7 +23,6 @@ public:
     static bool execSQL(const QString& sql);
     static QSqlQuery execSQLWithResult(const QString& sql);
     static QVariant getLastInsertId();
-    static bool executeUpdateLog();
 
 private:
     DbManager();
@@ -32,6 +31,7 @@ private:
     DbManager& operator=(const DbManager&) = delete;
 
     bool m_connected;
+    void checkAndFixTables();
 };
 
 #endif // DB_MANAGER_H

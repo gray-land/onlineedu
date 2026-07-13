@@ -1,4 +1,5 @@
 #include "db_task.h"
+#include <QVariant>
 
 DbTask::DbTask(TaskType type) : type_(type) {}
 
@@ -94,7 +95,7 @@ void DbTask::run() {
     }
     case TaskType::QueryHomeworkList: {
         DaoHomework dao;
-        auto homeworks = dao.queryHomeworkByStudent(user_id_);
+        auto homeworks = dao.queryStudentAvailableHomework(user_id_);
         if (homework_list_cb_) homework_list_cb_(true, homeworks);
         break;
     }
@@ -109,13 +110,14 @@ void DbTask::run() {
         break;
     }
     case TaskType::SubmitHomework: {
-        DaoHomework dao;
-        bool success = dao.submitHomework(homework_info_);
+        DaoHomeworkSubmit dao;
+        QVariant result = dao.submitHomework(submit_info_);
+        bool success = result.isValid() && result.toInt() > 0;
         if (bool_cb_) bool_cb_(success);
         break;
     }
     case TaskType::CorrectHomework: {
-        DaoHomework dao;
+        DaoHomeworkSubmit dao;
         bool success = dao.gradeHomework(homework_id_, score_, comment_);
         if (bool_cb_) bool_cb_(success);
         break;
@@ -239,9 +241,9 @@ TaskPtr DbTask::createQueryHomeworkByIdTask(int homework_id, const HomeworkInfoC
     return task;
 }
 
-TaskPtr DbTask::createSubmitHomeworkTask(const HomeworkInfo& homework, const BoolCallback& cb) {
+TaskPtr DbTask::createSubmitHomeworkTask(const HomeworkSubmitInfo& submit, const BoolCallback& cb) {
     auto task = std::make_unique<DbTask>(TaskType::SubmitHomework);
-    task->homework_info_ = homework;
+    task->submit_info_ = submit;
     task->bool_cb_ = cb;
     return task;
 }

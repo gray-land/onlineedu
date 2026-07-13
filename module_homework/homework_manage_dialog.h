@@ -17,6 +17,7 @@ public:
 
 private slots:
     void on_createBtn_clicked();
+    void on_publishBtn_clicked();
     void on_editBtn_clicked();
     void on_addFileBtn_clicked();
     void on_withdrawBtn_clicked();

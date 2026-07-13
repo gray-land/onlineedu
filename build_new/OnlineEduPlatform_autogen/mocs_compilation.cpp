@@ -9,6 +9,8 @@
 #include "7FPLGM2OW3/moc_homework_manage_dialog.cpp"
 #include "7FPLGM2OW3/moc_homework_submit_dialog.cpp"
 #include "7FPLGM2OW3/moc_homework_view_dialog.cpp"
+#include "7FPLGM2OW3/moc_student_homework_detail_dialog.cpp"
+#include "7FPLGM2OW3/moc_student_homework_overview_dialog.cpp"
 #include "U3KEZPAGAP/moc_interact_dialog.cpp"
 #include "U3KEZPAGAP/moc_qml_engine_wrap.cpp"
 #include "3KXCMP2CNS/moc_login_window.cpp"

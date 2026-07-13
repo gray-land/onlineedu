@@ -3,10 +3,13 @@
 #include "course_service.h"
 #include "course_create_dialog.h"
 #include "dao_course.h"
+#include "dao_homework.h"
+#include "db_manager.h"
 #include "homework_submit_dialog.h"
 #include "homework_correct_dialog.h"
 #include "homework_view_dialog.h"
 #include "homework_manage_dialog.h"
+#include "student_homework_overview_dialog.h"
 #include "interact_dialog.h"
 #include "tcp_server.h"
 #include "live_stream_dialog.h"
@@ -18,7 +21,8 @@
 MainWindow::MainWindow(QWidget *parent) :
     QMainWindow(parent),
     ui(new Ui::MainWindow),
-    m_tcpServer(nullptr) {
+    m_tcpServer(nullptr),
+    m_notificationTimer(nullptr) {
     ui->setupUi(this);
     setupTable();
 
@@ -28,6 +32,9 @@ MainWindow::MainWindow(QWidget *parent) :
     } else {
         qDebug() << "[MainWindow] TCP server failed to start";
     }
+
+    m_notificationTimer = new QTimer(this);
+    connect(m_notificationTimer, &QTimer::timeout, this, &MainWindow::checkNewCorrections);
 }
 
 MainWindow::~MainWindow() {
@@ -47,6 +54,14 @@ void MainWindow::setUserInfo(const UserInfo& user) {
     ui->welcomeLabel->setText(QString("欢迎, %1 (%2)").arg(user.real_name).arg(roleText));
     updateButtonsVisibility();
     loadCourses();
+
+    if (m_user.role == UserRole::Student) {
+        m_lastCheckTime = QDateTime::currentDateTime();
+        m_notificationTimer->start(60000);
+        checkNewCorrections();
+    } else {
+        m_notificationTimer->stop();
+    }
 }
 
 void MainWindow::setupTable() {
@@ -73,7 +88,6 @@ void MainWindow::updateButtonsVisibility() {
     ui->rejectBtn->setVisible(isAdmin);
 
     ui->studentLabel->setVisible(isStudent);
-    ui->submitHomeworkBtn->setVisible(isStudent);
     ui->viewHomeworkBtn->setVisible(isStudent);
 
     ui->interactBtn->setVisible(true);
@@ -224,12 +238,6 @@ void MainWindow::on_refreshBtn_clicked() {
     loadCourses();
 }
 
-void MainWindow::on_submitHomeworkBtn_clicked() {
-    HomeworkSubmitDialog dialog(this);
-    dialog.setStudentId(m_user.user_id);
-    dialog.exec();
-}
-
 void MainWindow::on_correctHomeworkBtn_clicked() {
     HomeworkCorrectDialog dialog(this);
     dialog.setTeacherId(m_user.user_id);
@@ -243,7 +251,7 @@ void MainWindow::on_manageHomeworkBtn_clicked() {
 }
 
 void MainWindow::on_viewHomeworkBtn_clicked() {
-    HomeworkViewDialog dialog(this);
+    StudentHomeworkOverviewDialog dialog(this);
     dialog.setStudentId(m_user.user_id);
     dialog.exec();
 }
@@ -300,4 +308,51 @@ void MainWindow::openLiveStreamDialog(LiveStreamDialog::StreamMode mode,
                                       const QString &source, int teacherId) {
     LiveStreamDialog dialog(m_user.role, mode, teacherId, source, this);
     dialog.exec();
+}
+
+void MainWindow::checkNewCorrections() {
+    if (m_user.role != UserRole::Student) {
+        return;
+    }
+
+    int pendingCount = 0;
+    QString pendingSql = QString("SELECT COUNT(*) FROM t_homework h "
+                                 "JOIN t_course c ON h.course_id = c.course_id "
+                                 "JOIN t_student_course sc ON c.course_id = sc.course_id AND sc.stu_id = %1 "
+                                 "LEFT JOIN t_homework_submit s ON h.hw_id = s.homework_id AND s.stu_id = %1 "
+                                 "WHERE h.is_cancel = 0 AND s.submit_id IS NULL")
+                            .arg(m_user.user_id);
+    QSqlQuery pendingQuery = DbManager::execSQLWithResult(pendingSql);
+    if (pendingQuery.next()) {
+        pendingCount = pendingQuery.value(0).toInt();
+    }
+    pendingQuery.finish();
+
+    int correctedCount = 0;
+    QString correctedSql = QString("SELECT COUNT(*) FROM t_homework_submit s "
+                                   "WHERE s.stu_id = %1 AND s.status = 2 "
+                                   "AND s.correct_time > '%2'")
+                              .arg(m_user.user_id)
+                              .arg(m_lastCheckTime.toString("yyyy-MM-dd HH:mm:ss"));
+    QSqlQuery correctedQuery = DbManager::execSQLWithResult(correctedSql);
+    if (correctedQuery.next()) {
+        correctedCount = correctedQuery.value(0).toInt();
+    }
+    correctedQuery.finish();
+
+    showNotificationBadge(pendingCount > 0 || correctedCount > 0);
+    if (correctedCount > 0) {
+        m_lastCheckTime = QDateTime::currentDateTime();
+    }
+}
+
+void MainWindow::showNotificationBadge(bool hasNew) {
+    if (hasNew) {
+        ui->viewHomeworkBtn->setStyleSheet(
+            "QPushButton { background-color: #4CAF50; color: white; font-weight: bold; }"
+            "QPushButton::after { content: ' ●'; color: red; font-size: 16px; }"
+        );
+    } else {
+        ui->viewHomeworkBtn->setStyleSheet("");
+    }
 }

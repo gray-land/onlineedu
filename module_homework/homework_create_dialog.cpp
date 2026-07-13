@@ -73,7 +73,7 @@ void HomeworkCreateDialog::loadHomeworkData() {
     ui->allowLateCheck->setChecked(hw.allow_late == 1);
     
     for (int i = 0; i < ui->gradeModeCombo->count(); ++i) {
-        if (ui->gradeModeCombo->itemData(i).toInt() == hw.grade_mode) {
+        if (ui->gradeModeCombo->itemData(i).toInt() == hw.correct_type) {
             ui->gradeModeCombo->setCurrentIndex(i);
             break;
         }
@@ -97,10 +97,24 @@ void HomeworkCreateDialog::on_browseBtn_clicked() {
     QStringList filePaths = QFileDialog::getOpenFileNames(this, "选择附件文件", "",
         "所有文件 (*.*);;Word文档 (*.doc *.docx);;图片 (*.jpg *.jpeg *.png);;PDF文件 (*.pdf);;压缩包 (*.zip *.rar)");
     
+    QStringList allowedExtensions = {"doc", "docx", "jpg", "jpeg", "png", "pdf", "zip", "rar"};
+    
     for (const QString& filePath : filePaths) {
+        QFileInfo fileInfo(filePath);
+        QString ext = fileInfo.suffix().toLower();
+        
+        if (!allowedExtensions.contains(ext)) {
+            QMessageBox::warning(this, "提示", QString("文件格式不支持：%1，仅支持Word/PNG/JPG/PDF/ZIP/RAR").arg(fileInfo.fileName()));
+            continue;
+        }
+        
+        if (fileInfo.size() > 50 * 1024 * 1024) {
+            QMessageBox::warning(this, "提示", QString("文件大小超过50MB限制：%1").arg(fileInfo.fileName()));
+            continue;
+        }
+        
         if (!m_selectedFiles.contains(filePath)) {
             m_selectedFiles.append(filePath);
-            QFileInfo fileInfo(filePath);
             ui->fileList->addItem(fileInfo.fileName());
         }
     }
@@ -126,7 +140,7 @@ void HomeworkCreateDialog::on_submitBtn_clicked() {
     QString content = ui->contentEdit->toPlainText().trimmed();
     QString deadline = ui->deadlineDateTime->dateTime().toString("yyyy-MM-dd HH:mm:ss");
     bool allowLate = ui->allowLateCheck->isChecked();
-    int gradeMode = ui->gradeModeCombo->currentData().toInt();
+    int correctType = ui->gradeModeCombo->currentData().toInt();
     int courseId = ui->courseCombo->currentData().toInt();
 
     if (title.isEmpty()) {
@@ -138,7 +152,7 @@ void HomeworkCreateDialog::on_submitBtn_clicked() {
     bool success = false;
 
     if (m_isEditMode) {
-        success = service.updateHomework(m_hwId, title, content, deadline, allowLate);
+        success = service.updateHomework(m_hwId, title, content, deadline, allowLate, correctType);
         if (success) {
             if (!m_selectedFiles.isEmpty()) {
                 service.addHomeworkFiles(m_hwId, m_selectedFiles, m_teaId);
@@ -146,7 +160,7 @@ void HomeworkCreateDialog::on_submitBtn_clicked() {
             QMessageBox::information(this, "成功", "作业修改成功");
         }
     } else {
-        QVariant result = service.createHomework(courseId, m_teaId, title, content, deadline, allowLate, gradeMode);
+        QVariant result = service.createHomework(courseId, m_teaId, title, content, deadline, allowLate, correctType);
         if (result.isValid() && result.toInt() > 0) {
             success = true;
             int newHwId = result.toInt();
@@ -179,7 +193,7 @@ void HomeworkCreateDialog::on_publishBtn_clicked() {
     QString content = ui->contentEdit->toPlainText().trimmed();
     QString deadline = ui->deadlineDateTime->dateTime().toString("yyyy-MM-dd HH:mm:ss");
     bool allowLate = ui->allowLateCheck->isChecked();
-    int gradeMode = ui->gradeModeCombo->currentData().toInt();
+    int correctType = ui->gradeModeCombo->currentData().toInt();
     int courseId = ui->courseCombo->currentData().toInt();
 
     if (title.isEmpty()) {
@@ -188,15 +202,14 @@ void HomeworkCreateDialog::on_publishBtn_clicked() {
     }
 
     HomeworkManagerService service;
-    QVariant result = service.createHomework(courseId, m_teaId, title, content, deadline, allowLate, gradeMode);
+    QVariant result = service.createHomework(courseId, m_teaId, title, content, deadline, allowLate, correctType);
     
     if (result.isValid() && result.toInt() > 0) {
         int newHwId = result.toInt();
         if (!m_selectedFiles.isEmpty()) {
             service.addHomeworkFiles(newHwId, m_selectedFiles, m_teaId);
         }
-        service.publishHomework(newHwId);
-        QMessageBox::information(this, "成功", "作业创建并发布成功");
+        QMessageBox::information(this, "成功", "作业创建成功");
         accept();
     } else {
         QMessageBox::warning(this, "失败", "操作失败");
