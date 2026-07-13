@@ -38,6 +38,8 @@ add_executable(OnlineEduPlatform
     database/dao_operation_log.cpp
     database/dao_record_file.cpp
     database/dao_live_stream.cpp
+    database/dao_sensitive_word.cpp
+    database/dao_admin.cpp
     module_login/login_verify.cpp
     module_login/login_window.cpp
     module_course_mgr/course_service.cpp
@@ -63,6 +65,8 @@ add_executable(OnlineEduPlatform
     module_student_ui/student_mainwindow.cpp
     module_student_ui/student_biz_logic.cpp
     module_student_ui/live_session_dialog.cpp
+    module_admin/admin_service.cpp
+    module_admin/admin_dialog.cpp
 )
 
 target_link_libraries(OnlineEduPlatform PRIVATE
@@ -92,6 +96,7 @@ target_include_directories(OnlineEduPlatform PRIVATE
     ${CMAKE_CURRENT_SOURCE_DIR}/thread_pool
     ${CMAKE_CURRENT_SOURCE_DIR}/media_stream
     ${CMAKE_CURRENT_SOURCE_DIR}/module_student_ui
+    ${CMAKE_CURRENT_SOURCE_DIR}/module_admin
 )
 
 if(DEFINED MYSQL_DIR AND NOT MYSQL_DIR STREQUAL "")

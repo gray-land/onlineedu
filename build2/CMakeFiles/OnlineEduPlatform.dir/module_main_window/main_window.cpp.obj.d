@@ -579,10 +579,16 @@ CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QStringList \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QByteArray \
  D:/Qt/QT4.0/module_network/net_const.h \
+ D:/Qt/QT4.0/module_admin/admin_dialog.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QTableWidgetItem \
+ D:/Qt/QT4.0/module_admin/admin_service.h D:/Qt/QT4.0/database/dao_user.h \
+ D:/Qt/QT4.0/database/dao_danmu.h \
+ D:/Qt/QT4.0/database/dao_sensitive_word.h \
+ D:/Qt/QT4.0/database/dao_admin.h D:/Qt/QT4.0/database/dao_live_stream.h \
+ D:/Qt/QT4.0/database/dao_record_file.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QMessageBox \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qmessagebox.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialogbuttonbox.h \
- D:/Qt/6.11.1/mingw_64/include/QtWidgets/QTableWidgetItem \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QPushButton \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QFileDialog \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qfiledialog.h \

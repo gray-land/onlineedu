@@ -434,16 +434,10 @@ CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.
  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaFormat \
  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediaformat.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QtGlobal \
- D:\Qt\QT4.0\build2\OnlineEduPlatform_autogen\OBSDIKARC4/moc_course_create_dialog.cpp \
- D:/Qt/QT4.0/module_course_mgr/course_create_dialog.h \
+ D:\Qt\QT4.0\build2\OnlineEduPlatform_autogen\P53Z2SRVOV/moc_admin_dialog.cpp \
+ D:/Qt/QT4.0/module_admin/admin_dialog.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QDialog \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialog.h \
- D:\Qt\QT4.0\build2\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_homework_correct_dialog.cpp \
- D:/Qt/QT4.0/module_homework/homework_correct_dialog.h \
- D:\Qt\QT4.0\build2\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_homework_create_dialog.cpp \
- D:/Qt/QT4.0/module_homework/homework_create_dialog.h \
- D:\Qt\QT4.0\build2\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_homework_detail_dialog.cpp \
- D:/Qt/QT4.0/module_homework/homework_detail_dialog.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QTableWidgetItem \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtablewidget.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtableview.h \
@@ -464,6 +458,29 @@ CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtabbar.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtabwidget.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qrubberband.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QTimer \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qtimer.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qbasictimer.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qabstracteventdispatcher.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qeventloop.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qdeadlinetimer.h \
+ D:/Qt/QT4.0/base_tool/global_def.h \
+ D:/Qt/QT4.0/module_admin/admin_service.h D:/Qt/QT4.0/database/dao_user.h \
+ D:/Qt/QT4.0/database/dao_course.h D:/Qt/QT4.0/database/dao_danmu.h \
+ D:/Qt/QT4.0/database/dao_sensitive_word.h \
+ D:/Qt/QT4.0/database/dao_admin.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QVariant \
+ D:/Qt/QT4.0/database/dao_live_stream.h \
+ D:/Qt/QT4.0/database/dao_record_file.h \
+ D:/Qt/QT4.0/database/dao_homework.h \
+ D:\Qt\QT4.0\build2\OnlineEduPlatform_autogen\OBSDIKARC4/moc_course_create_dialog.cpp \
+ D:/Qt/QT4.0/module_course_mgr/course_create_dialog.h \
+ D:\Qt\QT4.0\build2\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_homework_correct_dialog.cpp \
+ D:/Qt/QT4.0/module_homework/homework_correct_dialog.h \
+ D:\Qt\QT4.0\build2\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_homework_create_dialog.cpp \
+ D:/Qt/QT4.0/module_homework/homework_create_dialog.h \
+ D:\Qt\QT4.0\build2\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_homework_detail_dialog.cpp \
+ D:/Qt/QT4.0/module_homework/homework_detail_dialog.h \
  D:\Qt\QT4.0\build2\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_homework_manage_dialog.cpp \
  D:/Qt/QT4.0/module_homework/homework_manage_dialog.h \
  D:\Qt\QT4.0\build2\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_homework_submit_dialog.cpp \
@@ -472,16 +489,9 @@ CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.
  D:/Qt/QT4.0/module_homework/homework_view_dialog.h \
  D:\Qt\QT4.0\build2\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_student_homework_detail_dialog.cpp \
  D:/Qt/QT4.0/module_homework/student_homework_detail_dialog.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/QTimer \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qtimer.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qbasictimer.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qabstracteventdispatcher.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qeventloop.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qdeadlinetimer.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QListWidgetItem \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlistwidget.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlistview.h \
- D:/Qt/QT4.0/base_tool/global_def.h \
  D:\Qt\QT4.0\build2\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_student_homework_overview_dialog.cpp \
  D:/Qt/QT4.0/module_homework/student_homework_overview_dialog.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QDateTime \

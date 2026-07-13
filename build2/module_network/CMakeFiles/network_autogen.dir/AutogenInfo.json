@@ -57,6 +57,7 @@
 	[
 		"D:/Qt/QT4.0/build2/module_network",
 		"D:/Qt/QT4.0/module_network",
+		"D:/Qt/QT4.0/database",
 		"D:/Qt/6.11.1/mingw_64/include/QtCore",
 		"D:/Qt/6.11.1/mingw_64/include",
 		"D:/Qt/6.11.1/mingw_64/mkspecs/win32-g++",

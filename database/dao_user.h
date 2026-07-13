@@ -3,6 +3,7 @@
 
 #include "global_def.h"
 #include <QString>
+#include <QList>
 
 class DaoUser {
 public:
@@ -12,6 +13,15 @@ public:
                       UserRole role);
     UserInfo queryUserInfo(int user_id);
     UserInfo queryUserInfoByUsername(const QString& username);
+
+    // Admin: user management
+    QList<UserInfo> queryAllUsers();
+    QList<UserInfo> queryUsersByRole(UserRole role);
+    bool updateUserStatus(int user_id, int status);
+    bool resetPassword(int user_id, const QString& newPassword);
+    bool deleteUser(int user_id);
+    int countUsersByRole(UserRole role);
+    int countAllUsers();
 };
 
 #endif // DAO_USER_H

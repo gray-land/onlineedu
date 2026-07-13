@@ -328,6 +328,30 @@ base_tool/msg_encode.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/base_tool/msg_encode.cpp.s
 .PHONY : base_tool/msg_encode.cpp.s
 
+database/dao_admin.obj: database/dao_admin.cpp.obj
+.PHONY : database/dao_admin.obj
+
+# target to build an object file
+database/dao_admin.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/database/dao_admin.cpp.obj
+.PHONY : database/dao_admin.cpp.obj
+
+database/dao_admin.i: database/dao_admin.cpp.i
+.PHONY : database/dao_admin.i
+
+# target to preprocess a source file
+database/dao_admin.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/database/dao_admin.cpp.i
+.PHONY : database/dao_admin.cpp.i
+
+database/dao_admin.s: database/dao_admin.cpp.s
+.PHONY : database/dao_admin.s
+
+# target to generate assembly for a file
+database/dao_admin.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/database/dao_admin.cpp.s
+.PHONY : database/dao_admin.cpp.s
+
 database/dao_course.obj: database/dao_course.cpp.obj
 .PHONY : database/dao_course.obj
 
@@ -472,6 +496,30 @@ database/dao_record_file.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/database/dao_record_file.cpp.s
 .PHONY : database/dao_record_file.cpp.s
 
+database/dao_sensitive_word.obj: database/dao_sensitive_word.cpp.obj
+.PHONY : database/dao_sensitive_word.obj
+
+# target to build an object file
+database/dao_sensitive_word.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/database/dao_sensitive_word.cpp.obj
+.PHONY : database/dao_sensitive_word.cpp.obj
+
+database/dao_sensitive_word.i: database/dao_sensitive_word.cpp.i
+.PHONY : database/dao_sensitive_word.i
+
+# target to preprocess a source file
+database/dao_sensitive_word.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/database/dao_sensitive_word.cpp.i
+.PHONY : database/dao_sensitive_word.cpp.i
+
+database/dao_sensitive_word.s: database/dao_sensitive_word.cpp.s
+.PHONY : database/dao_sensitive_word.s
+
+# target to generate assembly for a file
+database/dao_sensitive_word.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/database/dao_sensitive_word.cpp.s
+.PHONY : database/dao_sensitive_word.cpp.s
+
 database/dao_user.obj: database/dao_user.cpp.obj
 .PHONY : database/dao_user.obj
 
@@ -615,6 +663,54 @@ media_stream/stream_recorder.s: media_stream/stream_recorder.cpp.s
 media_stream/stream_recorder.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_recorder.cpp.s
 .PHONY : media_stream/stream_recorder.cpp.s
+
+module_admin/admin_dialog.obj: module_admin/admin_dialog.cpp.obj
+.PHONY : module_admin/admin_dialog.obj
+
+# target to build an object file
+module_admin/admin_dialog.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_admin/admin_dialog.cpp.obj
+.PHONY : module_admin/admin_dialog.cpp.obj
+
+module_admin/admin_dialog.i: module_admin/admin_dialog.cpp.i
+.PHONY : module_admin/admin_dialog.i
+
+# target to preprocess a source file
+module_admin/admin_dialog.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_admin/admin_dialog.cpp.i
+.PHONY : module_admin/admin_dialog.cpp.i
+
+module_admin/admin_dialog.s: module_admin/admin_dialog.cpp.s
+.PHONY : module_admin/admin_dialog.s
+
+# target to generate assembly for a file
+module_admin/admin_dialog.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_admin/admin_dialog.cpp.s
+.PHONY : module_admin/admin_dialog.cpp.s
+
+module_admin/admin_service.obj: module_admin/admin_service.cpp.obj
+.PHONY : module_admin/admin_service.obj
+
+# target to build an object file
+module_admin/admin_service.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_admin/admin_service.cpp.obj
+.PHONY : module_admin/admin_service.cpp.obj
+
+module_admin/admin_service.i: module_admin/admin_service.cpp.i
+.PHONY : module_admin/admin_service.i
+
+# target to preprocess a source file
+module_admin/admin_service.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_admin/admin_service.cpp.i
+.PHONY : module_admin/admin_service.cpp.i
+
+module_admin/admin_service.s: module_admin/admin_service.cpp.s
+.PHONY : module_admin/admin_service.s
+
+# target to generate assembly for a file
+module_admin/admin_service.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_admin/admin_service.cpp.s
+.PHONY : module_admin/admin_service.cpp.s
 
 module_course_mgr/course_create_dialog.obj: module_course_mgr/course_create_dialog.cpp.obj
 .PHONY : module_course_mgr/course_create_dialog.obj
@@ -1149,6 +1245,9 @@ help:
 	@echo ... base_tool/msg_encode.obj
 	@echo ... base_tool/msg_encode.i
 	@echo ... base_tool/msg_encode.s
+	@echo ... database/dao_admin.obj
+	@echo ... database/dao_admin.i
+	@echo ... database/dao_admin.s
 	@echo ... database/dao_course.obj
 	@echo ... database/dao_course.i
 	@echo ... database/dao_course.s
@@ -1167,6 +1266,9 @@ help:
 	@echo ... database/dao_record_file.obj
 	@echo ... database/dao_record_file.i
 	@echo ... database/dao_record_file.s
+	@echo ... database/dao_sensitive_word.obj
+	@echo ... database/dao_sensitive_word.i
+	@echo ... database/dao_sensitive_word.s
 	@echo ... database/dao_user.obj
 	@echo ... database/dao_user.i
 	@echo ... database/dao_user.s
@@ -1185,6 +1287,12 @@ help:
 	@echo ... media_stream/stream_recorder.obj
 	@echo ... media_stream/stream_recorder.i
 	@echo ... media_stream/stream_recorder.s
+	@echo ... module_admin/admin_dialog.obj
+	@echo ... module_admin/admin_dialog.i
+	@echo ... module_admin/admin_dialog.s
+	@echo ... module_admin/admin_service.obj
+	@echo ... module_admin/admin_service.i
+	@echo ... module_admin/admin_service.s
 	@echo ... module_course_mgr/course_create_dialog.obj
 	@echo ... module_course_mgr/course_create_dialog.i
 	@echo ... module_course_mgr/course_create_dialog.s

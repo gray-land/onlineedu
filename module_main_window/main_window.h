@@ -34,6 +34,7 @@ private slots:
     void on_interactBtn_clicked();
     void on_liveClassBtn_clicked();
     void on_watchLiveBtn_clicked();
+    void on_adminConsoleBtn_clicked();
     void onPlaybackClicked();
 
 private slots:

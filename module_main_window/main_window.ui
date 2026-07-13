@@ -150,6 +150,13 @@
             </property>
            </widget>
           </item>
+          <item>
+           <widget class="QPushButton" name="adminConsoleBtn">
+            <property name="text">
+             <string>管理控制台</string>
+            </property>
+           </widget>
+          </item>
          </layout>
         </item>
        </layout>

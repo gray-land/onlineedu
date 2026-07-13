@@ -391,4 +391,5 @@ CMakeFiles/OnlineEduPlatform.dir/module_login/login_verify.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qcursor.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qbitmap.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialogbuttonbox.h \
- D:/Qt/QT4.0/database/dao_user.h
+ D:/Qt/QT4.0/database/dao_user.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QList

@@ -53,6 +53,7 @@ template <> constexpr inline auto MainWindow::qt_create_metaobjectdata<qt_meta_t
         "on_interactBtn_clicked",
         "on_liveClassBtn_clicked",
         "on_watchLiveBtn_clicked",
+        "on_adminConsoleBtn_clicked",
         "onPlaybackClicked",
         "checkNewCorrections"
     };
@@ -82,10 +83,12 @@ template <> constexpr inline auto MainWindow::qt_create_metaobjectdata<qt_meta_t
         QtMocHelpers::SlotData<void()>(12, 2, QMC::AccessPrivate, QMetaType::Void),
         // Slot 'on_watchLiveBtn_clicked'
         QtMocHelpers::SlotData<void()>(13, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'onPlaybackClicked'
+        // Slot 'on_adminConsoleBtn_clicked'
         QtMocHelpers::SlotData<void()>(14, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'checkNewCorrections'
+        // Slot 'onPlaybackClicked'
         QtMocHelpers::SlotData<void()>(15, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'checkNewCorrections'
+        QtMocHelpers::SlotData<void()>(16, 2, QMC::AccessPrivate, QMetaType::Void),
     };
     QtMocHelpers::UintData qt_properties {
     };
@@ -121,8 +124,9 @@ void MainWindow::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, 
         case 9: _t->on_interactBtn_clicked(); break;
         case 10: _t->on_liveClassBtn_clicked(); break;
         case 11: _t->on_watchLiveBtn_clicked(); break;
-        case 12: _t->onPlaybackClicked(); break;
-        case 13: _t->checkNewCorrections(); break;
+        case 12: _t->on_adminConsoleBtn_clicked(); break;
+        case 13: _t->onPlaybackClicked(); break;
+        case 14: _t->checkNewCorrections(); break;
         default: ;
         }
     }
@@ -148,14 +152,14 @@ int MainWindow::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 14)
+        if (_id < 15)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 14;
+        _id -= 15;
     }
     if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 14)
+        if (_id < 15)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 14;
+        _id -= 15;
     }
     return _id;
 }

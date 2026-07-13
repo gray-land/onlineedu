@@ -199,6 +199,24 @@ void DbManager::checkAndFixTables() {
     }
     query.finish();
 
+    query.exec("SHOW COLUMNS FROM t_sensitive_word LIKE 'word_id'");
+    if (!query.next()) {
+        qDebug() << "[DB] Creating t_sensitive_word table";
+        query.exec("CREATE TABLE IF NOT EXISTS t_sensitive_word ("
+                   "word_id INT AUTO_INCREMENT PRIMARY KEY,"
+                   "word VARCHAR(128) NOT NULL UNIQUE,"
+                   "create_time DATETIME DEFAULT CURRENT_TIMESTAMP,"
+                   "created_by INT,"
+                   "FOREIGN KEY (created_by) REFERENCES t_user(user_id)"
+                   ") ENGINE=InnoDB DEFAULT CHARSET=utf8mb4");
+        if (query.lastError().isValid()) {
+            qWarning() << "[DB] Failed to create t_sensitive_word:" << query.lastError().text();
+        } else {
+            qDebug() << "[DB] Created t_sensitive_word table successfully";
+        }
+    }
+    query.finish();
+
     qDebug() << "[DB] Auto-enrolling students to approved courses";
     query.exec("INSERT IGNORE INTO t_student_course (stu_id, course_id) SELECT u.user_id, c.course_id FROM t_user u CROSS JOIN t_course c WHERE u.role = 0 AND c.status = 1");
     if (query.lastError().isValid()) {

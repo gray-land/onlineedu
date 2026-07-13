@@ -110,6 +110,9 @@ void LiveSessionDialog::setupUi() {
 void LiveSessionDialog::setupConnections() {
     TcpClient* client = m_bizLogic->tcpClient();
 
+    // 设置用户ID，以便服务端保存弹幕时记录发送者
+    client->setUserId(m_user.user_id);
+
     // TCP network signals
     connect(client, &TcpClient::connected,
             this, &LiveSessionDialog::onNetworkConnected);

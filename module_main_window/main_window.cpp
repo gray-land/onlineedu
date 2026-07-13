@@ -13,6 +13,7 @@
 #include "interact_dialog.h"
 #include "tcp_server.h"
 #include "live_stream_dialog.h"
+#include "admin_dialog.h"
 #include <QMessageBox>
 #include <QTableWidgetItem>
 #include <QPushButton>
@@ -70,6 +71,14 @@ void MainWindow::setupTable() {
     ui->courseTable->setHorizontalHeaderLabels(headers);
     ui->courseTable->setSelectionBehavior(QAbstractItemView::SelectRows);
     ui->courseTable->setEditTriggers(QAbstractItemView::NoEditTriggers);
+    ui->courseTable->horizontalHeader()->setStretchLastSection(true);
+    ui->courseTable->setColumnWidth(0, 80);
+    ui->courseTable->setColumnWidth(1, 180);
+    ui->courseTable->setColumnWidth(2, 80);
+    ui->courseTable->setColumnWidth(4, 80);
+    ui->courseTable->setColumnWidth(5, 60);
+    ui->courseTable->setColumnWidth(6, 70);
+    ui->courseTable->setColumnWidth(7, 100);
 }
 
 void MainWindow::updateButtonsVisibility() {
@@ -87,6 +96,7 @@ void MainWindow::updateButtonsVisibility() {
     ui->adminLabel->setVisible(isAdmin);
     ui->approveBtn->setVisible(isAdmin);
     ui->rejectBtn->setVisible(isAdmin);
+    ui->adminConsoleBtn->setVisible(isAdmin);
 
     ui->studentLabel->setVisible(isStudent);
     ui->viewHomeworkBtn->setVisible(isStudent);
@@ -344,6 +354,14 @@ void MainWindow::onPlaybackClicked() {
 void MainWindow::openLiveStreamDialog(LiveStreamDialog::StreamMode mode,
                                       const QString &source, int teacherId) {
     LiveStreamDialog dialog(m_user.role, mode, teacherId, source, this);
+    dialog.exec();
+}
+
+void MainWindow::on_adminConsoleBtn_clicked() {
+    if (m_user.role != UserRole::Admin) {
+        return;
+    }
+    AdminDialog dialog(m_user, this);
     dialog.exec();
 }
 

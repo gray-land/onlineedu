@@ -283,7 +283,7 @@ thread_pool/CMakeFiles/thread_pool.dir/db_task.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qstringbuilder.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qstringconverter.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qstringconverter_base.h \
- D:/Qt/QT4.0/database/dao_user.h D:/Qt/QT4.0/database/dao_course.h \
+ D:/Qt/QT4.0/database/dao_user.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QList \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qlist.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qhashfunctions.h \
@@ -296,7 +296,8 @@ thread_pool/CMakeFiles/thread_pool.dir/db_task.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qalgorithms.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qstringmatcher.h \
- D:/Qt/QT4.0/database/dao_homework.h D:/Qt/QT4.0/database/dao_danmu.h \
+ D:/Qt/QT4.0/database/dao_course.h D:/Qt/QT4.0/database/dao_homework.h \
+ D:/Qt/QT4.0/database/dao_danmu.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QVariant \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qvariant.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qmetatype.h \

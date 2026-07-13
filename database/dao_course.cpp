@@ -141,12 +141,53 @@ bool DaoCourse::updateCourse(const CourseInfo& course) {
 bool DaoCourse::deleteCourse(int course_id) {
     QSqlDatabase db = QSqlDatabase::database();
     if (!db.isOpen()) return false;
+
+    db.transaction();
     QSqlQuery query(db);
+
+    // Delete child records first to satisfy FK constraints
+    query.finish();
+    query.prepare("DELETE FROM t_danmu WHERE course_id = ?");
+    query.addBindValue(course_id);
+    query.exec();
+
+    query.finish();
+    query.prepare("DELETE FROM t_student_course WHERE course_id = ?");
+    query.addBindValue(course_id);
+    query.exec();
+
+    query.finish();
+    query.prepare("DELETE FROM t_homework_submit WHERE homework_id IN (SELECT hw_id FROM t_homework WHERE course_id = ?)");
+    query.addBindValue(course_id);
+    query.exec();
+
+    query.finish();
+    query.prepare("DELETE FROM t_homework WHERE course_id = ?");
+    query.addBindValue(course_id);
+    query.exec();
+
+    query.finish();
+    query.prepare("DELETE FROM record_file WHERE course_id = ?");
+    query.addBindValue(course_id);
+    query.exec();
+
+    query.finish();
+    query.prepare("DELETE FROM live_stream WHERE course_id = ?");
+    query.addBindValue(course_id);
+    query.exec();
+
+    // Finally delete the course
     query.finish();
     query.prepare("DELETE FROM t_course WHERE course_id = ?");
     query.addBindValue(course_id);
     bool ok = query.exec();
     query.finish();
+
+    if (ok) {
+        db.commit();
+    } else {
+        db.rollback();
+    }
     return ok;
 }
 
@@ -202,4 +243,35 @@ QList<CourseInfo> DaoCourse::queryApprovedCourses() {
     }
     query.finish();
     return list;
+}
+
+int DaoCourse::countAllCourses() {
+    QSqlDatabase db = QSqlDatabase::database();
+    if (!db.isOpen()) return 0;
+    QSqlQuery query(db);
+    query.finish();
+    query.prepare("SELECT COUNT(*) FROM t_course");
+    if (query.exec() && query.next()) {
+        int count = query.value(0).toInt();
+        query.finish();
+        return count;
+    }
+    query.finish();
+    return 0;
+}
+
+int DaoCourse::countCoursesByStatus(int status) {
+    QSqlDatabase db = QSqlDatabase::database();
+    if (!db.isOpen()) return 0;
+    QSqlQuery query(db);
+    query.finish();
+    query.prepare("SELECT COUNT(*) FROM t_course WHERE status = ?");
+    query.addBindValue(status);
+    if (query.exec() && query.next()) {
+        int count = query.value(0).toInt();
+        query.finish();
+        return count;
+    }
+    query.finish();
+    return 0;
 }

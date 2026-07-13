@@ -31,3 +31,12 @@ UPDATE t_homework SET correct_type = grade_mode WHERE grade_mode IS NOT NULL AND
 -- 版本 2026-07-13 修改 t_homework_file 附件表：添加 submit_id 关联学生提交
 ALTER TABLE IF EXISTS t_homework_file ADD COLUMN IF NOT EXISTS submit_id INT COMMENT '关联学生提交ID';
 ALTER TABLE IF EXISTS t_homework_file ADD CONSTRAINT IF NOT EXISTS fk_hw_file_submit FOREIGN KEY (submit_id) REFERENCES t_homework_submit(submit_id);
+
+-- 版本 2026-07-13 新增敏感词过滤表 t_sensitive_word
+CREATE TABLE IF NOT EXISTS t_sensitive_word (
+  word_id INT AUTO_INCREMENT PRIMARY KEY,
+  word VARCHAR(128) NOT NULL UNIQUE,
+  create_time DATETIME DEFAULT CURRENT_TIMESTAMP,
+  created_by INT,
+  FOREIGN KEY (created_by) REFERENCES t_user(user_id)
+) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;

@@ -4,6 +4,9 @@
 #include <QDebug>
 #include <cstring>
 
+#include "dao_sensitive_word.h"
+#include "dao_danmu.h"
+
 // ======================== 构造 / 析构 ========================
 
 TcpServer::TcpServer(QObject *parent)
@@ -264,9 +267,23 @@ void TcpServer::handleDanmaku(QTcpSocket *client, const QJsonObject &msg)
     ClientInfo *info = findClient(client);
     if (!info) return;
 
+    // 提取内容与颜色
     QString nickname = info->nickname;
     QString content  = msg[QStringLiteral("content")].toString();
     QString color    = msg[QStringLiteral("color")].toString(QStringLiteral("#FFFFFF"));
+
+    // ---- 敏感词过滤 ----
+    {
+        DaoSensitiveWord sw;
+        if (sw.isSensitive(content)) {
+            qDebug() << "[TcpServer] Danmu blocked by sensitive word:" << content;
+            QJsonObject err;
+            err[QStringLiteral("cmd")]    = NetConst::Cmd::Error;
+            err[QStringLiteral("reason")] = QStringLiteral("弹幕包含违禁词，已被拦截");
+            sendToClient(client, err);
+            return;
+        }
+    }
 
     // 构造广播包
     QJsonObject dm;
@@ -277,6 +294,15 @@ void TcpServer::handleDanmaku(QTcpSocket *client, const QJsonObject &msg)
 
     broadcastMessage(dm);
     emit danmakuBroadcast(nickname, content, color);
+
+    // ---- 保存弹幕到数据库 ----
+    int courseId = info->roomId.toInt();
+    int userId   = msg[QStringLiteral("user_id")].toInt(0);
+    if (courseId > 0) {
+        DaoDanmu daoDanmu;
+        daoDanmu.saveDanmu(courseId, userId, content);
+        qDebug() << "[TcpServer] Danmu saved to DB: course=" << courseId << "user=" << userId;
+    }
 }
 
 // ---------- PushStart ----------

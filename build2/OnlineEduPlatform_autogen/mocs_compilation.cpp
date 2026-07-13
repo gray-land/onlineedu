@@ -2,6 +2,7 @@
 #include "M4TOTUKTOE/moc_audio_video_capture.cpp"
 #include "M4TOTUKTOE/moc_stream_player.cpp"
 #include "M4TOTUKTOE/moc_stream_recorder.cpp"
+#include "P53Z2SRVOV/moc_admin_dialog.cpp"
 #include "OBSDIKARC4/moc_course_create_dialog.cpp"
 #include "7FPLGM2OW3/moc_homework_correct_dialog.cpp"
 #include "7FPLGM2OW3/moc_homework_create_dialog.cpp"

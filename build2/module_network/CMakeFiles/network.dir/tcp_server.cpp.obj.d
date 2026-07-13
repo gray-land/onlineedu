@@ -385,4 +385,8 @@ module_network/CMakeFiles/network.dir/tcp_server.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QByteArray \
  D:\Qt\QT4.0\module_network\net_const.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QJsonValue \
- D:/Qt/6.11.1/mingw_64/include/QtCore/QDebug
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QDebug \
+ D:/Qt/QT4.0/database/dao_sensitive_word.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QList \
+ D:/Qt/QT4.0/database/dao_danmu.h

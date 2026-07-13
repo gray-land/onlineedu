@@ -49,6 +49,7 @@ public:
     QHBoxLayout *adminBtnLayout;
     QPushButton *approveBtn;
     QPushButton *rejectBtn;
+    QPushButton *adminConsoleBtn;
     QSpacerItem *horizontalSpacer_3;
     QVBoxLayout *verticalLayout_student;
     QLabel *studentLabel;
@@ -160,6 +161,11 @@ public:
 
         adminBtnLayout->addWidget(rejectBtn);
 
+        adminConsoleBtn = new QPushButton(centralWidget);
+        adminConsoleBtn->setObjectName("adminConsoleBtn");
+
+        adminBtnLayout->addWidget(adminConsoleBtn);
+
 
         verticalLayout_admin->addLayout(adminBtnLayout);
 
@@ -228,6 +234,7 @@ public:
         adminLabel->setText(QCoreApplication::translate("MainWindow", "\345\256\241\346\240\270\347\256\241\347\220\206", nullptr));
         approveBtn->setText(QCoreApplication::translate("MainWindow", "\345\256\241\346\240\270\351\200\232\350\277\207", nullptr));
         rejectBtn->setText(QCoreApplication::translate("MainWindow", "\351\251\263\345\233\236", nullptr));
+        adminConsoleBtn->setText(QCoreApplication::translate("MainWindow", "\347\256\241\347\220\206\346\216\247\345\210\266\345\217\260", nullptr));
         studentLabel->setText(QCoreApplication::translate("MainWindow", "\344\275\234\344\270\232\347\256\241\347\220\206", nullptr));
         viewHomeworkBtn->setText(QCoreApplication::translate("MainWindow", "\346\237\245\347\234\213\344\275\234\344\270\232", nullptr));
         interactBtn->setText(QCoreApplication::translate("MainWindow", "\344\272\222\345\212\250\346\250\241\345\235\227", nullptr));
