@@ -1,8 +1,15 @@
 #include "dao_danmu.h"
+#include "db_manager.h"
 #include <QSqlQuery>
+#include <QSqlDatabase>
 
 bool DaoDanmu::saveDanmu(int course_id, int user_id, const QString& content) {
-    QSqlQuery query;
+    QSqlDatabase db = QSqlDatabase::database();
+    if (!db.isOpen()) {
+        return false;
+    }
+    QSqlQuery query(db);
+    query.finish();
     query.prepare("INSERT INTO t_danmu (course_id, user_id, content) "
                   "VALUES (?, ?, ?)");
     query.addBindValue(course_id);
@@ -13,7 +20,12 @@ bool DaoDanmu::saveDanmu(int course_id, int user_id, const QString& content) {
 
 QList<DanmuInfo> DaoDanmu::queryDanmuList(int course_id) {
     QList<DanmuInfo> list;
-    QSqlQuery query;
+    QSqlDatabase db = QSqlDatabase::database();
+    if (!db.isOpen()) {
+        return list;
+    }
+    QSqlQuery query(db);
+    query.finish();
     query.prepare("SELECT danmu_id, course_id, user_id, content, send_time "
                   "FROM t_danmu WHERE course_id = ? ORDER BY send_time ASC");
     query.addBindValue(course_id);
@@ -33,7 +45,12 @@ QList<DanmuInfo> DaoDanmu::queryDanmuList(int course_id) {
 
 QList<DanmuInfo> DaoDanmu::queryRecentDanmu(int course_id, int count) {
     QList<DanmuInfo> list;
-    QSqlQuery query;
+    QSqlDatabase db = QSqlDatabase::database();
+    if (!db.isOpen()) {
+        return list;
+    }
+    QSqlQuery query(db);
+    query.finish();
     query.prepare("SELECT danmu_id, course_id, user_id, content, send_time "
                   "FROM t_danmu WHERE course_id = ? ORDER BY send_time DESC LIMIT ?");
     query.addBindValue(course_id);

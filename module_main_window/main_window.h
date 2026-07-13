@@ -29,7 +29,7 @@ private slots:
     void on_viewHomeworkBtn_clicked();
     void on_liveClassBtn_clicked();
     void on_watchLiveBtn_clicked();
-    void on_playbackBtn_clicked();
+    void onPlaybackClicked();
 
 private:
     void loadCourses();

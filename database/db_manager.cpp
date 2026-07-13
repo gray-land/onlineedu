@@ -7,7 +7,6 @@ DbManager::DbManager() : m_connected(false) {
 }
 
 DbManager::~DbManager() {
-    closeConnection();
 }
 
 DbManager& DbManager::getInstance() {
@@ -18,8 +17,6 @@ DbManager& DbManager::getInstance() {
 bool DbManager::initConnection(const QString& host, const QString& dbName,
                                const QString& user, const QString& password,
                                int port) {
-    qDebug() << "Available Qt SQL drivers:" << QSqlDatabase::drivers();
-
     if (QSqlDatabase::contains(QSqlDatabase::defaultConnection)) {
         QSqlDatabase db = QSqlDatabase::database(QSqlDatabase::defaultConnection);
         if (db.isOpen()) {
@@ -49,8 +46,8 @@ bool DbManager::initConnection(const QString& host, const QString& dbName,
             QSqlDatabase::removeDatabase(QSqlDatabase::defaultConnection);
         }
 
-        QSqlDatabase db = QSqlDatabase::addDatabase("QODBC");
-        QString dsn = QString("DRIVER={%1};SERVER=%2;DATABASE=%3;UID=%4;PWD=%5;PORT=%6;")
+        QSqlDatabase db = QSqlDatabase::addDatabase("QODBC", QSqlDatabase::defaultConnection);
+        QString dsn = QString("DRIVER={%1};SERVER=%2;DATABASE=%3;UID=%4;PWD=%5;PORT=%6;CONNECTION TIMEOUT=5;")
                           .arg(driver).arg(host).arg(dbName).arg(user).arg(password).arg(port);
         db.setDatabaseName(dsn);
 
@@ -66,7 +63,7 @@ bool DbManager::initConnection(const QString& host, const QString& dbName,
     }
 
     m_connected = false;
-    qWarning() << "All ODBC drivers failed. Please install MySQL Connector/ODBC from MySQL website.";
+    qWarning() << "All ODBC drivers failed. Please check MySQL server connection.";
     return false;
 }
 
@@ -74,9 +71,8 @@ void DbManager::closeConnection() {
     if (QSqlDatabase::contains(QSqlDatabase::defaultConnection)) {
         QSqlDatabase db = QSqlDatabase::database(QSqlDatabase::defaultConnection);
         db.close();
-        QSqlDatabase::removeDatabase(QSqlDatabase::defaultConnection);
+        m_connected = false;
     }
-    m_connected = false;
 }
 
 bool DbManager::beginTransaction() {

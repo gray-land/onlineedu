@@ -391,22 +391,57 @@ CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj: \
  D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_main_window\live_stream_dialog.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QDialog \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialog.h \
- D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build/OnlineEduPlatform_autogen/include/ui_main_window.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/QVariant \
- D:/Qt/6.11.1/mingw_64/include/QtWidgets/QApplication \
- D:/Qt/6.11.1/mingw_64/include/QtWidgets/qapplication.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qcoreapplication.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaPlayer \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediaplayer.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qurl.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimediaglobal.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimedia-config.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimediaexports.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtaudio.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudio.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QAudioOutput \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudiooutput.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/QVideoWidget \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qvideowidget.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qtmultimediawidgetsglobal.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qtmultimediawidgetsexports.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QLabel \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlabel.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qframe.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qpicture.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qiodevice.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextdocument.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/QResizeEvent \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qevent.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qcoreevent.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qbasictimer.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qabstracteventdispatcher.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qeventloop.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qdeadlinetimer.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qeventpoint.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qvector2d.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qvectornd.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qpointingdevice.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qinputdevice.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qscreen.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QList \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QRect \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QSize \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QSizeF \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/QTransform \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qnativeinterface.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qcoreapplication_platform.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qscreen_platform.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qguiapplication.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qcoreapplication.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qcoreapplication_platform.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qinputmethod.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qlocale.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qguiapplication_platform.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build/OnlineEduPlatform_autogen/include/ui_main_window.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QVariant \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QApplication \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qapplication.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QHBoxLayout \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qboxlayout.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlayout.h \
@@ -416,7 +451,6 @@ CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qheaderview.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractitemview.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractscrollarea.h \
- D:/Qt/6.11.1/mingw_64/include/QtWidgets/qframe.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qabstractitemmodel.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qitemselectionmodel.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractitemdelegate.h \
@@ -430,11 +464,6 @@ CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtabbar.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qrubberband.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QLabel \
- D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlabel.h \
- D:/Qt/6.11.1/mingw_64/include/QtGui/qpicture.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qiodevice.h \
- D:/Qt/6.11.1/mingw_64/include/QtGui/qtextdocument.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qurl.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QMainWindow \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QPushButton \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qpushbutton.h \
@@ -496,4 +525,11 @@ CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qcalendar.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qfile.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qfileinfo.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qtimezone.h
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qtimezone.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QInputDialog \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qinputdialog.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlineedit.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextcursor.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextformat.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qpen.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextoption.h

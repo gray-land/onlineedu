@@ -18,6 +18,17 @@ public:
     bool rejectCourse(int course_id);
     CourseInfo getCourseById(int course_id);
     bool updateCourseVideoPath(int course_id, const QString& video_path);
+
+    bool addRecordFile(int course_id, const QString& file_path, 
+                       qint64 file_size, qint64 duration);
+    QList<RecordFileInfo> getCourseRecords(int course_id);
+    bool deleteRecordFile(int record_id);
+
+    bool startLiveStream(int course_id, int teacher_id, const QString& stream_url);
+    bool endLiveStream(int live_id, int viewer_count, qint64 duration);
+    bool updateViewerCount(int live_id, int viewer_count);
+    LiveStreamInfo getCurrentLive(int course_id);
+    QList<LiveStreamInfo> getCourseLiveHistory(int course_id);
 };
 
 #endif // COURSE_SERVICE_H

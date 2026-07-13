@@ -370,17 +370,8 @@ CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.
  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediacapturesession.h \
  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaDevices \
  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediadevices.h \
- D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QVideoFrame \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qtmochelpers.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qtmocconstants.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/q20algorithm.h \
- D:\OnlineEduPlatform\OnlineEduPlatForm_Z\build\OnlineEduPlatform_autogen\M4TOTUKTOE/moc_stream_player.cpp \
- D:/OnlineEduPlatform/OnlineEduPlatForm_Z/media_stream/stream_player.h \
- D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaPlayer \
- D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediaplayer.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qurl.h \
- D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QAudioOutput \
- D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudiooutput.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QVideoSink \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qvideosink.h \
  D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/QVideoWidget \
  D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qvideowidget.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qwidget.h \
@@ -421,6 +412,19 @@ CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.
  D:/Qt/6.11.1/mingw_64/include/QtGui/qbitmap.h \
  D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qtmultimediawidgetsglobal.h \
  D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qtmultimediawidgetsexports.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QList \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QSize \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qtmochelpers.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qtmocconstants.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/q20algorithm.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\build\OnlineEduPlatform_autogen\M4TOTUKTOE/moc_stream_player.cpp \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/media_stream/stream_player.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaPlayer \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediaplayer.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qurl.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QAudioOutput \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudiooutput.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QUrl \
  D:\OnlineEduPlatform\OnlineEduPlatForm_Z\build\OnlineEduPlatform_autogen\M4TOTUKTOE/moc_stream_recorder.cpp \
  D:/OnlineEduPlatform/OnlineEduPlatForm_Z/media_stream/stream_recorder.h \
@@ -429,7 +433,7 @@ CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.
  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediametadata.h \
  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaFormat \
  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediaformat.h \
- D:/OnlineEduPlatform/OnlineEduPlatForm_Z/media_stream/audio_video_capture.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QtGlobal \
  D:\OnlineEduPlatform\OnlineEduPlatForm_Z\build\OnlineEduPlatform_autogen\OBSDIKARC4/moc_course_create_dialog.cpp \
  D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_course_mgr/course_create_dialog.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QDialog \
@@ -443,9 +447,45 @@ CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.
  D:\OnlineEduPlatform\OnlineEduPlatForm_Z\build\OnlineEduPlatform_autogen\3KXCMP2CNS/moc_login_window.cpp \
  D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_login/login_window.h \
  D:/OnlineEduPlatform/OnlineEduPlatForm_Z/base_tool/global_def.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
  D:\OnlineEduPlatform\OnlineEduPlatForm_Z\build\OnlineEduPlatform_autogen\OSI5QIQUMW/moc_live_stream_dialog.cpp \
  D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_main_window/live_stream_dialog.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QLabel \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlabel.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qframe.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qpicture.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qiodevice.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextdocument.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/QResizeEvent \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qevent.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qcoreevent.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qbasictimer.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qabstracteventdispatcher.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qeventloop.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qdeadlinetimer.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qeventpoint.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qvector2d.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qvectornd.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qpointingdevice.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qinputdevice.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qscreen.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QList \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QRect \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QSize \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QSizeF \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/QTransform \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qnativeinterface.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qscreen_platform.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qguiapplication.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qcoreapplication.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qcoreapplication_platform.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qinputmethod.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qlocale.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qguiapplication_platform.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextcursor.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextformat.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qpen.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextoption.h \
  D:\OnlineEduPlatform\OnlineEduPlatForm_Z\build\OnlineEduPlatform_autogen\OSI5QIQUMW/moc_main_window.cpp \
  D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_main_window/main_window.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QMainWindow \

@@ -410,4 +410,39 @@ CMakeFiles/OnlineEduPlatform.dir/main.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QMainWindow \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qmainwindow.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtabwidget.h \
- D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_main_window/live_stream_dialog.h
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_main_window/live_stream_dialog.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaPlayer \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediaplayer.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qurl.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimediaglobal.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimedia-config.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimediaexports.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtaudio.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudio.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QAudioOutput \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudiooutput.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/QVideoWidget \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qvideowidget.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qtmultimediawidgetsglobal.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qtmultimediawidgetsexports.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QLabel \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlabel.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qframe.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qpicture.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qiodevice.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextdocument.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/QResizeEvent \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qevent.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qeventpoint.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qvector2d.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qvectornd.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qpointingdevice.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qinputdevice.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qscreen.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QList \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QRect \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QSize \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QSizeF \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/QTransform \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qscreen_platform.h

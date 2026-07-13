@@ -1,8 +1,15 @@
 #include "dao_homework.h"
+#include "db_manager.h"
 #include <QSqlQuery>
+#include <QSqlDatabase>
 
 bool DaoHomework::submitHomework(const HomeworkInfo& homework) {
-    QSqlQuery query;
+    QSqlDatabase db = QSqlDatabase::database();
+    if (!db.isOpen()) {
+        return false;
+    }
+    QSqlQuery query(db);
+    query.finish();
     query.prepare("INSERT INTO t_homework (course_id, tea_id, hw_title, hw_content, "
                   "deadline, stu_id, file_path) "
                   "VALUES (?, ?, ?, ?, ?, ?, ?)");

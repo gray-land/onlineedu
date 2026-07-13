@@ -1,0 +1,21 @@
+#ifndef DAO_LIVE_STREAM_H
+#define DAO_LIVE_STREAM_H
+
+#include "global_def.h"
+#include <QString>
+#include <QList>
+
+class DaoLiveStream {
+public:
+    bool addLiveStream(const LiveStreamInfo& live);
+    bool updateLiveStream(const LiveStreamInfo& live);
+    bool endLiveStream(int live_id, const QString& end_time, int viewer_count, qint64 duration);
+    bool deleteLiveStream(int live_id);
+    LiveStreamInfo queryLiveById(int live_id);
+    LiveStreamInfo queryCurrentLive(int course_id);
+    QList<LiveStreamInfo> queryLiveByCourse(int course_id);
+    QList<LiveStreamInfo> queryLiveByTeacher(int teacher_id);
+    bool updateViewerCount(int live_id, int viewer_count);
+};
+
+#endif // DAO_LIVE_STREAM_H

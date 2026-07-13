@@ -4,6 +4,7 @@
 #include "global_def.h"
 #include "module_login/login_window.h"
 #include "module_main_window/main_window.h"
+
 int main(int argc, char *argv[])
 {
     QApplication app(argc, argv);
@@ -36,8 +37,6 @@ int main(int argc, char *argv[])
         mainWin.show();
         result = app.exec();
     }
-
-    DbManager::getInstance().closeConnection();
 
     return result;
 }

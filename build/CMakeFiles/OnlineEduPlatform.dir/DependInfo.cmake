@@ -14,6 +14,8 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/dao_course.cpp" "CMakeFiles/OnlineEduPlatform.dir/database/dao_course.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/database/dao_course.cpp.obj.d"
   "D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/dao_danmu.cpp" "CMakeFiles/OnlineEduPlatform.dir/database/dao_danmu.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/database/dao_danmu.cpp.obj.d"
   "D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/dao_homework.cpp" "CMakeFiles/OnlineEduPlatform.dir/database/dao_homework.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/database/dao_homework.cpp.obj.d"
+  "D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/dao_live_stream.cpp" "CMakeFiles/OnlineEduPlatform.dir/database/dao_live_stream.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/database/dao_live_stream.cpp.obj.d"
+  "D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/dao_record_file.cpp" "CMakeFiles/OnlineEduPlatform.dir/database/dao_record_file.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/database/dao_record_file.cpp.obj.d"
   "D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/dao_user.cpp" "CMakeFiles/OnlineEduPlatform.dir/database/dao_user.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/database/dao_user.cpp.obj.d"
   "D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/db_manager.cpp" "CMakeFiles/OnlineEduPlatform.dir/database/db_manager.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/database/db_manager.cpp.obj.d"
   "D:/OnlineEduPlatform/OnlineEduPlatForm_Z/main.cpp" "CMakeFiles/OnlineEduPlatform.dir/main.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/main.cpp.obj.d"

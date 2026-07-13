@@ -1,9 +1,16 @@
 #include "dao_user.h"
+#include "db_manager.h"
 #include <QSqlQuery>
 #include <QSqlError>
+#include <QSqlDatabase>
 
 bool DaoUser::login(const QString& username, const QString& password) {
-    QSqlQuery query;
+    QSqlDatabase db = QSqlDatabase::database();
+    if (!db.isOpen()) {
+        return false;
+    }
+    QSqlQuery query(db);
+    query.finish();
     query.prepare("SELECT COUNT(*) FROM t_user WHERE username = ? AND password = ? AND status = 1");
     query.addBindValue(username);
     query.addBindValue(password);
@@ -16,7 +23,12 @@ bool DaoUser::login(const QString& username, const QString& password) {
 bool DaoUser::registerUser(const QString& username, const QString& password,
                            const QString& real_name, const QString& phone,
                            UserRole role) {
-    QSqlQuery query;
+    QSqlDatabase db = QSqlDatabase::database();
+    if (!db.isOpen()) {
+        return false;
+    }
+    QSqlQuery query(db);
+    query.finish();
     query.prepare("INSERT INTO t_user (username, password, real_name, phone, role) "
                   "VALUES (?, ?, ?, ?, ?)");
     query.addBindValue(username);
@@ -29,7 +41,12 @@ bool DaoUser::registerUser(const QString& username, const QString& password,
 
 UserInfo DaoUser::queryUserInfo(int user_id) {
     UserInfo info;
-    QSqlQuery query;
+    QSqlDatabase db = QSqlDatabase::database();
+    if (!db.isOpen()) {
+        return info;
+    }
+    QSqlQuery query(db);
+    query.finish();
     query.prepare("SELECT user_id, username, real_name, phone, role, status "
                   "FROM t_user WHERE user_id = ?");
     query.addBindValue(user_id);
@@ -46,7 +63,12 @@ UserInfo DaoUser::queryUserInfo(int user_id) {
 
 UserInfo DaoUser::queryUserInfoByUsername(const QString& username) {
     UserInfo info;
-    QSqlQuery query;
+    QSqlDatabase db = QSqlDatabase::database();
+    if (!db.isOpen()) {
+        return info;
+    }
+    QSqlQuery query(db);
+    query.finish();
     query.prepare("SELECT user_id, username, real_name, phone, role, status "
                   "FROM t_user WHERE username = ?");
     query.addBindValue(username);
