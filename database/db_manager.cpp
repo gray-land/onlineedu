@@ -139,7 +139,7 @@ bool DbManager::isConnected() const {
 void DbManager::checkAndFixTables() {
     QSqlDatabase db = QSqlDatabase::database();
     QSqlQuery query(db);
-    
+
     query.exec("SHOW COLUMNS FROM t_homework LIKE 'correct_type'");
     if (!query.next()) {
         qDebug() << "[DB] Adding missing column 'correct_type' to t_homework";
@@ -151,7 +151,7 @@ void DbManager::checkAndFixTables() {
         }
     }
     query.finish();
-    
+
     query.exec("SHOW COLUMNS FROM t_homework LIKE 'is_cancel'");
     if (!query.next()) {
         qDebug() << "[DB] Adding missing column 'is_cancel' to t_homework";
@@ -163,7 +163,7 @@ void DbManager::checkAndFixTables() {
         }
     }
     query.finish();
-    
+
     query.exec("SHOW COLUMNS FROM t_homework_submit LIKE 'submit_id'");
     if (!query.next()) {
         qDebug() << "[DB] Creating t_homework_submit table";
@@ -175,7 +175,7 @@ void DbManager::checkAndFixTables() {
         }
     }
     query.finish();
-    
+
     query.exec("SHOW COLUMNS FROM t_homework_file LIKE 'submit_id'");
     if (!query.next()) {
         qDebug() << "[DB] Adding missing column 'submit_id' to t_homework_file";
@@ -187,7 +187,7 @@ void DbManager::checkAndFixTables() {
         }
     }
     query.finish();
-    
+
     query.exec("SHOW COLUMNS FROM t_student_course LIKE 'sc_id'");
     if (!query.next()) {
         qDebug() << "[DB] Creating t_student_course table";
@@ -197,7 +197,7 @@ void DbManager::checkAndFixTables() {
         }
     }
     query.finish();
-    
+
     qDebug() << "[DB] Auto-enrolling students to approved courses";
     query.exec("INSERT IGNORE INTO t_student_course (stu_id, course_id) SELECT u.user_id, c.course_id FROM t_user u CROSS JOIN t_course c WHERE u.role = 0 AND c.status = 1");
     if (query.lastError().isValid()) {
@@ -206,7 +206,7 @@ void DbManager::checkAndFixTables() {
         qDebug() << "[DB] Auto-enroll completed, affected:" << query.numRowsAffected();
     }
     query.finish();
-    
+
     query.exec("SHOW COLUMNS FROM t_operation_log LIKE 'log_id'");
     if (!query.next()) {
         qDebug() << "[DB] Creating t_operation_log table";

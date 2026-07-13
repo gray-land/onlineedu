@@ -2,7 +2,7 @@
 D:/OnlineEduPlatform/module_course_mgr/course_service.cpp
 D:/OnlineEduPlatform/media_stream/stream_player.h
  mmc:Q_OBJECT
- mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/media_stream/stream_player.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QObject
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QString
@@ -399,7 +399,7 @@ D:/OnlineEduPlatform/base_tool/file_util.h
 D:/OnlineEduPlatform/database/dao_record_file.h
 D:/OnlineEduPlatform/module_interact_qml/qml_engine_wrap.h
  mmc:Q_OBJECT
- mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/module_interact_qml/qml_engine_wrap.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QEvent
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QList
@@ -856,7 +856,7 @@ D:/OnlineEduPlatform/module_interact_qml/qml_engine_wrap.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h
 D:/OnlineEduPlatform/module_course_mgr/course_create_dialog.h
  mmc:Q_OBJECT
- mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/module_course_mgr/course_create_dialog.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h
@@ -1234,7 +1234,7 @@ D:/OnlineEduPlatform/module_course_mgr/course_create_dialog.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h
 D:/OnlineEduPlatform/media_stream/audio_video_capture.h
  mmc:Q_OBJECT
- mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/media_stream/audio_video_capture.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QList
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QObject
@@ -1648,7 +1648,7 @@ D:/OnlineEduPlatform/module_course_mgr/course_create_dialog.cpp
  uic:ui_course_create_dialog.h
 D:/OnlineEduPlatform/module_interact_qml/interact_dialog.h
  mmc:Q_OBJECT
- mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/module_interact_qml/interact_dialog.h
  mdp:D:/OnlineEduPlatform/module_interact_qml/qml_engine_wrap.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QEvent
@@ -2116,7 +2116,7 @@ D:/OnlineEduPlatform/database/dao_operation_log.h
 D:/OnlineEduPlatform/database/db_manager.h
 D:/OnlineEduPlatform/media_stream/stream_recorder.h
  mmc:Q_OBJECT
- mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/media_stream/stream_recorder.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QObject
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QString
@@ -2473,7 +2473,7 @@ D:/OnlineEduPlatform/module_homework/homework_manager_service.cpp
 D:/OnlineEduPlatform/module_student_ui/student_biz_logic.h
  mmc:Q_OBJECT
  mdp:D:/OnlineEduPlatform/base_tool/global_def.h
- mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/module_student_ui/student_biz_logic.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QList
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QObject
@@ -2790,7 +2790,7 @@ D:/OnlineEduPlatform/module_student_ui/student_biz_logic.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h
 D:/OnlineEduPlatform/module_homework/homework_correct_dialog.h
  mmc:Q_OBJECT
- mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/module_homework/homework_correct_dialog.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h
@@ -3171,7 +3171,7 @@ D:/OnlineEduPlatform/base_tool/file_util.cpp
 D:/OnlineEduPlatform/module_homework/homework_correct_service.h
 D:/OnlineEduPlatform/module_homework/homework_create_dialog.h
  mmc:Q_OBJECT
- mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/module_homework/homework_create_dialog.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h
@@ -3549,7 +3549,7 @@ D:/OnlineEduPlatform/module_homework/homework_create_dialog.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h
 D:/OnlineEduPlatform/module_homework/homework_detail_dialog.h
  mmc:Q_OBJECT
- mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/module_homework/homework_detail_dialog.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h
@@ -3947,7 +3947,7 @@ D:/OnlineEduPlatform/module_homework/homework_detail_dialog.h
  mdp:D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h
 D:/OnlineEduPlatform/module_homework/homework_manage_dialog.h
  mmc:Q_OBJECT
- mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/module_homework/homework_manage_dialog.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h
@@ -4330,7 +4330,7 @@ D:/OnlineEduPlatform/module_student_ui/student_mainwindow.cpp
  uic:ui_student_mainwindow.h
 D:/OnlineEduPlatform/module_homework/homework_submit_dialog.h
  mmc:Q_OBJECT
- mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/module_homework/homework_submit_dialog.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h
@@ -4710,7 +4710,7 @@ D:/OnlineEduPlatform/module_homework/homework_correct_dialog.cpp
  uic:ui_homework_correct_dialog.h
 D:/OnlineEduPlatform/module_homework/homework_view_dialog.h
  mmc:Q_OBJECT
- mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/module_homework/homework_view_dialog.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h
@@ -5089,7 +5089,7 @@ D:/OnlineEduPlatform/module_homework/homework_view_dialog.h
 D:/OnlineEduPlatform/module_homework/student_homework_detail_dialog.h
  mmc:Q_OBJECT
  mdp:D:/OnlineEduPlatform/base_tool/global_def.h
- mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/module_homework/student_homework_detail_dialog.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QString
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QTimer
@@ -5495,7 +5495,7 @@ D:/OnlineEduPlatform/module_homework/student_homework_detail_dialog.h
 D:/OnlineEduPlatform/module_homework/student_homework_overview_dialog.h
  mmc:Q_OBJECT
  mdp:D:/OnlineEduPlatform/base_tool/global_def.h
- mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/module_homework/student_homework_detail_dialog.h
  mdp:D:/OnlineEduPlatform/module_homework/student_homework_overview_dialog.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QDateTime
@@ -5911,7 +5911,7 @@ D:/OnlineEduPlatform/database/dao_live_stream.cpp
 D:/OnlineEduPlatform/module_login/login_window.h
  mmc:Q_OBJECT
  mdp:D:/OnlineEduPlatform/base_tool/global_def.h
- mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/module_login/login_window.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QString
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h
@@ -6291,7 +6291,7 @@ D:/OnlineEduPlatform/module_login/login_window.h
 D:/OnlineEduPlatform/module_main_window/live_stream_dialog.h
  mmc:Q_OBJECT
  mdp:D:/OnlineEduPlatform/base_tool/global_def.h
- mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/module_main_window/live_stream_dialog.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QList
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QObject
@@ -6718,7 +6718,7 @@ D:/OnlineEduPlatform/module_main_window/live_stream_dialog.h
 D:/OnlineEduPlatform/module_main_window/main_window.h
  mmc:Q_OBJECT
  mdp:D:/OnlineEduPlatform/base_tool/global_def.h
- mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/module_main_window/live_stream_dialog.h
  mdp:D:/OnlineEduPlatform/module_main_window/main_window.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QDateTime
@@ -7154,7 +7154,7 @@ D:/OnlineEduPlatform/module_main_window/main_window.h
 D:/OnlineEduPlatform/module_student_ui/live_session_dialog.h
  mmc:Q_OBJECT
  mdp:D:/OnlineEduPlatform/base_tool/global_def.h
- mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/module_student_ui/live_session_dialog.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QString
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h
@@ -7534,7 +7534,7 @@ D:/OnlineEduPlatform/module_student_ui/live_session_dialog.h
 D:/OnlineEduPlatform/module_student_ui/student_mainwindow.h
  mmc:Q_OBJECT
  mdp:D:/OnlineEduPlatform/base_tool/global_def.h
- mdp:D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h
+ mdp:D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h
  mdp:D:/OnlineEduPlatform/module_student_ui/student_mainwindow.h
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/QString
  mdp:D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h

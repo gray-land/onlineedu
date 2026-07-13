@@ -1,5 +1,5 @@
-D:/OnlineEduPlatform/build2/module_network/network_autogen/EWIEGA46WW/moc_tcp_client.cpp: D:/OnlineEduPlatform/module_network/tcp_client.h \
-  D:/OnlineEduPlatform/build2/module_network/network_autogen/moc_predefs.h \
+D:/OnlineEduPlatform/build/module_network/network_autogen/EWIEGA46WW/moc_tcp_client.cpp: D:/OnlineEduPlatform/module_network/tcp_client.h \
+  D:/OnlineEduPlatform/build/module_network/network_autogen/moc_predefs.h \
   D:/OnlineEduPlatform/module_network/net_const.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QByteArray \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QJsonArray \

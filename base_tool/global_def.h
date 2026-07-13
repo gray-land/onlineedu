@@ -117,9 +117,14 @@ enum class SubmitStatus {
 
 struct NetPacket {
     MsgType msg_type;
-    QString data;
     QString sender;
     QString receiver;
+    QString data;
+    int course_id;
+    QString file_path;
+    qint64 file_size;
+    qint64 duration;
+    QString create_time;
 };
 
 struct RecordFileInfo {

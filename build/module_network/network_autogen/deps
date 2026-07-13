@@ -1,5 +1,5 @@
 network_autogen/timestamp: \
-	D:/OnlineEduPlatform/build2/module_network/network_autogen/moc_predefs.h \
+	D:/OnlineEduPlatform/build/module_network/network_autogen/moc_predefs.h \
 	D:/OnlineEduPlatform/module_network/CMakeLists.txt \
 	D:/OnlineEduPlatform/module_network/net_const.h \
 	D:/OnlineEduPlatform/module_network/tcp_client.cpp \

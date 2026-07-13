@@ -89,7 +89,7 @@ QList<HomeworkInfo> DaoHomework::queryHomeworkByTeacher(int tea_id) {
                           "FROM t_homework h "
                           "JOIN t_course c ON h.course_id = c.course_id "
                           "WHERE h.tea_id = %1 ORDER BY h.create_time DESC").arg(tea_id);
-    
+
     QSqlQuery query = DbManager::execSQLWithResult(sql);
     while (query.next()) {
         HomeworkInfo hw;
@@ -119,7 +119,7 @@ QList<HomeworkInfo> DaoHomework::queryHomeworkByCourse(int course_id) {
                           "FROM t_homework h "
                           "JOIN t_course c ON h.course_id = c.course_id "
                           "WHERE h.course_id = %1 AND h.is_cancel = 0 ORDER BY h.deadline ASC").arg(course_id);
-    
+
     QSqlQuery query = DbManager::execSQLWithResult(sql);
     while (query.next()) {
         HomeworkInfo hw;
@@ -149,7 +149,7 @@ QList<HomeworkInfo> DaoHomework::queryActiveHomeworkByTeacher(int tea_id) {
                           "FROM t_homework h "
                           "JOIN t_course c ON h.course_id = c.course_id "
                           "WHERE h.tea_id = %1 AND h.is_cancel = 0 ORDER BY h.deadline ASC").arg(tea_id);
-    
+
     QSqlQuery query = DbManager::execSQLWithResult(sql);
     while (query.next()) {
         HomeworkInfo hw;
@@ -182,16 +182,9 @@ QList<HomeworkInfo> DaoHomework::queryStudentAvailableHomework(int stu_id) {
                           "LEFT JOIN t_homework_submit s ON h.hw_id = s.homework_id AND s.stu_id = %1 "
                           "WHERE h.is_cancel = 0 AND s.submit_id IS NULL "
                           "ORDER BY h.deadline ASC").arg(stu_id);
-    
-    qDebug() << "[DB] queryStudentAvailableHomework SQL:" << sql;
+
     QSqlQuery query = DbManager::execSQLWithResult(sql);
-    if (query.lastError().isValid()) {
-        qWarning() << "[DB] queryStudentAvailableHomework Error:" << query.lastError().text();
-    }
-    int count = 0;
     while (query.next()) {
-        count++;
-        qDebug() << "[DB] Found homework:" << query.value(3).toString() << "course:" << query.value(1).toInt();
         HomeworkInfo hw;
         hw.hw_id = query.value(0).toInt();
         hw.course_id = query.value(1).toInt();

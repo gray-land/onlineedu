@@ -1,5 +1,4 @@
 #include "dao_user.h"
-#include "db_manager.h"
 #include <QSqlQuery>
 #include <QSqlError>
 #include <QSqlDatabase>
@@ -15,7 +14,9 @@ bool DaoUser::login(const QString& username, const QString& password) {
     query.addBindValue(username);
     query.addBindValue(password);
     if (query.exec() && query.next()) {
-        return query.value(0).toInt() > 0;
+        bool result = query.value(0).toInt() > 0;
+        query.finish();
+        return result;
     }
     query.finish();
     return false;

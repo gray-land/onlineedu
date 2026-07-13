@@ -1,5 +1,4 @@
 #include "dao_danmu.h"
-#include "db_manager.h"
 #include <QSqlQuery>
 #include <QSqlDatabase>
 
@@ -15,7 +14,9 @@ bool DaoDanmu::saveDanmu(int course_id, int user_id, const QString& content) {
     query.addBindValue(course_id);
     query.addBindValue(user_id);
     query.addBindValue(content);
-    return query.exec();
+    bool result = query.exec();
+    query.finish();
+    return result;
 }
 
 QList<DanmuInfo> DaoDanmu::queryDanmuList(int course_id) {

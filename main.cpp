@@ -2,6 +2,7 @@
 #include <QMessageBox>
 #include <QDebug>
 #include "db_manager.h"
+#include "db_config.h"
 #include "global_def.h"
 #include "module_login/login_window.h"
 #include "module_main_window/main_window.h"
@@ -12,8 +13,7 @@ int main(int argc, char *argv[])
     QApplication app(argc, argv);
 
     bool dbConnected = DbManager::getInstance().initConnection(
-        "localhost", "onlineedu", "root", "Zhou!0421", 3306);
-
+        DB_HOST, DB_NAME, DB_USER, DB_PWD, DB_PORT);
     if (!dbConnected) {
         QMessageBox::warning(nullptr, "数据库连接失败",
             "无法连接到MySQL数据库，请检查：\n"
@@ -34,7 +34,6 @@ int main(int argc, char *argv[])
         }
 
         UserInfo loginUser = loginWindow.getLoginUser();
-
         qDebug() << "[Main] Login successful - user_id:" << loginUser.user_id 
                  << "username:" << loginUser.username 
                  << "role:" << static_cast<int>(loginUser.role)
