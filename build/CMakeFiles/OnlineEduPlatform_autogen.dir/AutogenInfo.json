@@ -1237,6 +1237,12 @@
 			null
 		],
 		[
+			"D:/OnlineEduPlatform/database/dao_operation_log.h",
+			"MU",
+			"BL3K65LMA5/moc_dao_operation_log.cpp",
+			null
+		],
+		[
 			"D:/OnlineEduPlatform/database/dao_user.h",
 			"MU",
 			"BL3K65LMA5/moc_dao_user.cpp",
@@ -1291,6 +1297,30 @@
 			null
 		],
 		[
+			"D:/OnlineEduPlatform/module_homework/homework_create_dialog.h",
+			"MU",
+			"7FPLGM2OW3/moc_homework_create_dialog.cpp",
+			null
+		],
+		[
+			"D:/OnlineEduPlatform/module_homework/homework_detail_dialog.h",
+			"MU",
+			"7FPLGM2OW3/moc_homework_detail_dialog.cpp",
+			null
+		],
+		[
+			"D:/OnlineEduPlatform/module_homework/homework_manage_dialog.h",
+			"MU",
+			"7FPLGM2OW3/moc_homework_manage_dialog.cpp",
+			null
+		],
+		[
+			"D:/OnlineEduPlatform/module_homework/homework_manager_service.h",
+			"MU",
+			"7FPLGM2OW3/moc_homework_manager_service.cpp",
+			null
+		],
+		[
 			"D:/OnlineEduPlatform/module_homework/homework_submit_dialog.h",
 			"MU",
 			"7FPLGM2OW3/moc_homework_submit_dialog.cpp",
@@ -1300,6 +1330,18 @@
 			"D:/OnlineEduPlatform/module_homework/homework_view_dialog.h",
 			"MU",
 			"7FPLGM2OW3/moc_homework_view_dialog.cpp",
+			null
+		],
+		[
+			"D:/OnlineEduPlatform/module_homework/student_homework_detail_dialog.h",
+			"MU",
+			"7FPLGM2OW3/moc_student_homework_detail_dialog.cpp",
+			null
+		],
+		[
+			"D:/OnlineEduPlatform/module_homework/student_homework_overview_dialog.h",
+			"MU",
+			"7FPLGM2OW3/moc_student_homework_overview_dialog.cpp",
 			null
 		],
 		[
@@ -1449,6 +1491,7 @@
 		[ "D:/OnlineEduPlatform/database/dao_course.cpp", "MU", null ],
 		[ "D:/OnlineEduPlatform/database/dao_danmu.cpp", "MU", null ],
 		[ "D:/OnlineEduPlatform/database/dao_homework.cpp", "MU", null ],
+		[ "D:/OnlineEduPlatform/database/dao_operation_log.cpp", "MU", null ],
 		[ "D:/OnlineEduPlatform/database/dao_user.cpp", "MU", null ],
 		[ "D:/OnlineEduPlatform/database/db_manager.cpp", "MU", null ],
 		[ "D:/OnlineEduPlatform/main.cpp", "MU", null ],
@@ -1480,12 +1523,42 @@
 			null
 		],
 		[
+			"D:/OnlineEduPlatform/module_homework/homework_create_dialog.cpp",
+			"MU",
+			null
+		],
+		[
+			"D:/OnlineEduPlatform/module_homework/homework_detail_dialog.cpp",
+			"MU",
+			null
+		],
+		[
+			"D:/OnlineEduPlatform/module_homework/homework_manage_dialog.cpp",
+			"MU",
+			null
+		],
+		[
+			"D:/OnlineEduPlatform/module_homework/homework_manager_service.cpp",
+			"MU",
+			null
+		],
+		[
 			"D:/OnlineEduPlatform/module_homework/homework_submit_dialog.cpp",
 			"MU",
 			null
 		],
 		[
 			"D:/OnlineEduPlatform/module_homework/homework_view_dialog.cpp",
+			"MU",
+			null
+		],
+		[
+			"D:/OnlineEduPlatform/module_homework/student_homework_detail_dialog.cpp",
+			"MU",
+			null
+		],
+		[
+			"D:/OnlineEduPlatform/module_homework/student_homework_overview_dialog.cpp",
 			"MU",
 			null
 		],

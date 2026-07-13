@@ -9,7 +9,7 @@ class HomeworkCorrectService {
 public:
     QList<HomeworkInfo> getHomeworkListByTeacher(int tea_id);
     HomeworkInfo getHomeworkDetail(int hw_id);
-    bool gradeHomework(int hw_id, int score, const QString& comment);
+    bool gradeHomework(int submit_id, int score, const QString& comment, const QString& level = "");
     bool openHomeworkFile(int hw_id);
 };
 

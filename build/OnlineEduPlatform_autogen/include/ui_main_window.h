@@ -42,6 +42,7 @@ public:
     QPushButton *editBtn;
     QPushButton *deleteBtn;
     QPushButton *correctHomeworkBtn;
+    QPushButton *manageHomeworkBtn;
     QSpacerItem *horizontalSpacer_2;
     QVBoxLayout *verticalLayout_admin;
     QLabel *adminLabel;
@@ -52,7 +53,6 @@ public:
     QVBoxLayout *verticalLayout_student;
     QLabel *studentLabel;
     QHBoxLayout *studentBtnLayout;
-    QPushButton *submitHomeworkBtn;
     QPushButton *viewHomeworkBtn;
     QPushButton *interactBtn;
     QTableWidget *courseTable;
@@ -126,6 +126,11 @@ public:
 
         teacherBtnLayout->addWidget(correctHomeworkBtn);
 
+        manageHomeworkBtn = new QPushButton(centralWidget);
+        manageHomeworkBtn->setObjectName("manageHomeworkBtn");
+
+        teacherBtnLayout->addWidget(manageHomeworkBtn);
+
 
         verticalLayout_teacher->addLayout(teacherBtnLayout);
 
@@ -174,11 +179,6 @@ public:
 
         studentBtnLayout = new QHBoxLayout();
         studentBtnLayout->setObjectName("studentBtnLayout");
-        submitHomeworkBtn = new QPushButton(centralWidget);
-        submitHomeworkBtn->setObjectName("submitHomeworkBtn");
-
-        studentBtnLayout->addWidget(submitHomeworkBtn);
-
         viewHomeworkBtn = new QPushButton(centralWidget);
         viewHomeworkBtn->setObjectName("viewHomeworkBtn");
 
@@ -224,11 +224,11 @@ public:
         editBtn->setText(QCoreApplication::translate("MainWindow", "\344\277\256\346\224\271", nullptr));
         deleteBtn->setText(QCoreApplication::translate("MainWindow", "\345\210\240\351\231\244", nullptr));
         correctHomeworkBtn->setText(QCoreApplication::translate("MainWindow", "\344\275\234\344\270\232\346\211\271\346\224\271", nullptr));
+        manageHomeworkBtn->setText(QCoreApplication::translate("MainWindow", "\344\275\234\344\270\232\347\256\241\347\220\206", nullptr));
         adminLabel->setText(QCoreApplication::translate("MainWindow", "\345\256\241\346\240\270\347\256\241\347\220\206", nullptr));
         approveBtn->setText(QCoreApplication::translate("MainWindow", "\345\256\241\346\240\270\351\200\232\350\277\207", nullptr));
         rejectBtn->setText(QCoreApplication::translate("MainWindow", "\351\251\263\345\233\236", nullptr));
         studentLabel->setText(QCoreApplication::translate("MainWindow", "\344\275\234\344\270\232\347\256\241\347\220\206", nullptr));
-        submitHomeworkBtn->setText(QCoreApplication::translate("MainWindow", "\346\217\220\344\272\244\344\275\234\344\270\232", nullptr));
         viewHomeworkBtn->setText(QCoreApplication::translate("MainWindow", "\346\237\245\347\234\213\344\275\234\344\270\232", nullptr));
         interactBtn->setText(QCoreApplication::translate("MainWindow", "\344\272\222\345\212\250\346\250\241\345\235\227", nullptr));
     } // retranslateUi

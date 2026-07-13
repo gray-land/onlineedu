@@ -436,10 +436,55 @@ CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialog.h \
  D:\OnlineEduPlatform\build_new\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_homework_correct_dialog.cpp \
  D:/OnlineEduPlatform/module_homework/homework_correct_dialog.h \
+ D:\OnlineEduPlatform\build_new\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_homework_create_dialog.cpp \
+ D:/OnlineEduPlatform/module_homework/homework_create_dialog.h \
+ D:\OnlineEduPlatform\build_new\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_homework_detail_dialog.cpp \
+ D:/OnlineEduPlatform/module_homework/homework_detail_dialog.h \
+ D:\OnlineEduPlatform\build_new\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_homework_manage_dialog.cpp \
+ D:/OnlineEduPlatform/module_homework/homework_manage_dialog.h \
  D:\OnlineEduPlatform\build_new\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_homework_submit_dialog.cpp \
  D:/OnlineEduPlatform/module_homework/homework_submit_dialog.h \
  D:\OnlineEduPlatform\build_new\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_homework_view_dialog.cpp \
  D:/OnlineEduPlatform/module_homework/homework_view_dialog.h \
+ D:\OnlineEduPlatform\build_new\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_student_homework_detail_dialog.cpp \
+ D:/OnlineEduPlatform/module_homework/student_homework_detail_dialog.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QTimer \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qtimer.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qbasictimer.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qabstracteventdispatcher.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qeventloop.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qdeadlinetimer.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QListWidgetItem \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlistwidget.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlistview.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractitemview.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractscrollarea.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qframe.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qabstractitemmodel.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qitemselectionmodel.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractitemdelegate.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qstyleoption.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qlocale.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractspinbox.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qvalidator.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qregularexpression.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qslider.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractslider.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qstyle.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtabbar.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtabwidget.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qrubberband.h \
+ D:/OnlineEduPlatform/base_tool/global_def.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
+ D:\OnlineEduPlatform\build_new\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_student_homework_overview_dialog.cpp \
+ D:/OnlineEduPlatform/module_homework/student_homework_overview_dialog.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QDateTime \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qdatetime.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qcalendar.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QTableWidget \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtablewidget.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtableview.h \
+ D:/OnlineEduPlatform/module_homework/student_homework_detail_dialog.h \
  D:\OnlineEduPlatform\build_new\OnlineEduPlatform_autogen\U3KEZPAGAP/moc_interact_dialog.cpp \
  D:/OnlineEduPlatform/module_interact_qml/interact_dialog.h \
  D:/OnlineEduPlatform/module_interact_qml/qml_engine_wrap.h \
@@ -471,10 +516,6 @@ CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.
  D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QEvent \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qcoreevent.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qbasictimer.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qabstracteventdispatcher.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qeventloop.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qdeadlinetimer.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QMargins \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QRect \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qnativeinterface.h \
@@ -496,7 +537,6 @@ CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.
  D:/Qt/6.11.1/mingw_64/include/QtCore/qcoreapplication.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qcoreapplication_platform.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qinputmethod.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qlocale.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qguiapplication_platform.h \
  D:/Qt/6.11.1/mingw_64/include/QtQml/qqml.h \
  D:/Qt/6.11.1/mingw_64/include/QtQml/qqmlprivate.h \
@@ -506,8 +546,6 @@ CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.
  D:/Qt/6.11.1/mingw_64/include/QtQml/qqmllist.h \
  D:/Qt/6.11.1/mingw_64/include/QtQml/qqmlparserstatus.h \
  D:/Qt/6.11.1/mingw_64/include/QtQml/qqmlpropertyvaluesource.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qdatetime.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qcalendar.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qmetasequence.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qiterable_impl.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qmetaobject.h \
@@ -528,13 +566,10 @@ CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.
  D:/OnlineEduPlatform/module_interact_qml/qml_engine_wrap.h \
  D:\OnlineEduPlatform\build_new\OnlineEduPlatform_autogen\3KXCMP2CNS/moc_login_window.cpp \
  D:/OnlineEduPlatform/module_login/login_window.h \
- D:/OnlineEduPlatform/base_tool/global_def.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
  D:\OnlineEduPlatform\build_new\OnlineEduPlatform_autogen\OSI5QIQUMW/moc_live_stream_dialog.cpp \
  D:/OnlineEduPlatform/module_main_window/live_stream_dialog.h \
  D:\OnlineEduPlatform\build_new\OnlineEduPlatform_autogen\OSI5QIQUMW/moc_main_window.cpp \
  D:/OnlineEduPlatform/module_main_window/main_window.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QMainWindow \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qmainwindow.h \
- D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtabwidget.h \
  D:/OnlineEduPlatform/module_main_window/live_stream_dialog.h

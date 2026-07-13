@@ -101,6 +101,13 @@
             </property>
            </widget>
           </item>
+          <item>
+           <widget class="QPushButton" name="manageHomeworkBtn">
+            <property name="text">
+             <string>作业管理</string>
+            </property>
+           </widget>
+          </item>
          </layout>
         </item>
        </layout>
@@ -171,13 +178,6 @@
         </item>
         <item>
          <layout class="QHBoxLayout" name="studentBtnLayout">
-          <item>
-           <widget class="QPushButton" name="submitHomeworkBtn">
-            <property name="text">
-             <string>提交作业</string>
-            </property>
-           </widget>
-          </item>
           <item>
            <widget class="QPushButton" name="viewHomeworkBtn">
             <property name="text">

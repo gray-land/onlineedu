@@ -401,19 +401,8 @@ CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_dialog.cpp.obj
  D:/Qt/6.11.1/mingw_64/include/QtGui/qinputmethod.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qlocale.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qguiapplication_platform.h \
- D:/Qt/6.11.1/mingw_64/include/QtWidgets/QDialog \
- D:/Qt/6.11.1/mingw_64/include/QtWidgets/QHBoxLayout \
- D:/Qt/6.11.1/mingw_64/include/QtWidgets/qboxlayout.h \
- D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlayout.h \
- D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlayoutitem.h \
- D:/Qt/6.11.1/mingw_64/include/QtWidgets/qgridlayout.h \
- D:/Qt/6.11.1/mingw_64/include/QtWidgets/QHeaderView \
- D:/Qt/6.11.1/mingw_64/include/QtWidgets/qheaderview.h \
- D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractitemview.h \
- D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractscrollarea.h \
- D:/Qt/6.11.1/mingw_64/include/QtWidgets/qframe.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qabstractitemmodel.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qitemselectionmodel.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QComboBox \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qcombobox.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractitemdelegate.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qstyleoption.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractspinbox.h \
@@ -425,18 +414,25 @@ CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_dialog.cpp.obj
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtabbar.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtabwidget.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qrubberband.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qframe.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qabstractitemmodel.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QDialog \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QHBoxLayout \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qboxlayout.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlayout.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlayoutitem.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qgridlayout.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QHeaderView \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qheaderview.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractitemview.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractscrollarea.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qitemselectionmodel.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QLabel \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlabel.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qpicture.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qiodevice.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qtextdocument.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qurl.h \
- D:/Qt/6.11.1/mingw_64/include/QtWidgets/QLineEdit \
- D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlineedit.h \
- D:/Qt/6.11.1/mingw_64/include/QtGui/qtextcursor.h \
- D:/Qt/6.11.1/mingw_64/include/QtGui/qtextformat.h \
- D:/Qt/6.11.1/mingw_64/include/QtGui/qpen.h \
- D:/Qt/6.11.1/mingw_64/include/QtGui/qtextoption.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QPushButton \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qpushbutton.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractbutton.h \
@@ -445,12 +441,63 @@ CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_dialog.cpp.obj
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QTableWidget \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtablewidget.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtableview.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QTextEdit \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtextedit.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextoption.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextcursor.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextformat.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qpen.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QVBoxLayout \
- D:\OnlineEduPlatform\module_homework\homework_correct_service.h \
+ D:\OnlineEduPlatform\module_homework\homework_manager_service.h \
  D:/OnlineEduPlatform/base_tool/global_def.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
+ D:/OnlineEduPlatform/database/dao_homework.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QList \
+ D:/OnlineEduPlatform/database/dao_operation_log.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QDir \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qdir.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qdirlisting.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qfiledevice.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/filesystem \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/fs_fwd.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/fs_path.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/locale \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/locale_facets.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cwctype \
+ D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wctype.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/ctype_base.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/ctype_inline.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/locale_facets.tcc \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/locale_facets_nonio.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/time_members.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/messages_members.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/codecvt.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/locale_facets_nonio.tcc \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/locale_conv.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/iomanip \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/quoted_string.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/sstream \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/istream \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ios \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/basic_ios.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/basic_ios.tcc \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ostream \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/ostream.tcc \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/istream.tcc \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/sstream.tcc \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/codecvt \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/fs_dir.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/fs_ops.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qdatetime.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qcalendar.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qfile.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qfileinfo.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qtimezone.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QFile \
+ D:/OnlineEduPlatform/database/dao_user.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QMessageBox \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qmessagebox.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialogbuttonbox.h \
- D:/Qt/6.11.1/mingw_64/include/QtWidgets/QTableWidgetItem
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QTableWidgetItem \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QFileDialog \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qfiledialog.h

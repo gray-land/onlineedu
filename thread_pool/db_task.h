@@ -63,7 +63,7 @@ public:
     static TaskPtr createUpdateCourseStatusTask(int course_id, int status, const BoolCallback& cb);
     static TaskPtr createQueryHomeworkListTask(int student_id, const HomeworkListCallback& cb);
     static TaskPtr createQueryHomeworkByIdTask(int homework_id, const HomeworkInfoCallback& cb);
-    static TaskPtr createSubmitHomeworkTask(const HomeworkInfo& homework, const BoolCallback& cb);
+    static TaskPtr createSubmitHomeworkTask(const HomeworkSubmitInfo& submit, const BoolCallback& cb);
     static TaskPtr createCorrectHomeworkTask(int homework_id, int score, const QString& comment, const BoolCallback& cb);
     static TaskPtr createQueryDanmuListTask(int course_id, const DanmuListCallback& cb);
     static TaskPtr createAddDanmuTask(const DanmuInfo& danmu, const BoolCallback& cb);
@@ -85,6 +85,7 @@ private:
     QString comment_;
     CourseInfo course_info_;
     HomeworkInfo homework_info_;
+    HomeworkSubmitInfo submit_info_;
     DanmuInfo danmu_info_;
 
     LoginCallback login_cb_;

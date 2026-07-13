@@ -2,7 +2,9 @@ D:/OnlineEduPlatform/build_new/OnlineEduPlatform_autogen/OSI5QIQUMW/moc_main_win
   D:/OnlineEduPlatform/build_new/OnlineEduPlatform_autogen/moc_predefs.h \
   D:/OnlineEduPlatform/base_tool/global_def.h \
   D:/OnlineEduPlatform/module_main_window/live_stream_dialog.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/QDateTime \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/QTimer \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20functional.h \
@@ -12,6 +14,7 @@ D:/OnlineEduPlatform/build_new/OnlineEduPlatform_autogen/OSI5QIQUMW/moc_main_win
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20utility.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q23type_traits.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q23utility.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qabstracteventdispatcher.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qalgorithms.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qalloc.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qanystringview.h \
@@ -22,11 +25,13 @@ D:/OnlineEduPlatform/build_new/OnlineEduPlatform_autogen/OSI5QIQUMW/moc_main_win
   D:/Qt/6.11.1/mingw_64/include/QtCore/qatomic.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qatomic_cxx11.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qbasicatomic.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qbasictimer.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qbindingstorage.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qbytearray.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qbytearrayalgorithms.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qbytearraylist.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qbytearrayview.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qcalendar.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qchar.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qcheckedint_impl.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qcompare.h \
@@ -41,8 +46,11 @@ D:/OnlineEduPlatform/build_new/OnlineEduPlatform_autogen/OSI5QIQUMW/moc_main_win
   D:/Qt/6.11.1/mingw_64/include/QtCore/qcontiguouscache.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qdarwinhelpers.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qdatastream.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qdatetime.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qdeadlinetimer.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qdebug.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qendian.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qeventloop.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qexceptionhandling.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qflags.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qfloat16.h \
@@ -60,6 +68,7 @@ D:/OnlineEduPlatform/build_new/OnlineEduPlatform_autogen/OSI5QIQUMW/moc_main_win
   D:/Qt/6.11.1/mingw_64/include/QtCore/qlatin1stringview.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qline.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qlist.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qlocale.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qlogging.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qmalloc.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qmap.h \
@@ -115,6 +124,7 @@ D:/OnlineEduPlatform/build_new/OnlineEduPlatform_autogen/OSI5QIQUMW/moc_main_win
   D:/Qt/6.11.1/mingw_64/include/QtCore/qtenvironmentvariables.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qtextstream.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qtformat_impl.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qtimer.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qtmetamacros.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qtnoop.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qtpreprocessorsupport.h \

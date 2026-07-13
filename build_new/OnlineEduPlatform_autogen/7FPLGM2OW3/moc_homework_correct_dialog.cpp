@@ -42,7 +42,13 @@ template <> constexpr inline auto HomeworkCorrectDialog::qt_create_metaobjectdat
         "on_openFileBtn_clicked",
         "",
         "on_submitBtn_clicked",
-        "on_closeBtn_clicked"
+        "on_closeBtn_clicked",
+        "on_batchCorrectBtn_clicked",
+        "on_uploadCorrectionBtn_clicked",
+        "on_allBtn_clicked",
+        "on_pendingBtn_clicked",
+        "on_correctedBtn_clicked",
+        "on_lateBtn_clicked"
     };
 
     QtMocHelpers::UintData qt_methods {
@@ -52,6 +58,18 @@ template <> constexpr inline auto HomeworkCorrectDialog::qt_create_metaobjectdat
         QtMocHelpers::SlotData<void()>(3, 2, QMC::AccessPrivate, QMetaType::Void),
         // Slot 'on_closeBtn_clicked'
         QtMocHelpers::SlotData<void()>(4, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'on_batchCorrectBtn_clicked'
+        QtMocHelpers::SlotData<void()>(5, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'on_uploadCorrectionBtn_clicked'
+        QtMocHelpers::SlotData<void()>(6, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'on_allBtn_clicked'
+        QtMocHelpers::SlotData<void()>(7, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'on_pendingBtn_clicked'
+        QtMocHelpers::SlotData<void()>(8, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'on_correctedBtn_clicked'
+        QtMocHelpers::SlotData<void()>(9, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'on_lateBtn_clicked'
+        QtMocHelpers::SlotData<void()>(10, 2, QMC::AccessPrivate, QMetaType::Void),
     };
     QtMocHelpers::UintData qt_properties {
     };
@@ -78,6 +96,12 @@ void HomeworkCorrectDialog::qt_static_metacall(QObject *_o, QMetaObject::Call _c
         case 0: _t->on_openFileBtn_clicked(); break;
         case 1: _t->on_submitBtn_clicked(); break;
         case 2: _t->on_closeBtn_clicked(); break;
+        case 3: _t->on_batchCorrectBtn_clicked(); break;
+        case 4: _t->on_uploadCorrectionBtn_clicked(); break;
+        case 5: _t->on_allBtn_clicked(); break;
+        case 6: _t->on_pendingBtn_clicked(); break;
+        case 7: _t->on_correctedBtn_clicked(); break;
+        case 8: _t->on_lateBtn_clicked(); break;
         default: ;
         }
     }
@@ -103,14 +127,14 @@ int HomeworkCorrectDialog::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 3)
+        if (_id < 9)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 3;
+        _id -= 9;
     }
     if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 3)
+        if (_id < 9)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 3;
+        _id -= 9;
     }
     return _id;
 }

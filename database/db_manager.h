@@ -4,6 +4,8 @@
 #include "db_config.h"
 
 #include <QString>
+#include <QSqlQuery>
+#include <QVariant>
 
 class DbManager {
 public:
@@ -17,6 +19,11 @@ public:
     bool rollbackTransaction();
     bool isConnected() const;
 
+    static QString escapeString(const QString& str);
+    static bool execSQL(const QString& sql);
+    static QSqlQuery execSQLWithResult(const QString& sql);
+    static QVariant getLastInsertId();
+
 private:
     DbManager();
     ~DbManager();
@@ -24,6 +31,7 @@ private:
     DbManager& operator=(const DbManager&) = delete;
 
     bool m_connected;
+    void checkAndFixTables();
 };
 
 #endif // DB_MANAGER_H

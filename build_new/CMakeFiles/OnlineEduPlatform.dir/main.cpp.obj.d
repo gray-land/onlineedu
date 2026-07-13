@@ -403,6 +403,14 @@ CMakeFiles/OnlineEduPlatform.dir/main.cpp.obj: \
  D:/OnlineEduPlatform/database/db_manager.h \
  D:/OnlineEduPlatform/database/db_config.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
+ D:/Qt/6.11.1/mingw_64/include/QtSql/QSqlQuery \
+ D:/Qt/6.11.1/mingw_64/include/QtSql/qsqlquery.h \
+ D:/Qt/6.11.1/mingw_64/include/QtSql/qtsqlglobal.h \
+ D:/Qt/6.11.1/mingw_64/include/QtSql/qtsql-config.h \
+ D:/Qt/6.11.1/mingw_64/include/QtSql/qtsqlexports.h \
+ D:/Qt/6.11.1/mingw_64/include/QtSql/qsqldatabase.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qmetaobject.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QVariant \
  D:/OnlineEduPlatform/base_tool/global_def.h \
  D:\OnlineEduPlatform\module_login/login_window.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QDialog \
@@ -410,4 +418,9 @@ CMakeFiles/OnlineEduPlatform.dir/main.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QMainWindow \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qmainwindow.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtabwidget.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QTimer \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qtimer.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QDateTime \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qdatetime.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qcalendar.h \
  D:\OnlineEduPlatform\module_main_window/live_stream_dialog.h

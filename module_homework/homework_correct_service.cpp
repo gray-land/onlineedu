@@ -2,6 +2,7 @@
 #include "dao_homework.h"
 #include <QDesktopServices>
 #include <QUrl>
+#include <QMessageBox>
 
 QList<HomeworkInfo> HomeworkCorrectService::getHomeworkListByTeacher(int tea_id) {
     DaoHomework dao;
@@ -13,16 +14,18 @@ HomeworkInfo HomeworkCorrectService::getHomeworkDetail(int hw_id) {
     return dao.queryHomeworkById(hw_id);
 }
 
-bool HomeworkCorrectService::gradeHomework(int hw_id, int score, const QString& comment) {
-    DaoHomework dao;
-    return dao.gradeHomework(hw_id, score, comment);
+bool HomeworkCorrectService::gradeHomework(int submit_id, int score, const QString& comment, const QString& level) {
+    DaoHomeworkSubmit dao;
+    return dao.gradeHomework(submit_id, score, comment, level);
 }
 
 bool HomeworkCorrectService::openHomeworkFile(int hw_id) {
     DaoHomework dao;
-    HomeworkInfo hw = dao.queryHomeworkById(hw_id);
-    if (hw.hw_id == 0 || hw.file_path.isEmpty()) {
+    QList<HomeworkFileInfo> files = dao.queryHomeworkFiles(hw_id);
+    
+    if (files.isEmpty()) {
         return false;
     }
-    return QDesktopServices::openUrl(QUrl::fromLocalFile(hw.file_path));
+    
+    return QDesktopServices::openUrl(QUrl::fromLocalFile(files.first().file_path));
 }

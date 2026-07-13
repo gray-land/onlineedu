@@ -41,6 +41,7 @@ add_executable(OnlineEduPlatform
     database/dao_course.cpp
     database/dao_homework.cpp
     database/dao_danmu.cpp
+    database/dao_operation_log.cpp
     module_login/login_verify.cpp
     module_login/login_window.cpp
     module_course_mgr/course_service.cpp
@@ -51,6 +52,12 @@ add_executable(OnlineEduPlatform
     module_homework/homework_correct_service.cpp
     module_homework/homework_correct_dialog.cpp
     module_homework/homework_view_dialog.cpp
+    module_homework/homework_manager_service.cpp
+    module_homework/homework_create_dialog.cpp
+    module_homework/homework_manage_dialog.cpp
+    module_homework/homework_detail_dialog.cpp
+    module_homework/student_homework_overview_dialog.cpp
+    module_homework/student_homework_detail_dialog.cpp
     module_interact_qml/qml_engine_wrap.cpp
     module_interact_qml/interact_dialog.cpp
     module_interact_qml/qml_resources.qrc

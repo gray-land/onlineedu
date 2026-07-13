@@ -16,6 +16,8 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/OnlineEduPlatform/database/dao_danmu.h \
 	D:/OnlineEduPlatform/database/dao_homework.cpp \
 	D:/OnlineEduPlatform/database/dao_homework.h \
+	D:/OnlineEduPlatform/database/dao_operation_log.cpp \
+	D:/OnlineEduPlatform/database/dao_operation_log.h \
 	D:/OnlineEduPlatform/database/dao_user.cpp \
 	D:/OnlineEduPlatform/database/dao_user.h \
 	D:/OnlineEduPlatform/database/db_manager.cpp \
@@ -35,10 +37,22 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/OnlineEduPlatform/module_homework/homework_correct_dialog.h \
 	D:/OnlineEduPlatform/module_homework/homework_correct_service.cpp \
 	D:/OnlineEduPlatform/module_homework/homework_correct_service.h \
+	D:/OnlineEduPlatform/module_homework/homework_create_dialog.cpp \
+	D:/OnlineEduPlatform/module_homework/homework_create_dialog.h \
+	D:/OnlineEduPlatform/module_homework/homework_detail_dialog.cpp \
+	D:/OnlineEduPlatform/module_homework/homework_detail_dialog.h \
+	D:/OnlineEduPlatform/module_homework/homework_manage_dialog.cpp \
+	D:/OnlineEduPlatform/module_homework/homework_manage_dialog.h \
+	D:/OnlineEduPlatform/module_homework/homework_manager_service.cpp \
+	D:/OnlineEduPlatform/module_homework/homework_manager_service.h \
 	D:/OnlineEduPlatform/module_homework/homework_submit_dialog.cpp \
 	D:/OnlineEduPlatform/module_homework/homework_submit_dialog.h \
 	D:/OnlineEduPlatform/module_homework/homework_view_dialog.cpp \
 	D:/OnlineEduPlatform/module_homework/homework_view_dialog.h \
+	D:/OnlineEduPlatform/module_homework/student_homework_detail_dialog.cpp \
+	D:/OnlineEduPlatform/module_homework/student_homework_detail_dialog.h \
+	D:/OnlineEduPlatform/module_homework/student_homework_overview_dialog.cpp \
+	D:/OnlineEduPlatform/module_homework/student_homework_overview_dialog.h \
 	D:/OnlineEduPlatform/module_interact_qml/interact_dialog.cpp \
 	D:/OnlineEduPlatform/module_interact_qml/interact_dialog.h \
 	D:/OnlineEduPlatform/module_interact_qml/qml_engine_wrap.cpp \
@@ -52,6 +66,7 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/OnlineEduPlatform/module_main_window/live_stream_dialog.h \
 	D:/OnlineEduPlatform/module_main_window/main_window.cpp \
 	D:/OnlineEduPlatform/module_main_window/main_window.h \
+	D:/Qt/6.11.1/mingw_64/include/QtCore/QDateTime \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QEvent \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QList \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QMargins \
@@ -61,6 +76,7 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QSize \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QSizeF \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
+	D:/Qt/6.11.1/mingw_64/include/QtCore/QTimer \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QUrl \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h \
@@ -72,6 +88,7 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/q23type_traits.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/q23utility.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qabstracteventdispatcher.h \
+	D:/Qt/6.11.1/mingw_64/include/QtCore/qabstractitemmodel.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qalgorithms.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qalloc.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qanystringview.h \
@@ -124,6 +141,7 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qhashfunctions.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qiodevice.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qiodevicebase.h \
+	D:/Qt/6.11.1/mingw_64/include/QtCore/qitemselectionmodel.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qiterable.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qiterable_impl.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qiterator.h \
@@ -155,6 +173,7 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qprocessordetection.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qrect.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qrefcount.h \
+	D:/Qt/6.11.1/mingw_64/include/QtCore/qregularexpression.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qscopedpointer.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qscopeguard.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qset.h \
@@ -190,6 +209,7 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qtenvironmentvariables.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qtextstream.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qtformat_impl.h \
+	D:/Qt/6.11.1/mingw_64/include/QtCore/qtimer.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qtmetamacros.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qtnoop.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qtpreprocessorsupport.h \
@@ -248,6 +268,7 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qtguiexports.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qtguiglobal.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qtransform.h \
+	D:/Qt/6.11.1/mingw_64/include/QtGui/qvalidator.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qvector2d.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qvector3d.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qvector4d.h \
@@ -323,11 +344,29 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/qtquickwidgetsexports.h \
 	D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/qtquickwidgetsglobal.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/QDialog \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/QListWidgetItem \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/QMainWindow \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/QTableWidget \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/QTableWidgetItem \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/QWidget \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractitemdelegate.h \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractitemview.h \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractscrollarea.h \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractslider.h \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractspinbox.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialog.h \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qframe.h \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlistview.h \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlistwidget.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qmainwindow.h \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qrubberband.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qsizepolicy.h \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qslider.h \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qstyle.h \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qstyleoption.h \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtabbar.h \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtableview.h \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtablewidget.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtabwidget.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtwidgets-config.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtwidgetsexports.h \
@@ -1367,8 +1406,13 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h \
 	D:/OnlineEduPlatform/module_course_mgr/course_create_dialog.ui \
 	D:/OnlineEduPlatform/module_homework/homework_correct_dialog.ui \
+	D:/OnlineEduPlatform/module_homework/homework_create_dialog.ui \
+	D:/OnlineEduPlatform/module_homework/homework_detail_dialog.ui \
+	D:/OnlineEduPlatform/module_homework/homework_manage_dialog.ui \
 	D:/OnlineEduPlatform/module_homework/homework_submit_dialog.ui \
 	D:/OnlineEduPlatform/module_homework/homework_view_dialog.ui \
+	D:/OnlineEduPlatform/module_homework/student_homework_detail_dialog.ui \
+	D:/OnlineEduPlatform/module_homework/student_homework_overview_dialog.ui \
 	D:/OnlineEduPlatform/module_interact_qml/interact_dialog.ui \
 	D:/OnlineEduPlatform/module_login/login_window.ui \
 	D:/OnlineEduPlatform/module_main_window/live_stream_dialog.ui \

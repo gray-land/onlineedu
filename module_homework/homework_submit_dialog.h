@@ -14,6 +14,7 @@ public:
     explicit HomeworkSubmitDialog(QWidget *parent = nullptr);
     ~HomeworkSubmitDialog();
     void setStudentId(int stuId);
+    void setHomeworkId(int hwId);
 
 private slots:
     void on_browseBtn_clicked();
@@ -23,6 +24,7 @@ private slots:
 private:
     Ui::HomeworkSubmitDialog *ui;
     int m_stuId;
+    int m_hwId;
 };
 
 #endif // HOMEWORK_SUBMIT_DIALOG_H

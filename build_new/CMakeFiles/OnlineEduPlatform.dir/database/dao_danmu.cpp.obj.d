@@ -294,6 +294,8 @@ CMakeFiles/OnlineEduPlatform.dir/database/dao_danmu.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qalgorithms.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qstringmatcher.h \
+ D:\OnlineEduPlatform\database\db_manager.h \
+ D:\OnlineEduPlatform\database\db_config.h \
  D:/Qt/6.11.1/mingw_64/include/QtSql/QSqlQuery \
  D:/Qt/6.11.1/mingw_64/include/QtSql/qsqlquery.h \
  D:/Qt/6.11.1/mingw_64/include/QtSql/qtsqlglobal.h \
@@ -350,4 +352,6 @@ CMakeFiles/OnlineEduPlatform.dir/database/dao_danmu.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtCore/q20utility.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qobject.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qobject_impl.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qbindingstorage.h
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qbindingstorage.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QVariant \
+ D:/Qt/6.11.1/mingw_64/include/QtSql/QSqlDatabase
