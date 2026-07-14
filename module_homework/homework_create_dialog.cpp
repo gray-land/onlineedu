@@ -51,6 +51,7 @@ void HomeworkCreateDialog::setEditMode(int hwId) {
     ui->submitBtn->setText("保存修改");
     ui->publishBtn->hide();
     loadHomeworkData();
+    m_existingFiles = m_selectedFiles;
 }
 
 void HomeworkCreateDialog::loadCourseList() {
@@ -154,20 +155,26 @@ void HomeworkCreateDialog::on_submitBtn_clicked() {
     if (m_isEditMode) {
         success = service.updateHomework(m_hwId, title, content, deadline, allowLate, correctType);
         if (success) {
-            if (!m_selectedFiles.isEmpty()) {
-                service.addHomeworkFiles(m_hwId, m_selectedFiles, m_teaId);
+            QStringList newFiles;
+            for (const QString& filePath : m_selectedFiles) {
+                if (!m_existingFiles.contains(filePath)) {
+                    newFiles.append(filePath);
+                }
+            }
+            if (!newFiles.isEmpty()) {
+                service.addHomeworkFiles(m_hwId, newFiles, m_teaId);
             }
             QMessageBox::information(this, "成功", "作业修改成功");
         }
     } else {
-        QVariant result = service.createHomework(courseId, m_teaId, title, content, deadline, allowLate, correctType);
+        QVariant result = service.createHomework(courseId, m_teaId, title, content, deadline, allowLate, correctType, 0);
         if (result.isValid() && result.toInt() > 0) {
             success = true;
             int newHwId = result.toInt();
             if (!m_selectedFiles.isEmpty()) {
                 service.addHomeworkFiles(newHwId, m_selectedFiles, m_teaId);
             }
-            QMessageBox::information(this, "成功", "作业创建成功");
+            QMessageBox::information(this, "成功", "作业草稿保存成功");
         }
     }
 
@@ -202,14 +209,14 @@ void HomeworkCreateDialog::on_publishBtn_clicked() {
     }
 
     HomeworkManagerService service;
-    QVariant result = service.createHomework(courseId, m_teaId, title, content, deadline, allowLate, correctType);
+    QVariant result = service.createHomework(courseId, m_teaId, title, content, deadline, allowLate, correctType, 1);
     
     if (result.isValid() && result.toInt() > 0) {
         int newHwId = result.toInt();
         if (!m_selectedFiles.isEmpty()) {
             service.addHomeworkFiles(newHwId, m_selectedFiles, m_teaId);
         }
-        QMessageBox::information(this, "成功", "作业创建成功");
+        QMessageBox::information(this, "成功", "作业发布成功");
         accept();
     } else {
         QMessageBox::warning(this, "失败", "操作失败");

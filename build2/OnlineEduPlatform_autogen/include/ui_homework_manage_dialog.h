@@ -28,7 +28,6 @@ public:
     QPushButton *createBtn;
     QPushButton *publishBtn;
     QPushButton *editBtn;
-    QPushButton *addFileBtn;
     QPushButton *withdrawBtn;
     QPushButton *viewDetailBtn;
     QPushButton *correctBtn;
@@ -64,11 +63,6 @@ public:
         editBtn->setObjectName("editBtn");
 
         horizontalLayout->addWidget(editBtn);
-
-        addFileBtn = new QPushButton(HomeworkManageDialog);
-        addFileBtn->setObjectName("addFileBtn");
-
-        horizontalLayout->addWidget(addFileBtn);
 
         withdrawBtn = new QPushButton(HomeworkManageDialog);
         withdrawBtn->setObjectName("withdrawBtn");
@@ -142,7 +136,6 @@ public:
         createBtn->setText(QCoreApplication::translate("HomeworkManageDialog", "\346\226\260\345\273\272\344\275\234\344\270\232", nullptr));
         publishBtn->setText(QCoreApplication::translate("HomeworkManageDialog", "\345\217\221\345\270\203\344\275\234\344\270\232", nullptr));
         editBtn->setText(QCoreApplication::translate("HomeworkManageDialog", "\347\274\226\350\276\221\344\277\256\346\224\271", nullptr));
-        addFileBtn->setText(QCoreApplication::translate("HomeworkManageDialog", "\350\277\275\345\212\240\351\231\204\344\273\266", nullptr));
         withdrawBtn->setText(QCoreApplication::translate("HomeworkManageDialog", "\346\222\244\345\233\236\344\275\234\345\272\237", nullptr));
         viewDetailBtn->setText(QCoreApplication::translate("HomeworkManageDialog", "\346\237\245\347\234\213\350\257\246\346\203\205", nullptr));
         correctBtn->setText(QCoreApplication::translate("HomeworkManageDialog", "\350\277\233\345\205\245\346\211\271\346\224\271", nullptr));

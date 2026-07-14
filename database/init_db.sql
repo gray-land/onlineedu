@@ -45,6 +45,7 @@ CREATE TABLE IF NOT EXISTS t_homework (
   allow_late TINYINT DEFAULT 0 COMMENT '0不允许迟交 1允许迟交',
   correct_type TINYINT DEFAULT 0 COMMENT '0手动批改 1系统归档无需批改',
   is_cancel TINYINT DEFAULT 0 COMMENT '0正常 1已撤回作废',
+  status TINYINT DEFAULT 0 COMMENT '0草稿 1已发布',
   create_time DATETIME DEFAULT CURRENT_TIMESTAMP,
   update_time DATETIME DEFAULT CURRENT_TIMESTAMP ON UPDATE CURRENT_TIMESTAMP,
   FOREIGN KEY (course_id) REFERENCES t_course(course_id),

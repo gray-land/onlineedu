@@ -48,13 +48,6 @@
         </property>
        </widget>
       </item>
-      <item>
-       <widget class="QPushButton" name="logoutBtn">
-        <property name="text">
-         <string>退出登录</string>
-        </property>
-       </widget>
-      </item>
      </layout>
     </item>
 

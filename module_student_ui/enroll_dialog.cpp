@@ -29,19 +29,17 @@ void EnrollDialog::setupUi() {
     m_verifyWidget = new QWidget(this);
     QVBoxLayout* vl1 = new QVBoxLayout(m_verifyWidget);
     m_verifyTitle = new QLabel("请输入课程邀请码（6位数字）", m_verifyWidget);
-    m_verifyTitle->setStyleSheet("font-size: 14px; margin-bottom: 8px;");
+    m_verifyTitle->setObjectName("label_title");
     vl1->addWidget(m_verifyTitle);
 
     m_inviteCodeEdit = new QLineEdit(m_verifyWidget);
     m_inviteCodeEdit->setPlaceholderText("输入6位邀请码...");
     m_inviteCodeEdit->setMaxLength(6);
-    m_inviteCodeEdit->setStyleSheet("font-size: 18px; padding: 8px;");
+    m_inviteCodeEdit->setStyleSheet("font-size: 16px;");
     vl1->addWidget(m_inviteCodeEdit);
 
     m_verifyBtn = new QPushButton("验证", m_verifyWidget);
-    m_verifyBtn->setStyleSheet(
-        "QPushButton { background: #2196F3; color: white; border: none; padding: 8px;"
-        "border-radius: 3px; font-size: 14px; } QPushButton:hover { background: #0b7dda; }");
+    m_verifyBtn->setObjectName("btn_primary");
     vl1->addWidget(m_verifyBtn);
     mainLayout->addWidget(m_verifyWidget);
 
@@ -49,20 +47,17 @@ void EnrollDialog::setupUi() {
     m_confirmWidget = new QWidget(this);
     QVBoxLayout* vl2 = new QVBoxLayout(m_confirmWidget);
     m_infoLabel = new QLabel(m_confirmWidget);
-    m_infoLabel->setStyleSheet("font-size: 13px; padding: 8px;");
     m_infoLabel->setWordWrap(true);
     vl2->addWidget(m_infoLabel);
 
     m_warnLabel = new QLabel("加入后即可观看直播、提交作业", m_confirmWidget);
-    m_warnLabel->setStyleSheet("color: #666; font-size: 12px;");
     vl2->addWidget(m_warnLabel);
 
     QHBoxLayout* btnRow = new QHBoxLayout();
     m_confirmBtn = new QPushButton("确认加入", m_confirmWidget);
-    m_confirmBtn->setStyleSheet(
-        "QPushButton { background: #4CAF50; color: white; border: none; padding: 8px 16px;"
-        "border-radius: 3px; } QPushButton:hover { background: #45a049; }");
+    m_confirmBtn->setObjectName("btn_primary");
     m_cancelBtn = new QPushButton("返回", m_confirmWidget);
+    m_cancelBtn->setObjectName("btn_outline");
     btnRow->addWidget(m_cancelBtn);
     btnRow->addWidget(m_confirmBtn);
     vl2->addLayout(btnRow);

@@ -35,6 +35,7 @@ private:
     int m_hwId;
     bool m_isEditMode;
     QStringList m_selectedFiles;
+    QStringList m_existingFiles;
 };
 
 #endif // HOMEWORK_CREATE_DIALOG_H

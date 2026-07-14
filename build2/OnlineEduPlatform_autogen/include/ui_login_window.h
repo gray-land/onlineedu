@@ -28,7 +28,7 @@ public:
     QLineEdit *usernameEdit;
     QLineEdit *passwordEdit;
     QComboBox *roleCombo;
-    QPushButton *loginBtn;
+    QPushButton *btn_primary;
 
     void setupUi(QDialog *LoginWindow)
     {
@@ -62,10 +62,10 @@ public:
 
         verticalLayout->addWidget(roleCombo);
 
-        loginBtn = new QPushButton(LoginWindow);
-        loginBtn->setObjectName("loginBtn");
+        btn_primary = new QPushButton(LoginWindow);
+        btn_primary->setObjectName("btn_primary");
 
-        verticalLayout->addWidget(loginBtn);
+        verticalLayout->addWidget(btn_primary);
 
 
         retranslateUi(LoginWindow);
@@ -83,7 +83,7 @@ public:
         roleCombo->setItemText(1, QCoreApplication::translate("LoginWindow", "\346\225\231\345\270\210", nullptr));
         roleCombo->setItemText(2, QCoreApplication::translate("LoginWindow", "\347\256\241\347\220\206\345\221\230", nullptr));
 
-        loginBtn->setText(QCoreApplication::translate("LoginWindow", "\347\231\273\345\275\225", nullptr));
+        btn_primary->setText(QCoreApplication::translate("LoginWindow", "\347\231\273\345\275\225", nullptr));
     } // retranslateUi
 
 };

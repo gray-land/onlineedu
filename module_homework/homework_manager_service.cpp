@@ -9,7 +9,7 @@
 
 QVariant HomeworkManagerService::createHomework(int course_id, int tea_id, const QString& title,
                                                 const QString& content, const QString& deadline,
-                                                bool allow_late, int correct_type) {
+                                                bool allow_late, int correct_type, int status) {
     HomeworkInfo hw;
     hw.course_id = course_id;
     hw.tea_id = tea_id;
@@ -19,6 +19,7 @@ QVariant HomeworkManagerService::createHomework(int course_id, int tea_id, const
     hw.allow_late = allow_late ? 1 : 0;
     hw.correct_type = correct_type;
     hw.is_cancel = 0;
+    hw.status = status;
     
     DaoHomework dao;
     QVariant result = dao.createHomework(hw);
@@ -29,6 +30,25 @@ QVariant HomeworkManagerService::createHomework(int course_id, int tea_id, const
         UserInfo user = daoUser.queryUserInfo(tea_id);
         logOperation(tea_id, user.real_name, static_cast<int>(user.role),
                      "创建作业", "作业", newHwId, QString("创建作业：%1").arg(title));
+    }
+    
+    return result;
+}
+
+bool HomeworkManagerService::publishHomework(int hw_id) {
+    DaoHomework dao;
+    HomeworkInfo hw = dao.queryHomeworkById(hw_id);
+    if (hw.hw_id == 0) return false;
+    
+    hw.status = 1;
+    
+    bool result = dao.updateHomework(hw);
+    
+    if (result) {
+        DaoUser daoUser;
+        UserInfo user = daoUser.queryUserInfo(hw.tea_id);
+        logOperation(hw.tea_id, user.real_name, static_cast<int>(user.role),
+                     "发布作业", "作业", hw_id, QString("发布作业：%1").arg(hw.hw_title));
     }
     
     return result;

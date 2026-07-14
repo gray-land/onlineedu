@@ -38,13 +38,6 @@
       </widget>
      </item>
      <item>
-      <widget class="QPushButton" name="addFileBtn">
-       <property name="text">
-        <string>追加附件</string>
-       </property>
-      </widget>
-     </item>
-     <item>
       <widget class="QPushButton" name="withdrawBtn">
        <property name="text">
         <string>撤回作废</string>

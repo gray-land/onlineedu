@@ -14,7 +14,8 @@ RegisterDialog::RegisterDialog(QWidget *parent)
     : QDialog(parent)
 {
     setupUi();
-    applyStyles();
+    m_registerBtn->setObjectName("btn_primary");
+    m_cancelBtn->setObjectName("btn_outline");
     setWindowTitle("在线教育平台 - 用户注册");
     setFixedSize(420, 580);
 }
@@ -31,7 +32,7 @@ void RegisterDialog::setupUi()
     // 标题
     QLabel *titleLabel = new QLabel("用户注册");
     titleLabel->setAlignment(Qt::AlignCenter);
-    titleLabel->setStyleSheet("font-size: 18px; font-weight: bold; margin-bottom: 5px;");
+    titleLabel->setObjectName("label_title");
     mainLayout->addWidget(titleLabel);
 
     // ======== 角色选择 ========
@@ -132,7 +133,6 @@ void RegisterDialog::setupUi()
     m_verifyCodeEdit->setPlaceholderText("请输入验证码");
     m_verifyCodeEdit->setMaxLength(6);
     QLabel *verifyHint = new QLabel("（测试验证码：123456）");
-    verifyHint->setStyleSheet("color: gray; font-size: 11px;");
     verifyLayout->addWidget(m_verifyCodeEdit);
     verifyLayout->addWidget(verifyHint);
     scrollLayout->addWidget(verifyGroup);
@@ -168,22 +168,7 @@ void RegisterDialog::setupUi()
     m_roleStack->setCurrentIndex(0);
 }
 
-void RegisterDialog::applyStyles()
-{
-    setStyleSheet(
-        "QGroupBox { font-weight: bold; border: 1px solid #ddd; border-radius: 4px; "
-        "margin-top: 8px; padding-top: 12px; }"
-        "QGroupBox::title { subcontrol-origin: margin; left: 10px; }"
-        "QLineEdit { padding: 5px 8px; border: 1px solid #ccc; border-radius: 3px; }"
-        "QLineEdit:focus { border-color: #4A90D9; }"
-        "QPushButton { padding: 6px 20px; border: 1px solid #ccc; border-radius: 3px; "
-        "background: #f5f5f5; }"
-        "QPushButton#registerBtn { background: #4A90D9; color: white; border: none; }"
-        "QPushButton#registerBtn:hover { background: #357ABD; }"
-        "QPushButton#registerBtn:pressed { background: #2A5F9E; }"
-    );
-    m_registerBtn->setObjectName("registerBtn");
-}
+
 
 void RegisterDialog::onRoleChanged(int index)
 {

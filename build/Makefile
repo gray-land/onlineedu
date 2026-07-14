@@ -59,7 +59,7 @@ EQUALS = =
 CMAKE_SOURCE_DIR = D:\OnlineEduPlatform
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = D:\OnlineEduPlatform\build2
+CMAKE_BINARY_DIR = D:\OnlineEduPlatform\build
 
 #=============================================================================
 # Targets provided globally by CMake.
@@ -86,9 +86,9 @@ rebuild_cache/fast: rebuild_cache
 
 # The main all target
 all: cmake_check_build_system
-	$(CMAKE_COMMAND) -E cmake_progress_start D:\OnlineEduPlatform\build2\CMakeFiles D:\OnlineEduPlatform\build2\\CMakeFiles\progress.marks
+	$(CMAKE_COMMAND) -E cmake_progress_start D:\OnlineEduPlatform\build\CMakeFiles D:\OnlineEduPlatform\build\\CMakeFiles\progress.marks
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\Makefile2 all
-	$(CMAKE_COMMAND) -E cmake_progress_start D:\OnlineEduPlatform\build2\CMakeFiles 0
+	$(CMAKE_COMMAND) -E cmake_progress_start D:\OnlineEduPlatform\build\CMakeFiles 0
 .PHONY : all
 
 # The main clean target
@@ -256,6 +256,30 @@ OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.cpp.s
 .PHONY : OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.cpp.s
 
+OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.obj: OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp.obj
+.PHONY : OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.obj
+
+# target to build an object file
+OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp.obj
+.PHONY : OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp.obj
+
+OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.i: OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp.i
+.PHONY : OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.i
+
+# target to preprocess a source file
+OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp.i
+.PHONY : OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp.i
+
+OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.s: OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp.s
+.PHONY : OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.s
+
+# target to generate assembly for a file
+OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp.s
+.PHONY : OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp.s
+
 OnlineEduPlatform_autogen/mocs_compilation.obj: OnlineEduPlatform_autogen/mocs_compilation.cpp.obj
 .PHONY : OnlineEduPlatform_autogen/mocs_compilation.obj
 
@@ -351,6 +375,30 @@ database/dao_course.s: database/dao_course.cpp.s
 database/dao_course.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/database/dao_course.cpp.s
 .PHONY : database/dao_course.cpp.s
+
+database/dao_course_class.obj: database/dao_course_class.cpp.obj
+.PHONY : database/dao_course_class.obj
+
+# target to build an object file
+database/dao_course_class.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/database/dao_course_class.cpp.obj
+.PHONY : database/dao_course_class.cpp.obj
+
+database/dao_course_class.i: database/dao_course_class.cpp.i
+.PHONY : database/dao_course_class.i
+
+# target to preprocess a source file
+database/dao_course_class.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/database/dao_course_class.cpp.i
+.PHONY : database/dao_course_class.cpp.i
+
+database/dao_course_class.s: database/dao_course_class.cpp.s
+.PHONY : database/dao_course_class.s
+
+# target to generate assembly for a file
+database/dao_course_class.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/database/dao_course_class.cpp.s
+.PHONY : database/dao_course_class.cpp.s
 
 database/dao_danmu.obj: database/dao_danmu.cpp.obj
 .PHONY : database/dao_danmu.obj
@@ -615,6 +663,30 @@ media_stream/stream_recorder.s: media_stream/stream_recorder.cpp.s
 media_stream/stream_recorder.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_recorder.cpp.s
 .PHONY : media_stream/stream_recorder.cpp.s
+
+module_course_mgr/class_manage_dialog.obj: module_course_mgr/class_manage_dialog.cpp.obj
+.PHONY : module_course_mgr/class_manage_dialog.obj
+
+# target to build an object file
+module_course_mgr/class_manage_dialog.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/class_manage_dialog.cpp.obj
+.PHONY : module_course_mgr/class_manage_dialog.cpp.obj
+
+module_course_mgr/class_manage_dialog.i: module_course_mgr/class_manage_dialog.cpp.i
+.PHONY : module_course_mgr/class_manage_dialog.i
+
+# target to preprocess a source file
+module_course_mgr/class_manage_dialog.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/class_manage_dialog.cpp.i
+.PHONY : module_course_mgr/class_manage_dialog.cpp.i
+
+module_course_mgr/class_manage_dialog.s: module_course_mgr/class_manage_dialog.cpp.s
+.PHONY : module_course_mgr/class_manage_dialog.s
+
+# target to generate assembly for a file
+module_course_mgr/class_manage_dialog.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/class_manage_dialog.cpp.s
+.PHONY : module_course_mgr/class_manage_dialog.cpp.s
 
 module_course_mgr/course_create_dialog.obj: module_course_mgr/course_create_dialog.cpp.obj
 .PHONY : module_course_mgr/course_create_dialog.obj
@@ -1000,6 +1072,54 @@ module_login/login_window.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_login/login_window.cpp.s
 .PHONY : module_login/login_window.cpp.s
 
+module_login/profile_dialog.obj: module_login/profile_dialog.cpp.obj
+.PHONY : module_login/profile_dialog.obj
+
+# target to build an object file
+module_login/profile_dialog.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_login/profile_dialog.cpp.obj
+.PHONY : module_login/profile_dialog.cpp.obj
+
+module_login/profile_dialog.i: module_login/profile_dialog.cpp.i
+.PHONY : module_login/profile_dialog.i
+
+# target to preprocess a source file
+module_login/profile_dialog.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_login/profile_dialog.cpp.i
+.PHONY : module_login/profile_dialog.cpp.i
+
+module_login/profile_dialog.s: module_login/profile_dialog.cpp.s
+.PHONY : module_login/profile_dialog.s
+
+# target to generate assembly for a file
+module_login/profile_dialog.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_login/profile_dialog.cpp.s
+.PHONY : module_login/profile_dialog.cpp.s
+
+module_login/register_dialog.obj: module_login/register_dialog.cpp.obj
+.PHONY : module_login/register_dialog.obj
+
+# target to build an object file
+module_login/register_dialog.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_login/register_dialog.cpp.obj
+.PHONY : module_login/register_dialog.cpp.obj
+
+module_login/register_dialog.i: module_login/register_dialog.cpp.i
+.PHONY : module_login/register_dialog.i
+
+# target to preprocess a source file
+module_login/register_dialog.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_login/register_dialog.cpp.i
+.PHONY : module_login/register_dialog.cpp.i
+
+module_login/register_dialog.s: module_login/register_dialog.cpp.s
+.PHONY : module_login/register_dialog.s
+
+# target to generate assembly for a file
+module_login/register_dialog.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_login/register_dialog.cpp.s
+.PHONY : module_login/register_dialog.cpp.s
+
 module_main_window/live_stream_dialog.obj: module_main_window/live_stream_dialog.cpp.obj
 .PHONY : module_main_window/live_stream_dialog.obj
 
@@ -1047,6 +1167,54 @@ module_main_window/main_window.s: module_main_window/main_window.cpp.s
 module_main_window/main_window.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.s
 .PHONY : module_main_window/main_window.cpp.s
+
+module_main_window/teacher_manage_dialog.obj: module_main_window/teacher_manage_dialog.cpp.obj
+.PHONY : module_main_window/teacher_manage_dialog.obj
+
+# target to build an object file
+module_main_window/teacher_manage_dialog.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_main_window/teacher_manage_dialog.cpp.obj
+.PHONY : module_main_window/teacher_manage_dialog.cpp.obj
+
+module_main_window/teacher_manage_dialog.i: module_main_window/teacher_manage_dialog.cpp.i
+.PHONY : module_main_window/teacher_manage_dialog.i
+
+# target to preprocess a source file
+module_main_window/teacher_manage_dialog.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_main_window/teacher_manage_dialog.cpp.i
+.PHONY : module_main_window/teacher_manage_dialog.cpp.i
+
+module_main_window/teacher_manage_dialog.s: module_main_window/teacher_manage_dialog.cpp.s
+.PHONY : module_main_window/teacher_manage_dialog.s
+
+# target to generate assembly for a file
+module_main_window/teacher_manage_dialog.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_main_window/teacher_manage_dialog.cpp.s
+.PHONY : module_main_window/teacher_manage_dialog.cpp.s
+
+module_student_ui/enroll_dialog.obj: module_student_ui/enroll_dialog.cpp.obj
+.PHONY : module_student_ui/enroll_dialog.obj
+
+# target to build an object file
+module_student_ui/enroll_dialog.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_student_ui/enroll_dialog.cpp.obj
+.PHONY : module_student_ui/enroll_dialog.cpp.obj
+
+module_student_ui/enroll_dialog.i: module_student_ui/enroll_dialog.cpp.i
+.PHONY : module_student_ui/enroll_dialog.i
+
+# target to preprocess a source file
+module_student_ui/enroll_dialog.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_student_ui/enroll_dialog.cpp.i
+.PHONY : module_student_ui/enroll_dialog.cpp.i
+
+module_student_ui/enroll_dialog.s: module_student_ui/enroll_dialog.cpp.s
+.PHONY : module_student_ui/enroll_dialog.s
+
+# target to generate assembly for a file
+module_student_ui/enroll_dialog.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_student_ui/enroll_dialog.cpp.s
+.PHONY : module_student_ui/enroll_dialog.cpp.s
 
 module_student_ui/live_session_dialog.obj: module_student_ui/live_session_dialog.cpp.obj
 .PHONY : module_student_ui/live_session_dialog.obj
@@ -1140,6 +1308,9 @@ help:
 	@echo ... OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.obj
 	@echo ... OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.i
 	@echo ... OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.s
+	@echo ... OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.obj
+	@echo ... OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.i
+	@echo ... OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.s
 	@echo ... OnlineEduPlatform_autogen/mocs_compilation.obj
 	@echo ... OnlineEduPlatform_autogen/mocs_compilation.i
 	@echo ... OnlineEduPlatform_autogen/mocs_compilation.s
@@ -1152,6 +1323,9 @@ help:
 	@echo ... database/dao_course.obj
 	@echo ... database/dao_course.i
 	@echo ... database/dao_course.s
+	@echo ... database/dao_course_class.obj
+	@echo ... database/dao_course_class.i
+	@echo ... database/dao_course_class.s
 	@echo ... database/dao_danmu.obj
 	@echo ... database/dao_danmu.i
 	@echo ... database/dao_danmu.s
@@ -1185,6 +1359,9 @@ help:
 	@echo ... media_stream/stream_recorder.obj
 	@echo ... media_stream/stream_recorder.i
 	@echo ... media_stream/stream_recorder.s
+	@echo ... module_course_mgr/class_manage_dialog.obj
+	@echo ... module_course_mgr/class_manage_dialog.i
+	@echo ... module_course_mgr/class_manage_dialog.s
 	@echo ... module_course_mgr/course_create_dialog.obj
 	@echo ... module_course_mgr/course_create_dialog.i
 	@echo ... module_course_mgr/course_create_dialog.s
@@ -1233,12 +1410,24 @@ help:
 	@echo ... module_login/login_window.obj
 	@echo ... module_login/login_window.i
 	@echo ... module_login/login_window.s
+	@echo ... module_login/profile_dialog.obj
+	@echo ... module_login/profile_dialog.i
+	@echo ... module_login/profile_dialog.s
+	@echo ... module_login/register_dialog.obj
+	@echo ... module_login/register_dialog.i
+	@echo ... module_login/register_dialog.s
 	@echo ... module_main_window/live_stream_dialog.obj
 	@echo ... module_main_window/live_stream_dialog.i
 	@echo ... module_main_window/live_stream_dialog.s
 	@echo ... module_main_window/main_window.obj
 	@echo ... module_main_window/main_window.i
 	@echo ... module_main_window/main_window.s
+	@echo ... module_main_window/teacher_manage_dialog.obj
+	@echo ... module_main_window/teacher_manage_dialog.i
+	@echo ... module_main_window/teacher_manage_dialog.s
+	@echo ... module_student_ui/enroll_dialog.obj
+	@echo ... module_student_ui/enroll_dialog.i
+	@echo ... module_student_ui/enroll_dialog.s
 	@echo ... module_student_ui/live_session_dialog.obj
 	@echo ... module_student_ui/live_session_dialog.i
 	@echo ... module_student_ui/live_session_dialog.s

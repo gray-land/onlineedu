@@ -17,7 +17,7 @@ public:
     UserInfo getLoginUser() const;
 
 private slots:
-    void on_loginBtn_clicked();
+    void on_btn_primary_clicked();
     void on_registerBtn_clicked();
 
 signals:

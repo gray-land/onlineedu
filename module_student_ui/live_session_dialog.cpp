@@ -59,7 +59,7 @@ LiveSessionDialog::LiveSessionDialog(StudentBizLogic* bizLogic,
             m_danmuEnabled = false;
             m_toggleDanmuBtn->setText("弹幕:关(师)");
             m_toggleDanmuBtn->setStyleSheet(
-                "QPushButton { background: #FF5722; color: white; border: none;"
+                "QPushButton { background: #C97070; color: white; border: none;"
                 "padding: 4px 8px; border-radius: 3px; font-size: 12px; }");
             m_toggleDanmuBtn->setEnabled(false);
             if (m_qmlDanmu) {
@@ -77,9 +77,9 @@ LiveSessionDialog::LiveSessionDialog(StudentBizLogic* bizLogic,
             m_toggleDanmuBtn->setText("弹幕:开");
             m_toggleDanmuBtn->setEnabled(true);
             m_toggleDanmuBtn->setStyleSheet(
-                "QPushButton { background: #4CAF50; color: white; border: none;"
+                "QPushButton { background: #68A889; color: white; border: none;"
                 "padding: 4px 8px; border-radius: 3px; font-size: 12px; }"
-                "QPushButton:hover { background: #45a049; }");
+                "QPushButton:hover { background: #78B899; }");
             if (m_qmlDanmu) {
                 QQuickWidget* qw = m_qmlDanmu->findChild<QQuickWidget*>();
                 if (qw && qw->rootObject()) {
@@ -177,26 +177,19 @@ void LiveSessionDialog::setupUi() {
     // ── Header: course title + fullscreen toggle ──
     QHBoxLayout* headerLayout = new QHBoxLayout();
     QLabel* titleLabel = new QLabel(QString("直播中 - %1").arg(m_courseName), this);
-    titleLabel->setStyleSheet("font-size: 16px; font-weight: bold;");
+    titleLabel->setObjectName("label_title");
     headerLayout->addWidget(titleLabel);
     headerLayout->addStretch();
 
     // 弹幕开关
     m_toggleDanmuBtn = new QPushButton("弹幕: 开", this);
     m_toggleDanmuBtn->setFixedWidth(80);
-    m_toggleDanmuBtn->setStyleSheet(
-        "QPushButton { background: #4CAF50; color: white; border: none; padding: 4px 8px;"
-        "border-radius: 3px; font-size: 12px; }"
-        "QPushButton:hover { background: #45a049; }");
+    m_toggleDanmuBtn->setObjectName("btn_primary");
     headerLayout->addWidget(m_toggleDanmuBtn);
 
-    // 全屏按钮
     m_fullscreenBtn = new QPushButton("全屏", this);
     m_fullscreenBtn->setFixedWidth(80);
-    m_fullscreenBtn->setStyleSheet(
-        "QPushButton { background: #2196F3; color: white; border: none; padding: 4px 8px;"
-        "border-radius: 3px; font-size: 12px; }"
-        "QPushButton:hover { background: #0b7dda; }");
+    m_fullscreenBtn->setObjectName("btn_outline");
     headerLayout->addWidget(m_fullscreenBtn);
 
     mainLayout->addLayout(headerLayout);
@@ -427,9 +420,9 @@ void LiveSessionDialog::onToggleDanmu() {
     if (m_danmuEnabled) {
         m_toggleDanmuBtn->setText("弹幕: 开");
         m_toggleDanmuBtn->setStyleSheet(
-            "QPushButton { background: #4CAF50; color: white; border: none; padding: 4px 8px;"
+            "QPushButton { background: #68A889; color: white; border: none; padding: 4px 8px;"
             "border-radius: 3px; font-size: 12px; }"
-            "QPushButton:hover { background: #45a049; }");
+            "QPushButton:hover { background: #78B899; }");
         if (m_qmlDanmu) {
             QQuickItem* root = m_qmlDanmu->findChild<QQuickWidget*>()->rootObject();
             if (root) {
@@ -439,7 +432,7 @@ void LiveSessionDialog::onToggleDanmu() {
     } else {
         m_toggleDanmuBtn->setText("弹幕: 关");
         m_toggleDanmuBtn->setStyleSheet(
-            "QPushButton { background: #9E9E9E; color: white; border: none; padding: 4px 8px;"
+            "QPushButton { background: #A0AEC0; color: white; border: none; padding: 4px 8px;"
             "border-radius: 3px; font-size: 12px; }");
         if (m_qmlDanmu) {
             QQuickItem* root = m_qmlDanmu->findChild<QQuickWidget*>()->rootObject();

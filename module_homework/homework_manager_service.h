@@ -13,10 +13,12 @@ class HomeworkManagerService {
 public:
     QVariant createHomework(int course_id, int tea_id, const QString& title, 
                             const QString& content, const QString& deadline,
-                            bool allow_late, int correct_type);
+                            bool allow_late, int correct_type, int status = 0);
     
     bool updateHomework(int hw_id, const QString& title, const QString& content,
                         const QString& deadline, bool allow_late, int correct_type);
+    
+    bool publishHomework(int hw_id);
     
     bool withdrawHomework(int hw_id);
     

@@ -1,9 +1,11 @@
 #include <QApplication>
 #include <QMessageBox>
 #include <QDebug>
+#include <QFile>
 #include "db_manager.h"
 #include "db_config.h"
 #include "global_def.h"
+#include "style_manager.h"
 #include "module_login/login_window.h"
 #include "module_main_window/main_window.h"
 #include "module_student_ui/student_mainwindow.h"
@@ -12,10 +14,17 @@ int main(int argc, char *argv[])
 {
     QApplication app(argc, argv);
 
-    // 全局样式：表格内容居中
-    app.setStyleSheet(
-        "QHeaderView::section { text-align: center; }"
-        "QTableWidget::item { text-align: center; }");
+    QFile styleFile(":/style/global_style.qss");
+    if (styleFile.open(QFile::ReadOnly)) {
+        QString style = QString::fromUtf8(styleFile.readAll());
+        app.setStyleSheet(style);
+        qDebug() << "[Main] Global style loaded from resource";
+    } else {
+        qDebug() << "[Main] Failed to load global style from resource";
+        app.setStyleSheet(
+            "QHeaderView::section { text-align: center; }"
+            "QTableWidget::item { text-align: center; }");
+    }
 
     bool dbConnected = DbManager::getInstance().initConnection(
         DB_HOST, DB_NAME, DB_USER, DB_PWD, DB_PORT);
@@ -64,6 +73,10 @@ int main(int argc, char *argv[])
                 .arg(loginUser.role == UserRole::Teacher ? "教师" : "管理员"));
             MainWindow mainWin;
             mainWin.setUserInfo(loginUser);
+            QObject::connect(&mainWin, &MainWindow::logoutRequested, [&]() {
+                needRelogin = true;
+                QApplication::quit();
+            });
             mainWin.show();
             result = app.exec();
         }

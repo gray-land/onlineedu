@@ -1,6 +1,7 @@
 D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/AWYZ7DCZGB/moc_student_mainwindow.cpp: D:/OnlineEduPlatform/module_student_ui/student_mainwindow.h \
   D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h \
   D:/OnlineEduPlatform/base_tool/global_def.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/QSet \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h \

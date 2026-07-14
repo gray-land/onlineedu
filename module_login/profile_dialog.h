@@ -18,13 +18,16 @@ public:
 
     void setUserInfo(const UserInfo &user);
 
+signals:
+    void logoutRequested();
+
 private slots:
     void onChangePassword();
     void loadRecords();
+    void onLogoutClicked();
 
 private:
     void setupUi();
-    void applyStyles();
 
     // ==== Tab 1: 个人信息 ====
     QLabel *m_infoName;
@@ -48,6 +51,7 @@ private:
     QPushButton *m_refreshRecordBtn;
 
     QTabWidget *m_tabWidget;
+    QPushButton *m_logoutBtn;
     UserInfo m_user;
 };
 

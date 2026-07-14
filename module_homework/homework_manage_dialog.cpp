@@ -48,8 +48,18 @@ void HomeworkManageDialog::loadHomeworkList() {
         ui->homeworkTable->setItem(row, 4, new QTableWidgetItem(hw.allow_late == 1 ? "是" : "否"));
         ui->homeworkTable->setItem(row, 5, new QTableWidgetItem(hw.correct_type == 0 ? "手动批改" : "系统归档"));
         
-        QString statusText = hw.is_cancel == 1 ? "<span style='color:red'>已撤回</span>" : "正常";
-        ui->homeworkTable->setItem(row, 6, new QTableWidgetItem(statusText));
+        QTableWidgetItem* statusItem;
+        if (hw.is_cancel == 1) {
+            statusItem = new QTableWidgetItem("已撤回");
+            statusItem->setForeground(QBrush(QColor("#F44336")));
+        } else if (hw.status == 1) {
+            statusItem = new QTableWidgetItem("已发布");
+            statusItem->setForeground(QBrush(QColor("#4CAF50")));
+        } else {
+            statusItem = new QTableWidgetItem("草稿");
+            statusItem->setForeground(QBrush(QColor("#FF9800")));
+        }
+        ui->homeworkTable->setItem(row, 6, statusItem);
 
         int submitCount = service.getSubmitCount(hw.hw_id);
         int correctedCount = service.getCorrectedCount(hw.hw_id);
@@ -87,8 +97,18 @@ void HomeworkManageDialog::on_publishBtn_clicked() {
         return;
     }
 
-    QMessageBox::information(this, "成功", QString("作业「%1」已发布").arg(title));
-    loadHomeworkList();
+    if (statusText.contains("已发布")) {
+        QMessageBox::warning(this, "提示", "该作业已经发布");
+        return;
+    }
+
+    HomeworkManagerService service;
+    if (service.publishHomework(hwId)) {
+        QMessageBox::information(this, "成功", QString("作业「%1」已发布").arg(title));
+        loadHomeworkList();
+    } else {
+        QMessageBox::warning(this, "失败", "发布失败");
+    }
 }
 
 void HomeworkManageDialog::on_editBtn_clicked() {
@@ -111,49 +131,6 @@ void HomeworkManageDialog::on_editBtn_clicked() {
     dialog.setEditMode(hwId);
     if (dialog.exec() == QDialog::Accepted) {
         loadHomeworkList();
-    }
-}
-
-void HomeworkManageDialog::on_addFileBtn_clicked() {
-    int row = ui->homeworkTable->currentRow();
-    if (row < 0) {
-        QMessageBox::warning(this, "提示", "请先选择要追加附件的作业");
-        return;
-    }
-
-    int hwId = ui->homeworkTable->item(row, 0)->text().toInt();
-    QString statusText = ui->homeworkTable->item(row, 6)->text();
-    
-    if (statusText.contains("已撤回")) {
-        QMessageBox::warning(this, "提示", "已撤回的作业无法追加附件");
-        return;
-    }
-
-    QStringList filePaths = QFileDialog::getOpenFileNames(this, "选择附件文件", "",
-        "所有文件 (*.*);;Word文档 (*.doc *.docx);;图片 (*.jpg *.jpeg *.png);;PDF文件 (*.pdf);;压缩包 (*.zip *.rar)");
-
-    if (filePaths.isEmpty()) return;
-
-    QStringList allowedExtensions = {"doc", "docx", "jpg", "jpeg", "png", "pdf", "zip", "rar"};
-    for (const QString& filePath : filePaths) {
-        QFileInfo fileInfo(filePath);
-        QString ext = fileInfo.suffix().toLower();
-        if (!allowedExtensions.contains(ext)) {
-            QMessageBox::warning(this, "提示", QString("文件格式不支持：%1").arg(fileInfo.fileName()));
-            return;
-        }
-        if (fileInfo.size() > 50 * 1024 * 1024) {
-            QMessageBox::warning(this, "提示", QString("文件大小超过50MB限制：%1").arg(fileInfo.fileName()));
-            return;
-        }
-    }
-
-    HomeworkManagerService service;
-    if (service.addHomeworkFiles(hwId, filePaths, m_teaId)) {
-        QMessageBox::information(this, "成功", "附件添加成功");
-        loadHomeworkList();
-    } else {
-        QMessageBox::warning(this, "失败", "附件添加失败");
     }
 }
 

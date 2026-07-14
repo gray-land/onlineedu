@@ -10,15 +10,16 @@ QVariant DaoHomework::createHomework(const HomeworkInfo& homework) {
     QString deadline = homework.deadline.isEmpty() ? "NULL" : QString("'%1'").arg(DbManager::escapeString(homework.deadline));
     
     QString sql = QString("INSERT INTO t_homework (course_id, tea_id, hw_title, hw_content, "
-                          "deadline, allow_late, correct_type, is_cancel) "
-                          "VALUES (%1, %2, '%3', '%4', %5, %6, %7, 0)")
+                          "deadline, allow_late, correct_type, is_cancel, status) "
+                          "VALUES (%1, %2, '%3', '%4', %5, %6, %7, 0, %8)")
                       .arg(homework.course_id)
                       .arg(homework.tea_id)
                       .arg(title)
                       .arg(content)
                       .arg(deadline)
                       .arg(homework.allow_late)
-                      .arg(homework.correct_type);
+                      .arg(homework.correct_type)
+                      .arg(homework.status);
     
     if (DbManager::execSQL(sql)) {
         return DbManager::getLastInsertId();
@@ -32,13 +33,14 @@ bool DaoHomework::updateHomework(const HomeworkInfo& homework) {
     QString deadline = DbManager::escapeString(homework.deadline);
     
     QString sql = QString("UPDATE t_homework SET hw_title = '%1', hw_content = '%2', "
-                          "deadline = '%3', allow_late = %4, correct_type = %5 "
-                          "WHERE hw_id = %6")
+                          "deadline = '%3', allow_late = %4, correct_type = %5, status = %6 "
+                          "WHERE hw_id = %7")
                       .arg(title)
                       .arg(content)
                       .arg(deadline)
                       .arg(homework.allow_late)
                       .arg(homework.correct_type)
+                      .arg(homework.status)
                       .arg(homework.hw_id);
     return DbManager::execSQL(sql);
 }
@@ -56,7 +58,7 @@ bool DaoHomework::deleteHomework(int hw_id) {
 HomeworkInfo DaoHomework::queryHomeworkById(int hw_id) {
     HomeworkInfo hw;
     QString sql = QString("SELECT h.hw_id, h.course_id, h.tea_id, h.hw_title, h.hw_content, "
-                          "h.deadline, h.allow_late, h.correct_type, h.is_cancel, "
+                          "h.deadline, h.allow_late, h.correct_type, h.is_cancel, h.status, "
                           "h.create_time, h.update_time, c.course_name "
                           "FROM t_homework h "
                           "LEFT JOIN t_course c ON h.course_id = c.course_id "
@@ -73,9 +75,10 @@ HomeworkInfo DaoHomework::queryHomeworkById(int hw_id) {
         hw.allow_late = query.value(6).toInt();
         hw.correct_type = query.value(7).toInt();
         hw.is_cancel = query.value(8).toInt();
-        hw.create_time = query.value(9).toString();
-        hw.update_time = query.value(10).toString();
-        hw.course_name = query.value(11).toString();
+        hw.status = query.value(9).toInt();
+        hw.create_time = query.value(10).toString();
+        hw.update_time = query.value(11).toString();
+        hw.course_name = query.value(12).toString();
     }
     query.finish();
     return hw;
@@ -84,7 +87,7 @@ HomeworkInfo DaoHomework::queryHomeworkById(int hw_id) {
 QList<HomeworkInfo> DaoHomework::queryHomeworkByTeacher(int tea_id) {
     QList<HomeworkInfo> list;
     QString sql = QString("SELECT h.hw_id, h.course_id, h.tea_id, h.hw_title, h.hw_content, "
-                          "h.deadline, h.allow_late, h.correct_type, h.is_cancel, "
+                          "h.deadline, h.allow_late, h.correct_type, h.is_cancel, h.status, "
                           "h.create_time, h.update_time, c.course_name "
                           "FROM t_homework h "
                           "JOIN t_course c ON h.course_id = c.course_id "
@@ -102,9 +105,10 @@ QList<HomeworkInfo> DaoHomework::queryHomeworkByTeacher(int tea_id) {
         hw.allow_late = query.value(6).toInt();
         hw.correct_type = query.value(7).toInt();
         hw.is_cancel = query.value(8).toInt();
-        hw.create_time = query.value(9).toString();
-        hw.update_time = query.value(10).toString();
-        hw.course_name = query.value(11).toString();
+        hw.status = query.value(9).toInt();
+        hw.create_time = query.value(10).toString();
+        hw.update_time = query.value(11).toString();
+        hw.course_name = query.value(12).toString();
         list.append(hw);
     }
     query.finish();
@@ -114,7 +118,7 @@ QList<HomeworkInfo> DaoHomework::queryHomeworkByTeacher(int tea_id) {
 QList<HomeworkInfo> DaoHomework::queryHomeworkByCourse(int course_id) {
     QList<HomeworkInfo> list;
     QString sql = QString("SELECT h.hw_id, h.course_id, h.tea_id, h.hw_title, h.hw_content, "
-                          "h.deadline, h.allow_late, h.correct_type, h.is_cancel, "
+                          "h.deadline, h.allow_late, h.correct_type, h.is_cancel, h.status, "
                           "h.create_time, h.update_time, c.course_name "
                           "FROM t_homework h "
                           "JOIN t_course c ON h.course_id = c.course_id "
@@ -132,9 +136,10 @@ QList<HomeworkInfo> DaoHomework::queryHomeworkByCourse(int course_id) {
         hw.allow_late = query.value(6).toInt();
         hw.correct_type = query.value(7).toInt();
         hw.is_cancel = query.value(8).toInt();
-        hw.create_time = query.value(9).toString();
-        hw.update_time = query.value(10).toString();
-        hw.course_name = query.value(11).toString();
+        hw.status = query.value(9).toInt();
+        hw.create_time = query.value(10).toString();
+        hw.update_time = query.value(11).toString();
+        hw.course_name = query.value(12).toString();
         list.append(hw);
     }
     query.finish();
@@ -144,11 +149,11 @@ QList<HomeworkInfo> DaoHomework::queryHomeworkByCourse(int course_id) {
 QList<HomeworkInfo> DaoHomework::queryActiveHomeworkByTeacher(int tea_id) {
     QList<HomeworkInfo> list;
     QString sql = QString("SELECT h.hw_id, h.course_id, h.tea_id, h.hw_title, h.hw_content, "
-                          "h.deadline, h.allow_late, h.correct_type, h.is_cancel, "
+                          "h.deadline, h.allow_late, h.correct_type, h.is_cancel, h.status, "
                           "h.create_time, h.update_time, c.course_name "
                           "FROM t_homework h "
                           "JOIN t_course c ON h.course_id = c.course_id "
-                          "WHERE h.tea_id = %1 AND h.is_cancel = 0 ORDER BY h.deadline ASC").arg(tea_id);
+                          "WHERE h.tea_id = %1 AND h.is_cancel = 0 AND h.status = 1 ORDER BY h.deadline ASC").arg(tea_id);
 
     QSqlQuery query = DbManager::execSQLWithResult(sql);
     while (query.next()) {
@@ -162,9 +167,10 @@ QList<HomeworkInfo> DaoHomework::queryActiveHomeworkByTeacher(int tea_id) {
         hw.allow_late = query.value(6).toInt();
         hw.correct_type = query.value(7).toInt();
         hw.is_cancel = query.value(8).toInt();
-        hw.create_time = query.value(9).toString();
-        hw.update_time = query.value(10).toString();
-        hw.course_name = query.value(11).toString();
+        hw.status = query.value(9).toInt();
+        hw.create_time = query.value(10).toString();
+        hw.update_time = query.value(11).toString();
+        hw.course_name = query.value(12).toString();
         list.append(hw);
     }
     query.finish();
@@ -174,13 +180,13 @@ QList<HomeworkInfo> DaoHomework::queryActiveHomeworkByTeacher(int tea_id) {
 QList<HomeworkInfo> DaoHomework::queryStudentAvailableHomework(int stu_id) {
     QList<HomeworkInfo> list;
     QString sql = QString("SELECT h.hw_id, h.course_id, h.tea_id, h.hw_title, h.hw_content, "
-                          "h.deadline, h.allow_late, h.correct_type, h.is_cancel, "
+                          "h.deadline, h.allow_late, h.correct_type, h.is_cancel, h.status, "
                           "h.create_time, h.update_time, c.course_name "
                           "FROM t_homework h "
                           "JOIN t_course c ON h.course_id = c.course_id "
                           "JOIN t_student_course sc ON c.course_id = sc.course_id AND sc.stu_id = %1 "
                           "LEFT JOIN t_homework_submit s ON h.hw_id = s.homework_id AND s.stu_id = %1 "
-                          "WHERE h.is_cancel = 0 AND s.submit_id IS NULL "
+                          "WHERE h.is_cancel = 0 AND h.status = 1 AND s.submit_id IS NULL "
                           "ORDER BY h.deadline ASC").arg(stu_id);
 
     QSqlQuery query = DbManager::execSQLWithResult(sql);
@@ -195,9 +201,10 @@ QList<HomeworkInfo> DaoHomework::queryStudentAvailableHomework(int stu_id) {
         hw.allow_late = query.value(6).toInt();
         hw.correct_type = query.value(7).toInt();
         hw.is_cancel = query.value(8).toInt();
-        hw.create_time = query.value(9).toString();
-        hw.update_time = query.value(10).toString();
-        hw.course_name = query.value(11).toString();
+        hw.status = query.value(9).toInt();
+        hw.create_time = query.value(10).toString();
+        hw.update_time = query.value(11).toString();
+        hw.course_name = query.value(12).toString();
         list.append(hw);
     }
     query.finish();

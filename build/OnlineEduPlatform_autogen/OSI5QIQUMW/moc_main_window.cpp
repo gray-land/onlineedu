@@ -40,8 +40,9 @@ template <> constexpr inline auto MainWindow::qt_create_metaobjectdata<qt_meta_t
     namespace QMC = QtMocConstants;
     QtMocHelpers::StringRefStorage qt_stringData {
         "MainWindow",
-        "on_createBtn_clicked",
+        "logoutRequested",
         "",
+        "on_createBtn_clicked",
         "on_editBtn_clicked",
         "on_deleteBtn_clicked",
         "on_approveBtn_clicked",
@@ -62,42 +63,44 @@ template <> constexpr inline auto MainWindow::qt_create_metaobjectdata<qt_meta_t
     };
 
     QtMocHelpers::UintData qt_methods {
+        // Signal 'logoutRequested'
+        QtMocHelpers::SignalData<void()>(1, 2, QMC::AccessPublic, QMetaType::Void),
         // Slot 'on_createBtn_clicked'
-        QtMocHelpers::SlotData<void()>(1, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'on_editBtn_clicked'
         QtMocHelpers::SlotData<void()>(3, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'on_deleteBtn_clicked'
+        // Slot 'on_editBtn_clicked'
         QtMocHelpers::SlotData<void()>(4, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'on_approveBtn_clicked'
+        // Slot 'on_deleteBtn_clicked'
         QtMocHelpers::SlotData<void()>(5, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'on_rejectBtn_clicked'
+        // Slot 'on_approveBtn_clicked'
         QtMocHelpers::SlotData<void()>(6, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'on_refreshBtn_clicked'
+        // Slot 'on_rejectBtn_clicked'
         QtMocHelpers::SlotData<void()>(7, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'on_correctHomeworkBtn_clicked'
+        // Slot 'on_refreshBtn_clicked'
         QtMocHelpers::SlotData<void()>(8, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'on_viewHomeworkBtn_clicked'
+        // Slot 'on_correctHomeworkBtn_clicked'
         QtMocHelpers::SlotData<void()>(9, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'on_manageHomeworkBtn_clicked'
+        // Slot 'on_viewHomeworkBtn_clicked'
         QtMocHelpers::SlotData<void()>(10, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'on_interactBtn_clicked'
+        // Slot 'on_manageHomeworkBtn_clicked'
         QtMocHelpers::SlotData<void()>(11, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'on_liveClassBtn_clicked'
+        // Slot 'on_interactBtn_clicked'
         QtMocHelpers::SlotData<void()>(12, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'on_watchLiveBtn_clicked'
+        // Slot 'on_liveClassBtn_clicked'
         QtMocHelpers::SlotData<void()>(13, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'onPlaybackClicked'
+        // Slot 'on_watchLiveBtn_clicked'
         QtMocHelpers::SlotData<void()>(14, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'onClassManageClicked'
+        // Slot 'onPlaybackClicked'
         QtMocHelpers::SlotData<void()>(15, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'onToggleDanmakuClicked'
+        // Slot 'onClassManageClicked'
         QtMocHelpers::SlotData<void()>(16, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'on_manageTeacherBtn_clicked'
+        // Slot 'onToggleDanmakuClicked'
         QtMocHelpers::SlotData<void()>(17, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'on_profileBtn_clicked'
+        // Slot 'on_manageTeacherBtn_clicked'
         QtMocHelpers::SlotData<void()>(18, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'checkNewCorrections'
+        // Slot 'on_profileBtn_clicked'
         QtMocHelpers::SlotData<void()>(19, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'checkNewCorrections'
+        QtMocHelpers::SlotData<void()>(20, 2, QMC::AccessPrivate, QMetaType::Void),
     };
     QtMocHelpers::UintData qt_properties {
     };
@@ -121,28 +124,32 @@ void MainWindow::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, 
     auto *_t = static_cast<MainWindow *>(_o);
     if (_c == QMetaObject::InvokeMetaMethod) {
         switch (_id) {
-        case 0: _t->on_createBtn_clicked(); break;
-        case 1: _t->on_editBtn_clicked(); break;
-        case 2: _t->on_deleteBtn_clicked(); break;
-        case 3: _t->on_approveBtn_clicked(); break;
-        case 4: _t->on_rejectBtn_clicked(); break;
-        case 5: _t->on_refreshBtn_clicked(); break;
-        case 6: _t->on_correctHomeworkBtn_clicked(); break;
-        case 7: _t->on_viewHomeworkBtn_clicked(); break;
-        case 8: _t->on_manageHomeworkBtn_clicked(); break;
-        case 9: _t->on_interactBtn_clicked(); break;
-        case 10: _t->on_liveClassBtn_clicked(); break;
-        case 11: _t->on_watchLiveBtn_clicked(); break;
-        case 12: _t->onPlaybackClicked(); break;
-        case 13: _t->onClassManageClicked(); break;
-        case 14: _t->onToggleDanmakuClicked(); break;
-        case 15: _t->on_manageTeacherBtn_clicked(); break;
-        case 16: _t->on_profileBtn_clicked(); break;
-        case 17: _t->checkNewCorrections(); break;
+        case 0: _t->logoutRequested(); break;
+        case 1: _t->on_createBtn_clicked(); break;
+        case 2: _t->on_editBtn_clicked(); break;
+        case 3: _t->on_deleteBtn_clicked(); break;
+        case 4: _t->on_approveBtn_clicked(); break;
+        case 5: _t->on_rejectBtn_clicked(); break;
+        case 6: _t->on_refreshBtn_clicked(); break;
+        case 7: _t->on_correctHomeworkBtn_clicked(); break;
+        case 8: _t->on_viewHomeworkBtn_clicked(); break;
+        case 9: _t->on_manageHomeworkBtn_clicked(); break;
+        case 10: _t->on_interactBtn_clicked(); break;
+        case 11: _t->on_liveClassBtn_clicked(); break;
+        case 12: _t->on_watchLiveBtn_clicked(); break;
+        case 13: _t->onPlaybackClicked(); break;
+        case 14: _t->onClassManageClicked(); break;
+        case 15: _t->onToggleDanmakuClicked(); break;
+        case 16: _t->on_manageTeacherBtn_clicked(); break;
+        case 17: _t->on_profileBtn_clicked(); break;
+        case 18: _t->checkNewCorrections(); break;
         default: ;
         }
     }
-    (void)_a;
+    if (_c == QMetaObject::IndexOfMethod) {
+        if (QtMocHelpers::indexOfMethod<void (MainWindow::*)()>(_a, &MainWindow::logoutRequested, 0))
+            return;
+    }
 }
 
 const QMetaObject *MainWindow::metaObject() const
@@ -164,15 +171,21 @@ int MainWindow::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 18)
+        if (_id < 19)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 18;
+        _id -= 19;
     }
     if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 18)
+        if (_id < 19)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 18;
+        _id -= 19;
     }
     return _id;
+}
+
+// SIGNAL 0
+void MainWindow::logoutRequested()
+{
+    QMetaObject::activate(this, &staticMetaObject, 0, nullptr);
 }
 QT_WARNING_POP

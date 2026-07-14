@@ -61,7 +61,7 @@
     </widget>
    </item>
    <item>
-    <widget class="QPushButton" name="loginBtn">
+    <widget class="QPushButton" name="btn_primary">
      <property name="text">
       <string>登录</string>
      </property>

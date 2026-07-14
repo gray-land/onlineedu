@@ -32,7 +32,6 @@ public:
     QLabel *welcomeLabel;
     QSpacerItem *statusSpacer;
     QLabel *networkStatusLabel;
-    QPushButton *logoutBtn;
     QHBoxLayout *toolbarLayout;
     QLabel *courseLabel;
     QPushButton *enterLiveBtn;
@@ -42,6 +41,7 @@ public:
     QPushButton *homeworkManageBtn;
     QSpacerItem *toolbarSpacer2;
     QPushButton *refreshCourseBtn;
+    QPushButton *profileBtn;
     QTableWidget *courseTable;
 
     void setupUi(QMainWindow *StudentMainWindow)
@@ -68,11 +68,6 @@ public:
         networkStatusLabel->setObjectName("networkStatusLabel");
 
         statusLayout->addWidget(networkStatusLabel);
-
-        logoutBtn = new QPushButton(centralWidget);
-        logoutBtn->setObjectName("logoutBtn");
-
-        statusLayout->addWidget(logoutBtn);
 
 
         verticalLayout->addLayout(statusLayout);
@@ -117,6 +112,11 @@ public:
 
         toolbarLayout->addWidget(refreshCourseBtn);
 
+        profileBtn = new QPushButton(centralWidget);
+        profileBtn->setObjectName("profileBtn");
+
+        toolbarLayout->addWidget(profileBtn);
+
 
         verticalLayout->addLayout(toolbarLayout);
 
@@ -140,13 +140,13 @@ public:
         welcomeLabel->setText(QCoreApplication::translate("StudentMainWindow", "\346\254\242\350\277\216\344\275\277\347\224\250\345\234\250\347\272\277\346\225\231\350\202\262\345\271\263\345\217\260", nullptr));
         networkStatusLabel->setText(QCoreApplication::translate("StudentMainWindow", "\342\227\217 \346\234\252\350\277\236\346\216\245", nullptr));
         networkStatusLabel->setStyleSheet(QCoreApplication::translate("StudentMainWindow", "color: gray; font-size: 12px;", nullptr));
-        logoutBtn->setText(QCoreApplication::translate("StudentMainWindow", "\351\200\200\345\207\272\347\231\273\345\275\225", nullptr));
         courseLabel->setText(QCoreApplication::translate("StudentMainWindow", "\350\257\276\347\250\213\346\223\215\344\275\234", nullptr));
         enterLiveBtn->setText(QCoreApplication::translate("StudentMainWindow", "\350\277\233\345\205\245\347\233\264\346\222\255", nullptr));
         watchReplayBtn->setText(QCoreApplication::translate("StudentMainWindow", "\345\233\236\347\234\213\345\275\225\346\222\255", nullptr));
         homeworkLabel->setText(QCoreApplication::translate("StudentMainWindow", "\344\275\234\344\270\232\347\256\241\347\220\206", nullptr));
         homeworkManageBtn->setText(QCoreApplication::translate("StudentMainWindow", "\344\275\234\344\270\232\347\256\241\347\220\206", nullptr));
         refreshCourseBtn->setText(QCoreApplication::translate("StudentMainWindow", "\345\210\267\346\226\260", nullptr));
+        profileBtn->setText(QCoreApplication::translate("StudentMainWindow", "\344\270\252\344\272\272\344\270\255\345\277\203", nullptr));
     } // retranslateUi
 
 };

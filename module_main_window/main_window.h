@@ -22,6 +22,9 @@ public:
     ~MainWindow();
     void setUserInfo(const UserInfo& user);
 
+signals:
+    void logoutRequested();
+
 private slots:
     void on_createBtn_clicked();
     void on_editBtn_clicked();

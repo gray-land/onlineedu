@@ -41,26 +41,29 @@ template <> constexpr inline auto StudentMainWindow::qt_create_metaobjectdata<qt
         "StudentMainWindow",
         "logoutRequested",
         "",
-        "on_logoutBtn_clicked",
         "on_enterLiveBtn_clicked",
         "on_watchReplayBtn_clicked",
         "on_refreshCourseBtn_clicked",
-        "on_homeworkManageBtn_clicked"
+        "on_homeworkManageBtn_clicked",
+        "on_profileBtn_clicked",
+        "on_enrollBtn_clicked"
     };
 
     QtMocHelpers::UintData qt_methods {
         // Signal 'logoutRequested'
         QtMocHelpers::SignalData<void()>(1, 2, QMC::AccessPublic, QMetaType::Void),
-        // Slot 'on_logoutBtn_clicked'
-        QtMocHelpers::SlotData<void()>(3, 2, QMC::AccessPrivate, QMetaType::Void),
         // Slot 'on_enterLiveBtn_clicked'
-        QtMocHelpers::SlotData<void()>(4, 2, QMC::AccessPrivate, QMetaType::Void),
+        QtMocHelpers::SlotData<void()>(3, 2, QMC::AccessPrivate, QMetaType::Void),
         // Slot 'on_watchReplayBtn_clicked'
-        QtMocHelpers::SlotData<void()>(5, 2, QMC::AccessPrivate, QMetaType::Void),
+        QtMocHelpers::SlotData<void()>(4, 2, QMC::AccessPrivate, QMetaType::Void),
         // Slot 'on_refreshCourseBtn_clicked'
-        QtMocHelpers::SlotData<void()>(6, 2, QMC::AccessPrivate, QMetaType::Void),
+        QtMocHelpers::SlotData<void()>(5, 2, QMC::AccessPrivate, QMetaType::Void),
         // Slot 'on_homeworkManageBtn_clicked'
+        QtMocHelpers::SlotData<void()>(6, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'on_profileBtn_clicked'
         QtMocHelpers::SlotData<void()>(7, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'on_enrollBtn_clicked'
+        QtMocHelpers::SlotData<void()>(8, 2, QMC::AccessPrivate, QMetaType::Void),
     };
     QtMocHelpers::UintData qt_properties {
     };
@@ -85,11 +88,12 @@ void StudentMainWindow::qt_static_metacall(QObject *_o, QMetaObject::Call _c, in
     if (_c == QMetaObject::InvokeMetaMethod) {
         switch (_id) {
         case 0: _t->logoutRequested(); break;
-        case 1: _t->on_logoutBtn_clicked(); break;
-        case 2: _t->on_enterLiveBtn_clicked(); break;
-        case 3: _t->on_watchReplayBtn_clicked(); break;
-        case 4: _t->on_refreshCourseBtn_clicked(); break;
-        case 5: _t->on_homeworkManageBtn_clicked(); break;
+        case 1: _t->on_enterLiveBtn_clicked(); break;
+        case 2: _t->on_watchReplayBtn_clicked(); break;
+        case 3: _t->on_refreshCourseBtn_clicked(); break;
+        case 4: _t->on_homeworkManageBtn_clicked(); break;
+        case 5: _t->on_profileBtn_clicked(); break;
+        case 6: _t->on_enrollBtn_clicked(); break;
         default: ;
         }
     }
@@ -118,14 +122,14 @@ int StudentMainWindow::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 6)
+        if (_id < 7)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 6;
+        _id -= 7;
     }
     if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 6)
+        if (_id < 7)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 6;
+        _id -= 7;
     }
     return _id;
 }

@@ -34,7 +34,7 @@ void ClassManageDialog::setupUi() {
 
     // 标题
     QLabel* title = new QLabel(QString("课程「%1」的班级管理").arg(m_courseName), this);
-    title->setStyleSheet("font-size: 15px; font-weight: bold; margin-bottom: 8px;");
+    title->setObjectName("label_title");
     mainLayout->addWidget(title);
 
     // 创建班级区域
@@ -45,9 +45,7 @@ void ClassManageDialog::setupUi() {
     addLayout->addWidget(m_classNameEdit, 1);
 
     m_addBtn = new QPushButton("创建班级", this);
-    m_addBtn->setStyleSheet(
-        "QPushButton { background: #2196F3; color: white; border: none; padding: 6px 16px;"
-        "border-radius: 3px; } QPushButton:hover { background: #0b7dda; }");
+    m_addBtn->setObjectName("btn_primary");
     addLayout->addWidget(m_addBtn);
     mainLayout->addLayout(addLayout);
 
@@ -64,9 +62,7 @@ void ClassManageDialog::setupUi() {
     QHBoxLayout* btnLayout = new QHBoxLayout();
     m_viewBtn = new QPushButton("查看学生", this);
     m_deleteBtn = new QPushButton("删除班级", this);
-    m_deleteBtn->setStyleSheet(
-        "QPushButton { background: #f44336; color: white; border: none; padding: 6px 16px;"
-        "border-radius: 3px; } QPushButton:hover { background: #d32f2f; }");
+    m_deleteBtn->setObjectName("btn_danger");
     btnLayout->addWidget(m_viewBtn);
     btnLayout->addStretch();
     btnLayout->addWidget(m_deleteBtn);

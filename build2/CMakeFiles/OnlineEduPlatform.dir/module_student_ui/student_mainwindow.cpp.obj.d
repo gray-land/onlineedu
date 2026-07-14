@@ -386,6 +386,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_student_ui/student_mainwindow.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qcursor.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qbitmap.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtabwidget.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QSet \
  D:/OnlineEduPlatform/base_tool/global_def.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
  D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/include/ui_student_mainwindow.h \
@@ -448,6 +449,23 @@ CMakeFiles/OnlineEduPlatform.dir/module_student_ui/student_mainwindow.cpp.obj: \
  D:\OnlineEduPlatform\module_student_ui\live_session_dialog.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QDialog \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialog.h \
+ D:/OnlineEduPlatform/media_stream/stream_player.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaPlayer \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediaplayer.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimediaglobal.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimedia-config.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimediaexports.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtaudio.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudio.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QAudioOutput \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudiooutput.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QVideoSink \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qvideosink.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/QVideoWidget \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qvideowidget.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qtmultimediawidgetsglobal.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qtmultimediawidgetsexports.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QUrl \
  D:/OnlineEduPlatform/module_homework/student_homework_overview_dialog.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QTimer \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qtimer.h \
@@ -459,8 +477,31 @@ CMakeFiles/OnlineEduPlatform.dir/module_student_ui/student_mainwindow.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QListWidgetItem \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlistwidget.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlistview.h \
+ D:/OnlineEduPlatform/module_login/profile_dialog.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QTabWidget \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QLabel \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QLineEdit \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlineedit.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextcursor.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextformat.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qpen.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextoption.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QPushButton \
+ D:/OnlineEduPlatform/module_course_mgr/course_service.h \
+ D:/OnlineEduPlatform/database/dao_course_class.h \
+ D:/Qt/6.11.1/mingw_64/include/QtSql/QSqlDatabase \
+ D:/Qt/6.11.1/mingw_64/include/QtSql/qsqldatabase.h \
+ D:/Qt/6.11.1/mingw_64/include/QtSql/qtsqlglobal.h \
+ D:/Qt/6.11.1/mingw_64/include/QtSql/qtsql-config.h \
+ D:/Qt/6.11.1/mingw_64/include/QtSql/qtsqlexports.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qmetaobject.h \
+ D:/OnlineEduPlatform/database/dao_live_stream.h \
+ D:\OnlineEduPlatform\module_student_ui\enroll_dialog.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QMessageBox \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qmessagebox.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialogbuttonbox.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QTableWidgetItem \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QHeaderView \
+ D:/Qt/6.11.1/mingw_64/include/QtSql/QSqlQuery \
+ D:/Qt/6.11.1/mingw_64/include/QtSql/qsqlquery.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QDebug

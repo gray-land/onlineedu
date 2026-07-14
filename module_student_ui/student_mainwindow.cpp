@@ -34,10 +34,7 @@ StudentMainWindow::StudentMainWindow(QWidget *parent) :
 
     // 添加"加入课程"按钮
     QPushButton* enrollBtn = new QPushButton("加入课程", this);
-    enrollBtn->setObjectName("enrollBtn");
-    enrollBtn->setStyleSheet(
-        "QPushButton { background: #4CAF50; color: white; border: none; padding: 5px 12px;"
-        "border-radius: 3px; font-size: 12px; } QPushButton:hover { background: #45a049; }");
+    enrollBtn->setObjectName("btn_primary");
     connect(enrollBtn, &QPushButton::clicked, this, &StudentMainWindow::on_enrollBtn_clicked);
     ui->toolbarLayout->addWidget(enrollBtn);
 }
@@ -141,15 +138,6 @@ void StudentMainWindow::loadCourses() {
     ui->courseTable->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
 }
 
-void StudentMainWindow::on_logoutBtn_clicked() {
-    if (QMessageBox::question(this, "退出登录",
-        "确定要退出当前账号吗？") == QMessageBox::Yes) {
-        m_bizLogic->disconnectLiveServer();
-        emit logoutRequested();
-        close();
-    }
-}
-
 void StudentMainWindow::on_enterLiveBtn_clicked() {
     int row = ui->courseTable->currentRow();
     if (row < 0) {
@@ -216,6 +204,7 @@ void StudentMainWindow::on_homeworkManageBtn_clicked() {
 void StudentMainWindow::on_profileBtn_clicked() {
     ProfileDialog dialog(this);
     dialog.setUserInfo(m_user);
+    connect(&dialog, &ProfileDialog::logoutRequested, this, &StudentMainWindow::logoutRequested);
     dialog.exec();
 }
 

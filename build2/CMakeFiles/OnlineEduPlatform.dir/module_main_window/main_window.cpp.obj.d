@@ -396,6 +396,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qdatetime.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qcalendar.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qlocale.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QSet \
  D:/OnlineEduPlatform/base_tool/global_def.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
  D:\OnlineEduPlatform\module_main_window\live_stream_dialog.h \
@@ -577,15 +578,26 @@ CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qjsonarray.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QJsonDocument \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QHash \
- D:/Qt/6.11.1/mingw_64/include/QtCore/QSet \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QStringList \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QByteArray \
  D:/OnlineEduPlatform/module_network/net_const.h \
+ D:\OnlineEduPlatform\module_main_window\teacher_manage_dialog.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QTabWidget \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QPushButton \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QLineEdit \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlineedit.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextcursor.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextformat.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qpen.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextoption.h \
+ D:/OnlineEduPlatform/module_login/profile_dialog.h \
+ D:/OnlineEduPlatform/module_course_mgr/class_manage_dialog.h \
+ D:/OnlineEduPlatform/database/dao_live_stream.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QMessageBox \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qmessagebox.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialogbuttonbox.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QTableWidgetItem \
- D:/Qt/6.11.1/mingw_64/include/QtWidgets/QPushButton \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QHeaderView \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QFileDialog \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qfiledialog.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qdir.h \
@@ -625,9 +637,4 @@ CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qfileinfo.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qtimezone.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QInputDialog \
- D:/Qt/6.11.1/mingw_64/include/QtWidgets/qinputdialog.h \
- D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlineedit.h \
- D:/Qt/6.11.1/mingw_64/include/QtGui/qtextcursor.h \
- D:/Qt/6.11.1/mingw_64/include/QtGui/qtextformat.h \
- D:/Qt/6.11.1/mingw_64/include/QtGui/qpen.h \
- D:/Qt/6.11.1/mingw_64/include/QtGui/qtextoption.h
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qinputdialog.h

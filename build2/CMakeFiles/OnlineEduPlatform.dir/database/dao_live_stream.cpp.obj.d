@@ -295,6 +295,9 @@ CMakeFiles/OnlineEduPlatform.dir/database/dao_live_stream.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qalgorithms.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qstringmatcher.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QSet \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qset.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qhash.h \
  D:\OnlineEduPlatform\database\db_manager.h \
  D:\OnlineEduPlatform\database\db_config.h \
  D:/Qt/6.11.1/mingw_64/include/QtSql/QSqlQuery \
@@ -345,8 +348,6 @@ CMakeFiles/OnlineEduPlatform.dir/database/dao_live_stream.cpp.obj: \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/unordered_set.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qmap.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qshareddata_impl.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qset.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qhash.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qvarlengtharray.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qalloc.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/q23utility.h \

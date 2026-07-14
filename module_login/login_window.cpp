@@ -15,6 +15,7 @@ LoginWindow::LoginWindow(QWidget *parent) :
 
     // 添加注册按钮
     QPushButton *registerBtn = new QPushButton("注册新账号", this);
+    registerBtn->setObjectName("btn_outline");
     connect(registerBtn, &QPushButton::clicked,
             this, &LoginWindow::on_registerBtn_clicked);
     // 将注册按钮添加到布局中
@@ -32,7 +33,7 @@ UserInfo LoginWindow::getLoginUser() const {
     return m_loginUser;
 }
 
-void LoginWindow::on_loginBtn_clicked() {
+void LoginWindow::on_btn_primary_clicked() {
     QString username = ui->usernameEdit->text().trimmed();
     QString password = ui->passwordEdit->text().trimmed();
 

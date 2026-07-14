@@ -434,17 +434,11 @@ CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.
  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaFormat \
  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediaformat.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QtGlobal \
- D:\OnlineEduPlatform\build2\OnlineEduPlatform_autogen\OBSDIKARC4/moc_course_create_dialog.cpp \
- D:/OnlineEduPlatform/module_course_mgr/course_create_dialog.h \
+ D:\OnlineEduPlatform\build2\OnlineEduPlatform_autogen\OBSDIKARC4/moc_class_manage_dialog.cpp \
+ D:/OnlineEduPlatform/module_course_mgr/class_manage_dialog.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QDialog \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialog.h \
- D:\OnlineEduPlatform\build2\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_homework_correct_dialog.cpp \
- D:/OnlineEduPlatform/module_homework/homework_correct_dialog.h \
- D:\OnlineEduPlatform\build2\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_homework_create_dialog.cpp \
- D:/OnlineEduPlatform/module_homework/homework_create_dialog.h \
- D:\OnlineEduPlatform\build2\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_homework_detail_dialog.cpp \
- D:/OnlineEduPlatform/module_homework/homework_detail_dialog.h \
- D:/Qt/6.11.1/mingw_64/include/QtWidgets/QTableWidgetItem \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QTableWidget \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtablewidget.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtableview.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractitemview.h \
@@ -464,6 +458,26 @@ CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtabbar.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtabwidget.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qrubberband.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QPushButton \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qpushbutton.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractbutton.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QLineEdit \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlineedit.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextcursor.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextdocument.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextformat.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qpen.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextoption.h \
+ D:/OnlineEduPlatform/base_tool/global_def.h \
+ D:\OnlineEduPlatform\build2\OnlineEduPlatform_autogen\OBSDIKARC4/moc_course_create_dialog.cpp \
+ D:/OnlineEduPlatform/module_course_mgr/course_create_dialog.h \
+ D:\OnlineEduPlatform\build2\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_homework_correct_dialog.cpp \
+ D:/OnlineEduPlatform/module_homework/homework_correct_dialog.h \
+ D:\OnlineEduPlatform\build2\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_homework_create_dialog.cpp \
+ D:/OnlineEduPlatform/module_homework/homework_create_dialog.h \
+ D:\OnlineEduPlatform\build2\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_homework_detail_dialog.cpp \
+ D:/OnlineEduPlatform/module_homework/homework_detail_dialog.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QTableWidgetItem \
  D:\OnlineEduPlatform\build2\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_homework_manage_dialog.cpp \
  D:/OnlineEduPlatform/module_homework/homework_manage_dialog.h \
  D:\OnlineEduPlatform\build2\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_homework_submit_dialog.cpp \
@@ -481,13 +495,11 @@ CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QListWidgetItem \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlistwidget.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlistview.h \
- D:/OnlineEduPlatform/base_tool/global_def.h \
  D:\OnlineEduPlatform\build2\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_student_homework_overview_dialog.cpp \
  D:/OnlineEduPlatform/module_homework/student_homework_overview_dialog.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QDateTime \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qdatetime.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qcalendar.h \
- D:/Qt/6.11.1/mingw_64/include/QtWidgets/QTableWidget \
  D:/OnlineEduPlatform/module_homework/student_homework_detail_dialog.h \
  D:\OnlineEduPlatform\build2\OnlineEduPlatform_autogen\U3KEZPAGAP/moc_interact_dialog.cpp \
  D:/OnlineEduPlatform/module_interact_qml/interact_dialog.h \
@@ -570,24 +582,36 @@ CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.
  D:/OnlineEduPlatform/module_interact_qml/qml_engine_wrap.h \
  D:\OnlineEduPlatform\build2\OnlineEduPlatform_autogen\3KXCMP2CNS/moc_login_window.cpp \
  D:/OnlineEduPlatform/module_login/login_window.h \
- D:\OnlineEduPlatform\build2\OnlineEduPlatform_autogen\OSI5QIQUMW/moc_live_stream_dialog.cpp \
- D:/OnlineEduPlatform/module_main_window/live_stream_dialog.h \
+ D:\OnlineEduPlatform\build2\OnlineEduPlatform_autogen\3KXCMP2CNS/moc_profile_dialog.cpp \
+ D:/OnlineEduPlatform/module_login/profile_dialog.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QTabWidget \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QLabel \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlabel.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qpicture.h \
- D:/Qt/6.11.1/mingw_64/include/QtGui/qtextdocument.h \
+ D:\OnlineEduPlatform\build2\OnlineEduPlatform_autogen\3KXCMP2CNS/moc_register_dialog.cpp \
+ D:/OnlineEduPlatform/module_login/register_dialog.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QComboBox \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qcombobox.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QCheckBox \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qcheckbox.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QStackedWidget \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qstackedwidget.h \
+ D:\OnlineEduPlatform\build2\OnlineEduPlatform_autogen\OSI5QIQUMW/moc_live_stream_dialog.cpp \
+ D:/OnlineEduPlatform/module_main_window/live_stream_dialog.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/QResizeEvent \
- D:/Qt/6.11.1/mingw_64/include/QtGui/qtextcursor.h \
- D:/Qt/6.11.1/mingw_64/include/QtGui/qtextformat.h \
- D:/Qt/6.11.1/mingw_64/include/QtGui/qpen.h \
- D:/Qt/6.11.1/mingw_64/include/QtGui/qtextoption.h \
  D:\OnlineEduPlatform\build2\OnlineEduPlatform_autogen\OSI5QIQUMW/moc_main_window.cpp \
  D:/OnlineEduPlatform/module_main_window/main_window.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QMainWindow \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qmainwindow.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QSet \
  D:/OnlineEduPlatform/module_main_window/live_stream_dialog.h \
+ D:\OnlineEduPlatform\build2\OnlineEduPlatform_autogen\OSI5QIQUMW/moc_teacher_manage_dialog.cpp \
+ D:/OnlineEduPlatform/module_main_window/teacher_manage_dialog.h \
+ D:\OnlineEduPlatform\build2\OnlineEduPlatform_autogen\AWYZ7DCZGB/moc_enroll_dialog.cpp \
+ D:/OnlineEduPlatform/module_student_ui/enroll_dialog.h \
  D:\OnlineEduPlatform\build2\OnlineEduPlatform_autogen\AWYZ7DCZGB/moc_live_session_dialog.cpp \
  D:/OnlineEduPlatform/module_student_ui/live_session_dialog.h \
+ D:/OnlineEduPlatform/media_stream/stream_player.h \
  D:\OnlineEduPlatform\build2\OnlineEduPlatform_autogen\AWYZ7DCZGB/moc_student_biz_logic.cpp \
  D:/OnlineEduPlatform/module_student_ui/student_biz_logic.h \
  D:\OnlineEduPlatform\build2\OnlineEduPlatform_autogen\AWYZ7DCZGB/moc_student_mainwindow.cpp \

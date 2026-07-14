@@ -5,7 +5,7 @@
 	"CMAKE_CURRENT_SOURCE_DIR" : "D:/OnlineEduPlatform",
 	"CMAKE_SOURCE_DIR" : "D:/OnlineEduPlatform",
 	"CROSS_CONFIG" : false,
-	"GENERATOR" : "Ninja",
+	"GENERATOR" : "MinGW Makefiles",
 	"INCLUDE_DIR" : "D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/include",
 	"INPUTS" : 
 	[

@@ -12,7 +12,6 @@ TeacherManageDialog::TeacherManageDialog(QWidget *parent)
     : QDialog(parent)
 {
     setupUi();
-    applyStyles();
     setWindowTitle("教师管理 - 审核与白名单");
     setMinimumSize(700, 500);
 }
@@ -33,7 +32,7 @@ void TeacherManageDialog::setupUi()
     QVBoxLayout *auditLayout = new QVBoxLayout(auditTab);
 
     QLabel *auditTitle = new QLabel("待审核教师列表");
-    auditTitle->setStyleSheet("font-size: 14px; font-weight: bold;");
+    auditTitle->setObjectName("label_title");
     auditLayout->addWidget(auditTitle);
 
     m_pendingTable = new QTableWidget();
@@ -49,10 +48,8 @@ void TeacherManageDialog::setupUi()
     m_refreshPendingBtn = new QPushButton("刷新列表");
     m_approveBtn = new QPushButton("审核通过");
     m_rejectBtn = new QPushButton("驳回");
-    m_approveBtn->setStyleSheet("QPushButton { background: #4CAF50; color: white; padding: 6px 16px; "
-                                "border: none; border-radius: 3px; } QPushButton:hover { background: #45a049; }");
-    m_rejectBtn->setStyleSheet("QPushButton { background: #f44336; color: white; padding: 6px 16px; "
-                               "border: none; border-radius: 3px; } QPushButton:hover { background: #da190b; }");
+    m_approveBtn->setObjectName("btn_primary");
+    m_rejectBtn->setObjectName("btn_danger");
     auditBtnLayout->addWidget(m_refreshPendingBtn);
     auditBtnLayout->addStretch();
     auditBtnLayout->addWidget(m_approveBtn);
@@ -66,7 +63,7 @@ void TeacherManageDialog::setupUi()
     QVBoxLayout *wlLayout = new QVBoxLayout(whitelistTab);
 
     QLabel *wlTitle = new QLabel("教师白名单管理");
-    wlTitle->setStyleSheet("font-size: 14px; font-weight: bold;");
+    wlTitle->setObjectName("label_title");
     wlLayout->addWidget(wlTitle);
 
     // 添加表单
@@ -91,8 +88,7 @@ void TeacherManageDialog::setupUi()
     addForm->addRow("院系/科目：", inputRow2);
 
     m_addWhitelistBtn = new QPushButton("添加");
-    m_addWhitelistBtn->setStyleSheet("QPushButton { background: #2196F3; color: white; padding: 6px 20px; "
-                                     "border: none; border-radius: 3px; } QPushButton:hover { background: #0b7dda; }");
+    m_addWhitelistBtn->setObjectName("btn_primary");
     addForm->addRow("", m_addWhitelistBtn);
     wlLayout->addWidget(addGroup);
 
@@ -109,8 +105,7 @@ void TeacherManageDialog::setupUi()
     QHBoxLayout *wlBtnLayout = new QHBoxLayout();
     m_refreshWhitelistBtn = new QPushButton("刷新列表");
     m_deleteWhitelistBtn = new QPushButton("删除选中");
-    m_deleteWhitelistBtn->setStyleSheet("QPushButton { background: #f44336; color: white; padding: 6px 16px; "
-                                        "border: none; border-radius: 3px; } QPushButton:hover { background: #da190b; }");
+    m_deleteWhitelistBtn->setObjectName("btn_danger");
     wlBtnLayout->addWidget(m_refreshWhitelistBtn);
     wlBtnLayout->addStretch();
     wlBtnLayout->addWidget(m_deleteWhitelistBtn);
@@ -132,15 +127,7 @@ void TeacherManageDialog::setupUi()
     loadWhitelist();
 }
 
-void TeacherManageDialog::applyStyles()
-{
-    setStyleSheet(
-        "QTabWidget::pane { border: 1px solid #ddd; }"
-        "QTabBar::tab { padding: 8px 20px; border: 1px solid #ddd; border-bottom: none; "
-        "border-top-left-radius: 4px; border-top-right-radius: 4px; background: #f0f0f0; }"
-        "QTabBar::tab:selected { background: white; font-weight: bold; }"
-    );
-}
+
 
 // ==================== 教师审核 ====================
 

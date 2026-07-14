@@ -215,12 +215,12 @@ void MainWindow::loadCourses() {
                     danmakuOn ? "关闭弹幕" : "开启弹幕", ui->courseTable);
                 danmuBtn->setProperty("courseId", course.course_id);
                 danmuBtn->setStyleSheet(danmakuOn
-                    ? "QPushButton { background: #4CAF50; color: white; border: none;"
+                    ? "QPushButton { background: #68A889; color: white; border: none;"
                       "padding: 4px 8px; border-radius: 3px; font-size: 12px; }"
-                      "QPushButton:hover { background: #45a049; }"
-                    : "QPushButton { background: #FF9800; color: white; border: none;"
+                      "QPushButton:hover { background: #78B899; }"
+                    : "QPushButton { background: #E6A23C; color: white; border: none;"
                       "padding: 4px 8px; border-radius: 3px; font-size: 12px; }"
-                      "QPushButton:hover { background: #F57C00; }");
+                      "QPushButton:hover { background: #F0B04C; }");
                 connect(danmuBtn, &QPushButton::clicked,
                         this, &MainWindow::onToggleDanmakuClicked);
                 ui->courseTable->setCellWidget(row, 9, danmuBtn);
@@ -467,12 +467,12 @@ void MainWindow::onToggleDanmakuClicked() {
     if (daoLive.setDanmakuEnabled(courseId, newState)) {
         btn->setText(newState ? "关闭弹幕" : "开启弹幕");
         btn->setStyleSheet(newState
-            ? "QPushButton { background: #4CAF50; color: white; border: none;"
+            ? "QPushButton { background: #68A889; color: white; border: none;"
               "padding: 4px 8px; border-radius: 3px; font-size: 12px; }"
-              "QPushButton:hover { background: #45a049; }"
-            : "QPushButton { background: #FF9800; color: white; border: none;"
+              "QPushButton:hover { background: #78B899; }"
+            : "QPushButton { background: #E6A23C; color: white; border: none;"
               "padding: 4px 8px; border-radius: 3px; font-size: 12px; }"
-              "QPushButton:hover { background: #F57C00; }");
+              "QPushButton:hover { background: #F0B04C; }");
     } else {
         QMessageBox::warning(this, "切换失败", "弹幕开关切换失败，请确保课程正在直播");
     }
@@ -529,14 +529,15 @@ void MainWindow::on_manageTeacherBtn_clicked() {
 void MainWindow::on_profileBtn_clicked() {
     ProfileDialog dialog(this);
     dialog.setUserInfo(m_user);
+    connect(&dialog, &ProfileDialog::logoutRequested, this, &MainWindow::logoutRequested);
     dialog.exec();
 }
 
 void MainWindow::showNotificationBadge(bool hasNew) {
     if (hasNew) {
         ui->viewHomeworkBtn->setStyleSheet(
-            "QPushButton { background-color: #4CAF50; color: white; font-weight: bold; }"
-            "QPushButton::after { content: ' ●'; color: red; font-size: 16px; }"
+            "QPushButton { background-color: #68A889; color: white; font-weight: bold; border-radius: 6px; padding: 6px 16px; }"
+            "QPushButton:hover { background-color: #78B899; }"
         );
     } else {
         ui->viewHomeworkBtn->setStyleSheet("");

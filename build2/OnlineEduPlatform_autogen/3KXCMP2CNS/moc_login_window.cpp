@@ -43,7 +43,8 @@ template <> constexpr inline auto LoginWindow::qt_create_metaobjectdata<qt_meta_
         "",
         "UserInfo",
         "user",
-        "on_loginBtn_clicked"
+        "on_btn_primary_clicked",
+        "on_registerBtn_clicked"
     };
 
     QtMocHelpers::UintData qt_methods {
@@ -51,8 +52,10 @@ template <> constexpr inline auto LoginWindow::qt_create_metaobjectdata<qt_meta_
         QtMocHelpers::SignalData<void(const UserInfo &)>(1, 2, QMC::AccessPublic, QMetaType::Void, {{
             { 0x80000000 | 3, 4 },
         }}),
-        // Slot 'on_loginBtn_clicked'
+        // Slot 'on_btn_primary_clicked'
         QtMocHelpers::SlotData<void()>(5, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'on_registerBtn_clicked'
+        QtMocHelpers::SlotData<void()>(6, 2, QMC::AccessPrivate, QMetaType::Void),
     };
     QtMocHelpers::UintData qt_properties {
     };
@@ -77,7 +80,8 @@ void LoginWindow::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id,
     if (_c == QMetaObject::InvokeMetaMethod) {
         switch (_id) {
         case 0: _t->loginSuccess((*reinterpret_cast<std::add_pointer_t<UserInfo>>(_a[1]))); break;
-        case 1: _t->on_loginBtn_clicked(); break;
+        case 1: _t->on_btn_primary_clicked(); break;
+        case 2: _t->on_registerBtn_clicked(); break;
         default: ;
         }
     }
@@ -106,14 +110,14 @@ int LoginWindow::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 2)
+        if (_id < 3)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 2;
+        _id -= 3;
     }
     if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 2)
+        if (_id < 3)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 2;
+        _id -= 3;
     }
     return _id;
 }

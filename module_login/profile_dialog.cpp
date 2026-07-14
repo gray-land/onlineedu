@@ -11,7 +11,6 @@ ProfileDialog::ProfileDialog(QWidget *parent)
     : QDialog(parent)
 {
     setupUi();
-    applyStyles();
     setWindowTitle("个人中心");
     setMinimumSize(550, 480);
 }
@@ -44,14 +43,12 @@ void ProfileDialog::setupUi()
     m_infoExtra2Label = new QLabel();
     m_infoExtra2Value = new QLabel();
 
-    // 统一字体样式
-    QString valueStyle = "font-size: 13px; font-weight: bold; color: #333;";
-    m_infoName->setStyleSheet(valueStyle);
-    m_infoUsername->setStyleSheet(valueStyle);
-    m_infoPhone->setStyleSheet(valueStyle);
-    m_infoRole->setStyleSheet(valueStyle);
-    m_infoExtraValue->setStyleSheet(valueStyle);
-    m_infoExtra2Value->setStyleSheet(valueStyle);
+    m_infoName->setObjectName("label_title");
+    m_infoUsername->setObjectName("label_title");
+    m_infoPhone->setObjectName("label_title");
+    m_infoRole->setObjectName("label_title");
+    m_infoExtraValue->setObjectName("label_title");
+    m_infoExtra2Value->setObjectName("label_title");
 
     form->addRow("姓名：", m_infoName);
     form->addRow("用户名：", m_infoUsername);
@@ -90,9 +87,7 @@ void ProfileDialog::setupUi()
     pwdForm->addRow("确认新密码：", m_confirmPwdInput);
 
     m_changePwdBtn = new QPushButton("确认修改");
-    m_changePwdBtn->setStyleSheet("QPushButton { background: #2196F3; color: white; padding: 8px 24px; "
-                                  "border: none; border-radius: 3px; font-size: 13px; } "
-                                  "QPushButton:hover { background: #0b7dda; }");
+    m_changePwdBtn->setObjectName("btn_primary");
 
     m_pwdStatusLabel = new QLabel();
     m_pwdStatusLabel->setAlignment(Qt::AlignCenter);
@@ -128,23 +123,20 @@ void ProfileDialog::setupUi()
 
     m_tabWidget->addTab(recordTab, "课程记录");
 
+    // ==================== 底部按钮区域 ====================
+    QHBoxLayout *bottomLayout = new QHBoxLayout();
+    bottomLayout->addStretch();
+    
+    m_logoutBtn = new QPushButton("退出登录");
+    m_logoutBtn->setObjectName("btn_danger");
+    bottomLayout->addWidget(m_logoutBtn);
+    
+    mainLayout->addLayout(bottomLayout);
+
     // ==================== 信号连接 ====================
     connect(m_changePwdBtn, &QPushButton::clicked, this, &ProfileDialog::onChangePassword);
     connect(m_refreshRecordBtn, &QPushButton::clicked, this, &ProfileDialog::loadRecords);
-}
-
-void ProfileDialog::applyStyles()
-{
-    setStyleSheet(
-        "QGroupBox { font-weight: bold; border: 1px solid #ddd; border-radius: 4px; "
-        "margin-top: 10px; padding-top: 10px; }"
-        "QGroupBox::title { subcontrol-origin: margin; left: 10px; padding: 0 5px; }"
-        "QLineEdit { padding: 6px; border: 1px solid #ccc; border-radius: 3px; font-size: 13px; }"
-        "QTabWidget::pane { border: 1px solid #ddd; }"
-        "QTabBar::tab { padding: 8px 20px; border: 1px solid #ddd; border-bottom: none; "
-        "border-top-left-radius: 4px; border-top-right-radius: 4px; background: #f0f0f0; }"
-        "QTabBar::tab:selected { background: white; font-weight: bold; }"
-    );
+    connect(m_logoutBtn, &QPushButton::clicked, this, &ProfileDialog::onLogoutClicked);
 }
 
 void ProfileDialog::setUserInfo(const UserInfo &user)
@@ -205,14 +197,15 @@ void ProfileDialog::onChangePassword()
     QString confirmPwd = m_confirmPwdInput->text();
 
     if (oldPwd.isEmpty() || newPwd.isEmpty() || confirmPwd.isEmpty()) {
-        m_pwdStatusLabel->setStyleSheet("color: red;");
+        m_pwdStatusLabel->setObjectName("label_danger");
+        m_pwdStatusLabel->setStyleSheet("color: #C97070;");
         m_pwdStatusLabel->setText("请填写所有密码字段");
         return;
     }
 
     // 新密码格式校验
     if (newPwd.length() < 8 || newPwd.length() > 20) {
-        m_pwdStatusLabel->setStyleSheet("color: red;");
+        m_pwdStatusLabel->setStyleSheet("color: #C97070;");
         m_pwdStatusLabel->setText("新密码长度必须为8-20位");
         return;
     }
@@ -223,27 +216,35 @@ void ProfileDialog::onChangePassword()
         if (ch.isDigit()) hasDigit = true;
     }
     if (!hasLetter || !hasDigit) {
-        m_pwdStatusLabel->setStyleSheet("color: red;");
+        m_pwdStatusLabel->setStyleSheet("color: #C97070;");
         m_pwdStatusLabel->setText("新密码必须包含字母和数字");
         return;
     }
 
     if (newPwd != confirmPwd) {
-        m_pwdStatusLabel->setStyleSheet("color: red;");
+        m_pwdStatusLabel->setStyleSheet("color: #C97070;");
         m_pwdStatusLabel->setText("两次输入的新密码不一致");
         return;
     }
 
     DaoUser dao;
     if (dao.changePassword(m_user.user_id, oldPwd, newPwd)) {
-        m_pwdStatusLabel->setStyleSheet("color: green; font-weight: bold;");
+        m_pwdStatusLabel->setStyleSheet("color: #68A889; font-weight: bold;");
         m_pwdStatusLabel->setText("密码修改成功！");
         m_oldPwdInput->clear();
         m_newPwdInput->clear();
         m_confirmPwdInput->clear();
     } else {
-        m_pwdStatusLabel->setStyleSheet("color: red;");
+        m_pwdStatusLabel->setStyleSheet("color: #C97070;");
         m_pwdStatusLabel->setText("原密码错误，修改失败");
+    }
+}
+
+void ProfileDialog::onLogoutClicked() {
+    if (QMessageBox::question(this, "退出登录",
+        "确定要退出当前账号吗？") == QMessageBox::Yes) {
+        emit logoutRequested();
+        close();
     }
 }
 

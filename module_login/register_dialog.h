@@ -23,7 +23,6 @@ private slots:
 
 private:
     void setupUi();
-    void applyStyles();
 
     // 校验方法（按优先级顺序）
     QString validateFormLegality();        // 1. 表单合法性校验

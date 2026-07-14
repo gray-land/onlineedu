@@ -283,8 +283,18 @@ CMakeFiles/OnlineEduPlatform.dir/database/dao_user.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qstringbuilder.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qstringconverter.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qstringconverter_base.h \
- D:\OnlineEduPlatform\database\db_manager.h \
- D:\OnlineEduPlatform\database\db_config.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QList \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qlist.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qhashfunctions.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/numeric \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_numeric.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/pstl/glue_numeric_defs.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qiterator.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qbytearraylist.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qstringlist.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qalgorithms.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qstringmatcher.h \
  D:/Qt/6.11.1/mingw_64/include/QtSql/QSqlQuery \
  D:/Qt/6.11.1/mingw_64/include/QtSql/qsqlquery.h \
  D:/Qt/6.11.1/mingw_64/include/QtSql/qtsqlglobal.h \
@@ -301,13 +311,7 @@ CMakeFiles/OnlineEduPlatform.dir/database/dao_user.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qiodevicebase.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qscopedpointer.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qfloat16.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qhashfunctions.h \
- D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/numeric \
- D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_numeric.h \
- D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/pstl/glue_numeric_defs.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qmath.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qalgorithms.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qtformat_impl.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qiterable.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qtaggedpointer.h \
@@ -337,11 +341,6 @@ CMakeFiles/OnlineEduPlatform.dir/database/dao_user.cpp.obj: \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_multiset.h \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/unordered_set \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/unordered_set.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qlist.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qiterator.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qbytearraylist.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qstringlist.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qstringmatcher.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qmap.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qshareddata_impl.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qset.h \
@@ -353,7 +352,6 @@ CMakeFiles/OnlineEduPlatform.dir/database/dao_user.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qobject.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qobject_impl.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qbindingstorage.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/QVariant \
  D:/Qt/6.11.1/mingw_64/include/QtSql/QSqlError \
  D:/Qt/6.11.1/mingw_64/include/QtSql/qsqlerror.h \
  D:/Qt/6.11.1/mingw_64/include/QtSql/QSqlDatabase

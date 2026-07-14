@@ -53,6 +53,7 @@ struct HomeworkInfo {
     int allow_late;
     int correct_type;
     int is_cancel;
+    int status;
     QString create_time;
     QString update_time;
     QString course_name;

@@ -71,6 +71,7 @@ include CMakeFiles/OnlineEduPlatform.dir/flags.make
 OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.cpp: D:/OnlineEduPlatform/module_interact_qml/qml_resources.qrc
 OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.cpp: CMakeFiles/OnlineEduPlatform_autogen.dir/AutoRcc_qml_resources_U3KEZPAGAP_Info.json
 OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.cpp: D:/OnlineEduPlatform/module_interact_qml/qml_whiteboard.qml
+OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.cpp: D:/OnlineEduPlatform/module_interact_qml/qml_danmu_overlay.qml
 OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.cpp: D:/OnlineEduPlatform/module_interact_qml/qml_whiteboard_with_danmu.qml
 OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.cpp: D:/OnlineEduPlatform/module_interact_qml/qml_danmu_area.qml
 OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.cpp: D:/Qt/6.11.1/mingw_64/bin/rcc.exe
@@ -78,11 +79,19 @@ OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.cpp: D:/Qt/6.11.1/mingw_6
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic RCC for module_interact_qml/qml_resources.qrc"
 	D:\Qt\Tools\CMake_64\bin\cmake.exe -E cmake_autorcc D:/OnlineEduPlatform/build2/CMakeFiles/OnlineEduPlatform_autogen.dir/AutoRcc_qml_resources_U3KEZPAGAP_Info.json 
 
+OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp: D:/OnlineEduPlatform/res/style/style_resources.qrc
+OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp: CMakeFiles/OnlineEduPlatform_autogen.dir/AutoRcc_style_resources_YF4K7YU2B7_Info.json
+OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp: D:/OnlineEduPlatform/res/style/global_style.qss
+OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp: D:/Qt/6.11.1/mingw_64/bin/rcc.exe
+OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp: D:/Qt/6.11.1/mingw_64/bin/rcc.exe
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Automatic RCC for res/style/style_resources.qrc"
+	D:\Qt\Tools\CMake_64\bin\cmake.exe -E cmake_autorcc D:/OnlineEduPlatform/build2/CMakeFiles/OnlineEduPlatform_autogen.dir/AutoRcc_style_resources_YF4K7YU2B7_Info.json 
+
 CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/flags.make
 CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.obj: OnlineEduPlatform_autogen/mocs_compilation.cpp
 CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\OnlineEduPlatform_autogen\mocs_compilation.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\OnlineEduPlatform_autogen\mocs_compilation.cpp.obj -c D:\OnlineEduPlatform\build2\OnlineEduPlatform_autogen\mocs_compilation.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.i: cmake_force
@@ -97,7 +106,7 @@ CMakeFiles/OnlineEduPlatform.dir/main.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/
 CMakeFiles/OnlineEduPlatform.dir/main.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/main.cpp.obj: D:/OnlineEduPlatform/main.cpp
 CMakeFiles/OnlineEduPlatform.dir/main.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/main.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/main.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/main.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\main.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\main.cpp.obj -c D:\OnlineEduPlatform\main.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/main.cpp.i: cmake_force
@@ -112,7 +121,7 @@ CMakeFiles/OnlineEduPlatform.dir/base_tool/file_util.cpp.obj: CMakeFiles/OnlineE
 CMakeFiles/OnlineEduPlatform.dir/base_tool/file_util.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/base_tool/file_util.cpp.obj: D:/OnlineEduPlatform/base_tool/file_util.cpp
 CMakeFiles/OnlineEduPlatform.dir/base_tool/file_util.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_4) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/base_tool/file_util.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/base_tool/file_util.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/base_tool/file_util.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\base_tool\file_util.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\base_tool\file_util.cpp.obj -c D:\OnlineEduPlatform\base_tool\file_util.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/base_tool/file_util.cpp.i: cmake_force
@@ -127,7 +136,7 @@ CMakeFiles/OnlineEduPlatform.dir/base_tool/msg_encode.cpp.obj: CMakeFiles/Online
 CMakeFiles/OnlineEduPlatform.dir/base_tool/msg_encode.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/base_tool/msg_encode.cpp.obj: D:/OnlineEduPlatform/base_tool/msg_encode.cpp
 CMakeFiles/OnlineEduPlatform.dir/base_tool/msg_encode.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_5) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/base_tool/msg_encode.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/base_tool/msg_encode.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/base_tool/msg_encode.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\base_tool\msg_encode.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\base_tool\msg_encode.cpp.obj -c D:\OnlineEduPlatform\base_tool\msg_encode.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/base_tool/msg_encode.cpp.i: cmake_force
@@ -142,7 +151,7 @@ CMakeFiles/OnlineEduPlatform.dir/database/db_manager.cpp.obj: CMakeFiles/OnlineE
 CMakeFiles/OnlineEduPlatform.dir/database/db_manager.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/database/db_manager.cpp.obj: D:/OnlineEduPlatform/database/db_manager.cpp
 CMakeFiles/OnlineEduPlatform.dir/database/db_manager.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_6) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/database/db_manager.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/database/db_manager.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/database/db_manager.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\database\db_manager.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\database\db_manager.cpp.obj -c D:\OnlineEduPlatform\database\db_manager.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/database/db_manager.cpp.i: cmake_force
@@ -157,7 +166,7 @@ CMakeFiles/OnlineEduPlatform.dir/database/dao_user.cpp.obj: CMakeFiles/OnlineEdu
 CMakeFiles/OnlineEduPlatform.dir/database/dao_user.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/database/dao_user.cpp.obj: D:/OnlineEduPlatform/database/dao_user.cpp
 CMakeFiles/OnlineEduPlatform.dir/database/dao_user.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_7) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/database/dao_user.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/database/dao_user.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/database/dao_user.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\database\dao_user.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\database\dao_user.cpp.obj -c D:\OnlineEduPlatform\database\dao_user.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/database/dao_user.cpp.i: cmake_force
@@ -172,7 +181,7 @@ CMakeFiles/OnlineEduPlatform.dir/database/dao_course.cpp.obj: CMakeFiles/OnlineE
 CMakeFiles/OnlineEduPlatform.dir/database/dao_course.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/database/dao_course.cpp.obj: D:/OnlineEduPlatform/database/dao_course.cpp
 CMakeFiles/OnlineEduPlatform.dir/database/dao_course.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_8) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/database/dao_course.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/database/dao_course.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/database/dao_course.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\database\dao_course.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\database\dao_course.cpp.obj -c D:\OnlineEduPlatform\database\dao_course.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/database/dao_course.cpp.i: cmake_force
@@ -187,7 +196,7 @@ CMakeFiles/OnlineEduPlatform.dir/database/dao_homework.cpp.obj: CMakeFiles/Onlin
 CMakeFiles/OnlineEduPlatform.dir/database/dao_homework.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/database/dao_homework.cpp.obj: D:/OnlineEduPlatform/database/dao_homework.cpp
 CMakeFiles/OnlineEduPlatform.dir/database/dao_homework.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_9) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/database/dao_homework.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/database/dao_homework.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/database/dao_homework.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\database\dao_homework.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\database\dao_homework.cpp.obj -c D:\OnlineEduPlatform\database\dao_homework.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/database/dao_homework.cpp.i: cmake_force
@@ -198,11 +207,26 @@ CMakeFiles/OnlineEduPlatform.dir/database/dao_homework.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/OnlineEduPlatform.dir/database/dao_homework.cpp.s"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\OnlineEduPlatform\database\dao_homework.cpp -o CMakeFiles\OnlineEduPlatform.dir\database\dao_homework.cpp.s
 
+CMakeFiles/OnlineEduPlatform.dir/database/dao_course_class.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/flags.make
+CMakeFiles/OnlineEduPlatform.dir/database/dao_course_class.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
+CMakeFiles/OnlineEduPlatform.dir/database/dao_course_class.cpp.obj: D:/OnlineEduPlatform/database/dao_course_class.cpp
+CMakeFiles/OnlineEduPlatform.dir/database/dao_course_class.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/database/dao_course_class.cpp.obj"
+	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/database/dao_course_class.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\database\dao_course_class.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\database\dao_course_class.cpp.obj -c D:\OnlineEduPlatform\database\dao_course_class.cpp
+
+CMakeFiles/OnlineEduPlatform.dir/database/dao_course_class.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/OnlineEduPlatform.dir/database/dao_course_class.cpp.i"
+	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\OnlineEduPlatform\database\dao_course_class.cpp > CMakeFiles\OnlineEduPlatform.dir\database\dao_course_class.cpp.i
+
+CMakeFiles/OnlineEduPlatform.dir/database/dao_course_class.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/OnlineEduPlatform.dir/database/dao_course_class.cpp.s"
+	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\OnlineEduPlatform\database\dao_course_class.cpp -o CMakeFiles\OnlineEduPlatform.dir\database\dao_course_class.cpp.s
+
 CMakeFiles/OnlineEduPlatform.dir/database/dao_danmu.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/flags.make
 CMakeFiles/OnlineEduPlatform.dir/database/dao_danmu.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/database/dao_danmu.cpp.obj: D:/OnlineEduPlatform/database/dao_danmu.cpp
 CMakeFiles/OnlineEduPlatform.dir/database/dao_danmu.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_10) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/database/dao_danmu.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/database/dao_danmu.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/database/dao_danmu.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\database\dao_danmu.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\database\dao_danmu.cpp.obj -c D:\OnlineEduPlatform\database\dao_danmu.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/database/dao_danmu.cpp.i: cmake_force
@@ -217,7 +241,7 @@ CMakeFiles/OnlineEduPlatform.dir/database/dao_operation_log.cpp.obj: CMakeFiles/
 CMakeFiles/OnlineEduPlatform.dir/database/dao_operation_log.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/database/dao_operation_log.cpp.obj: D:/OnlineEduPlatform/database/dao_operation_log.cpp
 CMakeFiles/OnlineEduPlatform.dir/database/dao_operation_log.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_11) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/database/dao_operation_log.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/database/dao_operation_log.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/database/dao_operation_log.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\database\dao_operation_log.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\database\dao_operation_log.cpp.obj -c D:\OnlineEduPlatform\database\dao_operation_log.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/database/dao_operation_log.cpp.i: cmake_force
@@ -232,7 +256,7 @@ CMakeFiles/OnlineEduPlatform.dir/database/dao_record_file.cpp.obj: CMakeFiles/On
 CMakeFiles/OnlineEduPlatform.dir/database/dao_record_file.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/database/dao_record_file.cpp.obj: D:/OnlineEduPlatform/database/dao_record_file.cpp
 CMakeFiles/OnlineEduPlatform.dir/database/dao_record_file.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_12) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/database/dao_record_file.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/database/dao_record_file.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/database/dao_record_file.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\database\dao_record_file.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\database\dao_record_file.cpp.obj -c D:\OnlineEduPlatform\database\dao_record_file.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/database/dao_record_file.cpp.i: cmake_force
@@ -247,7 +271,7 @@ CMakeFiles/OnlineEduPlatform.dir/database/dao_live_stream.cpp.obj: CMakeFiles/On
 CMakeFiles/OnlineEduPlatform.dir/database/dao_live_stream.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/database/dao_live_stream.cpp.obj: D:/OnlineEduPlatform/database/dao_live_stream.cpp
 CMakeFiles/OnlineEduPlatform.dir/database/dao_live_stream.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_13) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/database/dao_live_stream.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/database/dao_live_stream.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/database/dao_live_stream.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\database\dao_live_stream.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\database\dao_live_stream.cpp.obj -c D:\OnlineEduPlatform\database\dao_live_stream.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/database/dao_live_stream.cpp.i: cmake_force
@@ -262,7 +286,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_login/login_verify.cpp.obj: CMakeFiles/O
 CMakeFiles/OnlineEduPlatform.dir/module_login/login_verify.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/module_login/login_verify.cpp.obj: D:/OnlineEduPlatform/module_login/login_verify.cpp
 CMakeFiles/OnlineEduPlatform.dir/module_login/login_verify.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_14) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_login/login_verify.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_login/login_verify.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/module_login/login_verify.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\module_login\login_verify.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\module_login\login_verify.cpp.obj -c D:\OnlineEduPlatform\module_login\login_verify.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/module_login/login_verify.cpp.i: cmake_force
@@ -277,7 +301,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_login/login_window.cpp.obj: CMakeFiles/O
 CMakeFiles/OnlineEduPlatform.dir/module_login/login_window.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/module_login/login_window.cpp.obj: D:/OnlineEduPlatform/module_login/login_window.cpp
 CMakeFiles/OnlineEduPlatform.dir/module_login/login_window.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_15) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_login/login_window.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_login/login_window.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/module_login/login_window.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\module_login\login_window.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\module_login\login_window.cpp.obj -c D:\OnlineEduPlatform\module_login\login_window.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/module_login/login_window.cpp.i: cmake_force
@@ -288,11 +312,41 @@ CMakeFiles/OnlineEduPlatform.dir/module_login/login_window.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/OnlineEduPlatform.dir/module_login/login_window.cpp.s"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\OnlineEduPlatform\module_login\login_window.cpp -o CMakeFiles\OnlineEduPlatform.dir\module_login\login_window.cpp.s
 
+CMakeFiles/OnlineEduPlatform.dir/module_login/register_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/flags.make
+CMakeFiles/OnlineEduPlatform.dir/module_login/register_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
+CMakeFiles/OnlineEduPlatform.dir/module_login/register_dialog.cpp.obj: D:/OnlineEduPlatform/module_login/register_dialog.cpp
+CMakeFiles/OnlineEduPlatform.dir/module_login/register_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_login/register_dialog.cpp.obj"
+	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/module_login/register_dialog.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\module_login\register_dialog.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\module_login\register_dialog.cpp.obj -c D:\OnlineEduPlatform\module_login\register_dialog.cpp
+
+CMakeFiles/OnlineEduPlatform.dir/module_login/register_dialog.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/OnlineEduPlatform.dir/module_login/register_dialog.cpp.i"
+	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\OnlineEduPlatform\module_login\register_dialog.cpp > CMakeFiles\OnlineEduPlatform.dir\module_login\register_dialog.cpp.i
+
+CMakeFiles/OnlineEduPlatform.dir/module_login/register_dialog.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/OnlineEduPlatform.dir/module_login/register_dialog.cpp.s"
+	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\OnlineEduPlatform\module_login\register_dialog.cpp -o CMakeFiles\OnlineEduPlatform.dir\module_login\register_dialog.cpp.s
+
+CMakeFiles/OnlineEduPlatform.dir/module_login/profile_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/flags.make
+CMakeFiles/OnlineEduPlatform.dir/module_login/profile_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
+CMakeFiles/OnlineEduPlatform.dir/module_login/profile_dialog.cpp.obj: D:/OnlineEduPlatform/module_login/profile_dialog.cpp
+CMakeFiles/OnlineEduPlatform.dir/module_login/profile_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_login/profile_dialog.cpp.obj"
+	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/module_login/profile_dialog.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\module_login\profile_dialog.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\module_login\profile_dialog.cpp.obj -c D:\OnlineEduPlatform\module_login\profile_dialog.cpp
+
+CMakeFiles/OnlineEduPlatform.dir/module_login/profile_dialog.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/OnlineEduPlatform.dir/module_login/profile_dialog.cpp.i"
+	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\OnlineEduPlatform\module_login\profile_dialog.cpp > CMakeFiles\OnlineEduPlatform.dir\module_login\profile_dialog.cpp.i
+
+CMakeFiles/OnlineEduPlatform.dir/module_login/profile_dialog.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/OnlineEduPlatform.dir/module_login/profile_dialog.cpp.s"
+	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\OnlineEduPlatform\module_login\profile_dialog.cpp -o CMakeFiles\OnlineEduPlatform.dir\module_login\profile_dialog.cpp.s
+
 CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_service.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/flags.make
 CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_service.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_service.cpp.obj: D:/OnlineEduPlatform/module_course_mgr/course_service.cpp
 CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_service.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_16) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_service.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_service.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_service.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\module_course_mgr\course_service.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\module_course_mgr\course_service.cpp.obj -c D:\OnlineEduPlatform\module_course_mgr\course_service.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_service.cpp.i: cmake_force
@@ -307,7 +361,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_create_dialog.cpp.obj:
 CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_create_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_create_dialog.cpp.obj: D:/OnlineEduPlatform/module_course_mgr/course_create_dialog.cpp
 CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_create_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_17) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_create_dialog.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_create_dialog.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_create_dialog.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\module_course_mgr\course_create_dialog.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\module_course_mgr\course_create_dialog.cpp.obj -c D:\OnlineEduPlatform\module_course_mgr\course_create_dialog.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_create_dialog.cpp.i: cmake_force
@@ -318,11 +372,26 @@ CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_create_dialog.cpp.s: c
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_create_dialog.cpp.s"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\OnlineEduPlatform\module_course_mgr\course_create_dialog.cpp -o CMakeFiles\OnlineEduPlatform.dir\module_course_mgr\course_create_dialog.cpp.s
 
+CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/class_manage_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/flags.make
+CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/class_manage_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
+CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/class_manage_dialog.cpp.obj: D:/OnlineEduPlatform/module_course_mgr/class_manage_dialog.cpp
+CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/class_manage_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/class_manage_dialog.cpp.obj"
+	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/class_manage_dialog.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\module_course_mgr\class_manage_dialog.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\module_course_mgr\class_manage_dialog.cpp.obj -c D:\OnlineEduPlatform\module_course_mgr\class_manage_dialog.cpp
+
+CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/class_manage_dialog.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/class_manage_dialog.cpp.i"
+	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\OnlineEduPlatform\module_course_mgr\class_manage_dialog.cpp > CMakeFiles\OnlineEduPlatform.dir\module_course_mgr\class_manage_dialog.cpp.i
+
+CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/class_manage_dialog.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/class_manage_dialog.cpp.s"
+	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\OnlineEduPlatform\module_course_mgr\class_manage_dialog.cpp -o CMakeFiles\OnlineEduPlatform.dir\module_course_mgr\class_manage_dialog.cpp.s
+
 CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/flags.make
 CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj: D:/OnlineEduPlatform/module_main_window/main_window.cpp
 CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_18) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\module_main_window\main_window.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\module_main_window\main_window.cpp.obj -c D:\OnlineEduPlatform\module_main_window\main_window.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.i: cmake_force
@@ -337,7 +406,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_main_window/live_stream_dialog.cpp.obj: 
 CMakeFiles/OnlineEduPlatform.dir/module_main_window/live_stream_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/module_main_window/live_stream_dialog.cpp.obj: D:/OnlineEduPlatform/module_main_window/live_stream_dialog.cpp
 CMakeFiles/OnlineEduPlatform.dir/module_main_window/live_stream_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_19) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_main_window/live_stream_dialog.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_main_window/live_stream_dialog.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/module_main_window/live_stream_dialog.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\module_main_window\live_stream_dialog.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\module_main_window\live_stream_dialog.cpp.obj -c D:\OnlineEduPlatform\module_main_window\live_stream_dialog.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/module_main_window/live_stream_dialog.cpp.i: cmake_force
@@ -348,11 +417,26 @@ CMakeFiles/OnlineEduPlatform.dir/module_main_window/live_stream_dialog.cpp.s: cm
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/OnlineEduPlatform.dir/module_main_window/live_stream_dialog.cpp.s"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\OnlineEduPlatform\module_main_window\live_stream_dialog.cpp -o CMakeFiles\OnlineEduPlatform.dir\module_main_window\live_stream_dialog.cpp.s
 
+CMakeFiles/OnlineEduPlatform.dir/module_main_window/teacher_manage_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/flags.make
+CMakeFiles/OnlineEduPlatform.dir/module_main_window/teacher_manage_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
+CMakeFiles/OnlineEduPlatform.dir/module_main_window/teacher_manage_dialog.cpp.obj: D:/OnlineEduPlatform/module_main_window/teacher_manage_dialog.cpp
+CMakeFiles/OnlineEduPlatform.dir/module_main_window/teacher_manage_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_main_window/teacher_manage_dialog.cpp.obj"
+	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/module_main_window/teacher_manage_dialog.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\module_main_window\teacher_manage_dialog.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\module_main_window\teacher_manage_dialog.cpp.obj -c D:\OnlineEduPlatform\module_main_window\teacher_manage_dialog.cpp
+
+CMakeFiles/OnlineEduPlatform.dir/module_main_window/teacher_manage_dialog.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/OnlineEduPlatform.dir/module_main_window/teacher_manage_dialog.cpp.i"
+	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\OnlineEduPlatform\module_main_window\teacher_manage_dialog.cpp > CMakeFiles\OnlineEduPlatform.dir\module_main_window\teacher_manage_dialog.cpp.i
+
+CMakeFiles/OnlineEduPlatform.dir/module_main_window/teacher_manage_dialog.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/OnlineEduPlatform.dir/module_main_window/teacher_manage_dialog.cpp.s"
+	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\OnlineEduPlatform\module_main_window\teacher_manage_dialog.cpp -o CMakeFiles\OnlineEduPlatform.dir\module_main_window\teacher_manage_dialog.cpp.s
+
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_submit_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/flags.make
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_submit_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_submit_dialog.cpp.obj: D:/OnlineEduPlatform/module_homework/homework_submit_dialog.cpp
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_submit_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_20) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_submit_dialog.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_submit_dialog.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_submit_dialog.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\module_homework\homework_submit_dialog.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\module_homework\homework_submit_dialog.cpp.obj -c D:\OnlineEduPlatform\module_homework\homework_submit_dialog.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_submit_dialog.cpp.i: cmake_force
@@ -367,7 +451,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_service.cpp.ob
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_service.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_service.cpp.obj: D:/OnlineEduPlatform/module_homework/homework_correct_service.cpp
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_service.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_21) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_service.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_service.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_service.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\module_homework\homework_correct_service.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\module_homework\homework_correct_service.cpp.obj -c D:\OnlineEduPlatform\module_homework\homework_correct_service.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_service.cpp.i: cmake_force
@@ -382,7 +466,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_dialog.cpp.obj
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_dialog.cpp.obj: D:/OnlineEduPlatform/module_homework/homework_correct_dialog.cpp
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_22) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_dialog.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_dialog.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_dialog.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\module_homework\homework_correct_dialog.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\module_homework\homework_correct_dialog.cpp.obj -c D:\OnlineEduPlatform\module_homework\homework_correct_dialog.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_dialog.cpp.i: cmake_force
@@ -397,7 +481,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_view_dialog.cpp.obj: C
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_view_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_view_dialog.cpp.obj: D:/OnlineEduPlatform/module_homework/homework_view_dialog.cpp
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_view_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_23) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_view_dialog.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_view_dialog.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_view_dialog.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\module_homework\homework_view_dialog.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\module_homework\homework_view_dialog.cpp.obj -c D:\OnlineEduPlatform\module_homework\homework_view_dialog.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_view_dialog.cpp.i: cmake_force
@@ -412,7 +496,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_manager_service.cpp.ob
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_manager_service.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_manager_service.cpp.obj: D:/OnlineEduPlatform/module_homework/homework_manager_service.cpp
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_manager_service.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_24) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_manager_service.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_manager_service.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_manager_service.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\module_homework\homework_manager_service.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\module_homework\homework_manager_service.cpp.obj -c D:\OnlineEduPlatform\module_homework\homework_manager_service.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_manager_service.cpp.i: cmake_force
@@ -427,7 +511,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_create_dialog.cpp.obj:
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_create_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_create_dialog.cpp.obj: D:/OnlineEduPlatform/module_homework/homework_create_dialog.cpp
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_create_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_25) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_create_dialog.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_create_dialog.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_create_dialog.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\module_homework\homework_create_dialog.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\module_homework\homework_create_dialog.cpp.obj -c D:\OnlineEduPlatform\module_homework\homework_create_dialog.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_create_dialog.cpp.i: cmake_force
@@ -442,7 +526,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_manage_dialog.cpp.obj:
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_manage_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_manage_dialog.cpp.obj: D:/OnlineEduPlatform/module_homework/homework_manage_dialog.cpp
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_manage_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_26) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_manage_dialog.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_manage_dialog.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_manage_dialog.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\module_homework\homework_manage_dialog.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\module_homework\homework_manage_dialog.cpp.obj -c D:\OnlineEduPlatform\module_homework\homework_manage_dialog.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_manage_dialog.cpp.i: cmake_force
@@ -457,7 +541,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_detail_dialog.cpp.obj:
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_detail_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_detail_dialog.cpp.obj: D:/OnlineEduPlatform/module_homework/homework_detail_dialog.cpp
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_detail_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_27) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_detail_dialog.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_detail_dialog.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_detail_dialog.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\module_homework\homework_detail_dialog.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\module_homework\homework_detail_dialog.cpp.obj -c D:\OnlineEduPlatform\module_homework\homework_detail_dialog.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_detail_dialog.cpp.i: cmake_force
@@ -472,7 +556,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_homework/student_homework_overview_dialo
 CMakeFiles/OnlineEduPlatform.dir/module_homework/student_homework_overview_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/module_homework/student_homework_overview_dialog.cpp.obj: D:/OnlineEduPlatform/module_homework/student_homework_overview_dialog.cpp
 CMakeFiles/OnlineEduPlatform.dir/module_homework/student_homework_overview_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_28) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_homework/student_homework_overview_dialog.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_34) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_homework/student_homework_overview_dialog.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/module_homework/student_homework_overview_dialog.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\module_homework\student_homework_overview_dialog.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\module_homework\student_homework_overview_dialog.cpp.obj -c D:\OnlineEduPlatform\module_homework\student_homework_overview_dialog.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/module_homework/student_homework_overview_dialog.cpp.i: cmake_force
@@ -487,7 +571,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_homework/student_homework_detail_dialog.
 CMakeFiles/OnlineEduPlatform.dir/module_homework/student_homework_detail_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/module_homework/student_homework_detail_dialog.cpp.obj: D:/OnlineEduPlatform/module_homework/student_homework_detail_dialog.cpp
 CMakeFiles/OnlineEduPlatform.dir/module_homework/student_homework_detail_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_29) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_homework/student_homework_detail_dialog.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_35) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_homework/student_homework_detail_dialog.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/module_homework/student_homework_detail_dialog.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\module_homework\student_homework_detail_dialog.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\module_homework\student_homework_detail_dialog.cpp.obj -c D:\OnlineEduPlatform\module_homework\student_homework_detail_dialog.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/module_homework/student_homework_detail_dialog.cpp.i: cmake_force
@@ -502,7 +586,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/interact_dialog.cpp.obj: CM
 CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/interact_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/interact_dialog.cpp.obj: D:/OnlineEduPlatform/module_interact_qml/interact_dialog.cpp
 CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/interact_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_30) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/interact_dialog.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_36) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/interact_dialog.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/interact_dialog.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\module_interact_qml\interact_dialog.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\module_interact_qml\interact_dialog.cpp.obj -c D:\OnlineEduPlatform\module_interact_qml\interact_dialog.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/interact_dialog.cpp.i: cmake_force
@@ -517,7 +601,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/qml_engine_wrap.cpp.obj: CM
 CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/qml_engine_wrap.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/qml_engine_wrap.cpp.obj: D:/OnlineEduPlatform/module_interact_qml/qml_engine_wrap.cpp
 CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/qml_engine_wrap.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_31) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/qml_engine_wrap.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_37) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/qml_engine_wrap.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/qml_engine_wrap.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\module_interact_qml\qml_engine_wrap.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\module_interact_qml\qml_engine_wrap.cpp.obj -c D:\OnlineEduPlatform\module_interact_qml\qml_engine_wrap.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/qml_engine_wrap.cpp.i: cmake_force
@@ -532,7 +616,7 @@ CMakeFiles/OnlineEduPlatform.dir/media_stream/audio_video_capture.cpp.obj: CMake
 CMakeFiles/OnlineEduPlatform.dir/media_stream/audio_video_capture.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/media_stream/audio_video_capture.cpp.obj: D:/OnlineEduPlatform/media_stream/audio_video_capture.cpp
 CMakeFiles/OnlineEduPlatform.dir/media_stream/audio_video_capture.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_32) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/media_stream/audio_video_capture.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_38) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/media_stream/audio_video_capture.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/media_stream/audio_video_capture.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\media_stream\audio_video_capture.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\media_stream\audio_video_capture.cpp.obj -c D:\OnlineEduPlatform\media_stream\audio_video_capture.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/media_stream/audio_video_capture.cpp.i: cmake_force
@@ -547,7 +631,7 @@ CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_recorder.cpp.obj: CMakeFile
 CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_recorder.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_recorder.cpp.obj: D:/OnlineEduPlatform/media_stream/stream_recorder.cpp
 CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_recorder.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_33) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_recorder.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_39) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_recorder.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_recorder.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\media_stream\stream_recorder.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\media_stream\stream_recorder.cpp.obj -c D:\OnlineEduPlatform\media_stream\stream_recorder.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_recorder.cpp.i: cmake_force
@@ -562,7 +646,7 @@ CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_player.cpp.obj: CMakeFiles/
 CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_player.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_player.cpp.obj: D:/OnlineEduPlatform/media_stream/stream_player.cpp
 CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_player.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_34) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_player.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_40) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_player.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_player.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\media_stream\stream_player.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\media_stream\stream_player.cpp.obj -c D:\OnlineEduPlatform\media_stream\stream_player.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_player.cpp.i: cmake_force
@@ -577,7 +661,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_student_ui/student_mainwindow.cpp.obj: C
 CMakeFiles/OnlineEduPlatform.dir/module_student_ui/student_mainwindow.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/module_student_ui/student_mainwindow.cpp.obj: D:/OnlineEduPlatform/module_student_ui/student_mainwindow.cpp
 CMakeFiles/OnlineEduPlatform.dir/module_student_ui/student_mainwindow.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_35) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_student_ui/student_mainwindow.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_41) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_student_ui/student_mainwindow.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/module_student_ui/student_mainwindow.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\module_student_ui\student_mainwindow.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\module_student_ui\student_mainwindow.cpp.obj -c D:\OnlineEduPlatform\module_student_ui\student_mainwindow.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/module_student_ui/student_mainwindow.cpp.i: cmake_force
@@ -592,7 +676,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_student_ui/student_biz_logic.cpp.obj: CM
 CMakeFiles/OnlineEduPlatform.dir/module_student_ui/student_biz_logic.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/module_student_ui/student_biz_logic.cpp.obj: D:/OnlineEduPlatform/module_student_ui/student_biz_logic.cpp
 CMakeFiles/OnlineEduPlatform.dir/module_student_ui/student_biz_logic.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_36) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_student_ui/student_biz_logic.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_42) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_student_ui/student_biz_logic.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/module_student_ui/student_biz_logic.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\module_student_ui\student_biz_logic.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\module_student_ui\student_biz_logic.cpp.obj -c D:\OnlineEduPlatform\module_student_ui\student_biz_logic.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/module_student_ui/student_biz_logic.cpp.i: cmake_force
@@ -607,7 +691,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_student_ui/live_session_dialog.cpp.obj: 
 CMakeFiles/OnlineEduPlatform.dir/module_student_ui/live_session_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/module_student_ui/live_session_dialog.cpp.obj: D:/OnlineEduPlatform/module_student_ui/live_session_dialog.cpp
 CMakeFiles/OnlineEduPlatform.dir/module_student_ui/live_session_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_37) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_student_ui/live_session_dialog.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_43) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_student_ui/live_session_dialog.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/module_student_ui/live_session_dialog.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\module_student_ui\live_session_dialog.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\module_student_ui\live_session_dialog.cpp.obj -c D:\OnlineEduPlatform\module_student_ui\live_session_dialog.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/module_student_ui/live_session_dialog.cpp.i: cmake_force
@@ -618,11 +702,26 @@ CMakeFiles/OnlineEduPlatform.dir/module_student_ui/live_session_dialog.cpp.s: cm
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/OnlineEduPlatform.dir/module_student_ui/live_session_dialog.cpp.s"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\OnlineEduPlatform\module_student_ui\live_session_dialog.cpp -o CMakeFiles\OnlineEduPlatform.dir\module_student_ui\live_session_dialog.cpp.s
 
+CMakeFiles/OnlineEduPlatform.dir/module_student_ui/enroll_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/flags.make
+CMakeFiles/OnlineEduPlatform.dir/module_student_ui/enroll_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
+CMakeFiles/OnlineEduPlatform.dir/module_student_ui/enroll_dialog.cpp.obj: D:/OnlineEduPlatform/module_student_ui/enroll_dialog.cpp
+CMakeFiles/OnlineEduPlatform.dir/module_student_ui/enroll_dialog.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_44) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/module_student_ui/enroll_dialog.cpp.obj"
+	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/module_student_ui/enroll_dialog.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\module_student_ui\enroll_dialog.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\module_student_ui\enroll_dialog.cpp.obj -c D:\OnlineEduPlatform\module_student_ui\enroll_dialog.cpp
+
+CMakeFiles/OnlineEduPlatform.dir/module_student_ui/enroll_dialog.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/OnlineEduPlatform.dir/module_student_ui/enroll_dialog.cpp.i"
+	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\OnlineEduPlatform\module_student_ui\enroll_dialog.cpp > CMakeFiles\OnlineEduPlatform.dir\module_student_ui\enroll_dialog.cpp.i
+
+CMakeFiles/OnlineEduPlatform.dir/module_student_ui/enroll_dialog.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/OnlineEduPlatform.dir/module_student_ui/enroll_dialog.cpp.s"
+	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\OnlineEduPlatform\module_student_ui\enroll_dialog.cpp -o CMakeFiles\OnlineEduPlatform.dir\module_student_ui\enroll_dialog.cpp.s
+
 CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/flags.make
 CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
 CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.cpp.obj: OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.cpp
 CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_38) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.cpp.obj"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_45) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.cpp.obj"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\OnlineEduPlatform_autogen\U3KEZPAGAP\qrc_qml_resources.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\OnlineEduPlatform_autogen\U3KEZPAGAP\qrc_qml_resources.cpp.obj -c D:\OnlineEduPlatform\build2\OnlineEduPlatform_autogen\U3KEZPAGAP\qrc_qml_resources.cpp
 
 CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.cpp.i: cmake_force
@@ -632,6 +731,21 @@ CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_re
 CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.cpp.s"
 	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\OnlineEduPlatform\build2\OnlineEduPlatform_autogen\U3KEZPAGAP\qrc_qml_resources.cpp -o CMakeFiles\OnlineEduPlatform.dir\OnlineEduPlatform_autogen\U3KEZPAGAP\qrc_qml_resources.cpp.s
+
+CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/flags.make
+CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/includes_CXX.rsp
+CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp.obj: OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp
+CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp.obj: CMakeFiles/OnlineEduPlatform.dir/compiler_depend.ts
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_46) "Building CXX object CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp.obj"
+	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp.obj -MF CMakeFiles\OnlineEduPlatform.dir\OnlineEduPlatform_autogen\YF4K7YU2B7\qrc_style_resources.cpp.obj.d -o CMakeFiles\OnlineEduPlatform.dir\OnlineEduPlatform_autogen\YF4K7YU2B7\qrc_style_resources.cpp.obj -c D:\OnlineEduPlatform\build2\OnlineEduPlatform_autogen\YF4K7YU2B7\qrc_style_resources.cpp
+
+CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp.i: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp.i"
+	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E D:\OnlineEduPlatform\build2\OnlineEduPlatform_autogen\YF4K7YU2B7\qrc_style_resources.cpp > CMakeFiles\OnlineEduPlatform.dir\OnlineEduPlatform_autogen\YF4K7YU2B7\qrc_style_resources.cpp.i
+
+CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp.s: cmake_force
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp.s"
+	D:\Qt\Tools\mingw1310_64\bin\c++.exe $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S D:\OnlineEduPlatform\build2\OnlineEduPlatform_autogen\YF4K7YU2B7\qrc_style_resources.cpp -o CMakeFiles\OnlineEduPlatform.dir\OnlineEduPlatform_autogen\YF4K7YU2B7\qrc_style_resources.cpp.s
 
 # Object files for target OnlineEduPlatform
 OnlineEduPlatform_OBJECTS = \
@@ -643,16 +757,21 @@ OnlineEduPlatform_OBJECTS = \
 "CMakeFiles/OnlineEduPlatform.dir/database/dao_user.cpp.obj" \
 "CMakeFiles/OnlineEduPlatform.dir/database/dao_course.cpp.obj" \
 "CMakeFiles/OnlineEduPlatform.dir/database/dao_homework.cpp.obj" \
+"CMakeFiles/OnlineEduPlatform.dir/database/dao_course_class.cpp.obj" \
 "CMakeFiles/OnlineEduPlatform.dir/database/dao_danmu.cpp.obj" \
 "CMakeFiles/OnlineEduPlatform.dir/database/dao_operation_log.cpp.obj" \
 "CMakeFiles/OnlineEduPlatform.dir/database/dao_record_file.cpp.obj" \
 "CMakeFiles/OnlineEduPlatform.dir/database/dao_live_stream.cpp.obj" \
 "CMakeFiles/OnlineEduPlatform.dir/module_login/login_verify.cpp.obj" \
 "CMakeFiles/OnlineEduPlatform.dir/module_login/login_window.cpp.obj" \
+"CMakeFiles/OnlineEduPlatform.dir/module_login/register_dialog.cpp.obj" \
+"CMakeFiles/OnlineEduPlatform.dir/module_login/profile_dialog.cpp.obj" \
 "CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_service.cpp.obj" \
 "CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_create_dialog.cpp.obj" \
+"CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/class_manage_dialog.cpp.obj" \
 "CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj" \
 "CMakeFiles/OnlineEduPlatform.dir/module_main_window/live_stream_dialog.cpp.obj" \
+"CMakeFiles/OnlineEduPlatform.dir/module_main_window/teacher_manage_dialog.cpp.obj" \
 "CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_submit_dialog.cpp.obj" \
 "CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_service.cpp.obj" \
 "CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_dialog.cpp.obj" \
@@ -671,7 +790,9 @@ OnlineEduPlatform_OBJECTS = \
 "CMakeFiles/OnlineEduPlatform.dir/module_student_ui/student_mainwindow.cpp.obj" \
 "CMakeFiles/OnlineEduPlatform.dir/module_student_ui/student_biz_logic.cpp.obj" \
 "CMakeFiles/OnlineEduPlatform.dir/module_student_ui/live_session_dialog.cpp.obj" \
-"CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.cpp.obj"
+"CMakeFiles/OnlineEduPlatform.dir/module_student_ui/enroll_dialog.cpp.obj" \
+"CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.cpp.obj" \
+"CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp.obj"
 
 # External object files for target OnlineEduPlatform
 OnlineEduPlatform_EXTERNAL_OBJECTS =
@@ -684,16 +805,21 @@ OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/database/db_manager.cpp.
 OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/database/dao_user.cpp.obj
 OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/database/dao_course.cpp.obj
 OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/database/dao_homework.cpp.obj
+OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/database/dao_course_class.cpp.obj
 OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/database/dao_danmu.cpp.obj
 OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/database/dao_operation_log.cpp.obj
 OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/database/dao_record_file.cpp.obj
 OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/database/dao_live_stream.cpp.obj
 OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/module_login/login_verify.cpp.obj
 OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/module_login/login_window.cpp.obj
+OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/module_login/register_dialog.cpp.obj
+OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/module_login/profile_dialog.cpp.obj
 OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_service.cpp.obj
 OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_create_dialog.cpp.obj
+OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/class_manage_dialog.cpp.obj
 OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj
 OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/module_main_window/live_stream_dialog.cpp.obj
+OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/module_main_window/teacher_manage_dialog.cpp.obj
 OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_submit_dialog.cpp.obj
 OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_service.cpp.obj
 OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_correct_dialog.cpp.obj
@@ -712,7 +838,9 @@ OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_play
 OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/module_student_ui/student_mainwindow.cpp.obj
 OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/module_student_ui/student_biz_logic.cpp.obj
 OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/module_student_ui/live_session_dialog.cpp.obj
+OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/module_student_ui/enroll_dialog.cpp.obj
 OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.cpp.obj
+OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp.obj
 OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/build.make
 OnlineEduPlatform.exe: D:/Qt/6.11.1/mingw_64/lib/libQt6QuickWidgets.a
 OnlineEduPlatform.exe: D:/Qt/6.11.1/mingw_64/lib/libQt6MultimediaWidgets.a
@@ -724,13 +852,14 @@ OnlineEduPlatform.exe: D:/Qt/6.11.1/mingw_64/lib/libQt6Qml.a
 OnlineEduPlatform.exe: D:/Qt/6.11.1/mingw_64/lib/libQt6Widgets.a
 OnlineEduPlatform.exe: D:/Qt/6.11.1/mingw_64/lib/libQt6Multimedia.a
 OnlineEduPlatform.exe: D:/Qt/6.11.1/mingw_64/lib/libQt6Gui.a
+OnlineEduPlatform.exe: D:/Qt/6.11.1/mingw_64/lib/libQt6Concurrent.a
 OnlineEduPlatform.exe: D:/Qt/6.11.1/mingw_64/lib/libQt6Sql.a
 OnlineEduPlatform.exe: D:/Qt/6.11.1/mingw_64/lib/libQt6Network.a
 OnlineEduPlatform.exe: D:/Qt/6.11.1/mingw_64/lib/libQt6Core.a
 OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/linkLibs.rsp
 OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/objects1.rsp
 OnlineEduPlatform.exe: CMakeFiles/OnlineEduPlatform.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_39) "Linking CXX executable OnlineEduPlatform.exe"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=D:\OnlineEduPlatform\build2\CMakeFiles --progress-num=$(CMAKE_PROGRESS_47) "Linking CXX executable OnlineEduPlatform.exe"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles\OnlineEduPlatform.dir\link.txt --verbose=$(VERBOSE)
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold "Running windeployqt to deploy Qt runtime dependencies..."
 	D:\Qt\6.11.1\mingw_64\lib\cmake\Qt6\..\..\..\bin\windeployqt.exe D:/OnlineEduPlatform/build2/OnlineEduPlatform.exe --qmldir D:/OnlineEduPlatform/module_interact_qml --no-translations
@@ -744,6 +873,7 @@ CMakeFiles/OnlineEduPlatform.dir/clean:
 .PHONY : CMakeFiles/OnlineEduPlatform.dir/clean
 
 CMakeFiles/OnlineEduPlatform.dir/depend: OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.cpp
+CMakeFiles/OnlineEduPlatform.dir/depend: OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp
 	$(CMAKE_COMMAND) -E cmake_depends "MinGW Makefiles" D:\OnlineEduPlatform D:\OnlineEduPlatform D:\OnlineEduPlatform\build2 D:\OnlineEduPlatform\build2 D:\OnlineEduPlatform\build2\CMakeFiles\OnlineEduPlatform.dir\DependInfo.cmake "--color=$(COLOR)"
 .PHONY : CMakeFiles/OnlineEduPlatform.dir/depend
 

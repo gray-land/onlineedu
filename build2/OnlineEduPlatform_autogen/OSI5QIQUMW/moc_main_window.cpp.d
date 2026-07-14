@@ -6,6 +6,7 @@ D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/OSI5QIQUMW/moc_main_window
   D:/Qt/6.11.1/mingw_64/include/QtCore/QList \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QRect \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/QSet \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QSize \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QSizeF \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QString \

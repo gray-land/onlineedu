@@ -23,11 +23,14 @@ CREATE TABLE IF NOT EXISTS t_homework_submit (
   FOREIGN KEY (stu_id) REFERENCES t_user(user_id)
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4;
 
+-- 版本 2026-07-14 修改 t_homework 表：添加作业状态字段
+ALTER TABLE t_homework ADD COLUMN IF NOT EXISTS status TINYINT DEFAULT 0 COMMENT '0草稿 1已发布';
+
 -- 版本 2026-07-13 修改 t_homework 父作业表：重命名字段并添加撤回标记
-ALTER TABLE IF EXISTS t_homework ADD COLUMN IF NOT EXISTS correct_type TINYINT DEFAULT 0 COMMENT '0手动批改 1系统归档无需批改';
-ALTER TABLE IF EXISTS t_homework ADD COLUMN IF NOT EXISTS is_cancel TINYINT DEFAULT 0 COMMENT '0正常 1已撤回作废';
+ALTER TABLE t_homework ADD COLUMN IF NOT EXISTS correct_type TINYINT DEFAULT 0 COMMENT '0手动批改 1系统归档无需批改';
+ALTER TABLE t_homework ADD COLUMN IF NOT EXISTS is_cancel TINYINT DEFAULT 0 COMMENT '0正常 1已撤回作废';
 UPDATE t_homework SET correct_type = grade_mode WHERE grade_mode IS NOT NULL AND correct_type = 0;
 
 -- 版本 2026-07-13 修改 t_homework_file 附件表：添加 submit_id 关联学生提交
-ALTER TABLE IF EXISTS t_homework_file ADD COLUMN IF NOT EXISTS submit_id INT COMMENT '关联学生提交ID';
-ALTER TABLE IF EXISTS t_homework_file ADD CONSTRAINT IF NOT EXISTS fk_hw_file_submit FOREIGN KEY (submit_id) REFERENCES t_homework_submit(submit_id);
+ALTER TABLE t_homework_file ADD COLUMN IF NOT EXISTS submit_id INT COMMENT '关联学生提交ID';
+ALTER TABLE t_homework_file ADD CONSTRAINT IF NOT EXISTS fk_hw_file_submit FOREIGN KEY (submit_id) REFERENCES t_homework_submit(submit_id);

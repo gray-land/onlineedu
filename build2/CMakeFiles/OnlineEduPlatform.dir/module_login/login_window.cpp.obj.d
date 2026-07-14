@@ -440,6 +440,15 @@ CMakeFiles/OnlineEduPlatform.dir/module_login/login_window.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlayoutitem.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qgridlayout.h \
  D:\OnlineEduPlatform\module_login\login_verify.h \
+ D:\OnlineEduPlatform\module_login\register_dialog.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QLineEdit \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QComboBox \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QPushButton \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QCheckBox \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qcheckbox.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QLabel \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QStackedWidget \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qstackedwidget.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QMessageBox \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qmessagebox.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialogbuttonbox.h

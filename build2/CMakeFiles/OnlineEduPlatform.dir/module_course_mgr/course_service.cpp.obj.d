@@ -298,6 +298,9 @@ CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_service.cpp.obj: \
  D:/OnlineEduPlatform/database/dao_course.h \
  D:/OnlineEduPlatform/database/dao_record_file.h \
  D:/OnlineEduPlatform/database/dao_live_stream.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QSet \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qset.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qhash.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QDateTime \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qdatetime.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qcalendar.h \
@@ -343,8 +346,6 @@ CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_service.cpp.obj: \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/unordered_set.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qmap.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qshareddata_impl.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qset.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qhash.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qvarlengtharray.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qalloc.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/q23utility.h \

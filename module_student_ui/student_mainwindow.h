@@ -24,7 +24,6 @@ signals:
     void logoutRequested();
 
 private slots:
-    void on_logoutBtn_clicked();
     void on_enterLiveBtn_clicked();
     void on_watchReplayBtn_clicked();
     void on_refreshCourseBtn_clicked();

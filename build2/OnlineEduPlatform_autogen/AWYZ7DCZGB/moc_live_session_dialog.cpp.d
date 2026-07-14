@@ -1,7 +1,10 @@
 D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/AWYZ7DCZGB/moc_live_session_dialog.cpp: D:/OnlineEduPlatform/module_student_ui/live_session_dialog.h \
   D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h \
   D:/OnlineEduPlatform/base_tool/global_def.h \
+  D:/OnlineEduPlatform/media_stream/stream_player.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/QUrl \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20functional.h \
@@ -124,6 +127,7 @@ D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/AWYZ7DCZGB/moc_live_sessio
   D:/Qt/6.11.1/mingw_64/include/QtCore/qtversionchecks.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qtypeinfo.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qtypes.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qurl.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qutf8stringview.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qvariant.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qvarlengtharray.h \
@@ -156,6 +160,21 @@ D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/AWYZ7DCZGB/moc_live_sessio
   D:/Qt/6.11.1/mingw_64/include/QtGui/qtransform.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qwindowdefs.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qwindowdefs_win.h \
+  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QAudioOutput \
+  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaPlayer \
+  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QVideoSink \
+  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudio.h \
+  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudiooutput.h \
+  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediaplayer.h \
+  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtaudio.h \
+  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimedia-config.h \
+  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimediaexports.h \
+  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimediaglobal.h \
+  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qvideosink.h \
+  D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/QVideoWidget \
+  D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qtmultimediawidgetsexports.h \
+  D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qtmultimediawidgetsglobal.h \
+  D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qvideowidget.h \
   D:/Qt/6.11.1/mingw_64/include/QtWidgets/QDialog \
   D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialog.h \
   D:/Qt/6.11.1/mingw_64/include/QtWidgets/qsizepolicy.h \

@@ -28,7 +28,6 @@ private slots:
 
 private:
     void setupUi();
-    void applyStyles();
 
     QTabWidget *m_tabWidget;
 
