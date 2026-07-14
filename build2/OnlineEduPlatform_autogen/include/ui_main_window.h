@@ -34,6 +34,7 @@ public:
     QPushButton *refreshBtn;
     QPushButton *liveClassBtn;
     QPushButton *watchLiveBtn;
+    QPushButton *logoutBtn;
     QHBoxLayout *horizontalLayout_2;
     QVBoxLayout *verticalLayout_teacher;
     QLabel *teacherLabel;
@@ -92,6 +93,11 @@ public:
         watchLiveBtn->setObjectName("watchLiveBtn");
 
         horizontalLayout->addWidget(watchLiveBtn);
+
+        logoutBtn = new QPushButton(centralWidget);
+        logoutBtn->setObjectName("logoutBtn");
+
+        horizontalLayout->addWidget(logoutBtn);
 
 
         verticalLayout->addLayout(horizontalLayout);
@@ -225,6 +231,7 @@ public:
         refreshBtn->setText(QCoreApplication::translate("MainWindow", "\345\210\267\346\226\260", nullptr));
         liveClassBtn->setText(QCoreApplication::translate("MainWindow", "\345\274\200\345\220\257\347\233\264\346\222\255\350\257\276\345\240\202", nullptr));
         watchLiveBtn->setText(QCoreApplication::translate("MainWindow", "\350\277\233\345\205\245\350\257\276\345\240\202\350\247\202\347\234\213\347\233\264\346\222\255", nullptr));
+        logoutBtn->setText(QCoreApplication::translate("MainWindow", "\351\200\200\345\207\272\347\231\273\345\275\225", nullptr));
         teacherLabel->setText(QCoreApplication::translate("MainWindow", "\350\257\276\347\250\213\347\256\241\347\220\206", nullptr));
         createBtn->setText(QCoreApplication::translate("MainWindow", "\346\226\260\345\273\272\350\257\276\347\250\213", nullptr));
         editBtn->setText(QCoreApplication::translate("MainWindow", "\344\277\256\346\224\271", nullptr));

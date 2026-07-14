@@ -101,7 +101,7 @@ void MainWindow::updateButtonsVisibility() {
     ui->studentLabel->setVisible(isStudent);
     ui->viewHomeworkBtn->setVisible(isStudent);
 
-    ui->interactBtn->setVisible(true);
+    ui->interactBtn->setVisible(isTeacher);
 
     ui->liveClassBtn->setVisible(isTeacher);
 }
@@ -363,6 +363,14 @@ void MainWindow::on_adminConsoleBtn_clicked() {
     }
     AdminDialog dialog(m_user, this);
     dialog.exec();
+}
+
+void MainWindow::on_logoutBtn_clicked() {
+    if (QMessageBox::question(this, "退出登录",
+        "确定要退出当前账号吗？") == QMessageBox::Yes) {
+        emit logoutRequested();
+        close();
+    }
 }
 
 void MainWindow::checkNewCorrections() {

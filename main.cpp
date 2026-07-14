@@ -59,6 +59,10 @@ int main(int argc, char *argv[])
                 .arg(loginUser.role == UserRole::Teacher ? "教师" : "管理员"));
             MainWindow mainWin;
             mainWin.setUserInfo(loginUser);
+            QObject::connect(&mainWin, &MainWindow::logoutRequested, [&]() {
+                needRelogin = true;
+                QApplication::quit();
+            });
             mainWin.show();
             result = app.exec();
         }

@@ -21,6 +21,9 @@ public:
     ~MainWindow();
     void setUserInfo(const UserInfo& user);
 
+signals:
+    void logoutRequested();
+
 private slots:
     void on_createBtn_clicked();
     void on_editBtn_clicked();
@@ -35,6 +38,7 @@ private slots:
     void on_liveClassBtn_clicked();
     void on_watchLiveBtn_clicked();
     void on_adminConsoleBtn_clicked();
+    void on_logoutBtn_clicked();
     void onPlaybackClicked();
 
 private slots:
