@@ -15624,13 +15624,16 @@ CMakeFiles/OnlineEduPlatform.dir/module_main_window/live_stream_dialog.cpp.obj: 
 CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj: D:/Qt/QT4.0/module_main_window/main_window.cpp \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QByteArray \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QDateTime \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/QEvent \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QHash \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QJsonArray \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QJsonDocument \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QJsonObject \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QList \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/QMargins \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QRect \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/QRectF \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QSet \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QSize \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QSizeF \
@@ -15710,6 +15713,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj: D:/Qt/Q
   D:/Qt/6.11.1/mingw_64/include/QtCore/qiodevicebase.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qitemselectionmodel.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qiterable.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qiterable_impl.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qiterator.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qjsonarray.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qjsondocument.h \
@@ -15727,6 +15731,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj: D:/Qt/Q
   D:/Qt/6.11.1/mingw_64/include/QtCore/qmath.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qmetacontainer.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qmetaobject.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qmetasequence.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qmetatype.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qminmax.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qnamespace.h \
@@ -15739,6 +15744,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj: D:/Qt/Q
   D:/Qt/6.11.1/mingw_64/include/QtCore/qoverload.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qpair.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qpoint.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qpointer.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qprocessordetection.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qrect.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qrefcount.h \
@@ -15789,15 +15795,18 @@ CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj: D:/Qt/Q
   D:/Qt/6.11.1/mingw_64/include/QtCore/qtversion.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qtversionchecks.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qtypeinfo.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qtyperevision.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qtypes.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qurl.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qutf8stringview.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/quuid.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qvariant.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qvarlengtharray.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qversionnumber.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qversiontagging.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qxptype_traits.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qyieldcpu.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/QMatrix4x4 \
   D:/Qt/6.11.1/mingw_64/include/QtGui/QResizeEvent \
   D:/Qt/6.11.1/mingw_64/include/QtGui/QTransform \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qaction.h \
@@ -15811,6 +15820,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj: D:/Qt/Q
   D:/Qt/6.11.1/mingw_64/include/QtGui/qfontinfo.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qfontmetrics.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qfontvariableaxis.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qgenericmatrix.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qguiapplication.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qguiapplication_platform.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qicon.h \
@@ -15818,6 +15828,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj: D:/Qt/Q
   D:/Qt/6.11.1/mingw_64/include/QtGui/qinputdevice.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qinputmethod.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qkeysequence.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qmatrix4x4.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qpaintdevice.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qpalette.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qpen.h \
@@ -15831,6 +15842,8 @@ CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj: D:/Qt/Q
   D:/Qt/6.11.1/mingw_64/include/QtGui/qrgba64.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qscreen.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qscreen_platform.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qsurface.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qsurfaceformat.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qtextcursor.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qtextdocument.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qtextformat.h \
@@ -15841,7 +15854,10 @@ CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj: D:/Qt/Q
   D:/Qt/6.11.1/mingw_64/include/QtGui/qtransform.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qvalidator.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qvector2d.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qvector3d.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qvector4d.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qvectornd.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qwindow.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qwindowdefs.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qwindowdefs_win.h \
   D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QAudioOutput \
@@ -15866,6 +15882,35 @@ CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj: D:/Qt/Q
   D:/Qt/6.11.1/mingw_64/include/QtNetwork/qtnetwork-config.h \
   D:/Qt/6.11.1/mingw_64/include/QtNetwork/qtnetworkexports.h \
   D:/Qt/6.11.1/mingw_64/include/QtNetwork/qtnetworkglobal.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQml/QQmlContext \
+  D:/Qt/6.11.1/mingw_64/include/QtQml/qjsnumbercoercion.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQml/qjsprimitivevalue.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQml/qjsvalue.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQml/qqml.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQml/qqmlcontext.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQml/qqmldebug.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQml/qqmlerror.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQml/qqmlinfo.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQml/qqmllist.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQml/qqmlparserstatus.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQml/qqmlprivate.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQml/qqmlpropertyvaluesource.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQml/qqmlregistration.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQml/qtqml-config.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQml/qtqmlexports.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQml/qtqmlglobal.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQmlIntegration/qqmlintegration.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQuick/qquickwindow.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQuick/qsggeometry.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQuick/qsgnode.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQuick/qsgrendererinterface.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQuick/qtquick-config.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQuick/qtquickexports.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQuick/qtquickglobal.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/QQuickWidget \
+  D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/qquickwidget.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/qtquickwidgetsexports.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/qtquickwidgetsglobal.h \
   D:/Qt/6.11.1/mingw_64/include/QtSql/QSqlQuery \
   D:/Qt/6.11.1/mingw_64/include/QtSql/qsqldatabase.h \
   D:/Qt/6.11.1/mingw_64/include/QtSql/qsqlquery.h \
@@ -15947,6 +15992,8 @@ CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj: D:/Qt/Q
   D:/Qt/QT4.0/module_homework/homework_view_dialog.h \
   D:/Qt/QT4.0/module_homework/student_homework_detail_dialog.h \
   D:/Qt/QT4.0/module_homework/student_homework_overview_dialog.h \
+  D:/Qt/QT4.0/module_interact_qml/interact_dialog.h \
+  D:/Qt/QT4.0/module_interact_qml/qml_engine_wrap.h \
   D:/Qt/QT4.0/module_network/net_const.h \
   D:/Qt/QT4.0/module_network/tcp_server.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/algorithm \
@@ -16150,6 +16197,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj: D:/Qt/Q
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/messages_members.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/os_defines.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/time_members.h \
+  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/float.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/limits.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/mm_malloc.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/stdarg.h \
@@ -16172,6 +16220,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.obj: D:/Qt/Q
   D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/crtdefs.h \
   D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/ctype.h \
   D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/errno.h \
+  D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/float.h \
   D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/limits.h \
   D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/locale.h \
   D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/malloc.h \

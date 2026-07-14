@@ -25,81 +25,130 @@ Rectangle {
     Canvas {
         id: canvas
         anchors.fill: parent
+        Component.onCompleted: requestPaint()
+
+        function schedulePaint() {
+            // 画笔模式始终直接重绘，橡皮擦模式且已有遮罩时才限频
+            if (!(currentTool === root.ToolType.PixelEraser || currentTool === root.ToolType.ObjectEraser) || eraserMask.length === 0) {
+                requestPaint()
+            } else {
+                paintCoalescer.restart()
+            }
+        }
+
         onPaint: {
-            var ctx = getContext("2d")
-            ctx.lineCap = "round"
-            ctx.lineJoin = "round"
-
-            // 1. 绘制所有已保存的笔迹
-            for (var i = 0; i < paths.length; i++) {
-                var path = paths[i]
-                ctx.beginPath()
-                ctx.strokeStyle = path.strokeColor
-                ctx.lineWidth = path.strokeWidth
-
-                if (path.type === "rect") {
-                    ctx.strokeRect(path.x, path.y, path.width, path.height)
-                } else if (path.type === "text") {
-                    ctx.font = path.font
-                    ctx.fillStyle = path.strokeColor
-                    ctx.fillText(path.text, path.x, path.y)
-                } else {
-                    ctx.moveTo(path.points[0].x, path.points[0].y)
-                    for (var j = 1; j < path.points.length; j++) {
-                        ctx.lineTo(path.points[j].x, path.points[j].y)
-                    }
-                    ctx.stroke()
+            try {
+                var ctx = getContext("2d")
+                if (!ctx) {
+                    console.log("Paint: ctx not ready, scheduling retry")
+                    paintCoalescer.restart()
+                    return
                 }
-            }
-
-            // 2. 应用已存储的橡皮擦遮罩（destination-out 仅擦除笔迹像素，不影响背景）
-            ctx.globalCompositeOperation = "destination-out"
-            for (var i = 0; i < eraserMask.length; i++) {
-                var ePath = eraserMask[i]
-                ctx.beginPath()
-                ctx.lineWidth = ePath.strokeWidth
-                ctx.lineCap = "round"
-                ctx.lineJoin = "round"
-                ctx.moveTo(ePath.points[0].x, ePath.points[0].y)
-                for (var j = 1; j < ePath.points.length; j++) {
-                    ctx.lineTo(ePath.points[j].x, ePath.points[j].y)
-                }
-                ctx.stroke()
-            }
-            ctx.globalCompositeOperation = "source-over"
-
-            // 3. 绘制当前路径（非橡皮擦）或橡皮擦实时预览
-            if (currentPath.type === "eraser" && currentPath.points.length > 0) {
-                // 橡皮擦实时预览：使用 destination-out 展示实际擦除效果
-                ctx.globalCompositeOperation = "destination-out"
-                ctx.beginPath()
-                ctx.lineWidth = currentPath.strokeWidth
-                ctx.lineCap = "round"
-                ctx.lineJoin = "round"
-                ctx.moveTo(currentPath.points[0].x, currentPath.points[0].y)
-                for (var k = 1; k < currentPath.points.length; k++) {
-                    ctx.lineTo(currentPath.points[k].x, currentPath.points[k].y)
-                }
-                ctx.stroke()
+                ctx.clearRect(0, 0, width, height)
+                // 关键：每次 onPaint 都显式重置 composite 为 source-over
                 ctx.globalCompositeOperation = "source-over"
-            } else if (currentPath.points.length > 0) {
-                ctx.beginPath()
-                ctx.strokeStyle = currentPath.strokeColor
-                ctx.lineWidth = currentPath.strokeWidth
+                ctx.lineCap = "round"
+                ctx.lineJoin = "round"
 
-                if (currentPath.type === "rect") {
-                    ctx.strokeRect(currentPath.x, currentPath.y, currentPath.width, currentPath.height)
-                } else if (currentPath.type === "text") {
-                    ctx.font = currentPath.font
-                    ctx.fillStyle = currentPath.strokeColor
-                    ctx.fillText(currentPath.text, currentPath.x, currentPath.y)
-                } else {
+                // 1. 绘制所有已保存的笔迹
+                for (var i = 0; i < paths.length; i++) {
+                    var path = paths[i]
+                    if (!path) continue
+                    ctx.beginPath()
+                    ctx.strokeStyle = path.strokeColor
+                    ctx.lineWidth = path.strokeWidth
+
+                    if (path.type === "rect") {
+                        ctx.strokeRect(path.x, path.y, path.width, path.height)
+                    } else if (path.type === "text") {
+                        ctx.font = path.font
+                        ctx.fillStyle = path.strokeColor
+                        ctx.fillText(path.text, path.x, path.y)
+                    } else {
+                        if (!path.points || path.points.length < 1) continue
+                        ctx.moveTo(path.points[0].x, path.points[0].y)
+                        for (var j = 1; j < path.points.length; j++) {
+                            ctx.lineTo(path.points[j].x, path.points[j].y)
+                        }
+                        ctx.stroke()
+                    }
+                }
+
+                // 2. 应用已存储的橡皮擦遮罩
+                if (eraserMask.length > 0) {
+                    ctx.save()
+                    ctx.globalCompositeOperation = "destination-out"
+                    ctx.lineCap = "round"
+                    ctx.lineJoin = "round"
+                    for (var i = 0; i < eraserMask.length; i++) {
+                        var ePath = eraserMask[i]
+                        if (!ePath || !ePath.points || ePath.points.length < 1) continue
+                        ctx.beginPath()
+                        ctx.lineWidth = ePath.strokeWidth
+                        ctx.moveTo(ePath.points[0].x, ePath.points[0].y)
+                        for (var j = 1; j < ePath.points.length; j++) {
+                            ctx.lineTo(ePath.points[j].x, ePath.points[j].y)
+                        }
+                        ctx.stroke()
+                    }
+                    ctx.restore()
+                }
+
+                // 2.5 重绘最后擦除后添加的新路径，使其不受 eraserMask 的 destination-out 影响
+                if (lastErasePathId >= 0) {
+                    for (var n = 0; n < paths.length; n++) {
+                        var newPath = paths[n]
+                        if (!newPath || !newPath.points || newPath.points.length < 1) continue
+                        if (newPath.pathId !== undefined && newPath.pathId > lastErasePathId) {
+                            ctx.beginPath()
+                            ctx.strokeStyle = newPath.strokeColor
+                            ctx.lineWidth = newPath.strokeWidth
+                            ctx.lineCap = "round"
+                            ctx.lineJoin = "round"
+                            ctx.moveTo(newPath.points[0].x, newPath.points[0].y)
+                            for (var o = 1; o < newPath.points.length; o++) {
+                                ctx.lineTo(newPath.points[o].x, newPath.points[o].y)
+                            }
+                            ctx.stroke()
+                        }
+                    }
+                }
+
+                // 3. 绘制当前路径或橡皮擦实时预览
+                if (currentPath.type === "eraser" && currentPath.points.length > 0) {
+                    ctx.save()
+                    ctx.globalCompositeOperation = "destination-out"
+                    ctx.beginPath()
+                    ctx.lineWidth = currentPath.strokeWidth
+                    ctx.lineCap = "round"
+                    ctx.lineJoin = "round"
                     ctx.moveTo(currentPath.points[0].x, currentPath.points[0].y)
                     for (var k = 1; k < currentPath.points.length; k++) {
                         ctx.lineTo(currentPath.points[k].x, currentPath.points[k].y)
                     }
                     ctx.stroke()
+                    ctx.restore()
+                } else if (currentPath.points.length > 0) {
+                    ctx.beginPath()
+                    ctx.strokeStyle = currentPath.strokeColor
+                    ctx.lineWidth = currentPath.strokeWidth
+
+                    if (currentPath.type === "rect") {
+                        ctx.strokeRect(currentPath.x, currentPath.y, currentPath.width, currentPath.height)
+                    } else if (currentPath.type === "text") {
+                        ctx.font = currentPath.font
+                        ctx.fillStyle = currentPath.strokeColor
+                        ctx.fillText(currentPath.text, currentPath.x, currentPath.y)
+                    } else {
+                        ctx.moveTo(currentPath.points[0].x, currentPath.points[0].y)
+                        for (var k = 1; k < currentPath.points.length; k++) {
+                            ctx.lineTo(currentPath.points[k].x, currentPath.points[k].y)
+                        }
+                        ctx.stroke()
+                    }
                 }
+            } catch (e) {
+                console.log("Paint error: " + e)
             }
         }
     }
@@ -118,6 +167,9 @@ Rectangle {
 
     property var paths: []
     property var eraserMask: []
+    // 用于区分旧路径和新路径，确保新路径不被已存在的 eraserMask 擦除
+    property int pathIdCounter: 0
+    property int lastErasePathId: -1
     property var currentPath: {
         type: "pen",
         strokeColor: String(penColor),
@@ -246,6 +298,8 @@ Rectangle {
             onClicked: {
                 paths = []
                 eraserMask = []
+                pathIdCounter = 0
+                lastErasePathId = -1
                 paintCoalescer.stop()
                 canvas.requestPaint()
             }
@@ -312,18 +366,10 @@ Rectangle {
             if (currentTool === root.ToolType.Rectangle) {
                 currentPath.width = mouse.x - startPoint.x
                 currentPath.height = mouse.y - startPoint.y
-                if (eraserMask.length === 0) {
-                    canvas.requestPaint()
-                } else {
-                    paintCoalescer.restart()
-                }
+                canvas.schedulePaint()
             } else if (currentTool !== root.ToolType.Text) {
                 currentPath.points.push({x: mouse.x, y: mouse.y})
-                if (eraserMask.length === 0) {
-                    canvas.requestPaint()
-                } else {
-                    paintCoalescer.restart()
-                }
+                canvas.schedulePaint()
             }
         }
 
@@ -334,6 +380,7 @@ Rectangle {
                     strokeWidth: currentPath.strokeWidth,
                     points: currentPath.points.slice()
                 })
+                lastErasePathId = pathIdCounter - 1
             } else if (currentTool === root.ToolType.ObjectEraser && currentPath.points.length > 0) {
                 // 对象橡皮擦：移除被擦除路径覆盖的整条笔迹
                 var remaining = []
@@ -345,6 +392,7 @@ Rectangle {
                 }
                 paths = remaining
             } else if (currentTool !== root.ToolType.Text && currentPath.points.length > 0) {
+                currentPath.pathId = pathIdCounter++
                 paths.push(currentPath)
             }
             paintCoalescer.stop()
