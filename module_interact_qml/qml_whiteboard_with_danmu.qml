@@ -30,8 +30,9 @@ Rectangle {
         anchors.left: parent.left
         anchors.right: parent.right
         height: 150
-        color: "#000000"
+        color: "#ffffffff"
 
+        /*
         Text {
             text: "弹幕区域"
             color: "#00ff00"
@@ -40,6 +41,7 @@ Rectangle {
             anchors.left: parent.left
             anchors.margins: 10
         }
+        */
 
         ListModel {
             id: danmuModel

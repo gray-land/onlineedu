@@ -1,5 +1,6 @@
 #include "homework_manager_service.h"
 #include "dao_user.h"
+#include "dao_course_class.h"
 #include "db_manager.h"
 #include <QDateTime>
 #include <QFileInfo>
@@ -248,6 +249,19 @@ QList<HomeworkFileInfo> HomeworkManagerService::getCorrectionFiles(int submit_id
 }
 
 QVariant HomeworkManagerService::submitHomework(int homework_id, int stu_id, const QString& content, int version, bool is_late) {
+    DaoHomework daoHw;
+    HomeworkInfo hw = daoHw.queryHomeworkById(homework_id);
+    if (hw.hw_id == 0) {
+        return QVariant();
+    }
+
+    DaoCourseClass daoClass;
+    QList<int> enrolledIds = daoClass.queryEnrolledCourseIds(stu_id);
+    if (!enrolledIds.contains(hw.course_id)) {
+        qWarning() << "[HomeworkService] Student" << stu_id << "is not enrolled in course" << hw.course_id << "- submission rejected";
+        return QVariant();
+    }
+
     HomeworkSubmitInfo submit;
     submit.homework_id = homework_id;
     submit.stu_id = stu_id;
@@ -305,9 +319,12 @@ int HomeworkManagerService::getMaxVersion(int homework_id, int stu_id) {
 }
 
 bool HomeworkManagerService::exportUnsubmittedList(int hw_id, const QString& filePath) {
-    QString sql = QString("SELECT u.user_id, u.real_name FROM t_user u "
-                          "LEFT JOIN t_homework_submit s ON u.user_id = s.stu_id AND s.homework_id = %1 "
-                          "WHERE u.role = 0 AND s.submit_id IS NULL").arg(hw_id);
+    QString sql = QString("SELECT DISTINCT ce.stu_id, u.real_name FROM course_enrollment ce "
+                          "JOIN course_class cc ON ce.class_id = cc.class_id "
+                          "JOIN t_homework h ON cc.course_id = h.course_id "
+                          "LEFT JOIN t_homework_submit s ON ce.stu_id = s.stu_id AND s.homework_id = h.hw_id "
+                          "LEFT JOIN t_user u ON ce.stu_id = u.user_id "
+                          "WHERE h.hw_id = %1 AND s.submit_id IS NULL").arg(hw_id);
     
     QSqlQuery query = DbManager::execSQLWithResult(sql);
     QList<QPair<int, QString>> unsubmitted;
@@ -341,9 +358,12 @@ bool HomeworkManagerService::exportUnsubmittedList(int hw_id, const QString& fil
 }
 
 bool HomeworkManagerService::batchRemindUnsubmitted(int hw_id) {
-    QString sql = QString("SELECT u.user_id, u.real_name FROM t_user u "
-                          "LEFT JOIN t_homework_submit s ON u.user_id = s.stu_id AND s.homework_id = %1 "
-                          "WHERE u.role = 0 AND s.submit_id IS NULL").arg(hw_id);
+    QString sql = QString("SELECT DISTINCT ce.stu_id, u.real_name FROM course_enrollment ce "
+                          "JOIN course_class cc ON ce.class_id = cc.class_id "
+                          "JOIN t_homework h ON cc.course_id = h.course_id "
+                          "LEFT JOIN t_homework_submit s ON ce.stu_id = s.stu_id AND s.homework_id = h.hw_id "
+                          "LEFT JOIN t_user u ON ce.stu_id = u.user_id "
+                          "WHERE h.hw_id = %1 AND s.submit_id IS NULL").arg(hw_id);
     
     QSqlQuery query = DbManager::execSQLWithResult(sql);
     QList<QPair<int, QString>> unsubmitted;

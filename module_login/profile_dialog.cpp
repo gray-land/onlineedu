@@ -12,7 +12,7 @@ ProfileDialog::ProfileDialog(QWidget *parent)
 {
     setupUi();
     setWindowTitle("个人中心");
-    setMinimumSize(550, 480);
+    setFixedSize(560, 500);
 }
 
 ProfileDialog::~ProfileDialog()
@@ -22,17 +22,23 @@ ProfileDialog::~ProfileDialog()
 void ProfileDialog::setupUi()
 {
     QVBoxLayout *mainLayout = new QVBoxLayout(this);
+    mainLayout->setContentsMargins(16, 16, 16, 16);
+    mainLayout->setSpacing(12);
 
     m_tabWidget = new QTabWidget();
+    m_tabWidget->setFixedHeight(400);
     mainLayout->addWidget(m_tabWidget);
 
     // ==================== Tab 1: 个人信息 ====================
     QWidget *infoTab = new QWidget();
     QVBoxLayout *infoLayout = new QVBoxLayout(infoTab);
+    infoLayout->setContentsMargins(12, 12, 12, 12);
+    infoLayout->setSpacing(10);
 
     QGroupBox *infoGroup = new QGroupBox("基本信息");
     QFormLayout *form = new QFormLayout(infoGroup);
     form->setSpacing(10);
+    form->setContentsMargins(16, 4, 16, 16);
 
     m_infoName = new QLabel();
     m_infoUsername = new QLabel();
@@ -65,22 +71,28 @@ void ProfileDialog::setupUi()
     // ==================== Tab 2: 修改密码 ====================
     QWidget *pwdTab = new QWidget();
     QVBoxLayout *pwdLayout = new QVBoxLayout(pwdTab);
+    pwdLayout->setContentsMargins(12, 12, 12, 12);
+    pwdLayout->setSpacing(10);
 
     QGroupBox *pwdGroup = new QGroupBox("修改登录密码");
     QFormLayout *pwdForm = new QFormLayout(pwdGroup);
-    pwdForm->setSpacing(12);
+    pwdForm->setSpacing(10);
+    pwdForm->setContentsMargins(16, 4, 16, 16);
 
     m_oldPwdInput = new QLineEdit();
     m_oldPwdInput->setEchoMode(QLineEdit::Password);
     m_oldPwdInput->setPlaceholderText("请输入原密码");
+    m_oldPwdInput->setMinimumHeight(32);
 
     m_newPwdInput = new QLineEdit();
     m_newPwdInput->setEchoMode(QLineEdit::Password);
     m_newPwdInput->setPlaceholderText("8-20位，字母+数字组合");
+    m_newPwdInput->setMinimumHeight(32);
 
     m_confirmPwdInput = new QLineEdit();
     m_confirmPwdInput->setEchoMode(QLineEdit::Password);
     m_confirmPwdInput->setPlaceholderText("请再次输入新密码");
+    m_confirmPwdInput->setMinimumHeight(32);
 
     pwdForm->addRow("原密码：", m_oldPwdInput);
     pwdForm->addRow("新密码：", m_newPwdInput);
@@ -88,6 +100,8 @@ void ProfileDialog::setupUi()
 
     m_changePwdBtn = new QPushButton("确认修改");
     m_changePwdBtn->setObjectName("btn_primary");
+    m_changePwdBtn->setMinimumHeight(32);
+    m_changePwdBtn->setFixedWidth(120);
 
     m_pwdStatusLabel = new QLabel();
     m_pwdStatusLabel->setAlignment(Qt::AlignCenter);
@@ -108,15 +122,23 @@ void ProfileDialog::setupUi()
     // ==================== Tab 3: 学习/授课记录 ====================
     QWidget *recordTab = new QWidget();
     QVBoxLayout *recordLayout = new QVBoxLayout(recordTab);
+    recordLayout->setContentsMargins(12, 12, 12, 12);
+    recordLayout->setSpacing(10);
 
     m_recordTable = new QTableWidget();
     m_recordTable->setEditTriggers(QAbstractItemView::NoEditTriggers);
     m_recordTable->setSelectionBehavior(QAbstractItemView::SelectRows);
     m_recordTable->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
+    m_recordTable->verticalHeader()->setDefaultSectionSize(26);
+    m_recordTable->verticalHeader()->setVisible(false);
+    m_recordTable->setFixedHeight(260);
     recordLayout->addWidget(m_recordTable);
 
     QHBoxLayout *recordBtnRow = new QHBoxLayout();
     m_refreshRecordBtn = new QPushButton("刷新记录");
+    m_refreshRecordBtn->setObjectName("btn_outline");
+    m_refreshRecordBtn->setMinimumHeight(30);
+    m_refreshRecordBtn->setFixedWidth(80);
     recordBtnRow->addStretch();
     recordBtnRow->addWidget(m_refreshRecordBtn);
     recordLayout->addLayout(recordBtnRow);
@@ -129,6 +151,8 @@ void ProfileDialog::setupUi()
     
     m_logoutBtn = new QPushButton("退出登录");
     m_logoutBtn->setObjectName("btn_danger");
+    m_logoutBtn->setMinimumHeight(32);
+    m_logoutBtn->setFixedWidth(100);
     bottomLayout->addWidget(m_logoutBtn);
     
     mainLayout->addLayout(bottomLayout);
@@ -143,7 +167,6 @@ void ProfileDialog::setUserInfo(const UserInfo &user)
 {
     m_user = user;
 
-    // 基本信息
     m_infoName->setText(user.real_name);
     m_infoUsername->setText(user.username);
     m_infoPhone->setText(user.phone.isEmpty() ? "未填写" : user.phone);
@@ -154,7 +177,6 @@ void ProfileDialog::setUserInfo(const UserInfo &user)
     else roleText = "学生";
     m_infoRole->setText(roleText);
 
-    // 角色专属字段
     if (user.role == UserRole::Student) {
         m_infoExtraLabel->setText("学号：");
         m_infoExtraValue->setText(user.student_id.isEmpty() ? "未填写" : user.student_id);
@@ -186,7 +208,6 @@ void ProfileDialog::setUserInfo(const UserInfo &user)
         m_infoExtra2Value->setVisible(false);
     }
 
-    // 加载课程记录
     loadRecords();
 }
 
@@ -203,7 +224,6 @@ void ProfileDialog::onChangePassword()
         return;
     }
 
-    // 新密码格式校验
     if (newPwd.length() < 8 || newPwd.length() > 20) {
         m_pwdStatusLabel->setStyleSheet("color: #C97070;");
         m_pwdStatusLabel->setText("新密码长度必须为8-20位");

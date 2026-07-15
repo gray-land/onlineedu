@@ -1,0 +1,20 @@
+<RCC>
+    <qresource prefix="/icons">
+        <file alias="user.svg">fontawesome/fontawesome-free-7.3.0-desktop/svgs/solid/user.svg</file>
+        <file alias="lock.svg">fontawesome/fontawesome-free-7.3.0-desktop/svgs/solid/lock.svg</file>
+        <file alias="eye.svg">fontawesome/fontawesome-free-7.3.0-desktop/svgs/solid/eye.svg</file>
+        <file alias="eye-slash.svg">fontawesome/fontawesome-free-7.3.0-desktop/svgs/solid/eye-slash.svg</file>
+        <file alias="id-card.svg">fontawesome/fontawesome-free-7.3.0-desktop/svgs/solid/id-card.svg</file>
+        <file alias="building.svg">fontawesome/fontawesome-free-7.3.0-desktop/svgs/solid/building.svg</file>
+        <file alias="graduation-cap.svg">fontawesome/fontawesome-free-7.3.0-desktop/svgs/solid/graduation-cap.svg</file>
+        <file alias="phone.svg">fontawesome/fontawesome-free-7.3.0-desktop/svgs/solid/phone.svg</file>
+        <file alias="calendar.svg">fontawesome/fontawesome-free-7.3.0-desktop/svgs/solid/calendar.svg</file>
+        <file alias="home.svg">fontawesome/fontawesome-free-7.3.0-desktop/svgs/solid/home.svg</file>
+        <file alias="file.svg">fontawesome/fontawesome-free-7.3.0-desktop/svgs/solid/file.svg</file>
+        <file alias="book.svg">fontawesome/fontawesome-free-7.3.0-desktop/svgs/solid/book.svg</file>
+        <file alias="user-circle.svg">fontawesome/fontawesome-free-7.3.0-desktop/svgs/solid/user-circle.svg</file>
+        <file alias="info.svg">fontawesome/fontawesome-free-7.3.0-desktop/svgs/solid/info.svg</file>
+        <file alias="circle-question.svg">fontawesome/fontawesome-free-7.3.0-desktop/svgs/solid/circle-question.svg</file>
+        <file alias="pencil.svg">fontawesome/fontawesome-free-7.3.0-desktop/svgs/solid/pencil.svg</file>
+    </qresource>
+</RCC>

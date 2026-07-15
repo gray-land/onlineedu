@@ -1,6 +1,7 @@
-<RCC>
+﻿<RCC>
     <qresource prefix="/images">
-        <file>backgroud/设计背景图.jpg</file>
-        <file>backgroud/设计背景图1.jpg</file>
+        <file>backgroud/bg_design.jpg</file>
+        <file>backgroud/bg_design1.jpg</file>
+        <file>OnlineEduPlatform_login.png</file>
     </qresource>
 </RCC>

@@ -58,8 +58,8 @@ template <> constexpr inline auto MainWindow::qt_create_metaobjectdata<qt_meta_t
         "onClassManageClicked",
         "onToggleDanmakuClicked",
         "on_manageTeacherBtn_clicked",
-        "on_profileBtn_clicked",
         "on_adminConsoleBtn_clicked",
+        "on_profileBtn_clicked",
         "checkNewCorrections"
     };
 
@@ -98,9 +98,9 @@ template <> constexpr inline auto MainWindow::qt_create_metaobjectdata<qt_meta_t
         QtMocHelpers::SlotData<void()>(17, 2, QMC::AccessPrivate, QMetaType::Void),
         // Slot 'on_manageTeacherBtn_clicked'
         QtMocHelpers::SlotData<void()>(18, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'on_profileBtn_clicked'
-        QtMocHelpers::SlotData<void()>(19, 2, QMC::AccessPrivate, QMetaType::Void),
         // Slot 'on_adminConsoleBtn_clicked'
+        QtMocHelpers::SlotData<void()>(19, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'on_profileBtn_clicked'
         QtMocHelpers::SlotData<void()>(20, 2, QMC::AccessPrivate, QMetaType::Void),
         // Slot 'checkNewCorrections'
         QtMocHelpers::SlotData<void()>(21, 2, QMC::AccessPrivate, QMetaType::Void),
@@ -144,8 +144,8 @@ void MainWindow::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, 
         case 14: _t->onClassManageClicked(); break;
         case 15: _t->onToggleDanmakuClicked(); break;
         case 16: _t->on_manageTeacherBtn_clicked(); break;
-        case 17: _t->on_profileBtn_clicked(); break;
-        case 18: _t->on_adminConsoleBtn_clicked(); break;
+        case 17: _t->on_adminConsoleBtn_clicked(); break;
+        case 18: _t->on_profileBtn_clicked(); break;
         case 19: _t->checkNewCorrections(); break;
         default: ;
         }

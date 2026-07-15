@@ -18,6 +18,8 @@ AdminDialog::AdminDialog(const UserInfo& admin, QWidget *parent)
     QStringList userHeaders = {"ID", "用户名", "姓名", "手机号", "角色", "状态"};
     ui->userTable->setHorizontalHeaderLabels(userHeaders);
     ui->userTable->horizontalHeader()->setStretchLastSection(true);
+    ui->userTable->verticalHeader()->setDefaultSectionSize(28);
+    ui->userTable->verticalHeader()->setVisible(false);
 
     // Setup course table
     QStringList courseHeaders = {"课程ID", "课程名称", "教师ID", "描述", "价格", "课时", "状态"};
@@ -29,21 +31,29 @@ AdminDialog::AdminDialog(const UserInfo& admin, QWidget *parent)
     ui->courseTable->setColumnWidth(4, 80);
     ui->courseTable->setColumnWidth(5, 60);
     ui->courseTable->setColumnWidth(6, 70);
+    ui->courseTable->verticalHeader()->setDefaultSectionSize(28);
+    ui->courseTable->verticalHeader()->setVisible(false);
 
     // Setup danmu table
     QStringList danmuHeaders = {"弹幕ID", "课程ID", "用户", "内容", "发送时间"};
     ui->danmuTable->setHorizontalHeaderLabels(danmuHeaders);
     ui->danmuTable->horizontalHeader()->setStretchLastSection(true);
+    ui->danmuTable->verticalHeader()->setDefaultSectionSize(28);
+    ui->danmuTable->verticalHeader()->setVisible(false);
 
     // Setup sensitive word table
     QStringList sensitiveHeaders = {"ID", "敏感词", "创建时间"};
     ui->sensitiveTable->setHorizontalHeaderLabels(sensitiveHeaders);
     ui->sensitiveTable->horizontalHeader()->setStretchLastSection(true);
+    ui->sensitiveTable->verticalHeader()->setDefaultSectionSize(28);
+    ui->sensitiveTable->verticalHeader()->setVisible(false);
 
     // Setup db table
     QStringList dbHeaders = {"数据表", "记录数", "数据大小", "索引大小"};
     ui->dbTable->setHorizontalHeaderLabels(dbHeaders);
     ui->dbTable->horizontalHeader()->setStretchLastSection(true);
+    ui->dbTable->verticalHeader()->setDefaultSectionSize(28);
+    ui->dbTable->verticalHeader()->setVisible(false);
 
     // Load initial data
     loadUsers();

@@ -16,6 +16,7 @@
 #include "profile_dialog.h"
 #include "class_manage_dialog.h"
 #include "../module_admin/admin_dialog.h"
+
 #include "dao_live_stream.h"
 #include "replay_dialog.h"
 #include <QMessageBox>
@@ -50,7 +51,7 @@ MainWindow::MainWindow(QWidget *parent) :
             this, &MainWindow::on_manageTeacherBtn_clicked);
     ui->adminBtnLayout->addWidget(manageTeacherBtn);
 
-    // 管理员专属：添加"管理控制台"按钮
+    // 管理员专属：管理控制台按钮
     QPushButton *adminConsoleBtn = new QPushButton("管理控制台", this);
     adminConsoleBtn->setObjectName("adminConsoleBtn");
     connect(adminConsoleBtn, &QPushButton::clicked,
@@ -98,6 +99,8 @@ void MainWindow::setupTable() {
     ui->courseTable->setSelectionBehavior(QAbstractItemView::SelectRows);
     ui->courseTable->setEditTriggers(QAbstractItemView::NoEditTriggers);
     ui->courseTable->horizontalHeader()->setSectionResizeMode(QHeaderView::Stretch);
+    ui->courseTable->verticalHeader()->setDefaultSectionSize(30);
+    ui->courseTable->verticalHeader()->setVisible(false);
 }
 
 void MainWindow::updateButtonsVisibility() {
@@ -117,11 +120,15 @@ void MainWindow::updateButtonsVisibility() {
     ui->rejectBtn->setVisible(isAdmin);
     QPushButton *manageTeacherBtn = findChild<QPushButton*>("manageTeacherBtn");
     if (manageTeacherBtn) manageTeacherBtn->setVisible(isAdmin);
+    QPushButton *adminConsoleBtn = findChild<QPushButton*>("adminConsoleBtn");
+    if (adminConsoleBtn) adminConsoleBtn->setVisible(isAdmin);
 
     ui->studentLabel->setVisible(isStudent);
     ui->viewHomeworkBtn->setVisible(isStudent);
 
     ui->liveClassBtn->setVisible(isTeacher);
+
+    ui->logoutBtn->setVisible(isStudent);
 }
 
 void MainWindow::loadCourses() {
@@ -193,6 +200,8 @@ void MainWindow::loadCourses() {
 
         QPushButton *playbackBtn = new QPushButton("回放录播", ui->courseTable);
         playbackBtn->setProperty("courseId", course.course_id);
+        playbackBtn->setFixedSize(60, 22);
+        playbackBtn->setFont(QFont("Microsoft YaHei", 10));
         connect(playbackBtn, &QPushButton::clicked,
                 this, &MainWindow::onPlaybackClicked);
         ui->courseTable->setCellWidget(row, 7, playbackBtn);
@@ -206,6 +215,8 @@ void MainWindow::loadCourses() {
             }
             QPushButton *classBtn = new QPushButton("管理班级", ui->courseTable);
             classBtn->setProperty("courseId", course.course_id);
+            classBtn->setFixedSize(60, 22);
+            classBtn->setFont(QFont("Microsoft YaHei", 10));
             connect(classBtn, &QPushButton::clicked,
                     this, &MainWindow::onClassManageClicked);
             ui->courseTable->setCellWidget(row, 8, classBtn);
@@ -218,14 +229,15 @@ void MainWindow::loadCourses() {
                 }
                 bool danmakuOn = daoLive.isDanmakuEnabled(course.course_id);
                 QPushButton *danmuBtn = new QPushButton(
-                    danmakuOn ? "关闭弹幕" : "开启弹幕", ui->courseTable);
+                    danmakuOn ? "弹幕开" : "弹幕关", ui->courseTable);
                 danmuBtn->setProperty("courseId", course.course_id);
+                danmuBtn->setFixedSize(50, 22);
                 danmuBtn->setStyleSheet(danmakuOn
                     ? "QPushButton { background: #68A889; color: white; border: none;"
-                      "padding: 4px 8px; border-radius: 3px; font-size: 12px; }"
+                      "padding: 2px 4px; border-radius: 3px; font-size: 10px; }"
                       "QPushButton:hover { background: #78B899; }"
                     : "QPushButton { background: #E6A23C; color: white; border: none;"
-                      "padding: 4px 8px; border-radius: 3px; font-size: 12px; }"
+                      "padding: 2px 4px; border-radius: 3px; font-size: 10px; }"
                       "QPushButton:hover { background: #F0B04C; }");
                 connect(danmuBtn, &QPushButton::clicked,
                         this, &MainWindow::onToggleDanmakuClicked);
@@ -468,13 +480,13 @@ void MainWindow::onToggleDanmakuClicked() {
     bool newState = !currentState;
 
     if (daoLive.setDanmakuEnabled(courseId, newState)) {
-        btn->setText(newState ? "关闭弹幕" : "开启弹幕");
+        btn->setText(newState ? "弹幕开" : "弹幕关");
         btn->setStyleSheet(newState
             ? "QPushButton { background: #68A889; color: white; border: none;"
-              "padding: 4px 8px; border-radius: 3px; font-size: 12px; }"
+              "padding: 2px 4px; border-radius: 3px; font-size: 10px; }"
               "QPushButton:hover { background: #78B899; }"
             : "QPushButton { background: #E6A23C; color: white; border: none;"
-              "padding: 4px 8px; border-radius: 3px; font-size: 12px; }"
+              "padding: 2px 4px; border-radius: 3px; font-size: 10px; }"
               "QPushButton:hover { background: #F0B04C; }");
     } else {
         QMessageBox::warning(this, "切换失败", "弹幕开关切换失败，请确保课程正在直播");
@@ -529,6 +541,15 @@ void MainWindow::on_manageTeacherBtn_clicked() {
     dialog.exec();
 }
 
+void MainWindow::on_adminConsoleBtn_clicked() {
+    if (m_user.role != UserRole::Admin) {
+        QMessageBox::warning(this, "无权限", "只有管理员可以访问管理控制台");
+        return;
+    }
+    AdminDialog dialog(m_user, this);
+    dialog.exec();
+}
+
 void MainWindow::on_profileBtn_clicked() {
     ProfileDialog dialog(this);
     dialog.setUserInfo(m_user);
@@ -536,14 +557,7 @@ void MainWindow::on_profileBtn_clicked() {
     dialog.exec();
 }
 
-void MainWindow::on_adminConsoleBtn_clicked() {
-    if (m_user.role != UserRole::Admin) {
-        QMessageBox::warning(this, "无权限", "只有管理员可以进入管理控制台");
-        return;
-    }
-    AdminDialog dialog(m_user, this);
-    dialog.exec();
-}
+
 
 void MainWindow::showNotificationBadge(bool hasNew) {
     if (hasNew) {

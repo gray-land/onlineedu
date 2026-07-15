@@ -10,11 +10,14 @@
 #include "simple_http_server.h"
 #include "module_login/login_window.h"
 #include "module_main_window/main_window.h"
+#include "module_main_window/teacher_mainwindow.h"
 #include "module_student_ui/student_mainwindow.h"
 
 int main(int argc, char *argv[])
 {
     QApplication app(argc, argv);
+    
+    qDebug() << "[Main] QApplication created";
     
     qRegisterMetaType<QVideoFrame>("QVideoFrame");
 
@@ -30,8 +33,10 @@ int main(int argc, char *argv[])
             "QTableWidget::item { text-align: center; }");
     }
 
+    qDebug() << "[Main] Initializing database connection...";
     bool dbConnected = DbManager::getInstance().initConnection(
         DB_HOST, DB_NAME, DB_USER, DB_PWD, DB_PORT);
+    qDebug() << "[Main] Database connection result:" << dbConnected;
     if (!dbConnected) {
         QMessageBox::warning(nullptr, "数据库连接失败",
             "无法连接到MySQL数据库，请检查：\n"
@@ -43,7 +48,7 @@ int main(int argc, char *argv[])
     int result = 0;
     bool needRelogin = true;
 
-    // Start embedded HTTP file server for recording playback across machines
+    qDebug() << "[Main] Starting file server...";
     SimpleHttpServer fileServer;
     if (!fileServer.start(8080)) {
         qWarning() << "[Main] File server failed to start, recordings will use local paths only";
@@ -51,11 +56,15 @@ int main(int argc, char *argv[])
         qDebug() << "[Main] File server running at" << fileServer.baseUrl();
     }
 
+    qDebug() << "[Main] Entering login loop...";
     while (needRelogin) {
+        qDebug() << "[Main] Creating LoginWindow...";
         needRelogin = false;
 
         LoginWindow loginWindow;
+        qDebug() << "[Main] LoginWindow created, calling exec()...";
         if (loginWindow.exec() != QDialog::Accepted) {
+            qDebug() << "[Main] Login dialog rejected, exiting...";
             break;
         }
 
@@ -77,6 +86,19 @@ int main(int argc, char *argv[])
             });
             studentWindow.show();
             qDebug() << "[Main] StudentMainWindow shown successfully";
+            result = app.exec();
+        } else if (loginUser.role == UserRole::Teacher) {
+            qDebug() << "[Main] Opening TeacherMainWindow...";
+            QMessageBox::information(nullptr, "登录成功", 
+                QString("欢迎, %1!\n角色: 教师\n即将打开教师端界面").arg(loginUser.real_name));
+            TeacherMainWindow teacherWindow;
+            teacherWindow.setUserInfo(loginUser);
+            QObject::connect(&teacherWindow, &TeacherMainWindow::logoutRequested, [&]() {
+                needRelogin = true;
+                QApplication::quit();
+            });
+            teacherWindow.show();
+            qDebug() << "[Main] TeacherMainWindow shown successfully";
             result = app.exec();
         } else {
             qDebug() << "[Main] Opening MainWindow (teacher/admin)...";

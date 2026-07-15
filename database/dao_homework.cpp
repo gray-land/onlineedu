@@ -184,7 +184,8 @@ QList<HomeworkInfo> DaoHomework::queryStudentAvailableHomework(int stu_id) {
                           "h.create_time, h.update_time, c.course_name "
                           "FROM t_homework h "
                           "JOIN t_course c ON h.course_id = c.course_id "
-                          "JOIN t_student_course sc ON c.course_id = sc.course_id AND sc.stu_id = %1 "
+                          "JOIN course_class cc ON c.course_id = cc.course_id "
+                          "JOIN course_enrollment ce ON cc.class_id = ce.class_id AND ce.stu_id = %1 "
                           "LEFT JOIN t_homework_submit s ON h.hw_id = s.homework_id AND s.stu_id = %1 "
                           "WHERE h.is_cancel = 0 AND h.status = 1 AND s.submit_id IS NULL "
                           "ORDER BY h.deadline ASC").arg(stu_id);
@@ -236,9 +237,11 @@ int DaoHomework::getCorrectedCount(int hw_id) {
 }
 
 int DaoHomework::getUnsubmittedCount(int hw_id) {
-    QString sql = QString("SELECT COUNT(*) FROM t_user u "
-                          "LEFT JOIN t_homework_submit s ON u.user_id = s.stu_id AND s.homework_id = %1 "
-                          "WHERE u.role = 0 AND s.submit_id IS NULL").arg(hw_id);
+    QString sql = QString("SELECT COUNT(DISTINCT ce.stu_id) FROM course_enrollment ce "
+                          "JOIN course_class cc ON ce.class_id = cc.class_id "
+                          "JOIN t_homework h ON cc.course_id = h.course_id "
+                          "LEFT JOIN t_homework_submit s ON ce.stu_id = s.stu_id AND s.homework_id = h.hw_id "
+                          "WHERE h.hw_id = %1 AND s.submit_id IS NULL").arg(hw_id);
     QSqlQuery query = DbManager::execSQLWithResult(sql);
     if (query.next()) {
         int result = query.value(0).toInt();
@@ -638,9 +641,11 @@ QList<HomeworkSubmitInfo> DaoHomeworkSubmit::queryStudentSubmittedUncorrected(in
                           "FROM t_homework_submit s "
                           "JOIN t_homework h ON s.homework_id = h.hw_id "
                           "JOIN t_course c ON h.course_id = c.course_id "
+                          "JOIN course_class cc ON c.course_id = cc.course_id "
+                          "JOIN course_enrollment ce ON cc.class_id = ce.class_id AND ce.stu_id = %1 "
                           "LEFT JOIN t_user u ON s.stu_id = u.user_id "
                           "WHERE s.stu_id = %1 AND s.status = 1 ORDER BY s.submit_time DESC").arg(stu_id);
-    
+
     QSqlQuery query = DbManager::execSQLWithResult(sql);
     while (query.next()) {
         HomeworkSubmitInfo submit;
@@ -675,9 +680,11 @@ QList<HomeworkSubmitInfo> DaoHomeworkSubmit::queryStudentCorrected(int stu_id) {
                           "FROM t_homework_submit s "
                           "JOIN t_homework h ON s.homework_id = h.hw_id "
                           "JOIN t_course c ON h.course_id = c.course_id "
+                          "JOIN course_class cc ON c.course_id = cc.course_id "
+                          "JOIN course_enrollment ce ON cc.class_id = ce.class_id AND ce.stu_id = %1 "
                           "LEFT JOIN t_user u ON s.stu_id = u.user_id "
                           "WHERE s.stu_id = %1 AND s.status = 2 ORDER BY s.correct_time DESC").arg(stu_id);
-    
+
     QSqlQuery query = DbManager::execSQLWithResult(sql);
     while (query.next()) {
         HomeworkSubmitInfo submit;

@@ -8,6 +8,8 @@
 #include <QCheckBox>
 #include <QLabel>
 #include <QStackedWidget>
+#include <QPixmap>
+#include <QColor>
 #include "global_def.h"
 
 class RegisterDialog : public QDialog {
@@ -23,6 +25,9 @@ protected:
 private:
     void centerOnScreen();
     void setupCustomUi();
+    QPixmap loadIcon(const QString& path, const QColor& color, int size);
+    QWidget* createIconInput(const QString& labelText, QLineEdit*& edit, const QString& placeholder,
+                             const QString& iconPath, QWidget* parent);
 
 private slots:
     void onRoleChanged(int index);

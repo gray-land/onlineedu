@@ -135,6 +135,7 @@ D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/3KXCMP2CNS/moc_login_window
   D:/Qt/6.11.1/mingw_64/include/QtCore/qversiontagging.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qxptype_traits.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qyieldcpu.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/QAction \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qaction.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qbitmap.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qbrush.h \

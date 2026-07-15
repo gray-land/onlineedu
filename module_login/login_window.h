@@ -5,6 +5,7 @@
 #include <QPoint>
 #include <QLineEdit>
 #include <QComboBox>
+#include <QAction>
 #include "global_def.h"
 
 namespace Ui {
@@ -25,6 +26,7 @@ protected:
 private:
     void centerOnScreen();
     void setupCustomUi();
+    QPixmap loadIcon(const QString& path, const QColor& color, int size);
 
 private slots:
     void onLoginClicked();
@@ -39,6 +41,7 @@ private:
     QLineEdit *m_usernameEdit;
     QLineEdit *m_passwordEdit;
     QComboBox *m_roleCombo;
+    QAction *m_togglePwdAction;
 };
 
 #endif // LOGIN_WINDOW_H

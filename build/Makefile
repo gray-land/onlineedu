@@ -256,6 +256,54 @@ OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.cpp.s
 .PHONY : OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.cpp.s
 
+OnlineEduPlatform_autogen/RWP2I7MO72/qrc_fonts_resources.obj: OnlineEduPlatform_autogen/RWP2I7MO72/qrc_fonts_resources.cpp.obj
+.PHONY : OnlineEduPlatform_autogen/RWP2I7MO72/qrc_fonts_resources.obj
+
+# target to build an object file
+OnlineEduPlatform_autogen/RWP2I7MO72/qrc_fonts_resources.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/RWP2I7MO72/qrc_fonts_resources.cpp.obj
+.PHONY : OnlineEduPlatform_autogen/RWP2I7MO72/qrc_fonts_resources.cpp.obj
+
+OnlineEduPlatform_autogen/RWP2I7MO72/qrc_fonts_resources.i: OnlineEduPlatform_autogen/RWP2I7MO72/qrc_fonts_resources.cpp.i
+.PHONY : OnlineEduPlatform_autogen/RWP2I7MO72/qrc_fonts_resources.i
+
+# target to preprocess a source file
+OnlineEduPlatform_autogen/RWP2I7MO72/qrc_fonts_resources.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/RWP2I7MO72/qrc_fonts_resources.cpp.i
+.PHONY : OnlineEduPlatform_autogen/RWP2I7MO72/qrc_fonts_resources.cpp.i
+
+OnlineEduPlatform_autogen/RWP2I7MO72/qrc_fonts_resources.s: OnlineEduPlatform_autogen/RWP2I7MO72/qrc_fonts_resources.cpp.s
+.PHONY : OnlineEduPlatform_autogen/RWP2I7MO72/qrc_fonts_resources.s
+
+# target to generate assembly for a file
+OnlineEduPlatform_autogen/RWP2I7MO72/qrc_fonts_resources.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/RWP2I7MO72/qrc_fonts_resources.cpp.s
+.PHONY : OnlineEduPlatform_autogen/RWP2I7MO72/qrc_fonts_resources.cpp.s
+
+OnlineEduPlatform_autogen/RWP2I7MO72/qrc_icons_resources.obj: OnlineEduPlatform_autogen/RWP2I7MO72/qrc_icons_resources.cpp.obj
+.PHONY : OnlineEduPlatform_autogen/RWP2I7MO72/qrc_icons_resources.obj
+
+# target to build an object file
+OnlineEduPlatform_autogen/RWP2I7MO72/qrc_icons_resources.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/RWP2I7MO72/qrc_icons_resources.cpp.obj
+.PHONY : OnlineEduPlatform_autogen/RWP2I7MO72/qrc_icons_resources.cpp.obj
+
+OnlineEduPlatform_autogen/RWP2I7MO72/qrc_icons_resources.i: OnlineEduPlatform_autogen/RWP2I7MO72/qrc_icons_resources.cpp.i
+.PHONY : OnlineEduPlatform_autogen/RWP2I7MO72/qrc_icons_resources.i
+
+# target to preprocess a source file
+OnlineEduPlatform_autogen/RWP2I7MO72/qrc_icons_resources.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/RWP2I7MO72/qrc_icons_resources.cpp.i
+.PHONY : OnlineEduPlatform_autogen/RWP2I7MO72/qrc_icons_resources.cpp.i
+
+OnlineEduPlatform_autogen/RWP2I7MO72/qrc_icons_resources.s: OnlineEduPlatform_autogen/RWP2I7MO72/qrc_icons_resources.cpp.s
+.PHONY : OnlineEduPlatform_autogen/RWP2I7MO72/qrc_icons_resources.s
+
+# target to generate assembly for a file
+OnlineEduPlatform_autogen/RWP2I7MO72/qrc_icons_resources.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/RWP2I7MO72/qrc_icons_resources.cpp.s
+.PHONY : OnlineEduPlatform_autogen/RWP2I7MO72/qrc_icons_resources.cpp.s
+
 OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.obj: OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.cpp.obj
 .PHONY : OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.obj
 
@@ -1192,6 +1240,30 @@ module_interact_qml/qml_engine_wrap.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/qml_engine_wrap.cpp.s
 .PHONY : module_interact_qml/qml_engine_wrap.cpp.s
 
+module_login/font_awesome.obj: module_login/font_awesome.cpp.obj
+.PHONY : module_login/font_awesome.obj
+
+# target to build an object file
+module_login/font_awesome.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_login/font_awesome.cpp.obj
+.PHONY : module_login/font_awesome.cpp.obj
+
+module_login/font_awesome.i: module_login/font_awesome.cpp.i
+.PHONY : module_login/font_awesome.i
+
+# target to preprocess a source file
+module_login/font_awesome.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_login/font_awesome.cpp.i
+.PHONY : module_login/font_awesome.cpp.i
+
+module_login/font_awesome.s: module_login/font_awesome.cpp.s
+.PHONY : module_login/font_awesome.s
+
+# target to generate assembly for a file
+module_login/font_awesome.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_login/font_awesome.cpp.s
+.PHONY : module_login/font_awesome.cpp.s
+
 module_login/login_verify.obj: module_login/login_verify.cpp.obj
 .PHONY : module_login/login_verify.obj
 
@@ -1335,6 +1407,30 @@ module_main_window/main_window.s: module_main_window/main_window.cpp.s
 module_main_window/main_window.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_main_window/main_window.cpp.s
 .PHONY : module_main_window/main_window.cpp.s
+
+module_main_window/teacher_mainwindow.obj: module_main_window/teacher_mainwindow.cpp.obj
+.PHONY : module_main_window/teacher_mainwindow.obj
+
+# target to build an object file
+module_main_window/teacher_mainwindow.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_main_window/teacher_mainwindow.cpp.obj
+.PHONY : module_main_window/teacher_mainwindow.cpp.obj
+
+module_main_window/teacher_mainwindow.i: module_main_window/teacher_mainwindow.cpp.i
+.PHONY : module_main_window/teacher_mainwindow.i
+
+# target to preprocess a source file
+module_main_window/teacher_mainwindow.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_main_window/teacher_mainwindow.cpp.i
+.PHONY : module_main_window/teacher_mainwindow.cpp.i
+
+module_main_window/teacher_mainwindow.s: module_main_window/teacher_mainwindow.cpp.s
+.PHONY : module_main_window/teacher_mainwindow.s
+
+# target to generate assembly for a file
+module_main_window/teacher_mainwindow.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_main_window/teacher_mainwindow.cpp.s
+.PHONY : module_main_window/teacher_mainwindow.cpp.s
 
 module_main_window/teacher_manage_dialog.obj: module_main_window/teacher_manage_dialog.cpp.obj
 .PHONY : module_main_window/teacher_manage_dialog.obj
@@ -1500,6 +1596,12 @@ help:
 	@echo ... OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.obj
 	@echo ... OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.i
 	@echo ... OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.s
+	@echo ... OnlineEduPlatform_autogen/RWP2I7MO72/qrc_fonts_resources.obj
+	@echo ... OnlineEduPlatform_autogen/RWP2I7MO72/qrc_fonts_resources.i
+	@echo ... OnlineEduPlatform_autogen/RWP2I7MO72/qrc_fonts_resources.s
+	@echo ... OnlineEduPlatform_autogen/RWP2I7MO72/qrc_icons_resources.obj
+	@echo ... OnlineEduPlatform_autogen/RWP2I7MO72/qrc_icons_resources.i
+	@echo ... OnlineEduPlatform_autogen/RWP2I7MO72/qrc_icons_resources.s
 	@echo ... OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.obj
 	@echo ... OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.i
 	@echo ... OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.s
@@ -1617,6 +1719,9 @@ help:
 	@echo ... module_interact_qml/qml_engine_wrap.obj
 	@echo ... module_interact_qml/qml_engine_wrap.i
 	@echo ... module_interact_qml/qml_engine_wrap.s
+	@echo ... module_login/font_awesome.obj
+	@echo ... module_login/font_awesome.i
+	@echo ... module_login/font_awesome.s
 	@echo ... module_login/login_verify.obj
 	@echo ... module_login/login_verify.i
 	@echo ... module_login/login_verify.s
@@ -1635,6 +1740,9 @@ help:
 	@echo ... module_main_window/main_window.obj
 	@echo ... module_main_window/main_window.i
 	@echo ... module_main_window/main_window.s
+	@echo ... module_main_window/teacher_mainwindow.obj
+	@echo ... module_main_window/teacher_mainwindow.i
+	@echo ... module_main_window/teacher_mainwindow.s
 	@echo ... module_main_window/teacher_manage_dialog.obj
 	@echo ... module_main_window/teacher_manage_dialog.i
 	@echo ... module_main_window/teacher_manage_dialog.s

@@ -39,7 +39,7 @@ template <> constexpr inline auto HomeworkCorrectDialog::qt_create_metaobjectdat
     namespace QMC = QtMocConstants;
     QtMocHelpers::StringRefStorage qt_stringData {
         "HomeworkCorrectDialog",
-        "on_openFileBtn_clicked",
+        "on_downloadBtn_clicked",
         "",
         "on_submitBtn_clicked",
         "on_closeBtn_clicked",
@@ -52,7 +52,7 @@ template <> constexpr inline auto HomeworkCorrectDialog::qt_create_metaobjectdat
     };
 
     QtMocHelpers::UintData qt_methods {
-        // Slot 'on_openFileBtn_clicked'
+        // Slot 'on_downloadBtn_clicked'
         QtMocHelpers::SlotData<void()>(1, 2, QMC::AccessPrivate, QMetaType::Void),
         // Slot 'on_submitBtn_clicked'
         QtMocHelpers::SlotData<void()>(3, 2, QMC::AccessPrivate, QMetaType::Void),
@@ -93,7 +93,7 @@ void HomeworkCorrectDialog::qt_static_metacall(QObject *_o, QMetaObject::Call _c
     auto *_t = static_cast<HomeworkCorrectDialog *>(_o);
     if (_c == QMetaObject::InvokeMetaMethod) {
         switch (_id) {
-        case 0: _t->on_openFileBtn_clicked(); break;
+        case 0: _t->on_downloadBtn_clicked(); break;
         case 1: _t->on_submitBtn_clicked(); break;
         case 2: _t->on_closeBtn_clicked(); break;
         case 3: _t->on_batchCorrectBtn_clicked(); break;

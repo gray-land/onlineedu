@@ -32,6 +32,7 @@ private slots:
 private:
     void loadHomeworkList();
     void loadHomeworkListByStatus(int status);
+    void setupToolbarIcons();
     QString getStatusText(int status);
     QString getGradeModeText(int mode);
     QString getAllowLateText(int allow);

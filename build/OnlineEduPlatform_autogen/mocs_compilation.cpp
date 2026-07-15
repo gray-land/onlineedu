@@ -22,6 +22,7 @@
 #include "3KXCMP2CNS/moc_register_dialog.cpp"
 #include "OSI5QIQUMW/moc_live_stream_dialog.cpp"
 #include "OSI5QIQUMW/moc_main_window.cpp"
+#include "OSI5QIQUMW/moc_teacher_mainwindow.cpp"
 #include "OSI5QIQUMW/moc_teacher_manage_dialog.cpp"
 #include "AWYZ7DCZGB/moc_enroll_dialog.cpp"
 #include "AWYZ7DCZGB/moc_live_session_dialog.cpp"

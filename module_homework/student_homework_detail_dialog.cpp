@@ -2,6 +2,7 @@
 #include "ui_student_homework_detail_dialog.h"
 #include "db_manager.h"
 #include "homework_manager_service.h"
+#include "dao_homework.h"
 #include <QMessageBox>
 #include <QFileDialog>
 #include <QTimer>
@@ -439,7 +440,8 @@ bool StudentHomeworkDetailDialog::submitHomework(bool isResubmit) {
             file.uploader_id = m_stuId;
             file.uploader_type = 0;
             file.is_correction = 0;
-            service.addHomeworkFiles(submitId, QStringList() << filePath, m_stuId);
+            DaoHomeworkSubmit dao;
+            dao.addSubmitFile(file);
         }
 
         QMessageBox::information(this, "成功", isResubmit ? "作业重新提交成功" : "作业提交成功");

@@ -19,6 +19,7 @@ find_package(Qt6 REQUIRED COMPONENTS
     Widgets
     Sql
     Quick
+    Svg
     QuickWidgets
     Network
     Multimedia
@@ -47,11 +48,13 @@ add_executable(OnlineEduPlatform
     module_login/login_verify.cpp
     module_login/login_window.cpp
     module_login/register_dialog.cpp
+    module_login/font_awesome.cpp
     module_login/profile_dialog.cpp
     module_course_mgr/course_service.cpp
     module_course_mgr/course_create_dialog.cpp
     module_course_mgr/class_manage_dialog.cpp
     module_main_window/main_window.cpp
+    module_main_window/teacher_mainwindow.cpp
     module_main_window/live_stream_dialog.cpp
     module_main_window/teacher_manage_dialog.cpp
     module_homework/homework_submit_dialog.cpp
@@ -69,6 +72,8 @@ add_executable(OnlineEduPlatform
     module_interact_qml/qml_resources.qrc
     res/style/style_resources.qrc
     res/images/image_resources.qrc
+    res/icons/icons_resources.qrc
+    res/icons/fonts_resources.qrc
     media_stream/audio_video_capture.cpp
     media_stream/stream_recorder.cpp
     media_stream/stream_player.cpp
@@ -94,6 +99,7 @@ target_link_libraries(OnlineEduPlatform PRIVATE
     Qt6::Multimedia
     Qt6::MultimediaWidgets
     Qt6::Concurrent
+    Qt6::Svg
     network
     thread_pool
 )
