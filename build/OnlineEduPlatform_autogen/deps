@@ -88,12 +88,14 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/OnlineEduPlatform/module_student_ui/student_biz_logic.h \
 	D:/OnlineEduPlatform/module_student_ui/student_mainwindow.cpp \
 	D:/OnlineEduPlatform/module_student_ui/student_mainwindow.h \
+	D:/OnlineEduPlatform/res/images/image_resources.qrc \
 	D:/OnlineEduPlatform/res/style/style_resources.qrc \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QDateTime \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QEvent \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QList \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QMargins \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
+	D:/Qt/6.11.1/mingw_64/include/QtCore/QPoint \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QRect \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QRectF \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QSet \
@@ -1542,7 +1544,6 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/OnlineEduPlatform/module_homework/student_homework_detail_dialog.ui \
 	D:/OnlineEduPlatform/module_homework/student_homework_overview_dialog.ui \
 	D:/OnlineEduPlatform/module_interact_qml/interact_dialog.ui \
-	D:/OnlineEduPlatform/module_login/login_window.ui \
 	D:/OnlineEduPlatform/module_main_window/live_stream_dialog.ui \
 	D:/OnlineEduPlatform/module_main_window/main_window.ui \
 	D:/OnlineEduPlatform/module_student_ui/student_mainwindow.ui \

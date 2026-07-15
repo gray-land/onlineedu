@@ -1,6 +1,7 @@
 D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/3KXCMP2CNS/moc_login_window.cpp: D:/OnlineEduPlatform/module_login/login_window.h \
   D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h \
   D:/OnlineEduPlatform/base_tool/global_def.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/QPoint \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h \
@@ -11,6 +12,7 @@ D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/3KXCMP2CNS/moc_login_window
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20utility.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q23type_traits.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q23utility.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qabstractitemmodel.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qalgorithms.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qalloc.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qanystringview.h \
@@ -59,6 +61,7 @@ D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/3KXCMP2CNS/moc_login_window
   D:/Qt/6.11.1/mingw_64/include/QtCore/qlatin1stringview.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qline.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qlist.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qlocale.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qlogging.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qmalloc.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qmap.h \
@@ -79,6 +82,7 @@ D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/3KXCMP2CNS/moc_login_window
   D:/Qt/6.11.1/mingw_64/include/QtCore/qprocessordetection.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qrect.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qrefcount.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qregularexpression.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qscopedpointer.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qscopeguard.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qset.h \
@@ -124,6 +128,7 @@ D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/3KXCMP2CNS/moc_login_window
   D:/Qt/6.11.1/mingw_64/include/QtCore/qtversionchecks.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qtypeinfo.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qtypes.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qurl.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qutf8stringview.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qvariant.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qvarlengtharray.h \
@@ -144,21 +149,41 @@ D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/3KXCMP2CNS/moc_login_window
   D:/Qt/6.11.1/mingw_64/include/QtGui/qkeysequence.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qpaintdevice.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qpalette.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qpen.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qpixelformat.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qpixmap.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qpolygon.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qregion.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qrgb.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qrgba64.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qtextcursor.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qtextdocument.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qtextformat.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qtextoption.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qtgui-config.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qtguiexports.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qtguiglobal.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qtransform.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qvalidator.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qwindowdefs.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qwindowdefs_win.h \
+  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QComboBox \
   D:/Qt/6.11.1/mingw_64/include/QtWidgets/QDialog \
+  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QLineEdit \
+  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractitemdelegate.h \
+  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractslider.h \
+  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractspinbox.h \
+  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qcombobox.h \
   D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialog.h \
+  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qframe.h \
+  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlineedit.h \
+  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qrubberband.h \
   D:/Qt/6.11.1/mingw_64/include/QtWidgets/qsizepolicy.h \
+  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qslider.h \
+  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qstyle.h \
+  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qstyleoption.h \
+  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtabbar.h \
+  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtabwidget.h \
   D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtwidgets-config.h \
   D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtwidgetsexports.h \
   D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtwidgetsglobal.h \

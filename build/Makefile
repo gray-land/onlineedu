@@ -232,6 +232,30 @@ thread_pool_autogen/fast:
 	$(MAKE) $(MAKESILENT) -f thread_pool\CMakeFiles\thread_pool_autogen.dir\build.make thread_pool/CMakeFiles/thread_pool_autogen.dir/build
 .PHONY : thread_pool_autogen/fast
 
+OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.obj: OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.cpp.obj
+.PHONY : OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.obj
+
+# target to build an object file
+OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.cpp.obj
+.PHONY : OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.cpp.obj
+
+OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.i: OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.cpp.i
+.PHONY : OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.i
+
+# target to preprocess a source file
+OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.cpp.i
+.PHONY : OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.cpp.i
+
+OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.s: OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.cpp.s
+.PHONY : OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.s
+
+# target to generate assembly for a file
+OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.cpp.s
+.PHONY : OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.cpp.s
+
 OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.obj: OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.cpp.obj
 .PHONY : OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.obj
 
@@ -1305,6 +1329,9 @@ help:
 	@echo ... OnlineEduPlatform
 	@echo ... network
 	@echo ... thread_pool
+	@echo ... OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.obj
+	@echo ... OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.i
+	@echo ... OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.s
 	@echo ... OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.obj
 	@echo ... OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.i
 	@echo ... OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.s

@@ -1333,7 +1333,8 @@
 		"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6MultimediaWidgets/Qt6MultimediaWidgetsAdditionalTargetInfo.cmake",
 		"D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6MultimediaWidgets/Qt6MultimediaWidgetsVersionlessAliasTargets.cmake",
 		"D:/OnlineEduPlatform/module_interact_qml/qml_resources.qrc",
-		"D:/OnlineEduPlatform/res/style/style_resources.qrc"
+		"D:/OnlineEduPlatform/res/style/style_resources.qrc",
+		"D:/OnlineEduPlatform/res/images/image_resources.qrc"
 	],
 	"CMAKE_SOURCE_DIR" : "D:/OnlineEduPlatform",
 	"CROSS_CONFIG" : false,
@@ -1594,6 +1595,7 @@
 		"QT_MULTIMEDIAWIDGETS_LIB",
 		"QT_MULTIMEDIA_LIB",
 		"QT_NETWORK_LIB",
+		"QT_NO_DEBUG",
 		"QT_OPENGL_LIB",
 		"QT_QMLINTEGRATION_LIB",
 		"QT_QML_LIB",
@@ -1669,7 +1671,7 @@
 	"MOC_PATH_PREFIX" : false,
 	"MOC_PREDEFS_CMD" : 
 	[
-		"D:/Qt/Tools/mingw1310_64/bin/g++.exe",
+		"D:/Qt/Tools/mingw1310_64/bin/c++.exe",
 		"-std=gnu++17",
 		"-dM",
 		"-E",

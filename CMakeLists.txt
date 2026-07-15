@@ -64,6 +64,7 @@ add_executable(OnlineEduPlatform
     module_interact_qml/qml_engine_wrap.cpp
     module_interact_qml/qml_resources.qrc
     res/style/style_resources.qrc
+    res/images/image_resources.qrc
     media_stream/audio_video_capture.cpp
     media_stream/stream_recorder.cpp
     media_stream/stream_player.cpp

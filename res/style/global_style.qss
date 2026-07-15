@@ -4,11 +4,11 @@
    ============================================ */
 
 /* ============================================
-   全局根样式 - 确保所有控件都有基础样式
+   一、全局根样式
    ============================================ */
 * {
     font-family: "Microsoft YaHei", "PingFang SC", "SimHei", sans-serif;
-    font-size: 12px;
+    font-size: 13px;
     color: #4A5568;
 }
 
@@ -17,34 +17,66 @@ QMainWindow, QDialog, QWidget {
 }
 
 /* ============================================
-   按钮样式
+   二、登录/注册卡片样式
+   ============================================ */
+QWidget#login_card, QWidget#register_card {
+    background-color: rgba(255, 255, 255, 0.88);
+    backdrop-filter: blur(25px);
+    border-radius: 24px;
+    padding: 50px;
+    box-shadow: 0 24px 80px rgba(0, 0, 0, 0.18), 0 12px 32px rgba(0, 0, 0, 0.12);
+}
+
+/* ============================================
+   三、品牌标识与标题样式
+   ============================================ */
+QLabel#brand_label {
+    font-size: 32px;
+    font-weight: bold;
+    color: #5A7FA6;
+    letter-spacing: 3px;
+}
+
+QLabel#login_title {
+    font-size: 20px;
+    font-weight: 600;
+    color: #2D3748;
+    margin-top: 8px;
+}
+
+/* ============================================
+   四、按钮样式
    ============================================ */
 QPushButton {
     background-color: #5A7FA6;
     color: #FFFFFF;
     border: none;
-    border-radius: 6px;
-    padding: 6px 16px;
-    font-size: 12px;
-    font-weight: normal;
-    min-width: 80px;
-    min-height: 28px;
+    border-radius: 14px;
+    padding: 12px 28px;
+    font-size: 15px;
+    font-weight: 500;
+    min-width: 120px;
+    min-height: 44px;
 }
 
 QPushButton:hover {
     background-color: #6B8FB8;
+    transform: translateY(-2px);
+    box-shadow: 0 6px 16px rgba(90, 127, 166, 0.35);
 }
 
 QPushButton:pressed {
     background-color: #4A6F96;
+    transform: translateY(0);
 }
 
 QPushButton:disabled {
     background-color: #B4C5D9;
     color: #FFFFFF;
+    transform: none;
+    box-shadow: none;
 }
 
-/* 线框按钮 */
 QPushButton#btn_outline,
 QPushButton[text="注册新账号"],
 QPushButton[text="取消"],
@@ -53,9 +85,9 @@ QPushButton[text="刷新"],
 QPushButton[text="个人中心"],
 QPushButton[text="返回"],
 QPushButton[text="刷新列表"] {
-    background-color: #FFFFFF;
-    color: #4A5568;
-    border: 1px solid #E6E9EF;
+    background-color: transparent;
+    color: #5A7FA6;
+    border: 1.5px solid #5A7FA6;
 }
 
 QPushButton#btn_outline:hover,
@@ -66,11 +98,10 @@ QPushButton[text="刷新"]:hover,
 QPushButton[text="个人中心"]:hover,
 QPushButton[text="返回"]:hover,
 QPushButton[text="刷新列表"]:hover {
-    background-color: #F7F8FA;
-    border-color: #D1D5DB;
+    background-color: rgba(90, 127, 166, 0.08);
+    border-color: #6B8FB8;
 }
 
-/* 危险按钮 */
 QPushButton#btn_danger,
 QPushButton[text="删除"],
 QPushButton[text="撤回"],
@@ -91,15 +122,31 @@ QPushButton[text="删除班级"]:hover {
     background-color: #D98080;
 }
 
+QPushButton#toggle_pwd_btn {
+    background-color: #F0F4F8;
+    color: #718096;
+    border: 1.5px solid #E6E9EF;
+    border-top-left-radius: 0;
+    border-bottom-left-radius: 0;
+    border-top-right-radius: 14px;
+    border-bottom-right-radius: 14px;
+    font-size: 18px;
+}
+
+QPushButton#toggle_pwd_btn:hover {
+    background-color: #E6E9EF;
+    color: #5A7FA6;
+}
+
 /* ============================================
-   输入类控件样式
+   五、输入类控件样式
    ============================================ */
 QLineEdit {
     background-color: #FFFFFF;
-    border: 1px solid #E6E9EF;
-    border-radius: 6px;
-    padding: 6px 10px;
-    font-size: 12px;
+    border: 2px solid #E6E9EF;
+    border-radius: 14px;
+    padding: 12px 18px;
+    font-size: 14px;
     color: #4A5568;
     selection-background-color: #5A7FA6;
 }
@@ -107,6 +154,11 @@ QLineEdit {
 QLineEdit:focus {
     border-color: #5A7FA6;
     outline: none;
+    box-shadow: 0 0 0 4px rgba(90, 127, 166, 0.12);
+}
+
+QLineEdit:hover {
+    border-color: #D1D5DB;
 }
 
 QLineEdit:disabled {
@@ -115,12 +167,17 @@ QLineEdit:disabled {
     border-color: #E6E9EF;
 }
 
+QLineEdit#form_input {
+    border-radius: 12px;
+    padding: 10px 16px;
+}
+
 QTextEdit {
     background-color: #FFFFFF;
     border: 1px solid #E6E9EF;
-    border-radius: 6px;
-    padding: 8px 10px;
-    font-size: 12px;
+    border-radius: 14px;
+    padding: 14px 18px;
+    font-size: 14px;
     color: #4A5568;
     selection-background-color: #5A7FA6;
 }
@@ -128,49 +185,59 @@ QTextEdit {
 QTextEdit:focus {
     border-color: #5A7FA6;
     outline: none;
+    box-shadow: 0 0 0 4px rgba(90, 127, 166, 0.12);
 }
 
 QComboBox {
     background-color: #FFFFFF;
-    border: 1px solid #E6E9EF;
-    border-radius: 6px;
-    padding: 5px 24px 5px 10px;
-    font-size: 12px;
+    border: 2px solid #E6E9EF;
+    border-radius: 14px;
+    padding: 12px 18px 12px 18px;
+    font-size: 14px;
     color: #4A5568;
-    min-height: 28px;
+    min-height: 44px;
 }
 
 QComboBox:focus {
     border-color: #5A7FA6;
     outline: none;
+    box-shadow: 0 0 0 4px rgba(90, 127, 166, 0.12);
+}
+
+QComboBox:hover {
+    border-color: #D1D5DB;
+}
+
+QComboBox#role_combo {
+    padding-right: 48px;
 }
 
 QComboBox QAbstractItemView {
     background-color: #FFFFFF;
-    border: 1px solid #E6E9EF;
-    border-radius: 6px;
-    padding: 4px;
-    font-size: 12px;
+    border: 1.5px solid #E6E9EF;
+    border-radius: 14px;
+    padding: 10px;
+    font-size: 14px;
     color: #4A5568;
     selection-background-color: #5A7FA6;
     selection-color: #FFFFFF;
 }
 
 /* ============================================
-   QTableWidget 表格样式
+   六、QTableWidget 表格样式
    ============================================ */
 QTableWidget {
     background-color: #FFFFFF;
     border: 1px solid #E6E9EF;
-    border-radius: 6px;
+    border-radius: 14px;
     gridline-color: #E6E9EF;
     alternate-background-color: #FFFFFF;
 }
 
 QTableWidget::item {
-    padding: 8px 12px;
+    padding: 12px 18px;
     color: #4A5568;
-    font-size: 12px;
+    font-size: 13px;
     border-bottom: 1px solid #F0F2F5;
     text-align: center;
 }
@@ -187,35 +254,35 @@ QTableWidget::item:hover {
 QHeaderView::section {
     background-color: #F7F8FA;
     color: #718096;
-    font-size: 12px;
-    font-weight: normal;
-    padding: 10px 12px;
+    font-size: 13px;
+    font-weight: 500;
+    padding: 14px 18px;
     border: none;
     border-bottom: 1px solid #E6E9EF;
     text-align: center;
 }
 
 QHeaderView::section:horizontal {
-    border-top-left-radius: 6px;
-    border-top-right-radius: 6px;
+    border-top-left-radius: 14px;
+    border-top-right-radius: 14px;
 }
 
 /* ============================================
-   QListWidget 列表样式
+   七、QListWidget 列表样式
    ============================================ */
 QListWidget {
     background-color: #FFFFFF;
     border: none;
-    border-radius: 6px;
-    padding: 4px;
+    border-radius: 14px;
+    padding: 10px;
 }
 
 QListWidget::item {
-    padding: 8px 12px;
+    padding: 12px 18px;
     color: #4A5568;
-    font-size: 12px;
-    border-radius: 4px;
-    margin: 2px 4px;
+    font-size: 13px;
+    border-radius: 10px;
+    margin: 5px;
 }
 
 QListWidget::item:selected {
@@ -228,18 +295,18 @@ QListWidget::item:hover {
 }
 
 /* ============================================
-   滚动条样式
+   八、滚动条样式
    ============================================ */
 QScrollBar:vertical {
-    width: 6px;
+    width: 8px;
     background-color: #F7F8FA;
-    border-radius: 3px;
+    border-radius: 4px;
 }
 
 QScrollBar::handle:vertical {
     background-color: #D1D5DB;
-    border-radius: 3px;
-    min-height: 20px;
+    border-radius: 4px;
+    min-height: 28px;
 }
 
 QScrollBar::handle:vertical:hover {
@@ -254,15 +321,15 @@ QScrollBar::sub-page:vertical {
 }
 
 QScrollBar:horizontal {
-    height: 6px;
+    height: 8px;
     background-color: #F7F8FA;
-    border-radius: 3px;
+    border-radius: 4px;
 }
 
 QScrollBar::handle:horizontal {
     background-color: #D1D5DB;
-    border-radius: 3px;
-    min-width: 20px;
+    border-radius: 4px;
+    min-width: 28px;
 }
 
 QScrollBar::handle:horizontal:hover {
@@ -277,36 +344,41 @@ QScrollBar::sub-page:horizontal {
 }
 
 /* ============================================
-   QGroupBox 分组容器样式
+   九、QGroupBox 分组容器样式
    ============================================ */
 QGroupBox {
-    background-color: #FFFFFF;
+    background-color: rgba(255, 255, 255, 0.95);
     border: 1px solid #E6E9EF;
-    border-radius: 12px;
-    padding: 16px;
+    border-radius: 14px;
+    padding: 18px;
     font-size: 14px;
-    font-weight: bold;
+    font-weight: 600;
     color: #2D3748;
 }
 
 QGroupBox::title {
     subcontrol-origin: margin;
     subcontrol-position: top left;
-    left: 16px;
-    top: -8px;
-    padding: 0 8px;
-    background-color: #FFFFFF;
+    left: 18px;
+    top: -10px;
+    padding: 0 10px;
+    background-color: rgba(255, 255, 255, 0.95);
     color: #2D3748;
     font-size: 14px;
-    font-weight: bold;
+    font-weight: 600;
+}
+
+QGroupBox#form_group {
+    border-radius: 12px;
+    padding: 16px;
 }
 
 /* ============================================
-   QLabel 标签样式
+   十、QLabel 标签样式
    ============================================ */
 QLabel {
     color: #4A5568;
-    font-size: 12px;
+    font-size: 13px;
 }
 
 QLabel#label_title,
@@ -322,26 +394,31 @@ QLabel[text="待审核教师列表"],
 QLabel[text="教师白名单管理"],
 QLabel[text="请输入课程邀请码（6位数字）"] {
     font-size: 14px;
-    font-weight: bold;
+    font-weight: 600;
     color: #2D3748;
 }
 
+QLabel#hint_label {
+    color: #A0AEC0;
+    font-size: 12px;
+}
+
 /* ============================================
-   QTabWidget 标签页样式
+   十一、QTabWidget 标签页样式
    ============================================ */
 QTabWidget::pane {
     background-color: #FFFFFF;
     border: 1px solid #E6E9EF;
-    border-radius: 6px;
+    border-radius: 14px;
 }
 
 QTabBar::tab {
     background-color: #F7F8FA;
     color: #718096;
-    padding: 8px 16px;
-    font-size: 12px;
-    border-radius: 6px 6px 0 0;
-    margin-right: 4px;
+    padding: 12px 24px;
+    font-size: 13px;
+    border-radius: 14px 14px 0 0;
+    margin-right: 6px;
 }
 
 QTabBar::tab:selected {
@@ -355,20 +432,24 @@ QTabBar::tab:hover {
 }
 
 /* ============================================
-   QCheckBox / QRadioButton
+   十二、QCheckBox / QRadioButton
    ============================================ */
 QCheckBox {
     color: #4A5568;
-    font-size: 12px;
-    spacing: 8px;
+    font-size: 13px;
+    spacing: 10px;
 }
 
 QCheckBox::indicator {
-    width: 16px;
-    height: 16px;
-    border: 1px solid #E6E9EF;
-    border-radius: 4px;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #E6E9EF;
+    border-radius: 8px;
     background-color: #FFFFFF;
+}
+
+QCheckBox::indicator:hover {
+    border-color: #D1D5DB;
 }
 
 QCheckBox::indicator:checked {
@@ -376,18 +457,32 @@ QCheckBox::indicator:checked {
     border-color: #5A7FA6;
 }
 
+QCheckBox#remember_checkbox {
+    font-size: 13px;
+    color: #718096;
+}
+
+QCheckBox#agree_checkbox {
+    font-size: 12px;
+    color: #718096;
+}
+
 QRadioButton {
     color: #4A5568;
-    font-size: 12px;
-    spacing: 8px;
+    font-size: 13px;
+    spacing: 10px;
 }
 
 QRadioButton::indicator {
-    width: 16px;
-    height: 16px;
-    border: 1px solid #E6E9EF;
-    border-radius: 8px;
+    width: 20px;
+    height: 20px;
+    border: 2px solid #E6E9EF;
+    border-radius: 10px;
     background-color: #FFFFFF;
+}
+
+QRadioButton::indicator:hover {
+    border-color: #D1D5DB;
 }
 
 QRadioButton::indicator:checked {
@@ -396,19 +491,19 @@ QRadioButton::indicator:checked {
 }
 
 /* ============================================
-   QMessageBox 消息框样式
+   十三、QMessageBox 消息框样式
    ============================================ */
 QMessageBox QLabel {
-    font-size: 13px;
+    font-size: 14px;
 }
 
 QMessageBox QPushButton {
-    min-width: 80px;
-    padding: 6px 20px;
+    min-width: 120px;
+    padding: 12px 28px;
 }
 
 /* ============================================
-   QScrollArea 滚动区域
+   十四、QScrollArea 滚动区域
    ============================================ */
 QScrollArea {
     border: none;
@@ -417,4 +512,22 @@ QScrollArea {
 
 QScrollArea QWidget {
     background-color: transparent;
+}
+
+QScrollArea#register_scroll {
+    max-height: 420px;
+}
+
+/* ============================================
+   十五、登录/注册表单布局
+   ============================================ */
+QFormLayout {
+    margin: 0;
+}
+
+QFormLayout QLabel {
+    font-size: 13px;
+    font-weight: 500;
+    color: #4A5568;
+    padding-right: 14px;
 }

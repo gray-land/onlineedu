@@ -39,6 +39,7 @@
 		"MINGW_HAS_SECURE_API=1",
 		"QT_CORE_LIB",
 		"QT_NETWORK_LIB",
+		"QT_NO_DEBUG",
 		"UNICODE",
 		"WIN32",
 		"WIN64",
@@ -81,7 +82,7 @@
 	"MOC_PATH_PREFIX" : false,
 	"MOC_PREDEFS_CMD" : 
 	[
-		"D:/Qt/Tools/mingw1310_64/bin/g++.exe",
+		"D:/Qt/Tools/mingw1310_64/bin/c++.exe",
 		"-std=gnu++17",
 		"-dM",
 		"-E",

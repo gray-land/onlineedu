@@ -9,154 +9,201 @@
 #include <QMessageBox>
 #include <QScrollArea>
 #include <QRegularExpression>
+#include <QPainter>
+#include <QPixmap>
+#include <QScreen>
 
 RegisterDialog::RegisterDialog(QWidget *parent)
     : QDialog(parent)
 {
-    setupUi();
-    m_registerBtn->setObjectName("btn_primary");
-    m_cancelBtn->setObjectName("btn_outline");
-    setWindowTitle("在线教育平台 - 用户注册");
-    setFixedSize(420, 580);
+    setFixedSize(500, 680);
+    setWindowTitle("JiAplusEdu - 用户注册");
+    setupCustomUi();
+    centerOnScreen();
 }
 
 RegisterDialog::~RegisterDialog()
 {
 }
 
-void RegisterDialog::setupUi()
+void RegisterDialog::centerOnScreen() {
+    QScreen *screen = QGuiApplication::primaryScreen();
+    QRect screenRect = screen->availableGeometry();
+    int x = (screenRect.width() - width()) / 2;
+    int y = (screenRect.height() - height()) / 2;
+    move(x, y);
+}
+
+void RegisterDialog::paintEvent(QPaintEvent *event) {
+    Q_UNUSED(event);
+    QPainter painter(this);
+    QPixmap background(":/images/backgroud/设计背景图.jpg");
+    if (!background.isNull()) {
+        QPixmap scaledBackground = background.scaled(size(), Qt::KeepAspectRatioByExpanding, Qt::SmoothTransformation);
+        painter.drawPixmap(0, 0, scaledBackground);
+    } else {
+        painter.fillRect(rect(), QColor(240, 242, 245));
+    }
+    painter.fillRect(rect(), QColor(0, 0, 0, 40));
+}
+
+void RegisterDialog::setupCustomUi()
 {
     QVBoxLayout *mainLayout = new QVBoxLayout(this);
-    mainLayout->setSpacing(8);
+    mainLayout->setContentsMargins(0, 0, 0, 0);
+    mainLayout->setSpacing(0);
 
-    // 标题
-    QLabel *titleLabel = new QLabel("用户注册");
+    QWidget *cardWidget = new QWidget(this);
+    cardWidget->setObjectName("register_card");
+    cardWidget->setFixedWidth(460);
+
+    QVBoxLayout *cardLayout = new QVBoxLayout(cardWidget);
+    cardLayout->setContentsMargins(30, 30, 30, 30);
+    cardLayout->setSpacing(16);
+
+    QLabel *brandLabel = new QLabel("JiAplusEdu", cardWidget);
+    brandLabel->setAlignment(Qt::AlignCenter);
+    brandLabel->setObjectName("brand_label");
+    cardLayout->addWidget(brandLabel);
+
+    QLabel *titleLabel = new QLabel("用户注册", cardWidget);
     titleLabel->setAlignment(Qt::AlignCenter);
-    titleLabel->setObjectName("label_title");
-    mainLayout->addWidget(titleLabel);
+    titleLabel->setObjectName("login_title");
+    cardLayout->addWidget(titleLabel);
 
-    // ======== 角色选择 ========
     QHBoxLayout *roleLayout = new QHBoxLayout();
-    roleLayout->addWidget(new QLabel("注册身份："));
-    m_roleCombo = new QComboBox();
+    roleLayout->addWidget(new QLabel("注册身份：", cardWidget));
+    m_roleCombo = new QComboBox(cardWidget);
     m_roleCombo->addItem("学生", static_cast<int>(RegisterRole::Student));
     m_roleCombo->addItem("教师", static_cast<int>(RegisterRole::Teacher));
+    m_roleCombo->setObjectName("role_combo");
     roleLayout->addWidget(m_roleCombo);
     roleLayout->addStretch();
-    mainLayout->addLayout(roleLayout);
+    cardLayout->addLayout(roleLayout);
 
-    // ======== 滚动区域（包含所有表单） ========
-    QScrollArea *scrollArea = new QScrollArea();
+    QScrollArea *scrollArea = new QScrollArea(cardWidget);
     scrollArea->setWidgetResizable(true);
     scrollArea->setFrameShape(QFrame::NoFrame);
+    scrollArea->setObjectName("register_scroll");
 
     QWidget *scrollContent = new QWidget();
     QVBoxLayout *scrollLayout = new QVBoxLayout(scrollContent);
-    scrollLayout->setSpacing(6);
+    scrollLayout->setSpacing(12);
 
-    // ======== 公共信息组 ========
     QGroupBox *commonGroup = new QGroupBox("基本信息");
+    commonGroup->setObjectName("form_group");
     QFormLayout *commonForm = new QFormLayout(commonGroup);
+    commonForm->setSpacing(10);
 
     m_usernameEdit = new QLineEdit();
     m_usernameEdit->setPlaceholderText("4-16位字母或数字");
     m_usernameEdit->setMaxLength(16);
+    m_usernameEdit->setObjectName("form_input");
     commonForm->addRow("账号：", m_usernameEdit);
 
     m_passwordEdit = new QLineEdit();
     m_passwordEdit->setEchoMode(QLineEdit::Password);
     m_passwordEdit->setPlaceholderText("8-20位，字母+数字组合");
     m_passwordEdit->setMaxLength(20);
+    m_passwordEdit->setObjectName("form_input");
     commonForm->addRow("密码：", m_passwordEdit);
 
     m_confirmPasswordEdit = new QLineEdit();
     m_confirmPasswordEdit->setEchoMode(QLineEdit::Password);
     m_confirmPasswordEdit->setPlaceholderText("请再次输入密码");
     m_confirmPasswordEdit->setMaxLength(20);
+    m_confirmPasswordEdit->setObjectName("form_input");
     commonForm->addRow("确认密码：", m_confirmPasswordEdit);
 
     m_realNameEdit = new QLineEdit();
     m_realNameEdit->setPlaceholderText("请输入真实姓名");
     m_realNameEdit->setMaxLength(32);
+    m_realNameEdit->setObjectName("form_input");
     commonForm->addRow("姓名：", m_realNameEdit);
 
     m_phoneEdit = new QLineEdit();
     m_phoneEdit->setPlaceholderText("11位手机号");
     m_phoneEdit->setMaxLength(11);
+    m_phoneEdit->setObjectName("form_input");
     commonForm->addRow("手机号：", m_phoneEdit);
 
     scrollLayout->addWidget(commonGroup);
 
-    // ======== 角色专属区域（QStackedWidget） ========
     m_roleStack = new QStackedWidget();
 
-    // 学生页面
     m_studentPage = new QWidget();
     QFormLayout *studentForm = new QFormLayout(m_studentPage);
     m_studentIdEdit = new QLineEdit();
     m_studentIdEdit->setPlaceholderText("纯数字学号");
     m_studentIdEdit->setMaxLength(20);
+    m_studentIdEdit->setObjectName("form_input");
     studentForm->addRow("学号：", m_studentIdEdit);
     m_classNameEdit = new QLineEdit();
     m_classNameEdit->setPlaceholderText("如：软件工程2101班");
     m_classNameEdit->setMaxLength(64);
+    m_classNameEdit->setObjectName("form_input");
     studentForm->addRow("班级：", m_classNameEdit);
     m_enrollmentYearEdit = new QLineEdit();
     m_enrollmentYearEdit->setPlaceholderText("如：2021");
     m_enrollmentYearEdit->setMaxLength(4);
+    m_enrollmentYearEdit->setObjectName("form_input");
     studentForm->addRow("入学年份：", m_enrollmentYearEdit);
     m_roleStack->addWidget(m_studentPage);
 
-    // 教师页面
     m_teacherPage = new QWidget();
     QFormLayout *teacherForm = new QFormLayout(m_teacherPage);
     m_workIdEdit = new QLineEdit();
     m_workIdEdit->setPlaceholderText("由管理员提供的教师工号");
     m_workIdEdit->setMaxLength(32);
+    m_workIdEdit->setObjectName("form_input");
     teacherForm->addRow("教师工号：", m_workIdEdit);
     m_departmentEdit = new QLineEdit();
     m_departmentEdit->setPlaceholderText("如：计算机科学与技术学院");
     m_departmentEdit->setMaxLength(64);
+    m_departmentEdit->setObjectName("form_input");
     teacherForm->addRow("所属院系：", m_departmentEdit);
     m_subjectEdit = new QLineEdit();
     m_subjectEdit->setPlaceholderText("如：数据结构与算法");
     m_subjectEdit->setMaxLength(64);
+    m_subjectEdit->setObjectName("form_input");
     teacherForm->addRow("授课科目：", m_subjectEdit);
     m_roleStack->addWidget(m_teacherPage);
 
     scrollLayout->addWidget(m_roleStack);
 
-    // ======== 验证码组 ========
     QGroupBox *verifyGroup = new QGroupBox("验证码");
+    verifyGroup->setObjectName("form_group");
     QHBoxLayout *verifyLayout = new QHBoxLayout(verifyGroup);
     m_verifyCodeEdit = new QLineEdit();
     m_verifyCodeEdit->setPlaceholderText("请输入验证码");
     m_verifyCodeEdit->setMaxLength(6);
+    m_verifyCodeEdit->setObjectName("form_input");
     QLabel *verifyHint = new QLabel("（测试验证码：123456）");
+    verifyHint->setObjectName("hint_label");
     verifyLayout->addWidget(m_verifyCodeEdit);
     verifyLayout->addWidget(verifyHint);
     scrollLayout->addWidget(verifyGroup);
 
-    // ======== 用户协议 ========
     m_agreementCheck = new QCheckBox("我已阅读并同意《用户服务协议》");
+    m_agreementCheck->setObjectName("agree_checkbox");
     scrollLayout->addWidget(m_agreementCheck);
 
     scrollLayout->addStretch();
 
     scrollArea->setWidget(scrollContent);
-    mainLayout->addWidget(scrollArea);
+    cardLayout->addWidget(scrollArea);
 
-    // ======== 按钮区 ========
     QHBoxLayout *btnLayout = new QHBoxLayout();
     m_cancelBtn = new QPushButton("取消");
+    m_cancelBtn->setObjectName("btn_outline");
     m_registerBtn = new QPushButton("立即注册");
+    m_registerBtn->setObjectName("btn_primary");
     m_registerBtn->setDefault(true);
     btnLayout->addStretch();
     btnLayout->addWidget(m_cancelBtn);
     btnLayout->addWidget(m_registerBtn);
-    mainLayout->addLayout(btnLayout);
+    cardLayout->addLayout(btnLayout);
 
-    // ======== 连接信号 ========
     connect(m_roleCombo, QOverload<int>::of(&QComboBox::currentIndexChanged),
             this, &RegisterDialog::onRoleChanged);
     connect(m_registerBtn, &QPushButton::clicked,
@@ -164,52 +211,54 @@ void RegisterDialog::setupUi()
     connect(m_cancelBtn, &QPushButton::clicked,
             this, &QDialog::reject);
 
-    // 初始化：默认显示学生页面
     m_roleStack->setCurrentIndex(0);
+
+    QWidget *spacer = new QWidget(this);
+    spacer->setSizePolicy(QSizePolicy::Expanding, QSizePolicy::Expanding);
+    mainLayout->addWidget(spacer);
+
+    QHBoxLayout *cardHLayout = new QHBoxLayout();
+    cardHLayout->addStretch();
+    cardHLayout->addWidget(cardWidget);
+    cardHLayout->addStretch();
+    mainLayout->addLayout(cardHLayout);
+
+    QWidget *spacer2 = new QWidget(this);
+    spacer2->setSizePolicy(QSizePolicy::Expanding, QSizePolicy::Expanding);
+    mainLayout->addWidget(spacer2);
 }
-
-
 
 void RegisterDialog::onRoleChanged(int index)
 {
     m_roleStack->setCurrentIndex(index);
 }
 
-// ==================== 注册按钮点击 ====================
-
 void RegisterDialog::onRegisterClicked()
 {
-    // ====== 按优先级顺序执行校验 ======
-
-    // 1. 表单合法性校验
     QString error = validateFormLegality();
     if (!error.isEmpty()) {
         QMessageBox::warning(this, "表单校验失败", error);
         return;
     }
 
-    // 2. 身份专属校验
     error = validateRoleSpecific();
     if (!error.isEmpty()) {
         QMessageBox::warning(this, "身份校验失败", error);
         return;
     }
 
-    // 3. 验证码校验（最后）
     error = validateVerification();
     if (!error.isEmpty()) {
         QMessageBox::warning(this, "验证码错误", error);
         return;
     }
 
-    // 4. 数据库查重
     error = validateDatabaseDuplicate();
     if (!error.isEmpty()) {
         QMessageBox::warning(this, "注册失败", error);
         return;
     }
 
-    // ====== 执行注册 ======
     RegisterRole regRole = static_cast<RegisterRole>(
         m_roleCombo->currentData().toInt());
     DaoUser dao;
@@ -244,8 +293,6 @@ void RegisterDialog::onRegisterClicked()
     }
 }
 
-// ==================== 1. 表单合法性校验 ====================
-
 QString RegisterDialog::validateFormLegality()
 {
     QString username = m_usernameEdit->text().trimmed();
@@ -254,38 +301,30 @@ QString RegisterDialog::validateFormLegality()
     QString realName = m_realNameEdit->text().trimmed();
     QString phone = m_phoneEdit->text().trimmed();
 
-    // 空值检查
     if (username.isEmpty())  return "请输入账号";
     if (password.isEmpty())  return "请输入密码";
     if (confirmPwd.isEmpty()) return "请确认密码";
     if (realName.isEmpty())  return "请输入姓名";
     if (phone.isEmpty())     return "请输入手机号";
 
-    // 账号格式：4-16位字母或数字
     QRegularExpression usernameRx("^[a-zA-Z0-9]{4,16}$");
     if (!usernameRx.match(username).hasMatch())
         return "账号需为4-16位字母或数字";
 
-    // 密码格式：8-20位，字母+数字
     if (!isValidPassword(password))
         return "密码需为8-20位，且必须同时包含字母和数字";
 
-    // 两次密码一致
     if (password != confirmPwd)
         return "两次输入的密码不一致";
 
-    // 手机号：11位纯数字
     if (!isValidPhone(phone))
         return "手机号必须为11位纯数字";
 
-    // 用户协议
     if (!m_agreementCheck->isChecked())
         return "请先阅读并同意用户服务协议";
 
-    return QString(); // 通过
+    return QString();
 }
-
-// ==================== 2. 身份专属校验 ====================
 
 QString RegisterDialog::validateRoleSpecific()
 {
@@ -297,12 +336,10 @@ QString RegisterDialog::validateRoleSpecific()
         if (studentId.isEmpty())
             return "请输入学号";
 
-        // 学号格式：纯数字
         QRegularExpression numRx("^[0-9]+$");
         if (!numRx.match(studentId).hasMatch())
             return "学号必须为纯数字";
 
-        // 学生无白名单，自由注册
         return QString();
     }
 
@@ -311,12 +348,10 @@ QString RegisterDialog::validateRoleSpecific()
         if (workId.isEmpty())
             return "请输入教师工号";
 
-        // 教师白名单校验（最高优先级，在验证码之前）
         DaoUser dao;
         if (!dao.checkTeacherWhitelist(workId))
             return "该工号未被管理员录入教师白名单，无法注册\n请先联系管理员将您的工号加入白名单";
 
-        // 白名单通过 → 校验信息一致性
         TeacherWhitelistInfo wl = dao.getWhitelistInfo(workId);
         QString department = m_departmentEdit->text().trimmed();
         QString subject = m_subjectEdit->text().trimmed();
@@ -324,7 +359,6 @@ QString RegisterDialog::validateRoleSpecific()
         if (department.isEmpty()) return "请输入所属院系";
         if (subject.isEmpty())    return "请输入授课科目";
 
-        // 以白名单数据为准自动填充
         if (!wl.department.isEmpty() && department != wl.department) {
             m_departmentEdit->setText(wl.department);
         }
@@ -337,8 +371,6 @@ QString RegisterDialog::validateRoleSpecific()
 
     return "未知注册角色";
 }
-
-// ==================== 3. 验证码校验 ====================
 
 QString RegisterDialog::validateVerification()
 {
@@ -353,19 +385,15 @@ QString RegisterDialog::validateVerification()
     return QString();
 }
 
-// ==================== 4. 数据库查重 ====================
-
 QString RegisterDialog::validateDatabaseDuplicate()
 {
     DaoUser dao;
     QString username = m_usernameEdit->text().trimmed();
     QString phone = m_phoneEdit->text().trimmed();
 
-    // 账号唯一
     if (dao.checkUsernameExists(username))
         return "该账号已被注册，请更换账号";
 
-    // 手机号唯一
     if (dao.checkPhoneExists(phone))
         return "该手机号已被注册，一个手机号只能注册一个账号";
 
@@ -384,10 +412,8 @@ QString RegisterDialog::validateDatabaseDuplicate()
             return "该教师工号已被注册，请检查后重新输入";
     }
 
-    return QString(); // 通过
+    return QString();
 }
-
-// ==================== 辅助校验 ====================
 
 bool RegisterDialog::isValidPassword(const QString& pwd) const
 {

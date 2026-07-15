@@ -1,0 +1,6 @@
+<RCC>
+    <qresource prefix="/images">
+        <file>backgroud/设计背景图.jpg</file>
+        <file>backgroud/设计背景图1.jpg</file>
+    </qresource>
+</RCC>

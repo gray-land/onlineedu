@@ -2,6 +2,9 @@
 #define LOGIN_WINDOW_H
 
 #include <QDialog>
+#include <QPoint>
+#include <QLineEdit>
+#include <QComboBox>
 #include "global_def.h"
 
 namespace Ui {
@@ -16,9 +19,16 @@ public:
     ~LoginWindow();
     UserInfo getLoginUser() const;
 
+protected:
+    void paintEvent(QPaintEvent *event) override;
+
+private:
+    void centerOnScreen();
+    void setupCustomUi();
+
 private slots:
-    void on_btn_primary_clicked();
-    void on_registerBtn_clicked();
+    void onLoginClicked();
+    void onRegisterBtnClicked();
 
 signals:
     void loginSuccess(const UserInfo& user);
@@ -26,6 +36,9 @@ signals:
 private:
     Ui::LoginWindow *ui;
     UserInfo m_loginUser;
+    QLineEdit *m_usernameEdit;
+    QLineEdit *m_passwordEdit;
+    QComboBox *m_roleCombo;
 };
 
 #endif // LOGIN_WINDOW_H
