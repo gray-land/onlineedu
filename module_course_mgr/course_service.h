@@ -3,6 +3,7 @@
 
 #include "global_def.h"
 #include <QList>
+#include <QMap>
 #include <QString>
 
 class CourseService {
@@ -27,8 +28,15 @@ public:
     bool startLiveStream(int course_id, int teacher_id, const QString& stream_url);
     bool endLiveStream(int live_id, int viewer_count, qint64 duration);
     bool updateViewerCount(int live_id, int viewer_count);
+    bool incrementCourseViewerCount(int course_id);
+    bool decrementCourseViewerCount(int course_id);
     LiveStreamInfo getCurrentLive(int course_id);
     QList<LiveStreamInfo> getCourseLiveHistory(int course_id);
+
+    // 批量查询课程直播状态（课程ID -> LiveStreamInfo，仅含活跃直播）
+    QMap<int, LiveStreamInfo> getCoursesLiveStatus(const QList<int>& courseIds);
+    // 查询课程是否有过直播记录
+    bool hasLiveHistory(int course_id);
 };
 
 #endif // COURSE_SERVICE_H

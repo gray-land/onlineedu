@@ -27,8 +27,10 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "D:/OnlineEduPlatform/database/db_manager.cpp" "CMakeFiles/OnlineEduPlatform.dir/database/db_manager.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/database/db_manager.cpp.obj.d"
   "D:/OnlineEduPlatform/main.cpp" "CMakeFiles/OnlineEduPlatform.dir/main.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/main.cpp.obj.d"
   "D:/OnlineEduPlatform/media_stream/audio_video_capture.cpp" "CMakeFiles/OnlineEduPlatform.dir/media_stream/audio_video_capture.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/media_stream/audio_video_capture.cpp.obj.d"
+  "D:/OnlineEduPlatform/media_stream/simple_http_server.cpp" "CMakeFiles/OnlineEduPlatform.dir/media_stream/simple_http_server.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/media_stream/simple_http_server.cpp.obj.d"
   "D:/OnlineEduPlatform/media_stream/stream_player.cpp" "CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_player.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_player.cpp.obj.d"
   "D:/OnlineEduPlatform/media_stream/stream_recorder.cpp" "CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_recorder.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_recorder.cpp.obj.d"
+  "D:/OnlineEduPlatform/media_stream/video_compositor.cpp" "CMakeFiles/OnlineEduPlatform.dir/media_stream/video_compositor.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/media_stream/video_compositor.cpp.obj.d"
   "D:/OnlineEduPlatform/module_admin/admin_dialog.cpp" "CMakeFiles/OnlineEduPlatform.dir/module_admin/admin_dialog.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/module_admin/admin_dialog.cpp.obj.d"
   "D:/OnlineEduPlatform/module_admin/admin_service.cpp" "CMakeFiles/OnlineEduPlatform.dir/module_admin/admin_service.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/module_admin/admin_service.cpp.obj.d"
   "D:/OnlineEduPlatform/module_course_mgr/class_manage_dialog.cpp" "CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/class_manage_dialog.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/class_manage_dialog.cpp.obj.d"
@@ -55,6 +57,7 @@ set(CMAKE_DEPENDS_DEPENDENCY_FILES
   "D:/OnlineEduPlatform/module_main_window/teacher_manage_dialog.cpp" "CMakeFiles/OnlineEduPlatform.dir/module_main_window/teacher_manage_dialog.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/module_main_window/teacher_manage_dialog.cpp.obj.d"
   "D:/OnlineEduPlatform/module_student_ui/enroll_dialog.cpp" "CMakeFiles/OnlineEduPlatform.dir/module_student_ui/enroll_dialog.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/module_student_ui/enroll_dialog.cpp.obj.d"
   "D:/OnlineEduPlatform/module_student_ui/live_session_dialog.cpp" "CMakeFiles/OnlineEduPlatform.dir/module_student_ui/live_session_dialog.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/module_student_ui/live_session_dialog.cpp.obj.d"
+  "D:/OnlineEduPlatform/module_student_ui/replay_dialog.cpp" "CMakeFiles/OnlineEduPlatform.dir/module_student_ui/replay_dialog.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/module_student_ui/replay_dialog.cpp.obj.d"
   "D:/OnlineEduPlatform/module_student_ui/student_biz_logic.cpp" "CMakeFiles/OnlineEduPlatform.dir/module_student_ui/student_biz_logic.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/module_student_ui/student_biz_logic.cpp.obj.d"
   "D:/OnlineEduPlatform/module_student_ui/student_mainwindow.cpp" "CMakeFiles/OnlineEduPlatform.dir/module_student_ui/student_mainwindow.cpp.obj" "gcc" "CMakeFiles/OnlineEduPlatform.dir/module_student_ui/student_mainwindow.cpp.obj.d"
   )

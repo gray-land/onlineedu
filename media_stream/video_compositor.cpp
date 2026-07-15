@@ -1,111 +1,191 @@
 #include "video_compositor.h"
-#include <QPainter>
+#include "audio_video_capture.h"
+#include <QGuiApplication>
+#include <QScreen>
+#include <QDebug>
+#include <QVideoFrameFormat>
+#include <QOpenGLFramebufferObject>
+#include <QOpenGLContext>
 
-VideoCompositor::VideoCompositor(QObject *parent) : QObject(parent)
+VideoCompositor::VideoCompositor(QObject *parent)
+    : QObject(parent),
+      m_whiteboard(nullptr),
+      m_cameraWidget(nullptr),
+      m_outputSink(new QVideoSink(this)),
+      m_cameraEnabled(true),
+      m_recordingMode(false),
+      m_cameraPosition(Qt::BottomRightCorner),
+      m_cameraSize(320, 240),
+      m_compositeTimer(nullptr),
+      m_fps(30)
 {
 }
 
 VideoCompositor::~VideoCompositor()
 {
+    stopCompositing();
 }
 
-QImage VideoCompositor::scale(const QImage& source, int width, int height)
+void VideoCompositor::setWhiteboardSource(QQuickWidget *whiteboard)
 {
-    if (source.isNull()) {
-        emit errorOccurred(5001, "Source image is null");
-        return QImage();
-    }
-
-    return source.scaled(width, height, Qt::KeepAspectRatio, Qt::SmoothTransformation);
+    m_whiteboard = whiteboard;
 }
 
-QImage VideoCompositor::crop(const QImage& source, const QRect& rect)
+void VideoCompositor::setCameraSource(QVideoWidget *cameraWidget)
 {
-    if (source.isNull()) {
-        emit errorOccurred(5001, "Source image is null");
-        return QImage();
-    }
-
-    QRect validRect = rect.intersected(QRect(0, 0, source.width(), source.height()));
-    if (validRect.isEmpty()) {
-        emit errorOccurred(5001, "Crop rectangle is invalid");
-        return QImage();
-    }
-
-    return source.copy(validRect);
+    m_cameraWidget = cameraWidget;
 }
 
-QImage VideoCompositor::overlay(const QImage& background, const QImage& overlay,
-                                int x, int y, int width, int height)
+void VideoCompositor::setCameraCapture(AudioVideoCapture *capture)
 {
-    if (background.isNull() || overlay.isNull()) {
-        emit errorOccurred(5001, "Background or overlay image is null");
-        return QImage();
+    connect(capture, &AudioVideoCapture::videoFrameAvailable,
+            this, &VideoCompositor::onCameraFrameChanged);
+}
+
+QVideoSink* VideoCompositor::outputSink() const
+{
+    return m_outputSink;
+}
+
+void VideoCompositor::startCompositing(int fps)
+{
+    m_fps = fps;
+    if (m_compositeTimer) {
+        m_compositeTimer->stop();
+        delete m_compositeTimer;
+    }
+    m_compositeTimer = new QTimer(this);
+    connect(m_compositeTimer, &QTimer::timeout, this, &VideoCompositor::onCompositeTimer);
+    m_compositeTimer->start(1000 / m_fps);
+}
+
+void VideoCompositor::stopCompositing()
+{
+    if (m_compositeTimer) {
+        m_compositeTimer->stop();
+        delete m_compositeTimer;
+        m_compositeTimer = nullptr;
+    }
+}
+
+void VideoCompositor::setCameraEnabled(bool enabled)
+{
+    m_cameraEnabled = enabled;
+}
+
+bool VideoCompositor::isCameraEnabled() const
+{
+    return m_cameraEnabled;
+}
+
+void VideoCompositor::setRecordingMode(bool recording)
+{
+    m_recordingMode = recording;
+}
+
+bool VideoCompositor::isRecordingMode() const
+{
+    return m_recordingMode;
+}
+
+void VideoCompositor::setCameraPosition(Qt::Corner corner)
+{
+    m_cameraPosition = corner;
+}
+
+void VideoCompositor::setCameraSize(const QSize& size)
+{
+    m_cameraSize = size;
+}
+
+void VideoCompositor::onCameraFrameChanged(const QVideoFrame& frame)
+{
+    if (!frame.isValid()) {
+        return;
+    }
+    
+    m_lastCameraImage = frame.toImage().convertToFormat(QImage::Format_RGB888);
+}
+
+void VideoCompositor::onCompositeTimer()
+{
+    QImage compositedImage = compositeImages();
+    if (compositedImage.isNull()) {
+        return;
     }
 
-    QImage result = background.copy();
-    QImage scaledOverlay = overlay.scaled(width, height, Qt::KeepAspectRatio, Qt::SmoothTransformation);
+    QImage argbImage = compositedImage.convertToFormat(QImage::Format_ARGB32);
+    
+    QVideoFrameFormat format(argbImage.size(), QVideoFrameFormat::Format_ARGB8888);
+    QVideoFrame frame(format);
+    
+    if (frame.map(QVideoFrame::WriteOnly)) {
+        memcpy(frame.bits(0), argbImage.constBits(), argbImage.sizeInBytes());
+        frame.unmap();
+        
+        m_outputSink->setVideoFrame(frame);
+        emit frameComposited(frame);
+    }
+}
 
-    QPainter painter(&result);
-    painter.setCompositionMode(QPainter::CompositionMode_SourceOver);
-    painter.drawImage(QPoint(x, y), scaledOverlay);
+QImage VideoCompositor::compositeImages()
+{
+    QImage whiteboardImage;
+    
+    if (m_whiteboard && m_whiteboard->isVisible()) {
+        QPixmap pixmap = m_whiteboard->grab();
+        whiteboardImage = pixmap.toImage();
+    }
+
+    if (whiteboardImage.isNull()) {
+        whiteboardImage = QImage(1280, 720, QImage::Format_RGB888);
+        whiteboardImage.fill(QColor("#f5f5f5"));
+    }
+
+    QImage compositedImage = whiteboardImage.convertToFormat(QImage::Format_RGB888);
+    QPainter painter(&compositedImage);
+    painter.setRenderHint(QPainter::SmoothPixmapTransform);
+
+    bool shouldShowCamera = m_cameraEnabled || m_recordingMode;
+    if (!m_lastCameraImage.isNull() && shouldShowCamera) {
+        QSize scaledSize = m_lastCameraImage.size().scaled(m_cameraSize, Qt::KeepAspectRatio);
+        QImage scaledCamera = m_lastCameraImage.scaled(scaledSize, Qt::KeepAspectRatio, Qt::SmoothTransformation);
+
+        int x, y;
+        switch (m_cameraPosition) {
+        case Qt::TopLeftCorner:
+            x = 10;
+            y = 10;
+            break;
+        case Qt::TopRightCorner:
+            x = compositedImage.width() - scaledSize.width() - 10;
+            y = 10;
+            break;
+        case Qt::BottomLeftCorner:
+            x = 10;
+            y = compositedImage.height() - scaledSize.height() - 10;
+            break;
+        case Qt::BottomRightCorner:
+        default:
+            x = compositedImage.width() - scaledSize.width() - 10;
+            y = compositedImage.height() - scaledSize.height() - 10;
+            break;
+        }
+
+        painter.drawImage(QRect(x, y, scaledSize.width(), scaledSize.height()), scaledCamera);
+    }
+
     painter.end();
 
-    return result;
+    return compositedImage;
 }
 
-QImage VideoCompositor::pip(const QImage& mainFrame, const QImage& pipFrame,
-                            int pipWidth, int pipHeight, int margin, int position)
+QImage VideoCompositor::widgetToImage(QWidget *widget) const
 {
-    QMutexLocker locker(&m_mutex);
-
-    if (!m_pipEnabled || mainFrame.isNull()) {
-        return mainFrame;
+    if (!widget || !widget->isVisible()) {
+        return QImage();
     }
 
-    if (pipFrame.isNull()) {
-        return mainFrame;
-    }
-
-    QImage result = mainFrame.copy();
-    QImage scaledPip = pipFrame.scaled(pipWidth, pipHeight, Qt::KeepAspectRatio, Qt::SmoothTransformation);
-
-    int x, y;
-    switch (position) {
-    case 0:
-        x = margin;
-        y = margin;
-        break;
-    case 1:
-        x = result.width() - scaledPip.width() - margin;
-        y = margin;
-        break;
-    case 2:
-        x = margin;
-        y = result.height() - scaledPip.height() - margin;
-        break;
-    case 3:
-    default:
-        x = result.width() - scaledPip.width() - margin;
-        y = result.height() - scaledPip.height() - margin;
-        break;
-    }
-
-    QPainter painter(&result);
-    painter.setCompositionMode(QPainter::CompositionMode_SourceOver);
-    painter.drawImage(QPoint(x, y), scaledPip);
-    painter.end();
-
-    return result;
-}
-
-void VideoCompositor::setPipEnabled(bool enabled)
-{
-    QMutexLocker locker(&m_mutex);
-    m_pipEnabled = enabled;
-}
-
-bool VideoCompositor::isPipEnabled() const
-{
-    return m_pipEnabled;
+    QPixmap pixmap = widget->grab();
+    return pixmap.toImage();
 }

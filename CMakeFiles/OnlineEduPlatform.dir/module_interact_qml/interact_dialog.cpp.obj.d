@@ -1,6 +1,12 @@
+<<<<<<< HEAD:CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/interact_dialog.cpp.obj.d
 CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/interact_dialog.cpp.obj: \
  D:\OnlineEduPlatform\module_interact_qml\interact_dialog.cpp \
  D:\OnlineEduPlatform\module_interact_qml\interact_dialog.h \
+=======
+CMakeFiles/OnlineEduPlatform.dir/module_student_ui/live_session_dialog.cpp.obj: \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_student_ui\live_session_dialog.cpp \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_student_ui\live_session_dialog.h \
+>>>>>>> module_Xu:build2/CMakeFiles/OnlineEduPlatform.dir/module_student_ui/live_session_dialog.cpp.obj.d
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QDialog \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialog.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtwidgetsglobal.h \
@@ -385,7 +391,19 @@ CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/interact_dialog.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qsizepolicy.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qcursor.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qbitmap.h \
+<<<<<<< HEAD:CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/interact_dialog.cpp.obj.d
  D:\OnlineEduPlatform\module_interact_qml\qml_engine_wrap.h \
+=======
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/QImage \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/QPixmap \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/base_tool/global_def.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_student_ui\student_biz_logic.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QList \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QMap \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_interact_qml/qml_engine_wrap.h \
+>>>>>>> module_Xu:build2/CMakeFiles/OnlineEduPlatform.dir/module_student_ui/live_session_dialog.cpp.obj.d
  D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/QQuickWidget \
  D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/qquickwidget.h \
  D:/Qt/6.11.1/mingw_64/include/QtQuick/qquickwindow.h \
@@ -468,6 +486,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/interact_dialog.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QWidget \
  D:/Qt/6.11.1/mingw_64/include/QtQml/QQmlContext \
  D:/Qt/6.11.1/mingw_64/include/QtQml/qqmlcontext.h \
+<<<<<<< HEAD:CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/interact_dialog.cpp.obj.d
  D:/OnlineEduPlatform/OnlineEduPlatform_autogen/include/ui_interact_dialog.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QVariant \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QApplication \
@@ -505,6 +524,9 @@ CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/interact_dialog.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QWidget \
  D:/OnlineEduPlatform/module_network/tcp_client.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
+=======
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_network/tcp_client.h \
+>>>>>>> module_Xu:build2/CMakeFiles/OnlineEduPlatform.dir/module_student_ui/live_session_dialog.cpp.obj.d
  D:/Qt/6.11.1/mingw_64/include/QtNetwork/QTcpSocket \
  D:/Qt/6.11.1/mingw_64/include/QtNetwork/qtcpsocket.h \
  D:/Qt/6.11.1/mingw_64/include/QtNetwork/qabstractsocket.h \
@@ -524,8 +546,42 @@ CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/interact_dialog.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QTimer \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qtimer.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QByteArray \
+<<<<<<< HEAD:CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/interact_dialog.cpp.obj.d
  D:/OnlineEduPlatform/module_network/net_const.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QMessageBox \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qmessagebox.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialogbuttonbox.h \
+=======
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_network/net_const.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QVBoxLayout \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qboxlayout.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlayout.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlayoutitem.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qgridlayout.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QHBoxLayout \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QLabel \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlabel.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qframe.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qpicture.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextdocument.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QLineEdit \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlineedit.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextcursor.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextformat.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qpen.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextoption.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QPushButton \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qpushbutton.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractbutton.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QPlainTextEdit \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qplaintextedit.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtextedit.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractscrollarea.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qabstracttextdocumentlayout.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextlayout.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qglyphrun.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qrawfont.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qfontdatabase.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/QCloseEvent \
+>>>>>>> module_Xu:build2/CMakeFiles/OnlineEduPlatform.dir/module_student_ui/live_session_dialog.cpp.obj.d
  D:/Qt/6.11.1/mingw_64/include/QtCore/QDebug

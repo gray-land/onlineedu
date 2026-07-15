@@ -339,3 +339,50 @@ bool DaoLiveStream::updateViewerCount(int live_id, int viewer_count) {
 
     return query.numRowsAffected() > 0;
 }
+
+bool DaoLiveStream::incrementViewerCount(int live_id) {
+    QSqlDatabase db = QSqlDatabase::database();
+    if (!db.isOpen()) return false;
+
+    QSqlQuery query(db);
+    query.finish();
+    query.prepare("UPDATE live_stream SET viewer_count = viewer_count + 1 WHERE live_id = :live_id");
+    query.bindValue(":live_id", live_id);
+
+    if (!query.exec()) {
+        qWarning() << "Failed to increment viewer count:" << query.lastError().text();
+        return false;
+    }
+    return true;
+}
+
+bool DaoLiveStream::decrementViewerCount(int live_id) {
+    QSqlDatabase db = QSqlDatabase::database();
+    if (!db.isOpen()) return false;
+
+    QSqlQuery query(db);
+    query.finish();
+    query.prepare("UPDATE live_stream SET viewer_count = GREATEST(0, viewer_count - 1) WHERE live_id = :live_id");
+    query.bindValue(":live_id", live_id);
+
+    if (!query.exec()) {
+        qWarning() << "Failed to decrement viewer count:" << query.lastError().text();
+        return false;
+    }
+    return true;
+}
+
+bool DaoLiveStream::hasLiveHistory(int course_id) {
+    QSqlDatabase db = QSqlDatabase::database();
+    if (!db.isOpen()) return false;
+
+    QSqlQuery query(db);
+    query.finish();
+    query.prepare("SELECT COUNT(*) FROM live_stream WHERE course_id = :course_id");
+    query.bindValue(":course_id", course_id);
+
+    if (query.exec() && query.next()) {
+        return query.value(0).toInt() > 0;
+    }
+    return false;
+}

@@ -22,6 +22,7 @@ public:
     void syncWhiteboardData(const QString& data);
 
     void setTcpClient(TcpClient* client);
+    QQuickWidget* quickWidget() const;
 
 signals:
     void danmuReceived(const QString& text);

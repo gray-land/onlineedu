@@ -10,7 +10,6 @@
 #include "homework_view_dialog.h"
 #include "homework_manage_dialog.h"
 #include "student_homework_overview_dialog.h"
-#include "interact_dialog.h"
 #include "tcp_server.h"
 #include "live_stream_dialog.h"
 #include "teacher_manage_dialog.h"
@@ -18,6 +17,7 @@
 #include "class_manage_dialog.h"
 #include "../module_admin/admin_dialog.h"
 #include "dao_live_stream.h"
+#include "replay_dialog.h"
 #include <QMessageBox>
 #include <QTableWidgetItem>
 #include <QHeaderView>
@@ -120,8 +120,6 @@ void MainWindow::updateButtonsVisibility() {
 
     ui->studentLabel->setVisible(isStudent);
     ui->viewHomeworkBtn->setVisible(isStudent);
-
-    ui->interactBtn->setVisible(true);
 
     ui->liveClassBtn->setVisible(isTeacher);
 }
@@ -384,11 +382,6 @@ void MainWindow::on_viewHomeworkBtn_clicked() {
     dialog.exec();
 }
 
-void MainWindow::on_interactBtn_clicked() {
-    InteractDialog dialog(this);
-    dialog.exec();
-}
-
 void MainWindow::on_liveClassBtn_clicked() {
     if (m_user.role != UserRole::Teacher) {
         QMessageBox::warning(this, "无权限", "只有教师可以开启直播课堂");
@@ -436,8 +429,10 @@ void MainWindow::onPlaybackClicked() {
     }
 
     int index = fileNames.indexOf(selected);
-    if (index >= 0 && index < filePaths.size()) {
-        openLiveStreamDialog(LiveStreamDialog::PlaybackMode, filePaths[index]);
+    if (index >= 0 && index < records.size()) {
+        CourseInfo course = service.getCourseById(courseId);
+        ReplayDialog dialog(courseId, course.course_name, records[index], m_user, this);
+        dialog.exec();
     }
 }
 
@@ -550,12 +545,6 @@ void MainWindow::on_adminConsoleBtn_clicked() {
     dialog.exec();
 }
 
-void MainWindow::on_logoutBtn_clicked() {
-    if (QMessageBox::question(this, "确认退出", "确定要退出登录吗？") == QMessageBox::Yes) {
-        emit logoutRequested();
-    }
-}
-
 void MainWindow::showNotificationBadge(bool hasNew) {
     if (hasNew) {
         ui->viewHomeworkBtn->setStyleSheet(
@@ -564,5 +553,13 @@ void MainWindow::showNotificationBadge(bool hasNew) {
         );
     } else {
         ui->viewHomeworkBtn->setStyleSheet("");
+    }
+}
+
+void MainWindow::on_logoutBtn_clicked() {
+    if (QMessageBox::question(this, "退出登录",
+        "确定要退出当前账号吗？") == QMessageBox::Yes) {
+        emit logoutRequested();
+        close();
     }
 }

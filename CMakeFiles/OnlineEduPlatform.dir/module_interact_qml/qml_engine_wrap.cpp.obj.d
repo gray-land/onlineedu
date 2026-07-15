@@ -1,3 +1,4 @@
+<<<<<<<< HEAD:CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/qml_engine_wrap.cpp.obj.d
 CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/qml_engine_wrap.cpp.obj: \
  D:\OnlineEduPlatform\module_interact_qml\qml_engine_wrap.cpp \
  D:\OnlineEduPlatform\module_interact_qml\qml_engine_wrap.h \
@@ -6,6 +7,15 @@ CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/qml_engine_wrap.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qwidget.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtwidgetsglobal.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qtguiglobal.h \
+========
+CMakeFiles/OnlineEduPlatform.dir/media_stream/video_compositor.cpp.obj: \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\media_stream\video_compositor.cpp \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\media_stream\video_compositor.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qobject.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qobjectdefs.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qnamespace.h \
+>>>>>>>> module_Xu:build_new/CMakeFiles/OnlineEduPlatform.dir/media_stream/video_compositor.cpp.obj.d
  D:/Qt/6.11.1/mingw_64/include/QtCore/qglobal.h \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/type_traits \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/c++config.h \
@@ -153,6 +163,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/qml_engine_wrap.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qtresource.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qttranslation.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qversiontagging.h \
+<<<<<<<< HEAD:CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/qml_engine_wrap.cpp.obj.d
  D:/Qt/6.11.1/mingw_64/include/QtGui/qtgui-config.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qtguiexports.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtwidgets-config.h \
@@ -160,6 +171,8 @@ CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/qml_engine_wrap.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qwindowdefs.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qobjectdefs.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qnamespace.h \
+========
+>>>>>>>> module_Xu:build_new/CMakeFiles/OnlineEduPlatform.dir/media_stream/video_compositor.cpp.obj.d
  D:/Qt/6.11.1/mingw_64/include/QtCore/qcompare.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qstdlibdetection.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qcomparehelpers.h \
@@ -231,8 +244,6 @@ CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/qml_engine_wrap.cpp.obj: \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/shared_ptr_atomic.h \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/backward/auto_ptr.h \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/pstl/glue_memory_defs.h \
- D:/Qt/6.11.1/mingw_64/include/QtGui/qwindowdefs_win.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qobject.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qstring.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qchar.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qstringview.h \
@@ -332,23 +343,33 @@ CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/qml_engine_wrap.cpp.obj: \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/chrono.h \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ratio \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ctime \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qmargins.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QVideoSink \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qvideosink.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimediaglobal.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtguiglobal.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtgui-config.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtguiexports.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimedia-config.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimediaexports.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qwindowdefs.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qwindowdefs_win.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QVideoFrame \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qvideoframe.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtvideo.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qvideoframeformat.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qshareddata.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qsize.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qcheckedint_impl.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qmargins.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/q23utility.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/q20utility.h \
- D:/Qt/6.11.1/mingw_64/include/QtGui/qaction.h \
- D:/Qt/6.11.1/mingw_64/include/QtGui/qkeysequence.h \
- D:/Qt/6.11.1/mingw_64/include/QtGui/qicon.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qsize.h \
- D:/Qt/6.11.1/mingw_64/include/QtGui/qpixmap.h \
- D:/Qt/6.11.1/mingw_64/include/QtGui/qpaintdevice.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qrect.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qpoint.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qimage.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qcolor.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qrgb.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qrgba64.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qshareddata.h \
- D:/Qt/6.11.1/mingw_64/include/QtGui/qimage.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qpaintdevice.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qrect.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qpoint.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qpixelformat.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qtransform.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qpolygon.h \
@@ -357,6 +378,16 @@ CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/qml_engine_wrap.cpp.obj: \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cassert \
  D:/Qt/6.11.1/mingw_64/include/QtCore/q20iterator.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qline.h \
+ D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/QQuickWidget \
+ D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/qquickwidget.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qwidget.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtwidgetsglobal.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtwidgets-config.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtwidgetsexports.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qaction.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qkeysequence.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qicon.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qpixmap.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qvariant.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qdebug.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qtextstream.h \
@@ -462,6 +493,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/qml_engine_wrap.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtQml/qqmlerror.h \
  D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/qtquickwidgetsglobal.h \
  D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/qtquickwidgetsexports.h \
+<<<<<<<< HEAD:CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/qml_engine_wrap.cpp.obj.d
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QWidget \
  D:/Qt/6.11.1/mingw_64/include/QtQml/QQmlContext \
  D:/Qt/6.11.1/mingw_64/include/QtQml/qqmlcontext.h \
@@ -507,3 +539,50 @@ CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/qml_engine_wrap.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qtimer.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QByteArray \
  D:/OnlineEduPlatform/module_network/net_const.h
+========
+ D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/QVideoWidget \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qvideowidget.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qtmultimediawidgetsglobal.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qtmultimediawidgetsexports.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/QPainter \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qpainter.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextoption.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qpen.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QTimer \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qtimer.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/QImage \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\media_stream\audio_video_capture.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QCamera \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qcamera.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qcameradevice.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QCameraDevice \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QAudioInput \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudioinput.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtaudio.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudio.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QAudioDevice \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudiodevice.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudioformat.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaCaptureSession \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediacapturesession.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaDevices \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediadevices.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QList \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QSize \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/QGuiApplication \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/QScreen \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QDebug \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QVideoFrameFormat \
+ D:/Qt/6.11.1/mingw_64/include/QtOpenGL/QOpenGLFramebufferObject \
+ D:/Qt/6.11.1/mingw_64/include/QtOpenGL/qopenglframebufferobject.h \
+ D:/Qt/6.11.1/mingw_64/include/QtOpenGL/qtopenglglobal.h \
+ D:/Qt/6.11.1/mingw_64/include/QtOpenGL/qtopenglexports.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qopengl.h \
+ D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/GL/gl.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qopenglext.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/QOpenGLContext \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qopenglcontext.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/QSurfaceFormat \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qopenglcontext_platform.h
+>>>>>>>> module_Xu:build_new/CMakeFiles/OnlineEduPlatform.dir/media_stream/video_compositor.cpp.obj.d

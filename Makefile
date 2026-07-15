@@ -688,6 +688,30 @@ media_stream/audio_video_capture.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/media_stream/audio_video_capture.cpp.s
 .PHONY : media_stream/audio_video_capture.cpp.s
 
+media_stream/simple_http_server.obj: media_stream/simple_http_server.cpp.obj
+.PHONY : media_stream/simple_http_server.obj
+
+# target to build an object file
+media_stream/simple_http_server.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/media_stream/simple_http_server.cpp.obj
+.PHONY : media_stream/simple_http_server.cpp.obj
+
+media_stream/simple_http_server.i: media_stream/simple_http_server.cpp.i
+.PHONY : media_stream/simple_http_server.i
+
+# target to preprocess a source file
+media_stream/simple_http_server.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/media_stream/simple_http_server.cpp.i
+.PHONY : media_stream/simple_http_server.cpp.i
+
+media_stream/simple_http_server.s: media_stream/simple_http_server.cpp.s
+.PHONY : media_stream/simple_http_server.s
+
+# target to generate assembly for a file
+media_stream/simple_http_server.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/media_stream/simple_http_server.cpp.s
+.PHONY : media_stream/simple_http_server.cpp.s
+
 media_stream/stream_player.obj: media_stream/stream_player.cpp.obj
 .PHONY : media_stream/stream_player.obj
 
@@ -735,6 +759,30 @@ media_stream/stream_recorder.s: media_stream/stream_recorder.cpp.s
 media_stream/stream_recorder.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_recorder.cpp.s
 .PHONY : media_stream/stream_recorder.cpp.s
+
+media_stream/video_compositor.obj: media_stream/video_compositor.cpp.obj
+.PHONY : media_stream/video_compositor.obj
+
+# target to build an object file
+media_stream/video_compositor.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/media_stream/video_compositor.cpp.obj
+.PHONY : media_stream/video_compositor.cpp.obj
+
+media_stream/video_compositor.i: media_stream/video_compositor.cpp.i
+.PHONY : media_stream/video_compositor.i
+
+# target to preprocess a source file
+media_stream/video_compositor.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/media_stream/video_compositor.cpp.i
+.PHONY : media_stream/video_compositor.cpp.i
+
+media_stream/video_compositor.s: media_stream/video_compositor.cpp.s
+.PHONY : media_stream/video_compositor.s
+
+# target to generate assembly for a file
+media_stream/video_compositor.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/media_stream/video_compositor.cpp.s
+.PHONY : media_stream/video_compositor.cpp.s
 
 module_admin/admin_dialog.obj: module_admin/admin_dialog.cpp.obj
 .PHONY : module_admin/admin_dialog.obj
@@ -1360,6 +1408,30 @@ module_student_ui/live_session_dialog.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_student_ui/live_session_dialog.cpp.s
 .PHONY : module_student_ui/live_session_dialog.cpp.s
 
+module_student_ui/replay_dialog.obj: module_student_ui/replay_dialog.cpp.obj
+.PHONY : module_student_ui/replay_dialog.obj
+
+# target to build an object file
+module_student_ui/replay_dialog.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_student_ui/replay_dialog.cpp.obj
+.PHONY : module_student_ui/replay_dialog.cpp.obj
+
+module_student_ui/replay_dialog.i: module_student_ui/replay_dialog.cpp.i
+.PHONY : module_student_ui/replay_dialog.i
+
+# target to preprocess a source file
+module_student_ui/replay_dialog.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_student_ui/replay_dialog.cpp.i
+.PHONY : module_student_ui/replay_dialog.cpp.i
+
+module_student_ui/replay_dialog.s: module_student_ui/replay_dialog.cpp.s
+.PHONY : module_student_ui/replay_dialog.s
+
+# target to generate assembly for a file
+module_student_ui/replay_dialog.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_student_ui/replay_dialog.cpp.s
+.PHONY : module_student_ui/replay_dialog.cpp.s
+
 module_student_ui/student_biz_logic.obj: module_student_ui/student_biz_logic.cpp.obj
 .PHONY : module_student_ui/student_biz_logic.obj
 
@@ -1482,12 +1554,18 @@ help:
 	@echo ... media_stream/audio_video_capture.obj
 	@echo ... media_stream/audio_video_capture.i
 	@echo ... media_stream/audio_video_capture.s
+	@echo ... media_stream/simple_http_server.obj
+	@echo ... media_stream/simple_http_server.i
+	@echo ... media_stream/simple_http_server.s
 	@echo ... media_stream/stream_player.obj
 	@echo ... media_stream/stream_player.i
 	@echo ... media_stream/stream_player.s
 	@echo ... media_stream/stream_recorder.obj
 	@echo ... media_stream/stream_recorder.i
 	@echo ... media_stream/stream_recorder.s
+	@echo ... media_stream/video_compositor.obj
+	@echo ... media_stream/video_compositor.i
+	@echo ... media_stream/video_compositor.s
 	@echo ... module_admin/admin_dialog.obj
 	@echo ... module_admin/admin_dialog.i
 	@echo ... module_admin/admin_dialog.s
@@ -1566,6 +1644,9 @@ help:
 	@echo ... module_student_ui/live_session_dialog.obj
 	@echo ... module_student_ui/live_session_dialog.i
 	@echo ... module_student_ui/live_session_dialog.s
+	@echo ... module_student_ui/replay_dialog.obj
+	@echo ... module_student_ui/replay_dialog.i
+	@echo ... module_student_ui/replay_dialog.s
 	@echo ... module_student_ui/student_biz_logic.obj
 	@echo ... module_student_ui/student_biz_logic.i
 	@echo ... module_student_ui/student_biz_logic.s

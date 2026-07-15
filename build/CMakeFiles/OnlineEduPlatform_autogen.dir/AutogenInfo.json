@@ -1427,6 +1427,12 @@
 			null
 		],
 		[
+			"D:/OnlineEduPlatform/media_stream/simple_http_server.h",
+			"MU",
+			"M4TOTUKTOE/moc_simple_http_server.cpp",
+			null
+		],
+		[
 			"D:/OnlineEduPlatform/media_stream/stream_player.h",
 			"MU",
 			"M4TOTUKTOE/moc_stream_player.cpp",
@@ -1436,6 +1442,12 @@
 			"D:/OnlineEduPlatform/media_stream/stream_recorder.h",
 			"MU",
 			"M4TOTUKTOE/moc_stream_recorder.cpp",
+			null
+		],
+		[
+			"D:/OnlineEduPlatform/media_stream/video_compositor.h",
+			"MU",
+			"M4TOTUKTOE/moc_video_compositor.cpp",
 			null
 		],
 		[
@@ -1595,6 +1607,12 @@
 			null
 		],
 		[
+			"D:/OnlineEduPlatform/module_student_ui/replay_dialog.h",
+			"MU",
+			"AWYZ7DCZGB/moc_replay_dialog.cpp",
+			null
+		],
+		[
 			"D:/OnlineEduPlatform/module_student_ui/student_biz_logic.h",
 			"MU",
 			"AWYZ7DCZGB/moc_student_biz_logic.cpp",
@@ -1656,6 +1674,7 @@
 		"D:/OnlineEduPlatform/media_stream",
 		"D:/OnlineEduPlatform/module_student_ui",
 		"D:/OnlineEduPlatform/module_admin",
+		"C:/Program Files/MySQL/MySQL Server 8.4/include",
 		"D:/OnlineEduPlatform/base_tool",
 		"D:/OnlineEduPlatform/database",
 		"D:/OnlineEduPlatform/module_network",
@@ -1733,8 +1752,14 @@
 			"MU",
 			null
 		],
+		[
+			"D:/OnlineEduPlatform/media_stream/simple_http_server.cpp",
+			"MU",
+			null
+		],
 		[ "D:/OnlineEduPlatform/media_stream/stream_player.cpp", "MU", null ],
 		[ "D:/OnlineEduPlatform/media_stream/stream_recorder.cpp", "MU", null ],
+		[ "D:/OnlineEduPlatform/media_stream/video_compositor.cpp", "MU", null ],
 		[ "D:/OnlineEduPlatform/module_admin/admin_dialog.cpp", "MU", null ],
 		[ "D:/OnlineEduPlatform/module_admin/admin_service.cpp", "MU", null ],
 		[
@@ -1834,6 +1859,11 @@
 		],
 		[
 			"D:/OnlineEduPlatform/module_student_ui/live_session_dialog.cpp",
+			"MU",
+			null
+		],
+		[
+			"D:/OnlineEduPlatform/module_student_ui/replay_dialog.cpp",
 			"MU",
 			null
 		],

@@ -62,6 +62,7 @@ private:
     void handlePullStart(QTcpSocket *client, const QJsonObject &msg);
     void handlePullStop(QTcpSocket *client, const QJsonObject &msg);
     void handleHeartbeat(QTcpSocket *client);
+    void handleUserList(QTcpSocket *client, const QJsonObject &msg);
     void handleStreamBind(QTcpSocket *streamSocket, const QJsonObject &msg);
 
     // 发送工具

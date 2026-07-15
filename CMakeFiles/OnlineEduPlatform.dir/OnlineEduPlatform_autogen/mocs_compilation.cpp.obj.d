@@ -1,7 +1,13 @@
 CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.obj: \
+<<<<<<< HEAD:CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.obj.d
  D:\OnlineEduPlatform\OnlineEduPlatform_autogen\mocs_compilation.cpp \
  D:\OnlineEduPlatform\OnlineEduPlatform_autogen\M4TOTUKTOE/moc_audio_video_capture.cpp \
  D:/OnlineEduPlatform/media_stream/audio_video_capture.h \
+=======
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\build2\OnlineEduPlatform_autogen\mocs_compilation.cpp \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\build2\OnlineEduPlatform_autogen\M4TOTUKTOE/moc_audio_video_capture.cpp \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/media_stream/audio_video_capture.h \
+>>>>>>> module_Xu:build2/CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.obj.d
  D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qobject.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qobjectdefs.h \
@@ -418,21 +424,91 @@ CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.
  D:/Qt/6.11.1/mingw_64/include/QtCore/qtmochelpers.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qtmocconstants.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/q20algorithm.h \
+<<<<<<< HEAD:CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.obj.d
  D:\OnlineEduPlatform\OnlineEduPlatform_autogen\M4TOTUKTOE/moc_stream_player.cpp \
  D:/OnlineEduPlatform/media_stream/stream_player.h \
+=======
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\build2\OnlineEduPlatform_autogen\M4TOTUKTOE/moc_simple_http_server.cpp \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/media_stream/simple_http_server.h \
+ D:/Qt/6.11.1/mingw_64/include/QtNetwork/QTcpServer \
+ D:/Qt/6.11.1/mingw_64/include/QtNetwork/qtcpserver.h \
+ D:/Qt/6.11.1/mingw_64/include/QtNetwork/qtnetworkglobal.h \
+ D:/Qt/6.11.1/mingw_64/include/QtNetwork/qtnetwork-config.h \
+ D:/Qt/6.11.1/mingw_64/include/QtNetwork/qtnetworkexports.h \
+ D:/Qt/6.11.1/mingw_64/include/QtNetwork/qabstractsocket.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qiodevice.h \
+ D:/Qt/6.11.1/mingw_64/include/QtNetwork/qhostaddress.h \
+ D:/Qt/6.11.1/mingw_64/include/QtNetwork/QTcpSocket \
+ D:/Qt/6.11.1/mingw_64/include/QtNetwork/qtcpsocket.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QDir \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qdir.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qdirlisting.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qfiledevice.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/filesystem \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/fs_fwd.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/fs_path.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/locale \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/locale_facets.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cwctype \
+ D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wctype.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/ctype_base.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/ctype_inline.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/locale_facets.tcc \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/locale_facets_nonio.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/time_members.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/messages_members.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/codecvt.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/locale_facets_nonio.tcc \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/locale_conv.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/iomanip \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/quoted_string.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/sstream \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/istream \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ios \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/basic_ios.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/basic_ios.tcc \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ostream \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/ostream.tcc \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/istream.tcc \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/sstream.tcc \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/codecvt \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/fs_dir.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/fs_ops.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qdatetime.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qcalendar.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qlocale.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qfile.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qfileinfo.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qtimezone.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QFileInfo \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QFile \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QUrl \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qurl.h \
+ D:/Qt/6.11.1/mingw_64/include/QtNetwork/QNetworkInterface \
+ D:/Qt/6.11.1/mingw_64/include/QtNetwork/qnetworkinterface.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QDebug \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QByteArray \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\build2\OnlineEduPlatform_autogen\M4TOTUKTOE/moc_stream_player.cpp \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/media_stream/stream_player.h \
+>>>>>>> module_Xu:build2/CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.obj.d
  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaPlayer \
  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediaplayer.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qurl.h \
  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QAudioOutput \
  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudiooutput.h \
+<<<<<<< HEAD:CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.obj.d
  D:/Qt/6.11.1/mingw_64/include/QtCore/QUrl \
  D:\OnlineEduPlatform\OnlineEduPlatform_autogen\M4TOTUKTOE/moc_stream_recorder.cpp \
  D:/OnlineEduPlatform/media_stream/stream_recorder.h \
+=======
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\build2\OnlineEduPlatform_autogen\M4TOTUKTOE/moc_stream_recorder.cpp \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/media_stream/stream_recorder.h \
+>>>>>>> module_Xu:build2/CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.obj.d
  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaRecorder \
  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediarecorder.h \
  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediametadata.h \
  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaFormat \
  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediaformat.h \
+<<<<<<< HEAD:CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.obj.d
  D:/Qt/6.11.1/mingw_64/include/QtCore/QtGlobal \
  D:\OnlineEduPlatform\OnlineEduPlatform_autogen\OBSDIKARC4/moc_class_manage_dialog.cpp \
  D:/OnlineEduPlatform/module_course_mgr/class_manage_dialog.h \
@@ -504,15 +580,19 @@ CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.
  D:\OnlineEduPlatform\OnlineEduPlatform_autogen\U3KEZPAGAP/moc_interact_dialog.cpp \
  D:/OnlineEduPlatform/module_interact_qml/interact_dialog.h \
  D:/OnlineEduPlatform/module_interact_qml/qml_engine_wrap.h \
+=======
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QDateTime \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QtGlobal \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QVideoFrameInput \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qvideoframeinput.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QVideoFrame \
+>>>>>>> module_Xu:build2/CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.obj.d
  D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/QQuickWidget \
  D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/qquickwidget.h \
  D:/Qt/6.11.1/mingw_64/include/QtQuick/qquickwindow.h \
  D:/Qt/6.11.1/mingw_64/include/QtQuick/qtquickglobal.h \
  D:/Qt/6.11.1/mingw_64/include/QtQml/qtqmlglobal.h \
  D:/Qt/6.11.1/mingw_64/include/QtQml/qtqml-config.h \
- D:/Qt/6.11.1/mingw_64/include/QtNetwork/qtnetworkglobal.h \
- D:/Qt/6.11.1/mingw_64/include/QtNetwork/qtnetwork-config.h \
- D:/Qt/6.11.1/mingw_64/include/QtNetwork/qtnetworkexports.h \
  D:/Qt/6.11.1/mingw_64/include/QtQml/qtqmlexports.h \
  D:/Qt/6.11.1/mingw_64/include/QtQuick/qtquick-config.h \
  D:/Qt/6.11.1/mingw_64/include/QtQuick/qtquickexports.h \
@@ -532,13 +612,16 @@ CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.
  D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QEvent \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qcoreevent.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qbasictimer.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qabstracteventdispatcher.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qeventloop.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qdeadlinetimer.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QMargins \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QRect \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qnativeinterface.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qsurface.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qsurfaceformat.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qevent.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qiodevice.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qeventpoint.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qvector2d.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qpointingdevice.h \
@@ -575,9 +658,67 @@ CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.
  D:/Qt/6.11.1/mingw_64/include/QtQml/qqmlerror.h \
  D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/qtquickwidgetsglobal.h \
  D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/qtquickwidgetsexports.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QTimer \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qtimer.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\build2\OnlineEduPlatform_autogen\M4TOTUKTOE/moc_video_compositor.cpp \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/media_stream/video_compositor.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/QPainter \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qpainter.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextoption.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qpen.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/QImage \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\build2\OnlineEduPlatform_autogen\OBSDIKARC4/moc_course_create_dialog.cpp \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_course_mgr/course_create_dialog.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QDialog \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialog.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\build2\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_homework_correct_dialog.cpp \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/homework_correct_dialog.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\build2\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_homework_create_dialog.cpp \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/homework_create_dialog.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\build2\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_homework_detail_dialog.cpp \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/homework_detail_dialog.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QTableWidgetItem \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtablewidget.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtableview.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractitemview.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractscrollarea.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qframe.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qabstractitemmodel.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qitemselectionmodel.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractitemdelegate.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qstyleoption.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractspinbox.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qvalidator.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qregularexpression.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qslider.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractslider.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qstyle.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtabbar.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtabwidget.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qrubberband.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\build2\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_homework_manage_dialog.cpp \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/homework_manage_dialog.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\build2\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_homework_submit_dialog.cpp \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/homework_submit_dialog.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\build2\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_homework_view_dialog.cpp \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/homework_view_dialog.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\build2\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_student_homework_detail_dialog.cpp \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/student_homework_detail_dialog.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QListWidgetItem \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlistwidget.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlistview.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/base_tool/global_def.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\build2\OnlineEduPlatform_autogen\7FPLGM2OW3/moc_student_homework_overview_dialog.cpp \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/student_homework_overview_dialog.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QTableWidget \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/student_homework_detail_dialog.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\build2\OnlineEduPlatform_autogen\U3KEZPAGAP/moc_interact_dialog.cpp \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_interact_qml/interact_dialog.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_interact_qml/qml_engine_wrap.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QWidget \
  D:/Qt/6.11.1/mingw_64/include/QtQml/QQmlContext \
  D:/Qt/6.11.1/mingw_64/include/QtQml/qqmlcontext.h \
+<<<<<<< HEAD:CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.obj.d
  D:\OnlineEduPlatform\OnlineEduPlatform_autogen\U3KEZPAGAP/moc_qml_engine_wrap.cpp \
  D:/OnlineEduPlatform/module_interact_qml/qml_engine_wrap.h \
  D:\OnlineEduPlatform\OnlineEduPlatform_autogen\3KXCMP2CNS/moc_login_window.cpp \
@@ -616,3 +757,50 @@ CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.
  D:/OnlineEduPlatform/module_student_ui/student_biz_logic.h \
  D:\OnlineEduPlatform\OnlineEduPlatform_autogen\AWYZ7DCZGB/moc_student_mainwindow.cpp \
  D:/OnlineEduPlatform/module_student_ui/student_mainwindow.h
+=======
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\build2\OnlineEduPlatform_autogen\U3KEZPAGAP/moc_qml_engine_wrap.cpp \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_interact_qml/qml_engine_wrap.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\build2\OnlineEduPlatform_autogen\3KXCMP2CNS/moc_login_window.cpp \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_login/login_window.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\build2\OnlineEduPlatform_autogen\OSI5QIQUMW/moc_live_stream_dialog.cpp \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_main_window/live_stream_dialog.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QLabel \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlabel.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qpicture.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextdocument.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/QCloseEvent \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/QResizeEvent \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QLineEdit \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlineedit.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextcursor.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextformat.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QPushButton \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qpushbutton.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractbutton.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QPlainTextEdit \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qplaintextedit.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtextedit.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qabstracttextdocumentlayout.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextlayout.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qglyphrun.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qrawfont.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qfontdatabase.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\build2\OnlineEduPlatform_autogen\OSI5QIQUMW/moc_main_window.cpp \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_main_window/main_window.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QMainWindow \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qmainwindow.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_main_window/live_stream_dialog.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\build2\OnlineEduPlatform_autogen\AWYZ7DCZGB/moc_live_session_dialog.cpp \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_student_ui/live_session_dialog.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/QPixmap \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\build2\OnlineEduPlatform_autogen\AWYZ7DCZGB/moc_replay_dialog.cpp \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_student_ui/replay_dialog.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QSlider \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QComboBox \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qcombobox.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\build2\OnlineEduPlatform_autogen\AWYZ7DCZGB/moc_student_biz_logic.cpp \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_student_ui/student_biz_logic.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QMap \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\build2\OnlineEduPlatform_autogen\AWYZ7DCZGB/moc_student_mainwindow.cpp \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_student_ui/student_mainwindow.h
+>>>>>>> module_Xu:build2/CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/mocs_compilation.cpp.obj.d

@@ -300,6 +300,10 @@ void LiveSessionDialog::setupConnections() {
     // Danmu from server
     connect(client, &TcpClient::danmakuReceived,
             this, &LiveSessionDialog::onDanmuReceived);
+    
+    // Stream frame from server
+    connect(client, &TcpClient::streamFrameReceived,
+            this, &LiveSessionDialog::onStreamFrameReceived);
 
     // Biz logic signals
     connect(m_bizLogic, &StudentBizLogic::liveConnected, this, [this]() {
@@ -341,7 +345,8 @@ void LiveSessionDialog::enterLiveRoom() {
 
     QTimer::singleShot(1000, this, [this]() {
         if (m_bizLogic->isLiveConnected()) {
-            m_bizLogic->enterLiveStream(m_courseId);
+            QString nickname = m_user.real_name.isEmpty() ? m_user.username : m_user.real_name;
+            m_bizLogic->enterLiveStream(m_courseId, nickname);
             m_danmuLog->appendPlainText(
                 QString("[系统] 已进入课程 %1 的直播间").arg(m_courseName));
         } else {
@@ -402,6 +407,16 @@ void LiveSessionDialog::onNetworkError(const QString& error) {
     m_danmuLog->appendPlainText("[网络] 连接错误: " + error);
     m_connectServerBtn->setEnabled(true);
     m_disconnectServerBtn->setEnabled(false);
+}
+
+void LiveSessionDialog::onStreamFrameReceived(const QByteArray& frameData) {
+    if (m_videoFrameLabel) {
+        QImage image;
+        image.loadFromData(frameData, "JPEG");
+        if (!image.isNull()) {
+            m_videoFrameLabel->setPixmap(QPixmap::fromImage(image));
+        }
+    }
 }
 
 void LiveSessionDialog::onDanmuReceived(const QString& nickname,

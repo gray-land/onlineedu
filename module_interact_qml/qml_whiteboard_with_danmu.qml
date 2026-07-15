@@ -14,6 +14,12 @@ Rectangle {
         danmuArea.addDanmu(text)
     }
 
+    function addPath(pathJson) {
+        var path = JSON.parse(pathJson)
+        whiteboardArea.paths = whiteboardArea.paths.concat([path])
+        canvas.requestPaint()
+    }
+
     Component.onCompleted: {
         console.log("QML loaded successfully")
     }
@@ -44,8 +50,14 @@ Rectangle {
             var color = colors[danmuModel.count % colors.length]
             var track = danmuModel.count % 3
 
+            var displayText = text
+            var bracketIndex = text.indexOf("]")
+            if (bracketIndex > 0) {
+                displayText = text.substring(bracketIndex + 2)
+            }
+
             danmuModel.append({
-                text: text,
+                text: displayText,
                 color: color,
                 track: track,
                 id: Date.now()
@@ -309,17 +321,20 @@ Rectangle {
                             strokeWidth: whiteboardArea.penWidth * 3,
                             points: whiteboardArea.currentPoints.slice()
                         })
-                        // 记录此时已有的最大路径ID，之后添加的新路径将不受此遮罩影响
                         whiteboardArea.lastErasePathId = whiteboardArea.pathIdCounter - 1
                     } else {
                         var drawColor = String(whiteboardArea.penColor)
                         var drawWidth = whiteboardArea.penWidth
-                        whiteboardArea.paths.push({
+                        var newPath = {
                             strokeColor: drawColor,
                             strokeWidth: drawWidth,
                             points: whiteboardArea.currentPoints.slice(),
                             pathId: whiteboardArea.pathIdCounter++
-                        })
+                        }
+                        whiteboardArea.paths.push(newPath)
+
+                        var pathJson = JSON.stringify(newPath)
+                        root.whiteboardDataChanged(pathJson)
                     }
                 }
                 whiteboardArea.currentPoints = []

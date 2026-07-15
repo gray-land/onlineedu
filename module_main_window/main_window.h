@@ -35,16 +35,15 @@ private slots:
     void on_correctHomeworkBtn_clicked();
     void on_viewHomeworkBtn_clicked();
     void on_manageHomeworkBtn_clicked();
-    void on_interactBtn_clicked();
     void on_liveClassBtn_clicked();
     void on_watchLiveBtn_clicked();
+    void on_logoutBtn_clicked();
     void onPlaybackClicked();
     void onClassManageClicked();
     void onToggleDanmakuClicked();
     void on_manageTeacherBtn_clicked();
     void on_profileBtn_clicked();
     void on_adminConsoleBtn_clicked();
-    void on_logoutBtn_clicked();
 
 private slots:
     void checkNewCorrections();

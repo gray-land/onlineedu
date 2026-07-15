@@ -14,6 +14,8 @@
 #include <QString>
 #include <QSize>
 
+class MultiVideoSink;
+
 class AudioVideoCapture : public QObject
 {
     Q_OBJECT
@@ -68,10 +70,12 @@ public:
     void setVideoOutput(QVideoWidget *widget);
 
     QMediaCaptureSession* captureSession();
+    QCamera* camera() const;
 
     qreal currentVolume() const;
 
 signals:
+    void videoFrameAvailable(const QVideoFrame& frame);
     void captureStateChanged(CaptureState state);
     void cameraEnabledChanged(bool enabled);
     void microphoneEnabledChanged(bool enabled);

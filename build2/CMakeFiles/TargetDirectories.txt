@@ -1,0 +1,15 @@
+D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/CMakeFiles/OnlineEduPlatform.dir
+D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/CMakeFiles/edit_cache.dir
+D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/CMakeFiles/rebuild_cache.dir
+D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/CMakeFiles/OnlineEduPlatform_autogen_timestamp_deps.dir
+D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/CMakeFiles/OnlineEduPlatform_autogen.dir
+D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/module_network/CMakeFiles/network.dir
+D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/module_network/CMakeFiles/edit_cache.dir
+D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/module_network/CMakeFiles/rebuild_cache.dir
+D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/module_network/CMakeFiles/network_autogen_timestamp_deps.dir
+D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/module_network/CMakeFiles/network_autogen.dir
+D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/thread_pool/CMakeFiles/thread_pool.dir
+D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/thread_pool/CMakeFiles/edit_cache.dir
+D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/thread_pool/CMakeFiles/rebuild_cache.dir
+D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/thread_pool/CMakeFiles/thread_pool_autogen_timestamp_deps.dir
+D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/thread_pool/CMakeFiles/thread_pool_autogen.dir

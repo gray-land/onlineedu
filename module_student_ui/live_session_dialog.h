@@ -3,6 +3,8 @@
 
 #include <QDialog>
 #include <QString>
+#include <QImage>
+#include <QPixmap>
 #include "global_def.h"
 #include "media_stream/stream_player.h"
 
@@ -14,13 +16,6 @@ class QPushButton;
 class QPlainTextEdit;
 class QCloseEvent;
 class QVideoWidget;
-
-// ======================== 直播会话窗口 ========================
-// 选中课程点击"进入直播"后打开的独立窗口，包含：
-// - QML白板（左侧）
-// - 直播画面 + 弹幕叠加层（右侧）
-// - 网络连接控制 + 弹幕输入
-// - 全屏切换
 
 class LiveSessionDialog : public QDialog {
     Q_OBJECT
@@ -51,6 +46,7 @@ private slots:
     void onToggleFullscreen();
     void onToggleDanmu();
     void addDanmuOverlay(const QString& text, const QString& nickname = QString());
+    void onStreamFrameReceived(const QByteArray& frameData);
 
 private:
     void setupUi();
@@ -60,15 +56,16 @@ private:
     void updateFullscreenButton();
 
     StudentBizLogic* m_bizLogic;
-    QmlEngineWrap*   m_qmlWhiteboard;   // 左侧白板
-    QmlEngineWrap*   m_qmlDanmu;        // 视频上方的弹幕叠加层
-    StreamPlayer*    m_streamPlayer;     // 视频播放器
+    QmlEngineWrap*   m_qmlWhiteboard;
+    QmlEngineWrap*   m_qmlDanmu;
+    StreamPlayer*    m_streamPlayer;
     int     m_courseId;
     QString m_courseName;
     UserInfo m_user;
     QString m_streamUrl;
 
-    // UI elements
+    QLabel*         m_playerTitleLabel;
+    QLabel*         m_videoFrameLabel;
     QLabel*         m_videoStatusLabel;
     QLineEdit*      m_danmuInput;
     QPushButton*    m_sendDanmuBtn;
@@ -81,7 +78,7 @@ private:
     QVideoWidget*   m_videoWidget;
     bool            m_isFullscreen;
     bool            m_danmuEnabled;
-    bool            m_isCleaningUp = false;  // 防止重复清理
+    bool            m_isCleaningUp = false;
 };
 
 #endif // LIVE_SESSION_DIALOG_H

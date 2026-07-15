@@ -100,15 +100,21 @@ void TcpClient::leaveRoom()
     m_nickname.clear();
 }
 
-// ======================== 弹幕 ========================
-
-void TcpClient::sendDanmaku(const QString &content, const QString &color)
+void TcpClient::requestUserList(const QString &streamId)
 {
     QJsonObject msg;
-    msg[QStringLiteral("cmd")]     = NetConst::Cmd::Danmaku;
-    msg[QStringLiteral("content")] = content;
-    msg[QStringLiteral("color")]   = color;
-    msg[QStringLiteral("user_id")] = m_userId;
+    msg[QStringLiteral("cmd")]       = NetConst::Cmd::UserList;
+    msg[QStringLiteral("stream_id")] = streamId;
+    sendMessage(msg);
+}
+
+void TcpClient::sendDanmaku(const QString &nickname, const QString &content, const QString &color)
+{
+    QJsonObject msg;
+    msg[QStringLiteral("cmd")]      = NetConst::Cmd::Danmaku;
+    msg[QStringLiteral("nickname")] = nickname;
+    msg[QStringLiteral("content")]  = content;
+    msg[QStringLiteral("color")]    = color;
     sendMessage(msg);
 }
 
@@ -315,6 +321,9 @@ void TcpClient::dispatchMessage(const QJsonObject &msg)
 
     } else if (cmd == NetConst::Cmd::PullData) {
         emit streamFrameJsonReceived(msg[QStringLiteral("data")].toObject());
+
+    } else if (cmd == QStringLiteral("whiteboard_data")) {
+        emit whiteboardDataReceived(msg[QStringLiteral("data")].toString());
 
     } else if (cmd == NetConst::Cmd::HeartbeatAck) {
         // 心跳正常，无需额外处理

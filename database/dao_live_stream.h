@@ -17,10 +17,10 @@ public:
     QList<LiveStreamInfo> queryLiveByCourse(int course_id);
     QList<LiveStreamInfo> queryLiveByTeacher(int teacher_id);
     bool updateViewerCount(int live_id, int viewer_count);
-
-    // 查询所有正在直播的课程ID集合
+    bool incrementViewerCount(int live_id);
+    bool decrementViewerCount(int live_id);
+    bool hasLiveHistory(int course_id);
     QSet<int> queryActiveLiveCourseIds();
-    // 弹幕开关（全班级）
     bool setDanmakuEnabled(int courseId, bool enabled);
     bool isDanmakuEnabled(int courseId);
 };

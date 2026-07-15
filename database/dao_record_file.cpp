@@ -12,6 +12,11 @@ bool DaoRecordFile::addRecordFile(const RecordFileInfo& record) {
         return false;
     }
 
+    qDebug() << "[DB] INSERT record_file: course_id=" << record.course_id
+             << " file_path=" << record.file_path
+             << " file_size=" << record.file_size
+             << " duration=" << record.duration;
+
     QSqlQuery query(db);
     query.finish();
     query.prepare("INSERT INTO record_file (course_id, file_path, file_size, duration, create_time) "
@@ -23,10 +28,11 @@ bool DaoRecordFile::addRecordFile(const RecordFileInfo& record) {
     query.bindValue(":create_time", record.create_time);
 
     if (!query.exec()) {
-        qWarning() << "Failed to insert record file:" << query.lastError().text();
+        qWarning() << "[DB] FAILED to insert record file:" << query.lastError().text();
         return false;
     }
 
+    qDebug() << "[DB] Record file saved successfully, record_id=" << query.lastInsertId().toInt();
     return true;
 }
 

@@ -1,14 +1,22 @@
 #ifndef STREAM_RECORDER_H
 #define STREAM_RECORDER_H
 
+#pragma once
+
 #include <QObject>
 #include <QMediaRecorder>
 #include <QMediaFormat>
+#include <QMediaCaptureSession>
+#include <QVideoFrameInput>
+#include <QVideoFrame>
+#include <QVideoFrameFormat>
 #include <QUrl>
 #include <QString>
+#include <QDateTime>
+#include <QTimer>
 #include <QtGlobal>
 
-class AudioVideoCapture;
+class QQuickWidget;
 
 class StreamRecorder : public QObject
 {
@@ -22,8 +30,10 @@ public:
         Error
     };
 
-    explicit StreamRecorder(AudioVideoCapture *capture, QObject *parent = nullptr);
+    explicit StreamRecorder(QObject *parent = nullptr);
     ~StreamRecorder();
+
+    void setWhiteboardSource(QQuickWidget *widget);
 
     static QString generateRecordFolderPath();
     static QString generateVideoFileName(int courseId);
@@ -54,13 +64,18 @@ private slots:
     void onRecorderStateChanged(QMediaRecorder::RecorderState state);
     void onDurationChanged(qint64 duration);
     void onErrorOccurred(QMediaRecorder::Error error);
+    void grabWhiteboardFrame();
 
 private:
     QMediaRecorder *m_recorder;
-    AudioVideoCapture *m_capture;
+    QMediaCaptureSession *m_recordSession;
+    QVideoFrameInput *m_videoInput;
+    QQuickWidget *m_whiteboardWidget;
+    QTimer *m_frameTimer;
     RecorderState m_state;
     QString m_currentVideoPath;
     int m_currentCourseId;
+    QImage m_lastFrame;  // Keep alive for QVideoFrame reference
 };
 
 #endif // STREAM_RECORDER_H

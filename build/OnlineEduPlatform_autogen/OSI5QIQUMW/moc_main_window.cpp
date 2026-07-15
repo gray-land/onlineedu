@@ -51,16 +51,15 @@ template <> constexpr inline auto MainWindow::qt_create_metaobjectdata<qt_meta_t
         "on_correctHomeworkBtn_clicked",
         "on_viewHomeworkBtn_clicked",
         "on_manageHomeworkBtn_clicked",
-        "on_interactBtn_clicked",
         "on_liveClassBtn_clicked",
         "on_watchLiveBtn_clicked",
+        "on_logoutBtn_clicked",
         "onPlaybackClicked",
         "onClassManageClicked",
         "onToggleDanmakuClicked",
         "on_manageTeacherBtn_clicked",
         "on_profileBtn_clicked",
         "on_adminConsoleBtn_clicked",
-        "on_logoutBtn_clicked",
         "checkNewCorrections"
     };
 
@@ -85,11 +84,11 @@ template <> constexpr inline auto MainWindow::qt_create_metaobjectdata<qt_meta_t
         QtMocHelpers::SlotData<void()>(10, 2, QMC::AccessPrivate, QMetaType::Void),
         // Slot 'on_manageHomeworkBtn_clicked'
         QtMocHelpers::SlotData<void()>(11, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'on_interactBtn_clicked'
-        QtMocHelpers::SlotData<void()>(12, 2, QMC::AccessPrivate, QMetaType::Void),
         // Slot 'on_liveClassBtn_clicked'
-        QtMocHelpers::SlotData<void()>(13, 2, QMC::AccessPrivate, QMetaType::Void),
+        QtMocHelpers::SlotData<void()>(12, 2, QMC::AccessPrivate, QMetaType::Void),
         // Slot 'on_watchLiveBtn_clicked'
+        QtMocHelpers::SlotData<void()>(13, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'on_logoutBtn_clicked'
         QtMocHelpers::SlotData<void()>(14, 2, QMC::AccessPrivate, QMetaType::Void),
         // Slot 'onPlaybackClicked'
         QtMocHelpers::SlotData<void()>(15, 2, QMC::AccessPrivate, QMetaType::Void),
@@ -103,10 +102,8 @@ template <> constexpr inline auto MainWindow::qt_create_metaobjectdata<qt_meta_t
         QtMocHelpers::SlotData<void()>(19, 2, QMC::AccessPrivate, QMetaType::Void),
         // Slot 'on_adminConsoleBtn_clicked'
         QtMocHelpers::SlotData<void()>(20, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'on_logoutBtn_clicked'
-        QtMocHelpers::SlotData<void()>(21, 2, QMC::AccessPrivate, QMetaType::Void),
         // Slot 'checkNewCorrections'
-        QtMocHelpers::SlotData<void()>(22, 2, QMC::AccessPrivate, QMetaType::Void),
+        QtMocHelpers::SlotData<void()>(21, 2, QMC::AccessPrivate, QMetaType::Void),
     };
     QtMocHelpers::UintData qt_properties {
     };
@@ -140,17 +137,16 @@ void MainWindow::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, 
         case 7: _t->on_correctHomeworkBtn_clicked(); break;
         case 8: _t->on_viewHomeworkBtn_clicked(); break;
         case 9: _t->on_manageHomeworkBtn_clicked(); break;
-        case 10: _t->on_interactBtn_clicked(); break;
-        case 11: _t->on_liveClassBtn_clicked(); break;
-        case 12: _t->on_watchLiveBtn_clicked(); break;
+        case 10: _t->on_liveClassBtn_clicked(); break;
+        case 11: _t->on_watchLiveBtn_clicked(); break;
+        case 12: _t->on_logoutBtn_clicked(); break;
         case 13: _t->onPlaybackClicked(); break;
         case 14: _t->onClassManageClicked(); break;
         case 15: _t->onToggleDanmakuClicked(); break;
         case 16: _t->on_manageTeacherBtn_clicked(); break;
         case 17: _t->on_profileBtn_clicked(); break;
         case 18: _t->on_adminConsoleBtn_clicked(); break;
-        case 19: _t->on_logoutBtn_clicked(); break;
-        case 20: _t->checkNewCorrections(); break;
+        case 19: _t->checkNewCorrections(); break;
         default: ;
         }
     }
@@ -179,14 +175,14 @@ int MainWindow::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 21)
+        if (_id < 20)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 21;
+        _id -= 20;
     }
     if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 21)
+        if (_id < 20)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 21;
+        _id -= 20;
     }
     return _id;
 }
