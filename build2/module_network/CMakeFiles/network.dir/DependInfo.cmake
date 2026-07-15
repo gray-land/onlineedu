@@ -8,9 +8,9 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "D:/OnlineEduPlatform/build2/module_network/network_autogen/mocs_compilation.cpp" "module_network/CMakeFiles/network.dir/network_autogen/mocs_compilation.cpp.obj" "gcc" "module_network/CMakeFiles/network.dir/network_autogen/mocs_compilation.cpp.obj.d"
-  "D:/OnlineEduPlatform/module_network/tcp_client.cpp" "module_network/CMakeFiles/network.dir/tcp_client.cpp.obj" "gcc" "module_network/CMakeFiles/network.dir/tcp_client.cpp.obj.d"
-  "D:/OnlineEduPlatform/module_network/tcp_server.cpp" "module_network/CMakeFiles/network.dir/tcp_server.cpp.obj" "gcc" "module_network/CMakeFiles/network.dir/tcp_server.cpp.obj.d"
+  "D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/module_network/network_autogen/mocs_compilation.cpp" "module_network/CMakeFiles/network.dir/network_autogen/mocs_compilation.cpp.obj" "gcc" "module_network/CMakeFiles/network.dir/network_autogen/mocs_compilation.cpp.obj.d"
+  "D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_network/tcp_client.cpp" "module_network/CMakeFiles/network.dir/tcp_client.cpp.obj" "gcc" "module_network/CMakeFiles/network.dir/tcp_client.cpp.obj.d"
+  "D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_network/tcp_server.cpp" "module_network/CMakeFiles/network.dir/tcp_server.cpp.obj" "gcc" "module_network/CMakeFiles/network.dir/tcp_server.cpp.obj.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

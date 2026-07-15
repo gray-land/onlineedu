@@ -6,8 +6,8 @@
    <rect>
     <x>0</x>
     <y>0</y>
-    <width>800</width>
-    <height>600</height>
+    <width>1000</width>
+    <height>700</height>
    </rect>
   </property>
   <property name="windowTitle">
@@ -34,6 +34,19 @@
       </widget>
      </item>
      <item>
+      <spacer name="horizontalSpacer_2">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+     <item>
       <widget class="QLabel" name="statusLabel">
        <property name="text">
         <string>准备就绪</string>
@@ -46,15 +59,33 @@
     </layout>
    </item>
    <item>
-    <widget class="QWidget" name="videoContainer" native="true">
-     <layout class="QVBoxLayout" name="videoLayout">
-      <property name="spacing">0</property>
-      <property name="margin">0</property>
-      <item>
-       <widget class="QVideoWidget" name="videoWidget" native="true"/>
-      </item>
-     </layout>
-    </widget>
+    <layout class="QHBoxLayout" name="centerLayout">
+     <item>
+      <widget class="QWidget" name="whiteboardContainer" native="true">
+       <layout class="QVBoxLayout" name="whiteboardLayout">
+        <property name="spacing">0</property>
+        <property name="margin">0</property>
+       </layout>
+      </widget>
+     </item>
+     <item>
+      <widget class="QWidget" name="videoContainer" native="true">
+       <property name="minimumWidth">
+        <number>320</number>
+       </property>
+       <property name="maximumWidth">
+        <number>320</number>
+       </property>
+       <layout class="QVBoxLayout" name="videoLayout">
+        <property name="spacing">0</property>
+        <property name="margin">0</property>
+        <item>
+         <widget class="QVideoWidget" name="videoWidget" native="true"/>
+        </item>
+       </layout>
+      </widget>
+     </item>
+    </layout>
    </item>
    <item>
     <layout class="QHBoxLayout" name="controlLayout">
@@ -73,7 +104,55 @@
       </widget>
      </item>
      <item>
+      <widget class="QPushButton" name="viewOnlineBtn">
+       <property name="text">
+        <string>查看在线学生</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="cameraBtn">
+       <property name="text">
+        <string>关闭摄像头</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="micBtn">
+       <property name="text">
+        <string>关闭麦克风</string>
+       </property>
+      </widget>
+     </item>
+     <item>
       <spacer name="horizontalSpacer">
+       <property name="orientation">
+        <enum>Qt::Horizontal</enum>
+       </property>
+       <property name="sizeHint" stdset="0">
+        <size>
+         <width>40</width>
+         <height>20</height>
+        </size>
+       </property>
+      </spacer>
+     </item>
+     <item>
+      <widget class="QLineEdit" name="danmuInput">
+       <property name="placeholderText">
+        <string>输入弹幕内容，回车发送...</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <widget class="QPushButton" name="sendDanmuBtn">
+       <property name="text">
+        <string>发送弹幕</string>
+       </property>
+      </widget>
+     </item>
+     <item>
+      <spacer name="horizontalSpacer_3">
        <property name="orientation">
         <enum>Qt::Horizontal</enum>
        </property>
@@ -93,6 +172,16 @@
       </widget>
      </item>
     </layout>
+   </item>
+   <item>
+    <widget class="QPlainTextEdit" name="danmuLog">
+     <property name="readOnly">
+      <bool>true</bool>
+     </property>
+     <property name="maximumHeight">
+      <number>80</number>
+     </property>
+    </widget>
    </item>
   </layout>
  </widget>

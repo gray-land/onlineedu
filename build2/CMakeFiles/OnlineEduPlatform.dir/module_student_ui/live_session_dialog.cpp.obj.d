@@ -1,6 +1,6 @@
 CMakeFiles/OnlineEduPlatform.dir/module_student_ui/live_session_dialog.cpp.obj: \
- D:\OnlineEduPlatform\module_student_ui\live_session_dialog.cpp \
- D:\OnlineEduPlatform\module_student_ui\live_session_dialog.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_student_ui\live_session_dialog.cpp \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_student_ui\live_session_dialog.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QDialog \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialog.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtwidgetsglobal.h \
@@ -386,11 +386,14 @@ CMakeFiles/OnlineEduPlatform.dir/module_student_ui/live_session_dialog.cpp.obj: 
  D:/Qt/6.11.1/mingw_64/include/QtGui/qcursor.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qbitmap.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
- D:/OnlineEduPlatform/base_tool/global_def.h \
- D:\OnlineEduPlatform\module_student_ui\student_biz_logic.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/QImage \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/QPixmap \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/base_tool/global_def.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_student_ui\student_biz_logic.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QList \
- D:/OnlineEduPlatform/module_interact_qml/qml_engine_wrap.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QMap \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_interact_qml/qml_engine_wrap.h \
  D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/QQuickWidget \
  D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/qquickwidget.h \
  D:/Qt/6.11.1/mingw_64/include/QtQuick/qquickwindow.h \
@@ -473,7 +476,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_student_ui/live_session_dialog.cpp.obj: 
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QWidget \
  D:/Qt/6.11.1/mingw_64/include/QtQml/QQmlContext \
  D:/Qt/6.11.1/mingw_64/include/QtQml/qqmlcontext.h \
- D:/OnlineEduPlatform/module_network/tcp_client.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_network/tcp_client.h \
  D:/Qt/6.11.1/mingw_64/include/QtNetwork/QTcpSocket \
  D:/Qt/6.11.1/mingw_64/include/QtNetwork/qtcpsocket.h \
  D:/Qt/6.11.1/mingw_64/include/QtNetwork/qabstractsocket.h \
@@ -493,7 +496,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_student_ui/live_session_dialog.cpp.obj: 
  D:/Qt/6.11.1/mingw_64/include/QtCore/QTimer \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qtimer.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QByteArray \
- D:/OnlineEduPlatform/module_network/net_const.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_network/net_const.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QVBoxLayout \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qboxlayout.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlayout.h \

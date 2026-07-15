@@ -1,5 +1,5 @@
-D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/M4TOTUKTOE/moc_stream_player.cpp: D:/OnlineEduPlatform/media_stream/stream_player.h \
-  D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h \
+D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/OnlineEduPlatform_autogen/M4TOTUKTOE/moc_stream_player.cpp: D:/OnlineEduPlatform/OnlineEduPlatForm_Z/media_stream/stream_player.h \
+  D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/OnlineEduPlatform_autogen/moc_predefs.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QUrl \

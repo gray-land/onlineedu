@@ -1,7 +1,7 @@
 CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_service.cpp.obj: \
- D:\OnlineEduPlatform\module_course_mgr\course_service.cpp \
- D:\OnlineEduPlatform\module_course_mgr\course_service.h \
- D:/OnlineEduPlatform/base_tool/global_def.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_course_mgr\course_service.cpp \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_course_mgr\course_service.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/base_tool/global_def.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qstring.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qchar.h \
@@ -295,9 +295,18 @@ CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_service.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qalgorithms.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qstringmatcher.h \
- D:/OnlineEduPlatform/database/dao_course.h \
- D:/OnlineEduPlatform/database/dao_record_file.h \
- D:/OnlineEduPlatform/database/dao_live_stream.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QMap \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qmap.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qscopeguard.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qshareddata.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qshareddata_impl.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/map \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_tree.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_map.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_multimap.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/dao_course.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/dao_record_file.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/dao_live_stream.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QDateTime \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qdatetime.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qcalendar.h \
@@ -317,20 +326,14 @@ CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_service.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qtaggedpointer.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qmetacontainer.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qcontainerinfo.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qscopeguard.h \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/list \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_list.h \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/list.tcc \
- D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/map \
- D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_tree.h \
- D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_map.h \
- D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_multimap.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qdebug.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qtextstream.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qcontiguouscache.h \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/climits \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qsharedpointer.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qshareddata.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qsharedpointer_impl.h \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/chrono \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/chrono.h \
@@ -341,8 +344,6 @@ CMakeFiles/OnlineEduPlatform.dir/module_course_mgr/course_service.cpp.obj: \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_multiset.h \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/unordered_set \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/unordered_set.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qmap.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qshareddata_impl.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qset.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qhash.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qvarlengtharray.h \

@@ -3,6 +3,7 @@
 #include "dao_record_file.h"
 #include "dao_live_stream.h"
 #include <QDateTime>
+#include <QMap>
 
 bool CourseService::createCourse(const QString& course_name, const QString& course_desc,
                                  double price, int total_hour, int teacher_id) {
@@ -124,6 +125,20 @@ bool CourseService::updateViewerCount(int live_id, int viewer_count) {
     return dao.updateViewerCount(live_id, viewer_count);
 }
 
+bool CourseService::incrementCourseViewerCount(int course_id) {
+    LiveStreamInfo live = getCurrentLive(course_id);
+    if (live.live_id <= 0) return false;
+    DaoLiveStream dao;
+    return dao.incrementViewerCount(live.live_id);
+}
+
+bool CourseService::decrementCourseViewerCount(int course_id) {
+    LiveStreamInfo live = getCurrentLive(course_id);
+    if (live.live_id <= 0) return false;
+    DaoLiveStream dao;
+    return dao.decrementViewerCount(live.live_id);
+}
+
 LiveStreamInfo CourseService::getCurrentLive(int course_id) {
     DaoLiveStream dao;
     return dao.queryCurrentLive(course_id);
@@ -132,4 +147,21 @@ LiveStreamInfo CourseService::getCurrentLive(int course_id) {
 QList<LiveStreamInfo> CourseService::getCourseLiveHistory(int course_id) {
     DaoLiveStream dao;
     return dao.queryLiveByCourse(course_id);
+}
+
+QMap<int, LiveStreamInfo> CourseService::getCoursesLiveStatus(const QList<int>& courseIds) {
+    QMap<int, LiveStreamInfo> result;
+    DaoLiveStream dao;
+    for (int courseId : courseIds) {
+        LiveStreamInfo live = dao.queryCurrentLive(courseId);
+        if (live.live_id > 0) {
+            result[courseId] = live;
+        }
+    }
+    return result;
+}
+
+bool CourseService::hasLiveHistory(int course_id) {
+    DaoLiveStream dao;
+    return dao.hasLiveHistory(course_id);
 }

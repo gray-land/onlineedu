@@ -3,6 +3,8 @@
 
 #include <QDialog>
 #include <QString>
+#include <QImage>
+#include <QPixmap>
 #include "global_def.h"
 
 class StudentBizLogic;
@@ -43,6 +45,7 @@ private slots:
     void onDanmuReceived(const QString& nickname,
                          const QString& content,
                          const QString& color);
+    void onStreamFrameReceived(const QByteArray& frameData);
 
 private:
     void setupUi();
@@ -57,6 +60,7 @@ private:
 
     // UI elements
     QLabel*         m_playerTitleLabel;
+    QLabel*         m_videoFrameLabel;
     QLineEdit*      m_danmuInput;
     QPushButton*    m_sendDanmuBtn;
     QPushButton*    m_connectServerBtn;

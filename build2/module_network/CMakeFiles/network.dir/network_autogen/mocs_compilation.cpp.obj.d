@@ -1,7 +1,7 @@
 module_network/CMakeFiles/network.dir/network_autogen/mocs_compilation.cpp.obj: \
- D:\OnlineEduPlatform\build2\module_network\network_autogen\mocs_compilation.cpp \
- D:\OnlineEduPlatform\build2\module_network\network_autogen\EWIEGA46WW/moc_tcp_client.cpp \
- D:/OnlineEduPlatform/module_network/tcp_client.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\build2\module_network\network_autogen\mocs_compilation.cpp \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\build2\module_network\network_autogen\EWIEGA46WW/moc_tcp_client.cpp \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_network/tcp_client.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qobject.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qobjectdefs.h \
@@ -379,12 +379,12 @@ module_network/CMakeFiles/network.dir/network_autogen/mocs_compilation.cpp.obj: 
  D:/Qt/6.11.1/mingw_64/include/QtCore/qeventloop.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qdeadlinetimer.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QByteArray \
- D:/OnlineEduPlatform/module_network/net_const.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_network/net_const.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qtmochelpers.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qtmocconstants.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/q20algorithm.h \
- D:\OnlineEduPlatform\build2\module_network\network_autogen\EWIEGA46WW/moc_tcp_server.cpp \
- D:/OnlineEduPlatform/module_network/tcp_server.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\build2\module_network\network_autogen\EWIEGA46WW/moc_tcp_server.cpp \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_network/tcp_server.h \
  D:/Qt/6.11.1/mingw_64/include/QtNetwork/QTcpServer \
  D:/Qt/6.11.1/mingw_64/include/QtNetwork/qtcpserver.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QHash \

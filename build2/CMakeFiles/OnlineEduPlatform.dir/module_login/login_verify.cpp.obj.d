@@ -1,7 +1,7 @@
 CMakeFiles/OnlineEduPlatform.dir/module_login/login_verify.cpp.obj: \
- D:\OnlineEduPlatform\module_login\login_verify.cpp \
- D:\OnlineEduPlatform\module_login\login_verify.h \
- D:/OnlineEduPlatform/base_tool/global_def.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_login\login_verify.cpp \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_login\login_verify.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/base_tool/global_def.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qstring.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qchar.h \
@@ -391,4 +391,4 @@ CMakeFiles/OnlineEduPlatform.dir/module_login/login_verify.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qcursor.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qbitmap.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialogbuttonbox.h \
- D:/OnlineEduPlatform/database/dao_user.h
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/dao_user.h

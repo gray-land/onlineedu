@@ -29,8 +29,9 @@ public:
     void joinRoom(const QString &roomId, const QString &nickname);
     void leaveRoom();
 
-    // 弹幕
-    void sendDanmaku(const QString &content, const QString &color = QStringLiteral("#FFFFFF"));
+    void sendDanmaku(const QString &nickname, const QString &content, const QString &color = QStringLiteral("#FFFFFF"));
+
+    void requestUserList(const QString &streamId);
 
     // 推流
     void startPush(const QString &streamId);
@@ -65,6 +66,7 @@ signals:
     void danmakuReceived(const QString &nickname, const QString &content, const QString &color);
     void streamFrameReceived(const QByteArray &frameData);
     void streamFrameJsonReceived(const QJsonObject &framePayload);
+    void whiteboardDataReceived(const QString &data);
     void pushAck(const QString &streamId, const QString &status);
     void pullAck(const QString &streamId, const QString &status);
     void serverError(const QString &reason);

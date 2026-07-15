@@ -11,13 +11,13 @@
 
 #include <QtCore/QVariant>
 #include <QtWidgets/QApplication>
+#include <QtWidgets/QGridLayout>
 #include <QtWidgets/QHBoxLayout>
-#include <QtWidgets/QHeaderView>
 #include <QtWidgets/QLabel>
 #include <QtWidgets/QMainWindow>
 #include <QtWidgets/QPushButton>
+#include <QtWidgets/QScrollArea>
 #include <QtWidgets/QSpacerItem>
-#include <QtWidgets/QTableWidget>
 #include <QtWidgets/QVBoxLayout>
 #include <QtWidgets/QWidget>
 
@@ -42,7 +42,9 @@ public:
     QPushButton *homeworkManageBtn;
     QSpacerItem *toolbarSpacer2;
     QPushButton *refreshCourseBtn;
-    QTableWidget *courseTable;
+    QScrollArea *courseScrollArea;
+    QWidget *scrollContent;
+    QGridLayout *cardGridLayout;
 
     void setupUi(QMainWindow *StudentMainWindow)
     {
@@ -120,12 +122,20 @@ public:
 
         verticalLayout->addLayout(toolbarLayout);
 
-        courseTable = new QTableWidget(centralWidget);
-        courseTable->setObjectName("courseTable");
-        courseTable->setColumnCount(4);
-        courseTable->setRowCount(0);
+        courseScrollArea = new QScrollArea(centralWidget);
+        courseScrollArea->setObjectName("courseScrollArea");
+        courseScrollArea->setWidgetResizable(true);
+        courseScrollArea->setAlignment(Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop);
+        scrollContent = new QWidget();
+        scrollContent->setObjectName("scrollContent");
+        scrollContent->setGeometry(QRect(0, 0, 980, 550));
+        cardGridLayout = new QGridLayout(scrollContent);
+        cardGridLayout->setObjectName("cardGridLayout");
+        cardGridLayout->setHorizontalSpacing(16);
+        cardGridLayout->setVerticalSpacing(16);
+        courseScrollArea->setWidget(scrollContent);
 
-        verticalLayout->addWidget(courseTable);
+        verticalLayout->addWidget(courseScrollArea);
 
         StudentMainWindow->setCentralWidget(centralWidget);
 
@@ -141,8 +151,9 @@ public:
         networkStatusLabel->setText(QCoreApplication::translate("StudentMainWindow", "\342\227\217 \346\234\252\350\277\236\346\216\245", nullptr));
         networkStatusLabel->setStyleSheet(QCoreApplication::translate("StudentMainWindow", "color: gray; font-size: 12px;", nullptr));
         logoutBtn->setText(QCoreApplication::translate("StudentMainWindow", "\351\200\200\345\207\272\347\231\273\345\275\225", nullptr));
-        courseLabel->setText(QCoreApplication::translate("StudentMainWindow", "\350\257\276\347\250\213\346\223\215\344\275\234", nullptr));
-        enterLiveBtn->setText(QCoreApplication::translate("StudentMainWindow", "\350\277\233\345\205\245\347\233\264\346\222\255", nullptr));
+        courseLabel->setText(QCoreApplication::translate("StudentMainWindow", "\346\210\221\347\232\204\350\257\276\347\250\213", nullptr));
+        courseLabel->setStyleSheet(QCoreApplication::translate("StudentMainWindow", "font-size: 16px; font-weight: bold;", nullptr));
+        enterLiveBtn->setText(QCoreApplication::translate("StudentMainWindow", "\350\277\233\345\205\245\350\257\276\345\240\202", nullptr));
         watchReplayBtn->setText(QCoreApplication::translate("StudentMainWindow", "\345\233\236\347\234\213\345\275\225\346\222\255", nullptr));
         homeworkLabel->setText(QCoreApplication::translate("StudentMainWindow", "\344\275\234\344\270\232\347\256\241\347\220\206", nullptr));
         homeworkManageBtn->setText(QCoreApplication::translate("StudentMainWindow", "\344\275\234\344\270\232\347\256\241\347\220\206", nullptr));

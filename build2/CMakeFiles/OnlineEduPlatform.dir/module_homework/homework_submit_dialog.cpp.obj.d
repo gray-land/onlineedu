@@ -1,6 +1,6 @@
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_submit_dialog.cpp.obj: \
- D:\OnlineEduPlatform\module_homework\homework_submit_dialog.cpp \
- D:\OnlineEduPlatform\module_homework\homework_submit_dialog.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_homework\homework_submit_dialog.cpp \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_homework\homework_submit_dialog.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QDialog \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialog.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtwidgetsglobal.h \
@@ -385,7 +385,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_submit_dialog.cpp.obj:
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qsizepolicy.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qcursor.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qbitmap.h \
- D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/include/ui_homework_submit_dialog.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/OnlineEduPlatform_autogen/include/ui_homework_submit_dialog.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QVariant \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QApplication \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qapplication.h \
@@ -441,14 +441,15 @@ CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_submit_dialog.cpp.obj:
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtextedit.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractscrollarea.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QVBoxLayout \
- D:/OnlineEduPlatform/module_course_mgr/course_service.h \
- D:/OnlineEduPlatform/base_tool/global_def.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_course_mgr/course_service.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/base_tool/global_def.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QList \
- D:/OnlineEduPlatform/database/dao_course.h \
- D:/OnlineEduPlatform/database/dao_homework.h \
- D:\OnlineEduPlatform\module_homework\homework_manager_service.h \
- D:/OnlineEduPlatform/database/dao_operation_log.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QMap \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/dao_course.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/dao_homework.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_homework\homework_manager_service.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/dao_operation_log.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QDir \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qdir.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qdirlisting.h \

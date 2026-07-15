@@ -1,6 +1,6 @@
 CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_player.cpp.obj: \
- D:\OnlineEduPlatform\media_stream\stream_player.cpp \
- D:\OnlineEduPlatform\media_stream\stream_player.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\media_stream\stream_player.cpp \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\media_stream\stream_player.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qobject.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qobjectdefs.h \

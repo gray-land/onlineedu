@@ -1,17 +1,28 @@
-D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/M4TOTUKTOE/moc_stream_recorder.cpp: D:/OnlineEduPlatform/media_stream/stream_recorder.h \
-  D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h \
+D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/OnlineEduPlatform_autogen/M4TOTUKTOE/moc_stream_recorder.cpp: D:/OnlineEduPlatform/OnlineEduPlatForm_Z/media_stream/stream_recorder.h \
+  D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/OnlineEduPlatform_autogen/moc_predefs.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/QDateTime \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/QEvent \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/QList \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/QMargins \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/QRect \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/QRectF \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/QSize \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/QSizeF \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/QTimer \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QUrl \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QtGlobal \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20functional.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/q20iterator.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20memory.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20type_traits.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20utility.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q23type_traits.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q23utility.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qabstracteventdispatcher.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qalgorithms.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qalloc.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qanystringview.h \
@@ -22,11 +33,13 @@ D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/M4TOTUKTOE/moc_stream_reco
   D:/Qt/6.11.1/mingw_64/include/QtCore/qatomic.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qatomic_cxx11.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qbasicatomic.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qbasictimer.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qbindingstorage.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qbytearray.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qbytearrayalgorithms.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qbytearraylist.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qbytearrayview.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qcalendar.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qchar.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qcheckedint_impl.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qcompare.h \
@@ -39,9 +52,16 @@ D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/M4TOTUKTOE/moc_stream_reco
   D:/Qt/6.11.1/mingw_64/include/QtCore/qcontainerinfo.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qcontainertools_impl.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qcontiguouscache.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qcoreapplication.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qcoreapplication_platform.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qcoreevent.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qdarwinhelpers.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qdatastream.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qdatetime.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qdeadlinetimer.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qdebug.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qendian.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qeventloop.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qexceptionhandling.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qflags.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qfloat16.h \
@@ -53,20 +73,27 @@ D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/M4TOTUKTOE/moc_stream_reco
   D:/Qt/6.11.1/mingw_64/include/QtCore/qglobalstatic.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qhash.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qhashfunctions.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qiodevice.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qiodevicebase.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qiterable.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qiterable_impl.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qiterator.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qlatin1stringview.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qline.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qlist.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qlocale.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qlogging.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qmalloc.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qmap.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qmargins.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qmath.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qmetacontainer.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qmetaobject.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qmetasequence.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qmetatype.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qminmax.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qnamespace.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qnativeinterface.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qnumeric.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qobject.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qobject_impl.h \
@@ -74,7 +101,10 @@ D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/M4TOTUKTOE/moc_stream_reco
   D:/Qt/6.11.1/mingw_64/include/QtCore/qobjectdefs_impl.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qoverload.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qpair.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qpoint.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qpointer.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qprocessordetection.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qrect.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qrefcount.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qscopedpointer.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qscopeguard.h \
@@ -84,6 +114,7 @@ D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/M4TOTUKTOE/moc_stream_reco
   D:/Qt/6.11.1/mingw_64/include/QtCore/qsharedpointer.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qsharedpointer_impl.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qsize.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qspan.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qstdlibdetection.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qstring.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qstringalgorithms.h \
@@ -110,6 +141,7 @@ D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/M4TOTUKTOE/moc_stream_reco
   D:/Qt/6.11.1/mingw_64/include/QtCore/qtenvironmentvariables.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qtextstream.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qtformat_impl.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qtimer.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qtmetamacros.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qtnoop.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qtpreprocessorsupport.h \
@@ -119,25 +151,111 @@ D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/M4TOTUKTOE/moc_stream_reco
   D:/Qt/6.11.1/mingw_64/include/QtCore/qtversion.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qtversionchecks.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qtypeinfo.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qtyperevision.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qtypes.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qurl.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qutf8stringview.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qvariant.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qvarlengtharray.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qversionnumber.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qversiontagging.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qxptype_traits.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qyieldcpu.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/QMatrix4x4 \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/QTransform \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qaction.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qbitmap.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qbrush.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qcolor.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qcursor.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qevent.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qeventpoint.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qfont.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qfontinfo.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qfontmetrics.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qfontvariableaxis.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qgenericmatrix.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qguiapplication.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qguiapplication_platform.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qicon.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qimage.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qinputdevice.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qinputmethod.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qkeysequence.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qmatrix4x4.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qpaintdevice.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qpalette.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qpixelformat.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qpixmap.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qpointingdevice.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qpolygon.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qregion.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qrgb.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qrgba64.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qscreen.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qscreen_platform.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qsurface.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qsurfaceformat.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qtgui-config.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qtguiexports.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qtguiglobal.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qtransform.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qvector2d.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qvector3d.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qvector4d.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qvectornd.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qwindow.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qwindowdefs.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qwindowdefs_win.h \
   D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaFormat \
   D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaRecorder \
+  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QVideoFrame \
+  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QVideoFrameInput \
   D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediaformat.h \
   D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediametadata.h \
   D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediarecorder.h \
   D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimedia-config.h \
   D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimediaexports.h \
   D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimediaglobal.h \
+  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtvideo.h \
+  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qvideoframe.h \
+  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qvideoframeformat.h \
+  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qvideoframeinput.h \
+  D:/Qt/6.11.1/mingw_64/include/QtNetwork/qtnetwork-config.h \
+  D:/Qt/6.11.1/mingw_64/include/QtNetwork/qtnetworkexports.h \
+  D:/Qt/6.11.1/mingw_64/include/QtNetwork/qtnetworkglobal.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQml/qjsnumbercoercion.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQml/qjsprimitivevalue.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQml/qjsvalue.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQml/qqml.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQml/qqmldebug.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQml/qqmlerror.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQml/qqmlinfo.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQml/qqmllist.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQml/qqmlparserstatus.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQml/qqmlprivate.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQml/qqmlpropertyvaluesource.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQml/qqmlregistration.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQml/qtqml-config.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQml/qtqmlexports.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQml/qtqmlglobal.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQmlIntegration/qqmlintegration.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQuick/qquickwindow.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQuick/qsggeometry.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQuick/qsgnode.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQuick/qsgrendererinterface.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQuick/qtquick-config.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQuick/qtquickexports.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQuick/qtquickglobal.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/QQuickWidget \
+  D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/qquickwidget.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/qtquickwidgetsexports.h \
+  D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/qtquickwidgetsglobal.h \
+  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qsizepolicy.h \
+  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtwidgets-config.h \
+  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtwidgetsexports.h \
+  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtwidgetsglobal.h \
+  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qwidget.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/algorithm \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/array \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/atomic \
@@ -231,6 +349,7 @@ D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/M4TOTUKTOE/moc_stream_reco
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/uses_allocator_args.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/utility.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/vector.tcc \
+  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cassert \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cctype \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cerrno \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/chrono \
@@ -309,6 +428,7 @@ D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/M4TOTUKTOE/moc_stream_reco
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/gthr-default.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/gthr.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/os_defines.h \
+  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/float.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/limits.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/stdarg.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/stdbool.h \

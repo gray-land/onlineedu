@@ -34,11 +34,11 @@ LiveSessionDialog::LiveSessionDialog(StudentBizLogic* bizLogic,
 }
 
 LiveSessionDialog::~LiveSessionDialog() {
-    m_bizLogic->disconnectLiveServer();
+    m_bizLogic->leaveCurrentRoom();
 }
 
 void LiveSessionDialog::closeEvent(QCloseEvent* event) {
-    m_bizLogic->disconnectLiveServer();
+    m_bizLogic->leaveCurrentRoom();
     QDialog::closeEvent(event);
 }
 
@@ -67,14 +67,23 @@ void LiveSessionDialog::setupUi() {
     qmlLayout->addWidget(m_qmlEngine);
     centerLayout->addWidget(qmlContainer, 3);
 
-    // Right: live player placeholder
+    // Right: live player
     QWidget* liveContainer = new QWidget(centerWidget);
     QVBoxLayout* liveLayout = new QVBoxLayout(liveContainer);
-    m_playerTitleLabel = new QLabel("直播画面", liveContainer);
+    liveLayout->setContentsMargins(0, 0, 0, 0);
+    
+    m_playerTitleLabel = new QLabel(QString("直播中 - %1").arg(m_courseName), liveContainer);
     m_playerTitleLabel->setAlignment(Qt::AlignCenter);
     m_playerTitleLabel->setStyleSheet(
-        "font-size: 14px; color: gray; background-color: #f0f0f0;");
+        "font-size: 14px; color: white; background-color: #333333; padding: 5px;");
+    
+    m_videoFrameLabel = new QLabel(liveContainer);
+    m_videoFrameLabel->setAlignment(Qt::AlignCenter);
+    m_videoFrameLabel->setStyleSheet("background-color: black;");
+    m_videoFrameLabel->setScaledContents(true);
+    
     liveLayout->addWidget(m_playerTitleLabel);
+    liveLayout->addWidget(m_videoFrameLabel, 1);
     centerLayout->addWidget(liveContainer, 2);
 
     mainLayout->addWidget(centerWidget, 1);
@@ -121,6 +130,10 @@ void LiveSessionDialog::setupConnections() {
     // Danmu from server
     connect(client, &TcpClient::danmakuReceived,
             this, &LiveSessionDialog::onDanmuReceived);
+    
+    // Stream frame from server
+    connect(client, &TcpClient::streamFrameReceived,
+            this, &LiveSessionDialog::onStreamFrameReceived);
 
     // Biz logic signals
     connect(m_bizLogic, &StudentBizLogic::liveConnected, this, [this]() {
@@ -152,7 +165,8 @@ void LiveSessionDialog::enterLiveRoom() {
 
     QTimer::singleShot(1000, this, [this]() {
         if (m_bizLogic->isLiveConnected()) {
-            m_bizLogic->enterLiveStream(m_courseId);
+            QString nickname = m_user.real_name.isEmpty() ? m_user.username : m_user.real_name;
+            m_bizLogic->enterLiveStream(m_courseId, nickname);
             m_danmuLog->appendPlainText(
                 QString("[系统] 已进入课程 %1 的直播间").arg(m_courseName));
             m_playerTitleLabel->setText(
@@ -212,6 +226,16 @@ void LiveSessionDialog::onNetworkError(const QString& error) {
     m_danmuLog->appendPlainText("[网络] 连接错误: " + error);
     m_connectServerBtn->setEnabled(true);
     m_disconnectServerBtn->setEnabled(false);
+}
+
+void LiveSessionDialog::onStreamFrameReceived(const QByteArray& frameData) {
+    if (m_videoFrameLabel) {
+        QImage image;
+        image.loadFromData(frameData, "JPEG");
+        if (!image.isNull()) {
+            m_videoFrameLabel->setPixmap(QPixmap::fromImage(image));
+        }
+    }
 }
 
 void LiveSessionDialog::onDanmuReceived(const QString& nickname,

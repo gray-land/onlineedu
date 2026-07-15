@@ -1,5 +1,5 @@
 CMakeFiles/OnlineEduPlatform.dir/main.cpp.obj: \
- D:\OnlineEduPlatform\main.cpp \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\main.cpp \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QApplication \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qapplication.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtwidgetsglobal.h \
@@ -401,8 +401,15 @@ CMakeFiles/OnlineEduPlatform.dir/main.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qsizepolicy.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialogbuttonbox.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QDebug \
- D:/OnlineEduPlatform/database/db_manager.h \
- D:/OnlineEduPlatform/database/db_config.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QVideoFrame \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qvideoframe.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimediaglobal.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimedia-config.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimediaexports.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtvideo.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qvideoframeformat.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/db_manager.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/db_config.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
  D:/Qt/6.11.1/mingw_64/include/QtSql/QSqlQuery \
  D:/Qt/6.11.1/mingw_64/include/QtSql/qsqlquery.h \
@@ -412,25 +419,78 @@ CMakeFiles/OnlineEduPlatform.dir/main.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtSql/qsqldatabase.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qmetaobject.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QVariant \
- D:/OnlineEduPlatform/base_tool/global_def.h \
- D:\OnlineEduPlatform\module_login/login_window.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/db_config.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/base_tool/global_def.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/media_stream/simple_http_server.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
+ D:/Qt/6.11.1/mingw_64/include/QtNetwork/QTcpServer \
+ D:/Qt/6.11.1/mingw_64/include/QtNetwork/qtcpserver.h \
+ D:/Qt/6.11.1/mingw_64/include/QtNetwork/qtnetworkglobal.h \
+ D:/Qt/6.11.1/mingw_64/include/QtNetwork/qtnetwork-config.h \
+ D:/Qt/6.11.1/mingw_64/include/QtNetwork/qtnetworkexports.h \
+ D:/Qt/6.11.1/mingw_64/include/QtNetwork/qabstractsocket.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qiodevice.h \
+ D:/Qt/6.11.1/mingw_64/include/QtNetwork/qhostaddress.h \
+ D:/Qt/6.11.1/mingw_64/include/QtNetwork/QTcpSocket \
+ D:/Qt/6.11.1/mingw_64/include/QtNetwork/qtcpsocket.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QDir \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qdir.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qdirlisting.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qfiledevice.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/filesystem \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/fs_fwd.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/fs_path.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/locale \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/locale_facets.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cwctype \
+ D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wctype.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/ctype_base.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/ctype_inline.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/locale_facets.tcc \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/locale_facets_nonio.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/time_members.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/messages_members.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/codecvt.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/locale_facets_nonio.tcc \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/locale_conv.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/iomanip \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/quoted_string.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/sstream \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/istream \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ios \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/basic_ios.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/basic_ios.tcc \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ostream \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/ostream.tcc \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/istream.tcc \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/sstream.tcc \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/codecvt \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/fs_dir.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/fs_ops.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qdatetime.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qcalendar.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qfile.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qfileinfo.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qtimezone.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QFileInfo \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QFile \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QUrl \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qurl.h \
+ D:/Qt/6.11.1/mingw_64/include/QtNetwork/QNetworkInterface \
+ D:/Qt/6.11.1/mingw_64/include/QtNetwork/qnetworkinterface.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QByteArray \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_login/login_window.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QDialog \
- D:\OnlineEduPlatform\module_main_window/main_window.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_main_window/main_window.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QMainWindow \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qmainwindow.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtabwidget.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QTimer \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qtimer.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QDateTime \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qdatetime.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qcalendar.h \
- D:\OnlineEduPlatform\module_main_window/live_stream_dialog.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_main_window/live_stream_dialog.h \
  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaPlayer \
  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediaplayer.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qurl.h \
- D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimediaglobal.h \
- D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimedia-config.h \
- D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimediaexports.h \
  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtaudio.h \
  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudio.h \
  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QAudioOutput \
@@ -443,9 +503,8 @@ CMakeFiles/OnlineEduPlatform.dir/main.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlabel.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qframe.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qpicture.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qiodevice.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qtextdocument.h \
- D:/Qt/6.11.1/mingw_64/include/QtGui/QResizeEvent \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/QCloseEvent \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qevent.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qeventpoint.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qvector2d.h \
@@ -460,4 +519,24 @@ CMakeFiles/OnlineEduPlatform.dir/main.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QSizeF \
  D:/Qt/6.11.1/mingw_64/include/QtGui/QTransform \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qscreen_platform.h \
- D:\OnlineEduPlatform\module_student_ui/student_mainwindow.h
+ D:/Qt/6.11.1/mingw_64/include/QtGui/QResizeEvent \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QLineEdit \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlineedit.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextcursor.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextformat.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qpen.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextoption.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QPushButton \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qpushbutton.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractbutton.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/QPlainTextEdit \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qplaintextedit.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtextedit.h \
+ D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractscrollarea.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qabstracttextdocumentlayout.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextlayout.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qglyphrun.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qrawfont.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qfontdatabase.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_student_ui/student_mainwindow.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QMap

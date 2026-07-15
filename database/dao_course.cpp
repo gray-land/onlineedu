@@ -182,9 +182,12 @@ QList<CourseInfo> DaoCourse::queryApprovedCourses() {
     if (!db.isOpen()) return list;
     QSqlQuery query(db);
     query.finish();
-    query.prepare("SELECT course_id, course_name, teacher_id, course_desc, "
-                  "cover_img, video_path, price, total_hour, status "
-                  "FROM t_course WHERE status = 1");
+    query.prepare("SELECT c.course_id, c.course_name, c.teacher_id, c.course_desc, "
+                  "c.cover_img, c.video_path, c.price, c.total_hour, c.status, "
+                  "COALESCE(u.real_name, '') AS teacher_name "
+                  "FROM t_course c "
+                  "LEFT JOIN t_user u ON c.teacher_id = u.user_id "
+                  "WHERE c.status = 1");
     if (query.exec()) {
         while (query.next()) {
             CourseInfo c;
@@ -197,6 +200,7 @@ QList<CourseInfo> DaoCourse::queryApprovedCourses() {
             c.price = query.value(6).toDouble();
             c.total_hour = query.value(7).toInt();
             c.status = query.value(8).toInt();
+            c.teacher_name = query.value(9).toString();
             list.append(c);
         }
     }

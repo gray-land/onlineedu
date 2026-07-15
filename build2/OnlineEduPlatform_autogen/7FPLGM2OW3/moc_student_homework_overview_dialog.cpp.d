@@ -1,7 +1,7 @@
-D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/7FPLGM2OW3/moc_student_homework_overview_dialog.cpp: D:/OnlineEduPlatform/module_homework/student_homework_overview_dialog.h \
-  D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h \
-  D:/OnlineEduPlatform/base_tool/global_def.h \
-  D:/OnlineEduPlatform/module_homework/student_homework_detail_dialog.h \
+D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/OnlineEduPlatform_autogen/7FPLGM2OW3/moc_student_homework_overview_dialog.cpp: D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/student_homework_overview_dialog.h \
+  D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/OnlineEduPlatform_autogen/moc_predefs.h \
+  D:/OnlineEduPlatform/OnlineEduPlatForm_Z/base_tool/global_def.h \
+  D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/student_homework_detail_dialog.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QDateTime \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QTimer \

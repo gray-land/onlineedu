@@ -1,8 +1,9 @@
-D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/OSI5QIQUMW/moc_main_window.cpp: D:/OnlineEduPlatform/module_main_window/main_window.h \
-  D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h \
-  D:/OnlineEduPlatform/base_tool/global_def.h \
-  D:/OnlineEduPlatform/module_main_window/live_stream_dialog.h \
+D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/OnlineEduPlatform_autogen/OSI5QIQUMW/moc_main_window.cpp: D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_main_window/main_window.h \
+  D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/OnlineEduPlatform_autogen/moc_predefs.h \
+  D:/OnlineEduPlatform/OnlineEduPlatForm_Z/base_tool/global_def.h \
+  D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_main_window/live_stream_dialog.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QDateTime \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/QDir \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QList \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QRect \
@@ -57,9 +58,14 @@ D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/OSI5QIQUMW/moc_main_window
   D:/Qt/6.11.1/mingw_64/include/QtCore/qdatetime.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qdeadlinetimer.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qdebug.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qdir.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qdirlisting.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qendian.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qeventloop.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qexceptionhandling.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qfile.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qfiledevice.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qfileinfo.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qflags.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qfloat16.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qforeach.h \
@@ -135,6 +141,7 @@ D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/OSI5QIQUMW/moc_main_window
   D:/Qt/6.11.1/mingw_64/include/QtCore/qtextstream.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qtformat_impl.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qtimer.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qtimezone.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qtmetamacros.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qtnoop.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qtpreprocessorsupport.h \
@@ -152,8 +159,10 @@ D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/OSI5QIQUMW/moc_main_window
   D:/Qt/6.11.1/mingw_64/include/QtCore/qversiontagging.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qxptype_traits.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qyieldcpu.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/QCloseEvent \
   D:/Qt/6.11.1/mingw_64/include/QtGui/QResizeEvent \
   D:/Qt/6.11.1/mingw_64/include/QtGui/QTransform \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qabstracttextdocumentlayout.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qaction.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qbitmap.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qbrush.h \
@@ -162,9 +171,11 @@ D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/OSI5QIQUMW/moc_main_window
   D:/Qt/6.11.1/mingw_64/include/QtGui/qevent.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qeventpoint.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qfont.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qfontdatabase.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qfontinfo.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qfontmetrics.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qfontvariableaxis.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qglyphrun.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qguiapplication.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qguiapplication_platform.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qicon.h \
@@ -174,17 +185,23 @@ D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/OSI5QIQUMW/moc_main_window
   D:/Qt/6.11.1/mingw_64/include/QtGui/qkeysequence.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qpaintdevice.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qpalette.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qpen.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qpicture.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qpixelformat.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qpixmap.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qpointingdevice.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qpolygon.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qrawfont.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qregion.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qrgb.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qrgba64.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qscreen.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qscreen_platform.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qtextcursor.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qtextdocument.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qtextformat.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qtextlayout.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/qtextoption.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qtgui-config.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qtguiexports.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qtguiglobal.h \
@@ -195,6 +212,7 @@ D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/OSI5QIQUMW/moc_main_window
   D:/Qt/6.11.1/mingw_64/include/QtGui/qwindowdefs_win.h \
   D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QAudioOutput \
   D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaPlayer \
+  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QVideoFrame \
   D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudio.h \
   D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudiooutput.h \
   D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediaplayer.h \
@@ -202,19 +220,31 @@ D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/OSI5QIQUMW/moc_main_window
   D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimedia-config.h \
   D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimediaexports.h \
   D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtmultimediaglobal.h \
+  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtvideo.h \
+  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qvideoframe.h \
+  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qvideoframeformat.h \
   D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/QVideoWidget \
   D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qtmultimediawidgetsexports.h \
   D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qtmultimediawidgetsglobal.h \
   D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qvideowidget.h \
   D:/Qt/6.11.1/mingw_64/include/QtWidgets/QDialog \
   D:/Qt/6.11.1/mingw_64/include/QtWidgets/QLabel \
+  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QLineEdit \
   D:/Qt/6.11.1/mingw_64/include/QtWidgets/QMainWindow \
+  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QPlainTextEdit \
+  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QPushButton \
+  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractbutton.h \
+  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractscrollarea.h \
   D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialog.h \
   D:/Qt/6.11.1/mingw_64/include/QtWidgets/qframe.h \
   D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlabel.h \
+  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlineedit.h \
   D:/Qt/6.11.1/mingw_64/include/QtWidgets/qmainwindow.h \
+  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qplaintextedit.h \
+  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qpushbutton.h \
   D:/Qt/6.11.1/mingw_64/include/QtWidgets/qsizepolicy.h \
   D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtabwidget.h \
+  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtextedit.h \
   D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtwidgets-config.h \
   D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtwidgetsexports.h \
   D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtwidgetsglobal.h \
@@ -232,11 +262,14 @@ D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/OSI5QIQUMW/moc_main_window
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/allocator.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/atomic_base.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/atomic_lockfree_defines.h \
+  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/basic_ios.h \
+  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/basic_ios.tcc \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/basic_string.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/basic_string.tcc \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/char_traits.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/charconv.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/chrono.h \
+  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/codecvt.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/concept_check.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/cpp_type_traits.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/cxxabi_forced.h \
@@ -246,6 +279,10 @@ D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/OSI5QIQUMW/moc_main_window
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/exception.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/exception_defines.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/exception_ptr.h \
+  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/fs_dir.h \
+  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/fs_fwd.h \
+  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/fs_ops.h \
+  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/fs_path.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/functexcept.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/functional_hash.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/hash_bytes.h \
@@ -253,9 +290,15 @@ D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/OSI5QIQUMW/moc_main_window
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/hashtable_policy.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/invoke.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/ios_base.h \
+  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/istream.tcc \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/list.tcc \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/locale_classes.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/locale_classes.tcc \
+  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/locale_conv.h \
+  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/locale_facets.h \
+  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/locale_facets.tcc \
+  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/locale_facets_nonio.h \
+  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/locale_facets_nonio.tcc \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/localefwd.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/memory_resource.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/memoryfwd.h \
@@ -263,11 +306,13 @@ D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/OSI5QIQUMW/moc_main_window
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/nested_exception.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/new_allocator.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/node_handle.h \
+  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/ostream.tcc \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/ostream_insert.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/parse_numbers.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/postypes.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/predefined_ops.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/ptr_traits.h \
+  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/quoted_string.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/range_access.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/refwrap.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/requires_hosted.h \
@@ -275,6 +320,7 @@ D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/OSI5QIQUMW/moc_main_window
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/shared_ptr_atomic.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/shared_ptr_base.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/specfun.h \
+  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/sstream.tcc \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/std_abs.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/std_function.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_algo.h \
@@ -319,6 +365,7 @@ D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/OSI5QIQUMW/moc_main_window
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/climits \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/clocale \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cmath \
+  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/codecvt \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/compare \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cstddef \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cstdint \
@@ -327,6 +374,7 @@ D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/OSI5QIQUMW/moc_main_window
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cstring \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ctime \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cwchar \
+  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cwctype \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/debug/assertions.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/debug/debug.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/exception \
@@ -337,17 +385,23 @@ D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/OSI5QIQUMW/moc_main_window
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ext/numeric_traits.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ext/string_conversions.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ext/type_traits.h \
+  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/filesystem \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/functional \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/initializer_list \
+  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/iomanip \
+  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ios \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/iosfwd \
+  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/istream \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/iterator \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/limits \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/list \
+  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/locale \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/map \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/memory \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/new \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/numeric \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/optional \
+  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ostream \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/pstl/execution_defs.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/pstl/glue_algorithm_defs.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/pstl/glue_memory_defs.h \
@@ -355,6 +409,7 @@ D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/OSI5QIQUMW/moc_main_window
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/pstl/pstl_config.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ratio \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/set \
+  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/sstream \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/stdexcept \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/stdlib.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/streambuf \
@@ -387,10 +442,14 @@ D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/OSI5QIQUMW/moc_main_window
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/c++config.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/c++locale.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/cpu_defines.h \
+  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/ctype_base.h \
+  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/ctype_inline.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/error_constants.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/gthr-default.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/gthr.h \
+  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/messages_members.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/os_defines.h \
+  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/time_members.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/limits.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/stdarg.h \
   D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/stdbool.h \
@@ -431,4 +490,5 @@ D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/OSI5QIQUMW/moc_main_window
   D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/sys/types.h \
   D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/time.h \
   D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/vadefs.h \
-  D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h
+  D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h \
+  D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wctype.h

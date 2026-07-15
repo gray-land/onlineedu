@@ -58,7 +58,8 @@ template <> constexpr inline auto StreamRecorder::qt_create_metaobjectdata<qt_me
         "QMediaRecorder::RecorderState",
         "onDurationChanged",
         "onErrorOccurred",
-        "QMediaRecorder::Error"
+        "QMediaRecorder::Error",
+        "onRecordFrame"
     };
 
     QtMocHelpers::UintData qt_methods {
@@ -98,6 +99,8 @@ template <> constexpr inline auto StreamRecorder::qt_create_metaobjectdata<qt_me
         QtMocHelpers::SlotData<void(QMediaRecorder::Error)>(19, 2, QMC::AccessPrivate, QMetaType::Void, {{
             { 0x80000000 | 20, 15 },
         }}),
+        // Slot 'onRecordFrame'
+        QtMocHelpers::SlotData<void()>(21, 2, QMC::AccessPrivate, QMetaType::Void),
     };
     QtMocHelpers::UintData qt_properties {
     };
@@ -132,6 +135,7 @@ void StreamRecorder::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _
         case 8: _t->onRecorderStateChanged((*reinterpret_cast<std::add_pointer_t<QMediaRecorder::RecorderState>>(_a[1]))); break;
         case 9: _t->onDurationChanged((*reinterpret_cast<std::add_pointer_t<qint64>>(_a[1]))); break;
         case 10: _t->onErrorOccurred((*reinterpret_cast<std::add_pointer_t<QMediaRecorder::Error>>(_a[1]))); break;
+        case 11: _t->onRecordFrame(); break;
         default: ;
         }
     }
@@ -174,14 +178,14 @@ int StreamRecorder::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 11)
+        if (_id < 12)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 11;
+        _id -= 12;
     }
     if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 11)
+        if (_id < 12)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 11;
+        _id -= 12;
     }
     return _id;
 }

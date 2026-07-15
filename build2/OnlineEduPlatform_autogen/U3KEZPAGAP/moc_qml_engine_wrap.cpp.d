@@ -1,5 +1,5 @@
-D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/U3KEZPAGAP/moc_qml_engine_wrap.cpp: D:/OnlineEduPlatform/module_interact_qml/qml_engine_wrap.h \
-  D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h \
+D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/OnlineEduPlatform_autogen/U3KEZPAGAP/moc_qml_engine_wrap.cpp: D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_interact_qml/qml_engine_wrap.h \
+  D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/OnlineEduPlatform_autogen/moc_predefs.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QEvent \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QList \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QMargins \

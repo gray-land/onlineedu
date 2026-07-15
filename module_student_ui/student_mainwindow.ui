@@ -63,14 +63,17 @@
       <item>
        <widget class="QLabel" name="courseLabel">
         <property name="text">
-         <string>课程操作</string>
+         <string>我的课程</string>
+        </property>
+        <property name="styleSheet">
+         <string>font-size: 16px; font-weight: bold;</string>
         </property>
        </widget>
       </item>
       <item>
        <widget class="QPushButton" name="enterLiveBtn">
         <property name="text">
-         <string>进入直播</string>
+         <string>进入课堂</string>
         </property>
        </widget>
       </item>
@@ -132,13 +135,31 @@
     </item>
 
     <item>
-     <widget class="QTableWidget" name="courseTable">
-      <property name="columnCount">
-       <number>4</number>
+     <widget class="QScrollArea" name="courseScrollArea">
+      <property name="widgetResizable">
+       <bool>true</bool>
       </property>
-      <property name="rowCount">
-       <number>0</number>
+      <property name="alignment">
+       <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set>
       </property>
+      <widget class="QWidget" name="scrollContent">
+       <property name="geometry">
+        <rect>
+         <x>0</x>
+         <y>0</y>
+         <width>980</width>
+         <height>550</height>
+        </rect>
+       </property>
+       <layout class="QGridLayout" name="cardGridLayout">
+        <property name="horizontalSpacing">
+         <number>16</number>
+        </property>
+        <property name="verticalSpacing">
+         <number>16</number>
+        </property>
+       </layout>
+      </widget>
      </widget>
     </item>
 

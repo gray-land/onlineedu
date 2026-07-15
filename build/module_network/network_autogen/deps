@@ -1,11 +1,11 @@
 network_autogen/timestamp: \
-	D:/OnlineEduPlatform/build/module_network/network_autogen/moc_predefs.h \
-	D:/OnlineEduPlatform/module_network/CMakeLists.txt \
-	D:/OnlineEduPlatform/module_network/net_const.h \
-	D:/OnlineEduPlatform/module_network/tcp_client.cpp \
-	D:/OnlineEduPlatform/module_network/tcp_client.h \
-	D:/OnlineEduPlatform/module_network/tcp_server.cpp \
-	D:/OnlineEduPlatform/module_network/tcp_server.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build/module_network/network_autogen/moc_predefs.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_network/CMakeLists.txt \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_network/net_const.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_network/tcp_client.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_network/tcp_client.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_network/tcp_server.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_network/tcp_server.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QByteArray \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QHash \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QJsonArray \
@@ -378,4 +378,4 @@ network_autogen/timestamp: \
 	D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/time.h \
 	D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/vadefs.h \
 	D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h \
-	D:/Qt/Tools/CMake_64/bin/cmake.exe
+	C:/Program\ Files/CMake/bin/cmake.exe

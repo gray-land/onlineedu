@@ -50,7 +50,9 @@ template <> constexpr inline auto LiveSessionDialog::qt_create_metaobjectdata<qt
         "onDanmuReceived",
         "nickname",
         "content",
-        "color"
+        "color",
+        "onStreamFrameReceived",
+        "frameData"
     };
 
     QtMocHelpers::UintData qt_methods {
@@ -71,6 +73,10 @@ template <> constexpr inline auto LiveSessionDialog::qt_create_metaobjectdata<qt
         // Slot 'onDanmuReceived'
         QtMocHelpers::SlotData<void(const QString &, const QString &, const QString &)>(9, 2, QMC::AccessPrivate, QMetaType::Void, {{
             { QMetaType::QString, 10 }, { QMetaType::QString, 11 }, { QMetaType::QString, 12 },
+        }}),
+        // Slot 'onStreamFrameReceived'
+        QtMocHelpers::SlotData<void(const QByteArray &)>(13, 2, QMC::AccessPrivate, QMetaType::Void, {{
+            { QMetaType::QByteArray, 14 },
         }}),
     };
     QtMocHelpers::UintData qt_properties {
@@ -102,6 +108,7 @@ void LiveSessionDialog::qt_static_metacall(QObject *_o, QMetaObject::Call _c, in
         case 4: _t->onNetworkDisconnected(); break;
         case 5: _t->onNetworkError((*reinterpret_cast<std::add_pointer_t<QString>>(_a[1]))); break;
         case 6: _t->onDanmuReceived((*reinterpret_cast<std::add_pointer_t<QString>>(_a[1])),(*reinterpret_cast<std::add_pointer_t<QString>>(_a[2])),(*reinterpret_cast<std::add_pointer_t<QString>>(_a[3]))); break;
+        case 7: _t->onStreamFrameReceived((*reinterpret_cast<std::add_pointer_t<QByteArray>>(_a[1]))); break;
         default: ;
         }
     }
@@ -126,14 +133,14 @@ int LiveSessionDialog::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 7)
+        if (_id < 8)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 7;
+        _id -= 8;
     }
     if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 7)
+        if (_id < 8)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 7;
+        _id -= 8;
     }
     return _id;
 }

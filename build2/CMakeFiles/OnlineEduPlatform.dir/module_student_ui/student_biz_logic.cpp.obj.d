@@ -1,6 +1,6 @@
 CMakeFiles/OnlineEduPlatform.dir/module_student_ui/student_biz_logic.cpp.obj: \
- D:\OnlineEduPlatform\module_student_ui\student_biz_logic.cpp \
- D:\OnlineEduPlatform\module_student_ui\student_biz_logic.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_student_ui\student_biz_logic.cpp \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_student_ui\student_biz_logic.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qobject.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qobjectdefs.h \
@@ -323,9 +323,13 @@ CMakeFiles/OnlineEduPlatform.dir/module_student_ui/student_biz_logic.cpp.obj: \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ratio \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ctime \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QList \
- D:/OnlineEduPlatform/base_tool/global_def.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QMap \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qmap.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qshareddata.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qshareddata_impl.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/base_tool/global_def.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
- D:/OnlineEduPlatform/module_network/tcp_client.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_network/tcp_client.h \
  D:/Qt/6.11.1/mingw_64/include/QtNetwork/QTcpSocket \
  D:/Qt/6.11.1/mingw_64/include/QtNetwork/qtcpsocket.h \
  D:/Qt/6.11.1/mingw_64/include/QtNetwork/qtnetworkglobal.h \
@@ -337,7 +341,6 @@ CMakeFiles/OnlineEduPlatform.dir/module_student_ui/student_biz_logic.cpp.obj: \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cassert \
  D:/Qt/6.11.1/mingw_64/include/QtCore/q20iterator.h \
  D:/Qt/6.11.1/mingw_64/include/QtNetwork/qhostaddress.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qshareddata.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qvariant.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qdebug.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qtextstream.h \
@@ -350,8 +353,6 @@ CMakeFiles/OnlineEduPlatform.dir/module_student_ui/student_biz_logic.cpp.obj: \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_multiset.h \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/unordered_set \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/unordered_set.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qmap.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qshareddata_impl.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qset.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qhash.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qvarlengtharray.h \
@@ -382,6 +383,6 @@ CMakeFiles/OnlineEduPlatform.dir/module_student_ui/student_biz_logic.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qeventloop.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qdeadlinetimer.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QByteArray \
- D:/OnlineEduPlatform/module_network/net_const.h \
- D:/OnlineEduPlatform/module_course_mgr/course_service.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_network/net_const.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_course_mgr/course_service.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QDebug

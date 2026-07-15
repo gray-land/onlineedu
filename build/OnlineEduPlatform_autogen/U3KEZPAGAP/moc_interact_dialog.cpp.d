@@ -1,6 +1,6 @@
-D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/U3KEZPAGAP/moc_interact_dialog.cpp: D:/OnlineEduPlatform/module_interact_qml/interact_dialog.h \
-  D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h \
-  D:/OnlineEduPlatform/module_interact_qml/qml_engine_wrap.h \
+D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build/OnlineEduPlatform_autogen/U3KEZPAGAP/moc_interact_dialog.cpp: D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_interact_qml/interact_dialog.h \
+  D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build/OnlineEduPlatform_autogen/moc_predefs.h \
+  D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_interact_qml/qml_engine_wrap.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QEvent \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QList \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QMargins \

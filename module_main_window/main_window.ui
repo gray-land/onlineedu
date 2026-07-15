@@ -45,6 +45,13 @@
        </widget>
       </item>
       <item>
+       <widget class="QPushButton" name="logoutBtn">
+        <property name="text">
+         <string>退出登录</string>
+        </property>
+       </widget>
+      </item>
+      <item>
        <widget class="QPushButton" name="liveClassBtn">
         <property name="text">
          <string>开启直播课堂</string>
@@ -185,13 +192,7 @@
             </property>
            </widget>
           </item>
-          <item>
-           <widget class="QPushButton" name="interactBtn">
-            <property name="text">
-             <string>互动模块</string>
-            </property>
-           </widget>
-          </item>
+
          </layout>
         </item>
        </layout>

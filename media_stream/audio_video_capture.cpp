@@ -87,6 +87,12 @@ bool AudioVideoCapture::startCapture()
                     m_captureSession->setVideoSink(m_videoSink);
                 }
 
+                QVideoSink *sessionSink = m_captureSession->videoSink();
+                if (sessionSink) {
+                    connect(sessionSink, &QVideoSink::videoFrameChanged,
+                            this, &AudioVideoCapture::videoFrameAvailable);
+                }
+
                 connect(m_camera, &QCamera::errorOccurred,
                         this, &AudioVideoCapture::onCameraErrorOccurred);
 
@@ -137,13 +143,12 @@ bool AudioVideoCapture::startCapture()
         return true;
     }
 
-    emit errorOccurred("无法启动采集会话");
     return false;
 }
 
 void AudioVideoCapture::stopCapture()
 {
-    if (m_state != Capturing && m_state != DeviceOccupied && m_state != DeviceOffline)
+    if (m_state != Capturing)
         return;
 
     if (m_camera) {
@@ -168,33 +173,13 @@ AudioVideoCapture::CaptureState AudioVideoCapture::captureState() const
 
 bool AudioVideoCapture::selectCameraDevice(const QString &deviceId)
 {
-    bool exists = checkDeviceExists(deviceId, true);
-    if (!exists)
-        return false;
-
     m_selectedCameraId = deviceId;
-
-    if (m_state == Capturing) {
-        stopCapture();
-        startCapture();
-    }
-
     return true;
 }
 
 bool AudioVideoCapture::selectAudioDevice(const QString &deviceId)
 {
-    bool exists = checkDeviceExists(deviceId, false);
-    if (!exists)
-        return false;
-
     m_selectedAudioId = deviceId;
-
-    if (m_state == Capturing) {
-        stopCapture();
-        startCapture();
-    }
-
     return true;
 }
 
@@ -293,12 +278,22 @@ void AudioVideoCapture::setVideoOutput(QVideoWidget *widget)
         if (m_captureSession) {
             m_captureSession->setVideoSink(m_videoSink);
         }
+    } else {
+        m_videoSink = nullptr;
+        if (m_captureSession) {
+            m_captureSession->setVideoSink(nullptr);
+        }
     }
 }
 
 QMediaCaptureSession* AudioVideoCapture::captureSession()
 {
     return m_captureSession;
+}
+
+QCamera* AudioVideoCapture::camera() const
+{
+    return m_camera;
 }
 
 qreal AudioVideoCapture::currentVolume() const
@@ -311,75 +306,50 @@ qreal AudioVideoCapture::currentVolume() const
 
 void AudioVideoCapture::onVideoInputsChanged()
 {
-    QList<QCameraDevice> devices = getCameraDevices();
-
-    bool found = false;
-    for (const QCameraDevice &device : devices) {
-        if (device.id() == m_selectedCameraId) {
-            found = true;
-            break;
+    if (m_state == Capturing && m_camera) {
+        QCameraDevice currentDevice = m_camera->cameraDevice();
+        QList<QCameraDevice> devices = getCameraDevices();
+        bool deviceExists = false;
+        for (const QCameraDevice &device : devices) {
+            if (device.id() == currentDevice.id()) {
+                deviceExists = true;
+                break;
+            }
         }
-    }
-
-    if (!found && !m_selectedCameraId.isEmpty() && m_state == Capturing) {
-        emit deviceRemoved(m_lastCameraDeviceName);
-        emit errorOccurred("摄像头设备已拔出");
-        m_state = DeviceOffline;
-        emit captureStateChanged(DeviceOffline);
-        stopCapture();
-    } else if (!found && !m_selectedCameraId.isEmpty()) {
-        emit deviceRemoved(m_lastCameraDeviceName);
-    }
-
-    for (const QCameraDevice &device : devices) {
-        emit deviceAdded(device.description());
+        if (!deviceExists) {
+            emit deviceRemoved(m_lastCameraDeviceName);
+            stopCapture();
+        }
     }
 }
 
 void AudioVideoCapture::onAudioInputsChanged()
 {
-    QList<QAudioDevice> devices = getAudioDevices();
-
-    bool found = false;
-    for (const QAudioDevice &device : devices) {
-        if (device.id() == m_selectedAudioId) {
-            found = true;
-            break;
+    if (m_state == Capturing && m_audioInput) {
+        QAudioDevice currentDevice = m_audioInput->device();
+        QList<QAudioDevice> devices = getAudioDevices();
+        bool deviceExists = false;
+        for (const QAudioDevice &device : devices) {
+            if (device.id() == currentDevice.id()) {
+                deviceExists = true;
+                break;
+            }
         }
-    }
-
-    if (!found && !m_selectedAudioId.isEmpty() && m_state == Capturing) {
-        emit deviceRemoved(m_lastAudioDeviceName);
-        emit errorOccurred("麦克风设备已拔出");
-        m_state = DeviceOffline;
-        emit captureStateChanged(DeviceOffline);
-        stopCapture();
-    } else if (!found && !m_selectedAudioId.isEmpty()) {
-        emit deviceRemoved(m_lastAudioDeviceName);
-    }
-
-    for (const QAudioDevice &device : devices) {
-        emit deviceAdded(device.description());
+        if (!deviceExists) {
+            emit deviceRemoved(m_lastAudioDeviceName);
+            stopCapture();
+        }
     }
 }
 
 void AudioVideoCapture::onCameraErrorOccurred(QCamera::Error error, const QString &errorString)
 {
     Q_UNUSED(error);
-    QString errorMsg = errorString;
-    emit errorOccurred(errorMsg);
-
-    if (errorMsg.contains("occupied", Qt::CaseInsensitive) ||
-        errorMsg.contains("in use", Qt::CaseInsensitive) ||
-        errorMsg.contains("busy", Qt::CaseInsensitive)) {
-        m_state = DeviceOccupied;
-        emit captureStateChanged(DeviceOccupied);
-    } else {
-        m_state = DeviceOffline;
-        emit captureStateChanged(DeviceOffline);
+    emit errorOccurred(errorString);
+    if (m_state == Capturing) {
+        m_state = Error;
+        emit captureStateChanged(Error);
     }
-
-    stopCapture();
 }
 
 void AudioVideoCapture::updateVolumeLevel()
@@ -402,20 +372,7 @@ QSize AudioVideoCapture::resolutionToSize(Resolution resolution) const
 
 bool AudioVideoCapture::checkDeviceExists(const QString &deviceId, bool isVideo)
 {
-    if (deviceId.isEmpty())
-        return true;
-
-    if (isVideo) {
-        for (const QCameraDevice &device : getCameraDevices()) {
-            if (device.id() == deviceId)
-                return true;
-        }
-    } else {
-        for (const QAudioDevice &device : getAudioDevices()) {
-            if (device.id() == deviceId)
-                return true;
-        }
-    }
-
-    return false;
+    Q_UNUSED(deviceId);
+    Q_UNUSED(isVideo);
+    return true;
 }

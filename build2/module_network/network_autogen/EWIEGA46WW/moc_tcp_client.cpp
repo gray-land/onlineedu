@@ -58,6 +58,7 @@ template <> constexpr inline auto TcpClient::qt_create_metaobjectdata<qt_meta_ta
         "frameData",
         "streamFrameJsonReceived",
         "framePayload",
+        "whiteboardDataReceived",
         "pushAck",
         "streamId",
         "status",
@@ -101,30 +102,34 @@ template <> constexpr inline auto TcpClient::qt_create_metaobjectdata<qt_meta_ta
         QtMocHelpers::SignalData<void(const QJsonObject &)>(18, 2, QMC::AccessPublic, QMetaType::Void, {{
             { 0x80000000 | 7, 19 },
         }}),
+        // Signal 'whiteboardDataReceived'
+        QtMocHelpers::SignalData<void(const QString &)>(20, 2, QMC::AccessPublic, QMetaType::Void, {{
+            { QMetaType::QString, 8 },
+        }}),
         // Signal 'pushAck'
-        QtMocHelpers::SignalData<void(const QString &, const QString &)>(20, 2, QMC::AccessPublic, QMetaType::Void, {{
-            { QMetaType::QString, 21 }, { QMetaType::QString, 22 },
+        QtMocHelpers::SignalData<void(const QString &, const QString &)>(21, 2, QMC::AccessPublic, QMetaType::Void, {{
+            { QMetaType::QString, 22 }, { QMetaType::QString, 23 },
         }}),
         // Signal 'pullAck'
-        QtMocHelpers::SignalData<void(const QString &, const QString &)>(23, 2, QMC::AccessPublic, QMetaType::Void, {{
-            { QMetaType::QString, 21 }, { QMetaType::QString, 22 },
+        QtMocHelpers::SignalData<void(const QString &, const QString &)>(24, 2, QMC::AccessPublic, QMetaType::Void, {{
+            { QMetaType::QString, 22 }, { QMetaType::QString, 23 },
         }}),
         // Signal 'serverError'
-        QtMocHelpers::SignalData<void(const QString &)>(24, 2, QMC::AccessPublic, QMetaType::Void, {{
-            { QMetaType::QString, 25 },
+        QtMocHelpers::SignalData<void(const QString &)>(25, 2, QMC::AccessPublic, QMetaType::Void, {{
+            { QMetaType::QString, 26 },
         }}),
         // Slot 'onMsgConnected'
-        QtMocHelpers::SlotData<void()>(26, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'onMsgDisconnected'
         QtMocHelpers::SlotData<void()>(27, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'onMsgReadyRead'
+        // Slot 'onMsgDisconnected'
         QtMocHelpers::SlotData<void()>(28, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'onStreamConnected'
+        // Slot 'onMsgReadyRead'
         QtMocHelpers::SlotData<void()>(29, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'onStreamReadyRead'
+        // Slot 'onStreamConnected'
         QtMocHelpers::SlotData<void()>(30, 2, QMC::AccessPrivate, QMetaType::Void),
-        // Slot 'onHeartbeatTick'
+        // Slot 'onStreamReadyRead'
         QtMocHelpers::SlotData<void()>(31, 2, QMC::AccessPrivate, QMetaType::Void),
+        // Slot 'onHeartbeatTick'
+        QtMocHelpers::SlotData<void()>(32, 2, QMC::AccessPrivate, QMetaType::Void),
     };
     QtMocHelpers::UintData qt_properties {
     };
@@ -156,15 +161,16 @@ void TcpClient::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, v
         case 5: _t->danmakuReceived((*reinterpret_cast<std::add_pointer_t<QString>>(_a[1])),(*reinterpret_cast<std::add_pointer_t<QString>>(_a[2])),(*reinterpret_cast<std::add_pointer_t<QString>>(_a[3]))); break;
         case 6: _t->streamFrameReceived((*reinterpret_cast<std::add_pointer_t<QByteArray>>(_a[1]))); break;
         case 7: _t->streamFrameJsonReceived((*reinterpret_cast<std::add_pointer_t<QJsonObject>>(_a[1]))); break;
-        case 8: _t->pushAck((*reinterpret_cast<std::add_pointer_t<QString>>(_a[1])),(*reinterpret_cast<std::add_pointer_t<QString>>(_a[2]))); break;
-        case 9: _t->pullAck((*reinterpret_cast<std::add_pointer_t<QString>>(_a[1])),(*reinterpret_cast<std::add_pointer_t<QString>>(_a[2]))); break;
-        case 10: _t->serverError((*reinterpret_cast<std::add_pointer_t<QString>>(_a[1]))); break;
-        case 11: _t->onMsgConnected(); break;
-        case 12: _t->onMsgDisconnected(); break;
-        case 13: _t->onMsgReadyRead(); break;
-        case 14: _t->onStreamConnected(); break;
-        case 15: _t->onStreamReadyRead(); break;
-        case 16: _t->onHeartbeatTick(); break;
+        case 8: _t->whiteboardDataReceived((*reinterpret_cast<std::add_pointer_t<QString>>(_a[1]))); break;
+        case 9: _t->pushAck((*reinterpret_cast<std::add_pointer_t<QString>>(_a[1])),(*reinterpret_cast<std::add_pointer_t<QString>>(_a[2]))); break;
+        case 10: _t->pullAck((*reinterpret_cast<std::add_pointer_t<QString>>(_a[1])),(*reinterpret_cast<std::add_pointer_t<QString>>(_a[2]))); break;
+        case 11: _t->serverError((*reinterpret_cast<std::add_pointer_t<QString>>(_a[1]))); break;
+        case 12: _t->onMsgConnected(); break;
+        case 13: _t->onMsgDisconnected(); break;
+        case 14: _t->onMsgReadyRead(); break;
+        case 15: _t->onStreamConnected(); break;
+        case 16: _t->onStreamReadyRead(); break;
+        case 17: _t->onHeartbeatTick(); break;
         default: ;
         }
     }
@@ -185,11 +191,13 @@ void TcpClient::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int _id, v
             return;
         if (QtMocHelpers::indexOfMethod<void (TcpClient::*)(const QJsonObject & )>(_a, &TcpClient::streamFrameJsonReceived, 7))
             return;
-        if (QtMocHelpers::indexOfMethod<void (TcpClient::*)(const QString & , const QString & )>(_a, &TcpClient::pushAck, 8))
+        if (QtMocHelpers::indexOfMethod<void (TcpClient::*)(const QString & )>(_a, &TcpClient::whiteboardDataReceived, 8))
             return;
-        if (QtMocHelpers::indexOfMethod<void (TcpClient::*)(const QString & , const QString & )>(_a, &TcpClient::pullAck, 9))
+        if (QtMocHelpers::indexOfMethod<void (TcpClient::*)(const QString & , const QString & )>(_a, &TcpClient::pushAck, 9))
             return;
-        if (QtMocHelpers::indexOfMethod<void (TcpClient::*)(const QString & )>(_a, &TcpClient::serverError, 10))
+        if (QtMocHelpers::indexOfMethod<void (TcpClient::*)(const QString & , const QString & )>(_a, &TcpClient::pullAck, 10))
+            return;
+        if (QtMocHelpers::indexOfMethod<void (TcpClient::*)(const QString & )>(_a, &TcpClient::serverError, 11))
             return;
     }
 }
@@ -213,14 +221,14 @@ int TcpClient::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 17)
+        if (_id < 18)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 17;
+        _id -= 18;
     }
     if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 17)
+        if (_id < 18)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 17;
+        _id -= 18;
     }
     return _id;
 }
@@ -274,20 +282,26 @@ void TcpClient::streamFrameJsonReceived(const QJsonObject & _t1)
 }
 
 // SIGNAL 8
-void TcpClient::pushAck(const QString & _t1, const QString & _t2)
+void TcpClient::whiteboardDataReceived(const QString & _t1)
 {
-    QMetaObject::activate<void>(this, &staticMetaObject, 8, nullptr, _t1, _t2);
+    QMetaObject::activate<void>(this, &staticMetaObject, 8, nullptr, _t1);
 }
 
 // SIGNAL 9
-void TcpClient::pullAck(const QString & _t1, const QString & _t2)
+void TcpClient::pushAck(const QString & _t1, const QString & _t2)
 {
     QMetaObject::activate<void>(this, &staticMetaObject, 9, nullptr, _t1, _t2);
 }
 
 // SIGNAL 10
+void TcpClient::pullAck(const QString & _t1, const QString & _t2)
+{
+    QMetaObject::activate<void>(this, &staticMetaObject, 10, nullptr, _t1, _t2);
+}
+
+// SIGNAL 11
 void TcpClient::serverError(const QString & _t1)
 {
-    QMetaObject::activate<void>(this, &staticMetaObject, 10, nullptr, _t1);
+    QMetaObject::activate<void>(this, &staticMetaObject, 11, nullptr, _t1);
 }
 QT_WARNING_POP

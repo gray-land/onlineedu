@@ -1,6 +1,6 @@
 module_network/CMakeFiles/network.dir/tcp_server.cpp.obj: \
- D:\OnlineEduPlatform\module_network\tcp_server.cpp \
- D:\OnlineEduPlatform\module_network\tcp_server.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_network\tcp_server.cpp \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_network\tcp_server.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qobject.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qobjectdefs.h \
@@ -383,6 +383,6 @@ module_network/CMakeFiles/network.dir/tcp_server.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qeventloop.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qdeadlinetimer.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QByteArray \
- D:\OnlineEduPlatform\module_network\net_const.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_network\net_const.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QJsonValue \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QDebug

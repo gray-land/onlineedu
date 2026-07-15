@@ -1,9 +1,11 @@
 #include <QApplication>
 #include <QMessageBox>
 #include <QDebug>
+#include <QVideoFrame>
 #include "db_manager.h"
 #include "db_config.h"
 #include "global_def.h"
+#include "simple_http_server.h"
 #include "module_login/login_window.h"
 #include "module_main_window/main_window.h"
 #include "module_student_ui/student_mainwindow.h"
@@ -11,6 +13,8 @@
 int main(int argc, char *argv[])
 {
     QApplication app(argc, argv);
+    
+    qRegisterMetaType<QVideoFrame>("QVideoFrame");
 
     bool dbConnected = DbManager::getInstance().initConnection(
         DB_HOST, DB_NAME, DB_USER, DB_PWD, DB_PORT);
@@ -24,6 +28,14 @@ int main(int argc, char *argv[])
 
     int result = 0;
     bool needRelogin = true;
+
+    // Start embedded HTTP file server for recording playback across machines
+    SimpleHttpServer fileServer;
+    if (!fileServer.start(8080)) {
+        qWarning() << "[Main] File server failed to start, recordings will use local paths only";
+    } else {
+        qDebug() << "[Main] File server running at" << fileServer.baseUrl();
+    }
 
     while (needRelogin) {
         needRelogin = false;
@@ -59,6 +71,10 @@ int main(int argc, char *argv[])
                 .arg(loginUser.role == UserRole::Teacher ? "教师" : "管理员"));
             MainWindow mainWin;
             mainWin.setUserInfo(loginUser);
+            QObject::connect(&mainWin, &MainWindow::logoutRequested, [&]() {
+                needRelogin = true;
+                QApplication::quit();
+            });
             mainWin.show();
             result = app.exec();
         }

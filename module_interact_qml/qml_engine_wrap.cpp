@@ -111,7 +111,14 @@ void QmlEngineWrap::sendDanmu(const QString& text) {
 }
 
 void QmlEngineWrap::syncWhiteboardData(const QString& data) {
-    Q_UNUSED(data);
+    QQuickItem* root = m_quickWidget->rootObject();
+    if (root) {
+        QMetaObject::invokeMethod(root, "addPath", Q_ARG(QVariant, data));
+    }
+}
+
+QQuickWidget* QmlEngineWrap::quickWidget() const {
+    return m_quickWidget;
 }
 
 void QmlEngineWrap::setTcpClient(TcpClient* client) {
@@ -120,6 +127,8 @@ void QmlEngineWrap::setTcpClient(TcpClient* client) {
         qDebug() << "QmlEngineWrap: TcpClient connected!";
         connect(m_tcpClient, &TcpClient::danmakuReceived,
                 this, &QmlEngineWrap::onDanmuFromServer);
+        connect(m_tcpClient, &TcpClient::whiteboardDataReceived,
+                this, &QmlEngineWrap::syncWhiteboardData);
         connect(m_tcpClient, &TcpClient::connected, []() {
             qDebug() << "QmlEngineWrap: Network connected!";
         });
@@ -135,16 +144,16 @@ void QmlEngineWrap::setTcpClient(TcpClient* client) {
 void QmlEngineWrap::onDanmuSendRequested(const QString& text) {
     emit danmuReceived(text);
     sendDanmu(text);
-    if (m_tcpClient) {
-        qDebug() << "QmlEngineWrap: Sending danmu via network:" << text;
-        m_tcpClient->sendDanmaku(text);
-    } else {
-        qDebug() << "QmlEngineWrap: No TcpClient, sending locally";
-    }
 }
 
 void QmlEngineWrap::onWhiteboardDataChanged(const QString& data) {
     emit whiteboardSyncData(data);
+    if (m_tcpClient) {
+        QJsonObject msg;
+        msg["cmd"] = "whiteboard_data";
+        msg["data"] = data;
+        m_tcpClient->pushFrameJson(msg);
+    }
 }
 
 void QmlEngineWrap::onDanmuFromServer(const QString& nickname, const QString& content, const QString& color) {

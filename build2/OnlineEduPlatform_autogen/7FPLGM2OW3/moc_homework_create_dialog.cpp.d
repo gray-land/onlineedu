@@ -1,5 +1,5 @@
-D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/7FPLGM2OW3/moc_homework_create_dialog.cpp: D:/OnlineEduPlatform/module_homework/homework_create_dialog.h \
-  D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h \
+D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/OnlineEduPlatform_autogen/7FPLGM2OW3/moc_homework_create_dialog.cpp: D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/homework_create_dialog.h \
+  D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/OnlineEduPlatform_autogen/moc_predefs.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20functional.h \

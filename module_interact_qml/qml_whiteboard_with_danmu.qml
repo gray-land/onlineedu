@@ -14,6 +14,12 @@ Rectangle {
         danmuArea.addDanmu(text)
     }
 
+    function addPath(pathJson) {
+        var path = JSON.parse(pathJson)
+        whiteboardArea.paths = whiteboardArea.paths.concat([path])
+        canvas.requestPaint()
+    }
+
     Component.onCompleted: {
         console.log("QML loaded successfully")
     }
@@ -44,8 +50,14 @@ Rectangle {
             var color = colors[danmuModel.count % colors.length]
             var track = danmuModel.count % 3
 
+            var displayText = text
+            var bracketIndex = text.indexOf("]")
+            if (bracketIndex > 0) {
+                displayText = text.substring(bracketIndex + 2)
+            }
+
             danmuModel.append({
-                text: text,
+                text: displayText,
                 color: color,
                 track: track,
                 id: Date.now()
@@ -169,11 +181,15 @@ Rectangle {
                 if (whiteboardArea.currentPoints.length > 1) {
                     var drawColor = whiteboardArea.isEraser ? "#ffffff" : whiteboardArea.penColor
                     var drawWidth = whiteboardArea.isEraser ? whiteboardArea.penWidth * 3 : whiteboardArea.penWidth
-                    whiteboardArea.paths = whiteboardArea.paths.concat([{
+                    var newPath = {
                         color: drawColor,
                         width: drawWidth,
                         points: whiteboardArea.currentPoints
-                    }])
+                    }
+                    whiteboardArea.paths = whiteboardArea.paths.concat([newPath])
+
+                    var pathJson = JSON.stringify(newPath)
+                    root.whiteboardDataChanged(pathJson)
                 }
                 whiteboardArea.currentPoints = []
                 canvas.requestPaint()

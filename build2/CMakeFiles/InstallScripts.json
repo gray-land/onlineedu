@@ -1,0 +1,9 @@
+{
+	"InstallScripts" : 
+	[
+		"D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/cmake_install.cmake",
+		"D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/module_network/cmake_install.cmake",
+		"D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/thread_pool/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

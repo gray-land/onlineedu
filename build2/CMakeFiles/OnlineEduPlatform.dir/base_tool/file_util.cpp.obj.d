@@ -1,6 +1,6 @@
 CMakeFiles/OnlineEduPlatform.dir/base_tool/file_util.cpp.obj: \
- D:\OnlineEduPlatform\base_tool\file_util.cpp \
- D:\OnlineEduPlatform\base_tool\file_util.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\base_tool\file_util.cpp \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\base_tool\file_util.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qstring.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qchar.h \

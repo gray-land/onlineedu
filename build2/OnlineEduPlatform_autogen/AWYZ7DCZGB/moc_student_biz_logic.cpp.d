@@ -1,7 +1,8 @@
-D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/AWYZ7DCZGB/moc_student_biz_logic.cpp: D:/OnlineEduPlatform/module_student_ui/student_biz_logic.h \
-  D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h \
-  D:/OnlineEduPlatform/base_tool/global_def.h \
+D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/OnlineEduPlatform_autogen/AWYZ7DCZGB/moc_student_biz_logic.cpp: D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_student_ui/student_biz_logic.h \
+  D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/OnlineEduPlatform_autogen/moc_predefs.h \
+  D:/OnlineEduPlatform/OnlineEduPlatForm_Z/base_tool/global_def.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QList \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/QMap \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h \
@@ -53,6 +54,7 @@ D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/AWYZ7DCZGB/moc_student_biz
   D:/Qt/6.11.1/mingw_64/include/QtCore/qlist.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qlogging.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qmalloc.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qmap.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qmath.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qmetacontainer.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qmetatype.h \
@@ -69,6 +71,8 @@ D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/AWYZ7DCZGB/moc_student_biz
   D:/Qt/6.11.1/mingw_64/include/QtCore/qrefcount.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qscopedpointer.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qscopeguard.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qshareddata.h \
+  D:/Qt/6.11.1/mingw_64/include/QtCore/qshareddata_impl.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qstdlibdetection.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qstring.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qstringalgorithms.h \

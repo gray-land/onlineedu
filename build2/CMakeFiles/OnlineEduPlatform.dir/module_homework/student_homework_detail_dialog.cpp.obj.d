@@ -1,6 +1,6 @@
 CMakeFiles/OnlineEduPlatform.dir/module_homework/student_homework_detail_dialog.cpp.obj: \
- D:\OnlineEduPlatform\module_homework\student_homework_detail_dialog.cpp \
- D:\OnlineEduPlatform\module_homework\student_homework_detail_dialog.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_homework\student_homework_detail_dialog.cpp \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_homework\student_homework_detail_dialog.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QDialog \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialog.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtwidgetsglobal.h \
@@ -411,9 +411,9 @@ CMakeFiles/OnlineEduPlatform.dir/module_homework/student_homework_detail_dialog.
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtabbar.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtabwidget.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qrubberband.h \
- D:/OnlineEduPlatform/base_tool/global_def.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/base_tool/global_def.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
- D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/include/ui_student_homework_detail_dialog.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/OnlineEduPlatform_autogen/include/ui_student_homework_detail_dialog.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QVariant \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QApplication \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qapplication.h \
@@ -453,8 +453,8 @@ CMakeFiles/OnlineEduPlatform.dir/module_homework/student_homework_detail_dialog.
  D:/Qt/6.11.1/mingw_64/include/QtGui/qtextformat.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qpen.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/QVBoxLayout \
- D:/OnlineEduPlatform/database/db_manager.h \
- D:/OnlineEduPlatform/database/db_config.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/db_manager.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/db_config.h \
  D:/Qt/6.11.1/mingw_64/include/QtSql/QSqlQuery \
  D:/Qt/6.11.1/mingw_64/include/QtSql/qsqlquery.h \
  D:/Qt/6.11.1/mingw_64/include/QtSql/qtsqlglobal.h \
@@ -463,10 +463,10 @@ CMakeFiles/OnlineEduPlatform.dir/module_homework/student_homework_detail_dialog.
  D:/Qt/6.11.1/mingw_64/include/QtSql/qsqldatabase.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qmetaobject.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QVariant \
- D:\OnlineEduPlatform\module_homework\homework_manager_service.h \
- D:/OnlineEduPlatform/database/dao_homework.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_homework\homework_manager_service.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/dao_homework.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QList \
- D:/OnlineEduPlatform/database/dao_operation_log.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/dao_operation_log.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QDir \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qdir.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qdirlisting.h \

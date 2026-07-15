@@ -1,7 +1,7 @@
 CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_manager_service.cpp.obj: \
- D:\OnlineEduPlatform\module_homework\homework_manager_service.cpp \
- D:\OnlineEduPlatform\module_homework\homework_manager_service.h \
- D:/OnlineEduPlatform/base_tool/global_def.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_homework\homework_manager_service.cpp \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_homework\homework_manager_service.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/base_tool/global_def.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qstring.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qchar.h \
@@ -283,7 +283,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_manager_service.cpp.ob
  D:/Qt/6.11.1/mingw_64/include/QtCore/qstringbuilder.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qstringconverter.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qstringconverter_base.h \
- D:/OnlineEduPlatform/database/dao_homework.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/dao_homework.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QList \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qlist.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qhashfunctions.h \
@@ -296,7 +296,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_manager_service.cpp.ob
  D:/Qt/6.11.1/mingw_64/include/QtCore/qalgorithms.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qstringmatcher.h \
- D:/OnlineEduPlatform/database/dao_operation_log.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/dao_operation_log.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QDir \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qdir.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qdirlisting.h \
@@ -392,9 +392,9 @@ CMakeFiles/OnlineEduPlatform.dir/module_homework/homework_manager_service.cpp.ob
  D:/Qt/6.11.1/mingw_64/include/QtCore/qfileinfo.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qtimezone.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QFile \
- D:/OnlineEduPlatform/database/dao_user.h \
- D:/OnlineEduPlatform/database/db_manager.h \
- D:/OnlineEduPlatform/database/db_config.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/dao_user.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/db_manager.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/db_config.h \
  D:/Qt/6.11.1/mingw_64/include/QtSql/QSqlQuery \
  D:/Qt/6.11.1/mingw_64/include/QtSql/qsqlquery.h \
  D:/Qt/6.11.1/mingw_64/include/QtSql/qtsqlglobal.h \

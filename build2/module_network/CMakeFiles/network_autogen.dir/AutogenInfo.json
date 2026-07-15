@@ -1,39 +1,42 @@
 {
 	"AUTOGEN_COMMAND_LINE_LENGTH_MAX" : 32000,
-	"BUILD_DIR" : "D:/OnlineEduPlatform/build2/module_network/network_autogen",
-	"CMAKE_BINARY_DIR" : "D:/OnlineEduPlatform/build2",
-	"CMAKE_CURRENT_BINARY_DIR" : "D:/OnlineEduPlatform/build2/module_network",
-	"CMAKE_CURRENT_SOURCE_DIR" : "D:/OnlineEduPlatform/module_network",
-	"CMAKE_EXECUTABLE" : "D:/Qt/Tools/CMake_64/bin/cmake.exe",
-	"CMAKE_LIST_FILES" : [ "D:/OnlineEduPlatform/module_network/CMakeLists.txt" ],
-	"CMAKE_SOURCE_DIR" : "D:/OnlineEduPlatform",
+	"BUILD_DIR" : "D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/module_network/network_autogen",
+	"CMAKE_BINARY_DIR" : "D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2",
+	"CMAKE_CURRENT_BINARY_DIR" : "D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/module_network",
+	"CMAKE_CURRENT_SOURCE_DIR" : "D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_network",
+	"CMAKE_EXECUTABLE" : "C:/Program Files/CMake/bin/cmake.exe",
+	"CMAKE_LIST_FILES" : 
+	[
+		"D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_network/CMakeLists.txt"
+	],
+	"CMAKE_SOURCE_DIR" : "D:/OnlineEduPlatform/OnlineEduPlatForm_Z",
 	"CROSS_CONFIG" : false,
-	"DEP_FILE" : "D:/OnlineEduPlatform/build2/module_network/network_autogen/deps",
+	"DEP_FILE" : "D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/module_network/network_autogen/deps",
 	"DEP_FILE_RULE_NAME" : "network_autogen/timestamp",
 	"HEADERS" : 
 	[
 		[
-			"D:/OnlineEduPlatform/module_network/net_const.h",
+			"D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_network/net_const.h",
 			"MU",
 			"EWIEGA46WW/moc_net_const.cpp",
 			null
 		],
 		[
-			"D:/OnlineEduPlatform/module_network/tcp_client.h",
+			"D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_network/tcp_client.h",
 			"MU",
 			"EWIEGA46WW/moc_tcp_client.cpp",
 			null
 		],
 		[
-			"D:/OnlineEduPlatform/module_network/tcp_server.h",
+			"D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_network/tcp_server.h",
 			"MU",
 			"EWIEGA46WW/moc_tcp_server.cpp",
 			null
 		]
 	],
 	"HEADER_EXTENSIONS" : [ "h", "hh", "h++", "hm", "hpp", "hxx", "in", "txx" ],
-	"INCLUDE_DIR" : "D:/OnlineEduPlatform/build2/module_network/network_autogen/include",
-	"MOC_COMPILATION_FILE" : "D:/OnlineEduPlatform/build2/module_network/network_autogen/mocs_compilation.cpp",
+	"INCLUDE_DIR" : "D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/module_network/network_autogen/include",
+	"MOC_COMPILATION_FILE" : "D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/module_network/network_autogen/mocs_compilation.cpp",
 	"MOC_DEFINITIONS" : 
 	[
 		"MINGW_HAS_SECURE_API=1",
@@ -56,8 +59,8 @@
 	],
 	"MOC_INCLUDES" : 
 	[
-		"D:/OnlineEduPlatform/build2/module_network",
-		"D:/OnlineEduPlatform/module_network",
+		"D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/module_network",
+		"D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_network",
 		"D:/Qt/6.11.1/mingw_64/include/QtCore",
 		"D:/Qt/6.11.1/mingw_64/include",
 		"D:/Qt/6.11.1/mingw_64/mkspecs/win32-g++",
@@ -82,28 +85,36 @@
 	"MOC_PATH_PREFIX" : false,
 	"MOC_PREDEFS_CMD" : 
 	[
-		"D:/Qt/Tools/mingw1310_64/bin/c++.exe",
+		"D:/Qt/Tools/mingw1310_64/bin/g++.exe",
 		"-std=gnu++17",
+		"-w",
 		"-dM",
 		"-E",
-		"-c",
-		"D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCXXCompilerABI.cpp"
+		"C:/Program Files/CMake/share/cmake-4.4/Modules/CMakeCXXCompilerABI.cpp"
 	],
-	"MOC_PREDEFS_FILE" : "D:/OnlineEduPlatform/build2/module_network/network_autogen/moc_predefs.h",
+	"MOC_PREDEFS_FILE" : "D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/module_network/network_autogen/moc_predefs.h",
 	"MOC_RELAXED_MODE" : false,
 	"MOC_SKIP" : [],
 	"MULTI_CONFIG" : false,
-	"PARALLEL" : 20,
-	"PARSE_CACHE_FILE" : "D:/OnlineEduPlatform/build2/module_network/CMakeFiles/network_autogen.dir/ParseCache.txt",
+	"PARALLEL" : 16,
+	"PARSE_CACHE_FILE" : "D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/module_network/CMakeFiles/network_autogen.dir/ParseCache.txt",
 	"QT_MOC_EXECUTABLE" : "D:/Qt/6.11.1/mingw_64/bin/moc.exe",
 	"QT_UIC_EXECUTABLE" : "D:/Qt/6.11.1/mingw_64/bin/uic.exe",
 	"QT_VERSION_MAJOR" : 6,
 	"QT_VERSION_MINOR" : 11,
-	"SETTINGS_FILE" : "D:/OnlineEduPlatform/build2/module_network/CMakeFiles/network_autogen.dir/AutogenUsed.txt",
+	"SETTINGS_FILE" : "D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/module_network/CMakeFiles/network_autogen.dir/AutogenUsed.txt",
 	"SOURCES" : 
 	[
-		[ "D:/OnlineEduPlatform/module_network/tcp_client.cpp", "MU", null ],
-		[ "D:/OnlineEduPlatform/module_network/tcp_server.cpp", "MU", null ]
+		[
+			"D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_network/tcp_client.cpp",
+			"MU",
+			null
+		],
+		[
+			"D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_network/tcp_server.cpp",
+			"MU",
+			null
+		]
 	],
 	"UIC_OPTIONS" : [],
 	"UIC_SEARCH_PATHS" : [],

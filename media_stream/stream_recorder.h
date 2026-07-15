@@ -1,14 +1,23 @@
 #ifndef STREAM_RECORDER_H
 #define STREAM_RECORDER_H
 
+#pragma once
+
 #include <QObject>
 #include <QMediaRecorder>
 #include <QMediaFormat>
 #include <QUrl>
 #include <QString>
+#include <QDateTime>
 #include <QtGlobal>
+#include <QVideoFrameInput>
+#include <QVideoFrame>
+#include <QQuickWidget>
+#include <QTimer>
 
 class AudioVideoCapture;
+
+struct RecordFileInfo;
 
 class StreamRecorder : public QObject
 {
@@ -34,11 +43,16 @@ public:
     void resumeRecording();
     void stopRecording();
 
+    void setWhiteboardWidget(QQuickWidget *widget);
+
     RecorderState recorderState() const;
 
     QString currentVideoPath() const;
     qint64 currentDuration() const;
     qint64 fileSize() const;
+
+    // Deferred DB save: call after stopRecording() returns
+    void saveRecordToDatabase();
 
 signals:
     void recorderStateChanged(RecorderState state);
@@ -54,13 +68,25 @@ private slots:
     void onRecorderStateChanged(QMediaRecorder::RecorderState state);
     void onDurationChanged(qint64 duration);
     void onErrorOccurred(QMediaRecorder::Error error);
+    void onRecordFrame();
 
 private:
     QMediaRecorder *m_recorder;
     AudioVideoCapture *m_capture;
+    QQuickWidget *m_whiteboardWidget;
     RecorderState m_state;
     QString m_currentVideoPath;
     int m_currentCourseId;
+
+    QMediaCaptureSession *m_recordSession;
+    QVideoFrameInput *m_videoInput;
+    QTimer *m_recordTimer;
+
+    // Deferred DB save metadata
+    QString m_pendingVideoPath;
+    qint64 m_pendingFileSize;
+    qint64 m_pendingDuration;
+    bool m_hasPendingRecord;
 };
 
 #endif // STREAM_RECORDER_H

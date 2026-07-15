@@ -1,84 +1,142 @@
 OnlineEduPlatform_autogen/timestamp: \
-	D:/OnlineEduPlatform/CMakeLists.txt \
-	D:/OnlineEduPlatform/base_tool/file_util.cpp \
-	D:/OnlineEduPlatform/base_tool/file_util.h \
-	D:/OnlineEduPlatform/base_tool/global_def.h \
-	D:/OnlineEduPlatform/base_tool/msg_encode.cpp \
-	D:/OnlineEduPlatform/base_tool/msg_encode.h \
-	D:/OnlineEduPlatform/build/CMakeFiles/3.30.5/CMakeCCompiler.cmake \
-	D:/OnlineEduPlatform/build/CMakeFiles/3.30.5/CMakeCXXCompiler.cmake \
-	D:/OnlineEduPlatform/build/CMakeFiles/3.30.5/CMakeRCCompiler.cmake \
-	D:/OnlineEduPlatform/build/CMakeFiles/3.30.5/CMakeSystem.cmake \
-	D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h \
-	D:/OnlineEduPlatform/database/dao_course.cpp \
-	D:/OnlineEduPlatform/database/dao_course.h \
-	D:/OnlineEduPlatform/database/dao_danmu.cpp \
-	D:/OnlineEduPlatform/database/dao_danmu.h \
-	D:/OnlineEduPlatform/database/dao_homework.cpp \
-	D:/OnlineEduPlatform/database/dao_homework.h \
-	D:/OnlineEduPlatform/database/dao_live_stream.cpp \
-	D:/OnlineEduPlatform/database/dao_live_stream.h \
-	D:/OnlineEduPlatform/database/dao_operation_log.cpp \
-	D:/OnlineEduPlatform/database/dao_operation_log.h \
-	D:/OnlineEduPlatform/database/dao_record_file.cpp \
-	D:/OnlineEduPlatform/database/dao_record_file.h \
-	D:/OnlineEduPlatform/database/dao_user.cpp \
-	D:/OnlineEduPlatform/database/dao_user.h \
-	D:/OnlineEduPlatform/database/db_manager.cpp \
-	D:/OnlineEduPlatform/database/db_manager.h \
-	D:/OnlineEduPlatform/main.cpp \
-	D:/OnlineEduPlatform/media_stream/audio_video_capture.cpp \
-	D:/OnlineEduPlatform/media_stream/audio_video_capture.h \
-	D:/OnlineEduPlatform/media_stream/stream_player.cpp \
-	D:/OnlineEduPlatform/media_stream/stream_player.h \
-	D:/OnlineEduPlatform/media_stream/stream_recorder.cpp \
-	D:/OnlineEduPlatform/media_stream/stream_recorder.h \
-	D:/OnlineEduPlatform/module_course_mgr/course_create_dialog.cpp \
-	D:/OnlineEduPlatform/module_course_mgr/course_create_dialog.h \
-	D:/OnlineEduPlatform/module_course_mgr/course_service.cpp \
-	D:/OnlineEduPlatform/module_course_mgr/course_service.h \
-	D:/OnlineEduPlatform/module_homework/homework_correct_dialog.cpp \
-	D:/OnlineEduPlatform/module_homework/homework_correct_dialog.h \
-	D:/OnlineEduPlatform/module_homework/homework_correct_service.cpp \
-	D:/OnlineEduPlatform/module_homework/homework_correct_service.h \
-	D:/OnlineEduPlatform/module_homework/homework_create_dialog.cpp \
-	D:/OnlineEduPlatform/module_homework/homework_create_dialog.h \
-	D:/OnlineEduPlatform/module_homework/homework_detail_dialog.cpp \
-	D:/OnlineEduPlatform/module_homework/homework_detail_dialog.h \
-	D:/OnlineEduPlatform/module_homework/homework_manage_dialog.cpp \
-	D:/OnlineEduPlatform/module_homework/homework_manage_dialog.h \
-	D:/OnlineEduPlatform/module_homework/homework_manager_service.cpp \
-	D:/OnlineEduPlatform/module_homework/homework_manager_service.h \
-	D:/OnlineEduPlatform/module_homework/homework_submit_dialog.cpp \
-	D:/OnlineEduPlatform/module_homework/homework_submit_dialog.h \
-	D:/OnlineEduPlatform/module_homework/homework_view_dialog.cpp \
-	D:/OnlineEduPlatform/module_homework/homework_view_dialog.h \
-	D:/OnlineEduPlatform/module_homework/student_homework_detail_dialog.cpp \
-	D:/OnlineEduPlatform/module_homework/student_homework_detail_dialog.h \
-	D:/OnlineEduPlatform/module_homework/student_homework_overview_dialog.cpp \
-	D:/OnlineEduPlatform/module_homework/student_homework_overview_dialog.h \
-	D:/OnlineEduPlatform/module_interact_qml/interact_dialog.cpp \
-	D:/OnlineEduPlatform/module_interact_qml/interact_dialog.h \
-	D:/OnlineEduPlatform/module_interact_qml/qml_engine_wrap.cpp \
-	D:/OnlineEduPlatform/module_interact_qml/qml_engine_wrap.h \
-	D:/OnlineEduPlatform/module_interact_qml/qml_resources.qrc \
-	D:/OnlineEduPlatform/module_login/login_verify.cpp \
-	D:/OnlineEduPlatform/module_login/login_verify.h \
-	D:/OnlineEduPlatform/module_login/login_window.cpp \
-	D:/OnlineEduPlatform/module_login/login_window.h \
-	D:/OnlineEduPlatform/module_main_window/live_stream_dialog.cpp \
-	D:/OnlineEduPlatform/module_main_window/live_stream_dialog.h \
-	D:/OnlineEduPlatform/module_main_window/main_window.cpp \
-	D:/OnlineEduPlatform/module_main_window/main_window.h \
-	D:/OnlineEduPlatform/module_student_ui/live_session_dialog.cpp \
-	D:/OnlineEduPlatform/module_student_ui/live_session_dialog.h \
-	D:/OnlineEduPlatform/module_student_ui/student_biz_logic.cpp \
-	D:/OnlineEduPlatform/module_student_ui/student_biz_logic.h \
-	D:/OnlineEduPlatform/module_student_ui/student_mainwindow.cpp \
-	D:/OnlineEduPlatform/module_student_ui/student_mainwindow.h \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/CMakeCInformation.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/CMakeCXXInformation.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/CMakeCheckCompilerFlagCommonPatterns.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/CMakeCommonLanguageInclude.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/CMakeFindDependencyMacro.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/CMakeGenericSystem.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/CMakeInitializeConfigs.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/CMakeLanguageInformation.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/CMakeRCInformation.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/CMakeSystemSpecificInformation.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/CMakeSystemSpecificInitialize.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/CheckCSourceCompiles.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/CheckCXXCompilerFlag.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/CheckCXXSourceCompiles.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/CheckIncludeFile.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/CheckLibraryExists.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/Compiler/CMakeCommonCompilerMacros.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/Compiler/GNU-C.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/Compiler/GNU-CXX.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/Compiler/GNU.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/FindPackageHandleStandardArgs.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/FindPackageMessage.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/FindThreads.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/FindVulkan.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/GNUInstallDirs.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/Internal/CMakeCLinkerInformation.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/Internal/CMakeCXXLinkerInformation.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/Internal/CMakeCommonLinkerInformation.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/Internal/CheckCompilerFlag.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/Internal/CheckFlagCommonConfig.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/Internal/CheckSourceCompiles.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/Platform/Linker/GNU.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/Platform/Linker/Windows-C.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/Platform/Linker/Windows-CXX.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/Platform/Linker/Windows-GNU-C.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/Platform/Linker/Windows-GNU-CXX.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/Platform/Linker/Windows-GNU.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/Platform/Windows-GNU-C-ABI.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/Platform/Windows-GNU-C.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/Platform/Windows-GNU-CXX-ABI.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/Platform/Windows-GNU-CXX.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/Platform/Windows-GNU.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/Platform/Windows-Initialize.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/Platform/Windows-windres.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/Platform/Windows.cmake \
+	C:/Program\ Files/CMake/share/cmake-4.4/Modules/Platform/WindowsPaths.cmake \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/CMakeLists.txt \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/base_tool/file_util.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/base_tool/file_util.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/base_tool/global_def.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/base_tool/msg_encode.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/base_tool/msg_encode.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build/CMakeFiles/4.4.0-rc3/CMakeCCompiler.cmake \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build/CMakeFiles/4.4.0-rc3/CMakeCXXCompiler.cmake \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build/CMakeFiles/4.4.0-rc3/CMakeRCCompiler.cmake \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build/CMakeFiles/4.4.0-rc3/CMakeSystem.cmake \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build/OnlineEduPlatform_autogen/moc_predefs.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/dao_course.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/dao_course.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/dao_danmu.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/dao_danmu.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/dao_homework.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/dao_homework.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/dao_live_stream.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/dao_live_stream.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/dao_operation_log.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/dao_operation_log.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/dao_record_file.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/dao_record_file.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/dao_user.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/dao_user.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/db_manager.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/db_manager.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/main.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/media_stream/audio_video_capture.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/media_stream/audio_video_capture.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/media_stream/simple_http_server.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/media_stream/simple_http_server.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/media_stream/stream_player.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/media_stream/stream_player.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/media_stream/stream_recorder.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/media_stream/stream_recorder.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/media_stream/video_compositor.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/media_stream/video_compositor.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_course_mgr/course_create_dialog.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_course_mgr/course_create_dialog.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_course_mgr/course_service.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_course_mgr/course_service.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/homework_correct_dialog.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/homework_correct_dialog.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/homework_correct_service.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/homework_correct_service.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/homework_create_dialog.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/homework_create_dialog.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/homework_detail_dialog.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/homework_detail_dialog.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/homework_manage_dialog.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/homework_manage_dialog.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/homework_manager_service.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/homework_manager_service.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/homework_submit_dialog.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/homework_submit_dialog.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/homework_view_dialog.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/homework_view_dialog.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/student_homework_detail_dialog.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/student_homework_detail_dialog.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/student_homework_overview_dialog.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/student_homework_overview_dialog.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_interact_qml/interact_dialog.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_interact_qml/interact_dialog.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_interact_qml/qml_engine_wrap.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_interact_qml/qml_engine_wrap.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_interact_qml/qml_resources.qrc \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_login/login_verify.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_login/login_verify.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_login/login_window.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_login/login_window.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_main_window/live_stream_dialog.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_main_window/live_stream_dialog.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_main_window/main_window.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_main_window/main_window.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_student_ui/live_session_dialog.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_student_ui/live_session_dialog.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_student_ui/replay_dialog.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_student_ui/replay_dialog.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_student_ui/student_biz_logic.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_student_ui/student_biz_logic.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_student_ui/student_mainwindow.cpp \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_student_ui/student_mainwindow.h \
+	D:/Qt/6.11.1/mingw_64/include/QtCore/QByteArray \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QDateTime \
+	D:/Qt/6.11.1/mingw_64/include/QtCore/QDebug \
+	D:/Qt/6.11.1/mingw_64/include/QtCore/QDir \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QEvent \
+	D:/Qt/6.11.1/mingw_64/include/QtCore/QFile \
+	D:/Qt/6.11.1/mingw_64/include/QtCore/QFileInfo \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QList \
+	D:/Qt/6.11.1/mingw_64/include/QtCore/QMap \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QMargins \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QRect \
@@ -137,9 +195,14 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qdatetime.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qdeadlinetimer.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qdebug.h \
+	D:/Qt/6.11.1/mingw_64/include/QtCore/qdir.h \
+	D:/Qt/6.11.1/mingw_64/include/QtCore/qdirlisting.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qendian.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qeventloop.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qexceptionhandling.h \
+	D:/Qt/6.11.1/mingw_64/include/QtCore/qfile.h \
+	D:/Qt/6.11.1/mingw_64/include/QtCore/qfiledevice.h \
+	D:/Qt/6.11.1/mingw_64/include/QtCore/qfileinfo.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qflags.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qfloat16.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qforeach.h \
@@ -221,6 +284,7 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qtextstream.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qtformat_impl.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qtimer.h \
+	D:/Qt/6.11.1/mingw_64/include/QtCore/qtimezone.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qtmetamacros.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qtnoop.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qtpreprocessorsupport.h \
@@ -240,9 +304,14 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qversiontagging.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qxptype_traits.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/qyieldcpu.h \
+	D:/Qt/6.11.1/mingw_64/include/QtGui/QCloseEvent \
+	D:/Qt/6.11.1/mingw_64/include/QtGui/QImage \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/QMatrix4x4 \
+	D:/Qt/6.11.1/mingw_64/include/QtGui/QPainter \
+	D:/Qt/6.11.1/mingw_64/include/QtGui/QPixmap \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/QResizeEvent \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/QTransform \
+	D:/Qt/6.11.1/mingw_64/include/QtGui/qabstracttextdocumentlayout.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qaction.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qbitmap.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qbrush.h \
@@ -251,10 +320,12 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qevent.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qeventpoint.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qfont.h \
+	D:/Qt/6.11.1/mingw_64/include/QtGui/qfontdatabase.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qfontinfo.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qfontmetrics.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qfontvariableaxis.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qgenericmatrix.h \
+	D:/Qt/6.11.1/mingw_64/include/QtGui/qglyphrun.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qguiapplication.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qguiapplication_platform.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qicon.h \
@@ -264,12 +335,15 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qkeysequence.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qmatrix4x4.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qpaintdevice.h \
+	D:/Qt/6.11.1/mingw_64/include/QtGui/qpainter.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qpalette.h \
+	D:/Qt/6.11.1/mingw_64/include/QtGui/qpen.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qpicture.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qpixelformat.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qpixmap.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qpointingdevice.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qpolygon.h \
+	D:/Qt/6.11.1/mingw_64/include/QtGui/qrawfont.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qregion.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qrgb.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qrgba64.h \
@@ -277,7 +351,11 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qscreen_platform.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qsurface.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qsurfaceformat.h \
+	D:/Qt/6.11.1/mingw_64/include/QtGui/qtextcursor.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qtextdocument.h \
+	D:/Qt/6.11.1/mingw_64/include/QtGui/qtextformat.h \
+	D:/Qt/6.11.1/mingw_64/include/QtGui/qtextlayout.h \
+	D:/Qt/6.11.1/mingw_64/include/QtGui/qtextoption.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qtgui-config.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qtguiexports.h \
 	D:/Qt/6.11.1/mingw_64/include/QtGui/qtguiglobal.h \
@@ -300,6 +378,8 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaFormat \
 	D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaPlayer \
 	D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaRecorder \
+	D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QVideoFrame \
+	D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QVideoFrameInput \
 	D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QVideoSink \
 	D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudio.h \
 	D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudiodevice.h \
@@ -321,11 +401,20 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtvideo.h \
 	D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qvideoframe.h \
 	D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qvideoframeformat.h \
+	D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qvideoframeinput.h \
 	D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qvideosink.h \
 	D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/QVideoWidget \
 	D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qtmultimediawidgetsexports.h \
 	D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qtmultimediawidgetsglobal.h \
 	D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qvideowidget.h \
+	D:/Qt/6.11.1/mingw_64/include/QtNetwork/QNetworkInterface \
+	D:/Qt/6.11.1/mingw_64/include/QtNetwork/QTcpServer \
+	D:/Qt/6.11.1/mingw_64/include/QtNetwork/QTcpSocket \
+	D:/Qt/6.11.1/mingw_64/include/QtNetwork/qabstractsocket.h \
+	D:/Qt/6.11.1/mingw_64/include/QtNetwork/qhostaddress.h \
+	D:/Qt/6.11.1/mingw_64/include/QtNetwork/qnetworkinterface.h \
+	D:/Qt/6.11.1/mingw_64/include/QtNetwork/qtcpserver.h \
+	D:/Qt/6.11.1/mingw_64/include/QtNetwork/qtcpsocket.h \
 	D:/Qt/6.11.1/mingw_64/include/QtNetwork/qtnetwork-config.h \
 	D:/Qt/6.11.1/mingw_64/include/QtNetwork/qtnetworkexports.h \
 	D:/Qt/6.11.1/mingw_64/include/QtNetwork/qtnetworkglobal.h \
@@ -358,24 +447,34 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/qquickwidget.h \
 	D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/qtquickwidgetsexports.h \
 	D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/qtquickwidgetsglobal.h \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/QComboBox \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/QDialog \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/QLabel \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/QLineEdit \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/QListWidgetItem \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/QMainWindow \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/QPlainTextEdit \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/QPushButton \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/QSlider \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/QTableWidget \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/QTableWidgetItem \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/QWidget \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractbutton.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractitemdelegate.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractitemview.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractscrollarea.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractslider.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qabstractspinbox.h \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qcombobox.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qdialog.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qframe.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlabel.h \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlineedit.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlistview.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qlistwidget.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qmainwindow.h \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qplaintextedit.h \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qpushbutton.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qrubberband.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qsizepolicy.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qslider.h \
@@ -385,6 +484,7 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtableview.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtablewidget.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtabwidget.h \
+	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtextedit.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtwidgets-config.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtwidgetsexports.h \
 	D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtwidgetsglobal.h \
@@ -438,7 +538,6 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6/QtPublicToolHelpers.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6/QtPublicWalkLibsHelpers.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6/QtPublicWindowsHelpers.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6/qt.toolchain.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Concurrent/Qt6ConcurrentAdditionalTargetInfo.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Concurrent/Qt6ConcurrentConfig.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Concurrent/Qt6ConcurrentConfigVersion.cmake \
@@ -646,11 +745,6 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6QmlNetworkpluginTargets-relwithdebinfo.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6QmlNetworkpluginTargets.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6QmlNetworkpluginTargetsPrecheck.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6Quick3DXrpluginAdditionalTargetInfo.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6Quick3DXrpluginConfig.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6Quick3DXrpluginTargets-relwithdebinfo.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6Quick3DXrpluginTargets.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6Quick3DXrpluginTargetsPrecheck.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6QuickControlsTestUtilsPrivatepluginAdditionalTargetInfo.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6QuickControlsTestUtilsPrivatepluginConfig.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6QuickControlsTestUtilsPrivatepluginTargets-relwithdebinfo.cmake \
@@ -716,21 +810,11 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qmlwavefrontmeshpluginTargets-relwithdebinfo.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qmlwavefrontmeshpluginTargets.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qmlwavefrontmeshpluginTargetsPrecheck.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qmlwebsocketsAdditionalTargetInfo.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qmlwebsocketsConfig.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qmlwebsocketsTargets-relwithdebinfo.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qmlwebsocketsTargets.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qmlwebsocketsTargetsPrecheck.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qmlxmllistmodelpluginAdditionalTargetInfo.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qmlxmllistmodelpluginConfig.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qmlxmllistmodelpluginTargets-relwithdebinfo.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qmlxmllistmodelpluginTargets.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qmlxmllistmodelpluginTargetsPrecheck.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qquick3dpluginAdditionalTargetInfo.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qquick3dpluginConfig.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qquick3dpluginTargets-relwithdebinfo.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qquick3dpluginTargets.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qquick3dpluginTargetsPrecheck.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qquicklayoutspluginAdditionalTargetInfo.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qquicklayoutspluginConfig.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qquicklayoutspluginTargets-relwithdebinfo.cmake \
@@ -761,36 +845,6 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquick2pluginTargets-relwithdebinfo.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquick2pluginTargets.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquick2pluginTargetsPrecheck.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquick3dassetutilspluginAdditionalTargetInfo.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquick3dassetutilspluginConfig.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquick3dassetutilspluginTargets-relwithdebinfo.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquick3dassetutilspluginTargets.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquick3dassetutilspluginTargetsPrecheck.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquick3deffectpluginAdditionalTargetInfo.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquick3deffectpluginConfig.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquick3deffectpluginTargets-relwithdebinfo.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquick3deffectpluginTargets.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquick3deffectpluginTargetsPrecheck.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquick3dhelpersimplpluginAdditionalTargetInfo.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquick3dhelpersimplpluginConfig.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquick3dhelpersimplpluginTargets-relwithdebinfo.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquick3dhelpersimplpluginTargets.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquick3dhelpersimplpluginTargetsPrecheck.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquick3dhelperspluginAdditionalTargetInfo.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquick3dhelperspluginConfig.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquick3dhelperspluginTargets-relwithdebinfo.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquick3dhelperspluginTargets.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquick3dhelperspluginTargetsPrecheck.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquick3dparticleeffectspluginAdditionalTargetInfo.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquick3dparticleeffectspluginConfig.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquick3dparticleeffectspluginTargets-relwithdebinfo.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquick3dparticleeffectspluginTargets.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquick3dparticleeffectspluginTargetsPrecheck.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquick3dparticles3dpluginAdditionalTargetInfo.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquick3dparticles3dpluginConfig.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquick3dparticles3dpluginTargets-relwithdebinfo.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquick3dparticles3dpluginTargets.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquick3dparticles3dpluginTargetsPrecheck.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquickcontrols2basicstyleimplpluginAdditionalTargetInfo.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquickcontrols2basicstyleimplpluginConfig.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquickcontrols2basicstyleimplpluginTargets-relwithdebinfo.cmake \
@@ -896,16 +950,6 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquicktemplates2pluginTargets-relwithdebinfo.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquicktemplates2pluginTargets.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquicktemplates2pluginTargetsPrecheck.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquicktimelineblendtreespluginAdditionalTargetInfo.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquicktimelineblendtreespluginConfig.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquicktimelineblendtreespluginTargets-relwithdebinfo.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquicktimelineblendtreespluginTargets.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquicktimelineblendtreespluginTargetsPrecheck.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquicktimelinepluginAdditionalTargetInfo.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquicktimelinepluginConfig.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquicktimelinepluginTargets-relwithdebinfo.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquicktimelinepluginTargets.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6qtquicktimelinepluginTargetsPrecheck.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6quick3dspatialaudioAdditionalTargetInfo.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6quick3dspatialaudioConfig.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/QmlPlugins/Qt6quick3dspatialaudioTargets-relwithdebinfo.cmake \
@@ -981,11 +1025,6 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/Qt6QQmlProfilerServiceFactoryPluginTargets-relwithdebinfo.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/Qt6QQmlProfilerServiceFactoryPluginTargets.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/Qt6QQmlProfilerServiceFactoryPluginTargetsPrecheck.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/Qt6QQuick3DProfilerAdapterFactoryPluginAdditionalTargetInfo.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/Qt6QQuick3DProfilerAdapterFactoryPluginConfig.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/Qt6QQuick3DProfilerAdapterFactoryPluginTargets-relwithdebinfo.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/Qt6QQuick3DProfilerAdapterFactoryPluginTargets.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/Qt6QQuick3DProfilerAdapterFactoryPluginTargetsPrecheck.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/Qt6QQuickEventReplayServiceFactoryPluginAdditionalTargetInfo.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/Qt6QQuickEventReplayServiceFactoryPluginConfig.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/Qt6QQuickEventReplayServiceFactoryPluginTargets-relwithdebinfo.cmake \
@@ -1016,15 +1055,11 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/Qt6QmlTargets.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/Qt6QmlTargetsPrecheck.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Qml/Qt6QmlVersionlessAliasTargets.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6QmlAssetDownloaderPrivate/Qt6QmlAssetDownloaderPrivateAdditionalTargetInfo.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6QmlAssetDownloaderPrivate/Qt6QmlAssetDownloaderPrivateConfig.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6QmlAssetDownloaderPrivate/Qt6QmlAssetDownloaderPrivateConfigVersion.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6QmlAssetDownloaderPrivate/Qt6QmlAssetDownloaderPrivateConfigVersionImpl.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6QmlAssetDownloaderPrivate/Qt6QmlAssetDownloaderPrivateDependencies.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6QmlAssetDownloaderPrivate/Qt6QmlAssetDownloaderPrivateTargets-relwithdebinfo.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6QmlAssetDownloaderPrivate/Qt6QmlAssetDownloaderPrivateTargets.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6QmlAssetDownloaderPrivate/Qt6QmlAssetDownloaderPrivateTargetsPrecheck.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6QmlAssetDownloaderPrivate/Qt6QmlAssetDownloaderPrivateVersionlessAliasTargets.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6QmlIntegration/Qt6QmlIntegrationAdditionalTargetInfo.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6QmlIntegration/Qt6QmlIntegrationConfig.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6QmlIntegration/Qt6QmlIntegrationConfigVersion.cmake \
@@ -1137,15 +1172,6 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Sql/Qt6SqlTargets.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Sql/Qt6SqlTargetsPrecheck.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Sql/Qt6SqlVersionlessAliasTargets.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6TaskTree/Qt6TaskTreeAdditionalTargetInfo.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6TaskTree/Qt6TaskTreeConfig.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6TaskTree/Qt6TaskTreeConfigVersion.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6TaskTree/Qt6TaskTreeConfigVersionImpl.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6TaskTree/Qt6TaskTreeDependencies.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6TaskTree/Qt6TaskTreeTargets-relwithdebinfo.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6TaskTree/Qt6TaskTreeTargets.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6TaskTree/Qt6TaskTreeTargetsPrecheck.cmake \
-	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6TaskTree/Qt6TaskTreeVersionlessAliasTargets.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Widgets/Qt6QModernWindowsStylePluginAdditionalTargetInfo.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Widgets/Qt6QModernWindowsStylePluginConfig.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6Widgets/Qt6QModernWindowsStylePluginTargets-relwithdebinfo.cmake \
@@ -1171,43 +1197,6 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargets.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsTargetsPrecheck.cmake \
 	D:/Qt/6.11.1/mingw_64/lib/cmake/Qt6WidgetsTools/Qt6WidgetsToolsVersionlessTargets.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCInformation.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCXXInformation.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCheckCompilerFlagCommonPatterns.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeCommonLanguageInclude.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeFindDependencyMacro.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeGenericSystem.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeInitializeConfigs.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeLanguageInformation.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeRCInformation.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeSystemSpecificInformation.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CMakeSystemSpecificInitialize.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CheckCSourceCompiles.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CheckCXXCompilerFlag.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CheckCXXSourceCompiles.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CheckIncludeFile.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/CheckLibraryExists.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/CMakeCommonCompilerMacros.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/GNU-C.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/GNU-CXX.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Compiler/GNU.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/FindPackageHandleStandardArgs.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/FindPackageMessage.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/FindThreads.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/FindVulkan.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/GNUInstallDirs.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Internal/CheckCompilerFlag.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Internal/CheckFlagCommonConfig.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Internal/CheckSourceCompiles.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-GNU-C-ABI.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-GNU-C.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-GNU-CXX-ABI.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-GNU-CXX.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-GNU.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-Initialize.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows-windres.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/Windows.cmake \
-	D:/Qt/Tools/CMake_64/share/cmake-3.30/Modules/Platform/WindowsPaths.cmake \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/algorithm \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/array \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/atomic \
@@ -1221,11 +1210,14 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/allocator.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/atomic_base.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/atomic_lockfree_defines.h \
+	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/basic_ios.h \
+	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/basic_ios.tcc \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/basic_string.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/basic_string.tcc \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/char_traits.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/charconv.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/chrono.h \
+	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/codecvt.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/concept_check.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/cpp_type_traits.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/cxxabi_forced.h \
@@ -1235,6 +1227,10 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/exception.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/exception_defines.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/exception_ptr.h \
+	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/fs_dir.h \
+	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/fs_fwd.h \
+	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/fs_ops.h \
+	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/fs_path.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/functexcept.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/functional_hash.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/hash_bytes.h \
@@ -1242,9 +1238,15 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/hashtable_policy.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/invoke.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/ios_base.h \
+	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/istream.tcc \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/list.tcc \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/locale_classes.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/locale_classes.tcc \
+	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/locale_conv.h \
+	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/locale_facets.h \
+	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/locale_facets.tcc \
+	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/locale_facets_nonio.h \
+	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/locale_facets_nonio.tcc \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/localefwd.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/memory_resource.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/memoryfwd.h \
@@ -1252,11 +1254,13 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/nested_exception.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/new_allocator.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/node_handle.h \
+	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/ostream.tcc \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/ostream_insert.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/parse_numbers.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/postypes.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/predefined_ops.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/ptr_traits.h \
+	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/quoted_string.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/range_access.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/refwrap.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/requires_hosted.h \
@@ -1264,6 +1268,7 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/shared_ptr_atomic.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/shared_ptr_base.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/specfun.h \
+	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/sstream.tcc \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/std_abs.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/std_function.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/stl_algo.h \
@@ -1308,6 +1313,7 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/climits \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/clocale \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cmath \
+	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/codecvt \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/compare \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cstddef \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cstdint \
@@ -1316,6 +1322,7 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cstring \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ctime \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cwchar \
+	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cwctype \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/debug/assertions.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/debug/debug.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/exception \
@@ -1326,17 +1333,23 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ext/numeric_traits.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ext/string_conversions.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ext/type_traits.h \
+	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/filesystem \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/functional \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/initializer_list \
+	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/iomanip \
+	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ios \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/iosfwd \
+	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/istream \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/iterator \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/limits \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/list \
+	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/locale \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/map \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/memory \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/new \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/numeric \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/optional \
+	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ostream \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/pstl/execution_defs.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/pstl/glue_algorithm_defs.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/pstl/glue_memory_defs.h \
@@ -1344,6 +1357,7 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/pstl/pstl_config.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/ratio \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/set \
+	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/sstream \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/stdexcept \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/stdlib.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/streambuf \
@@ -1376,10 +1390,14 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/c++config.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/c++locale.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/cpu_defines.h \
+	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/ctype_base.h \
+	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/ctype_inline.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/error_constants.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/gthr-default.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/gthr.h \
+	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/messages_members.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/os_defines.h \
+	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/x86_64-w64-mingw32/bits/time_members.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/float.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/limits.h \
 	D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/stdarg.h \
@@ -1422,18 +1440,20 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/time.h \
 	D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/vadefs.h \
 	D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h \
-	D:/OnlineEduPlatform/module_course_mgr/course_create_dialog.ui \
-	D:/OnlineEduPlatform/module_homework/homework_correct_dialog.ui \
-	D:/OnlineEduPlatform/module_homework/homework_create_dialog.ui \
-	D:/OnlineEduPlatform/module_homework/homework_detail_dialog.ui \
-	D:/OnlineEduPlatform/module_homework/homework_manage_dialog.ui \
-	D:/OnlineEduPlatform/module_homework/homework_submit_dialog.ui \
-	D:/OnlineEduPlatform/module_homework/homework_view_dialog.ui \
-	D:/OnlineEduPlatform/module_homework/student_homework_detail_dialog.ui \
-	D:/OnlineEduPlatform/module_homework/student_homework_overview_dialog.ui \
-	D:/OnlineEduPlatform/module_interact_qml/interact_dialog.ui \
-	D:/OnlineEduPlatform/module_login/login_window.ui \
-	D:/OnlineEduPlatform/module_main_window/live_stream_dialog.ui \
-	D:/OnlineEduPlatform/module_main_window/main_window.ui \
-	D:/OnlineEduPlatform/module_student_ui/student_mainwindow.ui \
-	D:/Qt/Tools/CMake_64/bin/cmake.exe
+	D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wctype.h \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_course_mgr/course_create_dialog.ui \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/homework_correct_dialog.ui \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/homework_create_dialog.ui \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/homework_detail_dialog.ui \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/homework_manage_dialog.ui \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/homework_submit_dialog.ui \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/homework_view_dialog.ui \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/student_homework_detail_dialog.ui \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_homework/student_homework_overview_dialog.ui \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_interact_qml/interact_dialog.ui \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_login/login_window.ui \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_main_window/live_stream_dialog.ui \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_main_window/main_window.ui \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_student_ui/replay_dialog.ui \
+	D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_student_ui/student_mainwindow.ui \
+	C:/Program\ Files/CMake/bin/cmake.exe

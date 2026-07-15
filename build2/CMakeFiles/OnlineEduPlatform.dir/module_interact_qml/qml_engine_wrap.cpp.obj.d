@@ -1,6 +1,6 @@
 CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/qml_engine_wrap.cpp.obj: \
- D:\OnlineEduPlatform\module_interact_qml\qml_engine_wrap.cpp \
- D:\OnlineEduPlatform\module_interact_qml\qml_engine_wrap.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_interact_qml\qml_engine_wrap.cpp \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\module_interact_qml\qml_engine_wrap.h \
  D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/QQuickWidget \
  D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/qquickwidget.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qwidget.h \
@@ -485,7 +485,7 @@ CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/qml_engine_wrap.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtQml/qjsmanagedvalue.h \
  D:/Qt/6.11.1/mingw_64/include/QtQml/qqmlabstracturlinterceptor.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QDebug \
- D:/OnlineEduPlatform/module_network/tcp_client.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_network/tcp_client.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
  D:/Qt/6.11.1/mingw_64/include/QtNetwork/QTcpSocket \
  D:/Qt/6.11.1/mingw_64/include/QtNetwork/qtcpsocket.h \
@@ -506,4 +506,4 @@ CMakeFiles/OnlineEduPlatform.dir/module_interact_qml/qml_engine_wrap.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QTimer \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qtimer.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QByteArray \
- D:/OnlineEduPlatform/module_network/net_const.h
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_network/net_const.h

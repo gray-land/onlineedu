@@ -229,6 +229,7 @@ void TcpServer::dispatchMessage(QTcpSocket *client, const QJsonObject &msg)
     else if (cmd == NetConst::Cmd::PullStart)  handlePullStart(client, msg);
     else if (cmd == NetConst::Cmd::PullStop)   handlePullStop(client, msg);
     else if (cmd == NetConst::Cmd::Heartbeat)  handleHeartbeat(client);
+    else if (cmd == NetConst::Cmd::UserList)   handleUserList(client, msg);
     else sendError(client, QStringLiteral("unknown cmd: %1").arg(cmd));
 }
 
@@ -325,12 +326,32 @@ void TcpServer::handlePushData(QTcpSocket *client, const QJsonObject &msg)
     ClientInfo *info = findClient(client);
     if (!info) return;
 
-    // 转发给同 stream_id 的拉流者
     QString streamId = info->streamId;
+    QJsonValue dataValue = msg[QStringLiteral("data")];
+
+    if (dataValue.isObject()) {
+        QJsonObject dataObj = dataValue.toObject();
+        QString subCmd = dataObj[QStringLiteral("cmd")].toString();
+
+        if (subCmd == QStringLiteral("whiteboard_data")) {
+            QJsonObject frame;
+            frame[QStringLiteral("cmd")]       = QStringLiteral("whiteboard_data");
+            frame[QStringLiteral("stream_id")] = streamId;
+            frame[QStringLiteral("data")]      = dataObj[QStringLiteral("data")];
+
+            for (auto it = m_clients.begin(); it != m_clients.end(); ++it) {
+                if (it->streamId == streamId && !it->isPusher) {
+                    sendToClient(it->msgSocket, frame);
+                }
+            }
+            return;
+        }
+    }
+
     QJsonObject frame;
     frame[QStringLiteral("cmd")]       = NetConst::Cmd::PullData;
     frame[QStringLiteral("stream_id")] = streamId;
-    frame[QStringLiteral("data")]      = msg[QStringLiteral("data")];
+    frame[QStringLiteral("data")]      = dataValue;
 
     for (auto it = m_clients.begin(); it != m_clients.end(); ++it) {
         if (it->streamId == streamId && !it->isPusher) {
@@ -374,6 +395,32 @@ void TcpServer::handlePullStop(QTcpSocket *client, const QJsonObject &)
     QJsonObject resp;
     resp[QStringLiteral("cmd")]    = NetConst::Cmd::PullStop;
     resp[QStringLiteral("status")] = QStringLiteral("ok");
+    sendToClient(client, resp);
+}
+
+// ---------- UserList ----------
+void TcpServer::handleUserList(QTcpSocket *client, const QJsonObject &msg)
+{
+    ClientInfo *info = findClient(client);
+    if (!info) return;
+
+    QString streamId = info->streamId;
+    if (streamId.isEmpty()) {
+        streamId = msg[QStringLiteral("stream_id")].toString();
+    }
+
+    QJsonArray users;
+    for (auto it = m_clients.begin(); it != m_clients.end(); ++it) {
+        if (it->streamId == streamId && !it->isPusher && !it->nickname.isEmpty()) {
+            QJsonObject userObj;
+            userObj[QStringLiteral("nickname")] = it->nickname;
+            users.append(userObj);
+        }
+    }
+
+    QJsonObject resp;
+    resp[QStringLiteral("cmd")]  = NetConst::Cmd::UserList;
+    resp[QStringLiteral("data")] = users;
     sendToClient(client, resp);
 }
 

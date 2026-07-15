@@ -1,6 +1,6 @@
-D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/AWYZ7DCZGB/moc_live_session_dialog.cpp: D:/OnlineEduPlatform/module_student_ui/live_session_dialog.h \
-  D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/moc_predefs.h \
-  D:/OnlineEduPlatform/base_tool/global_def.h \
+D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/OnlineEduPlatform_autogen/AWYZ7DCZGB/moc_live_session_dialog.cpp: D:/OnlineEduPlatform/OnlineEduPlatForm_Z/module_student_ui/live_session_dialog.h \
+  D:/OnlineEduPlatform/OnlineEduPlatForm_Z/build2/OnlineEduPlatform_autogen/moc_predefs.h \
+  D:/OnlineEduPlatform/OnlineEduPlatForm_Z/base_tool/global_def.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h \
@@ -130,6 +130,8 @@ D:/OnlineEduPlatform/build2/OnlineEduPlatform_autogen/AWYZ7DCZGB/moc_live_sessio
   D:/Qt/6.11.1/mingw_64/include/QtCore/qversiontagging.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qxptype_traits.h \
   D:/Qt/6.11.1/mingw_64/include/QtCore/qyieldcpu.h \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/QImage \
+  D:/Qt/6.11.1/mingw_64/include/QtGui/QPixmap \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qaction.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qbitmap.h \
   D:/Qt/6.11.1/mingw_64/include/QtGui/qbrush.h \

@@ -5,8 +5,14 @@
 #include <QMediaPlayer>
 #include <QAudioOutput>
 #include <QVideoWidget>
+#include <QVideoFrame>
 #include <QLabel>
+#include <QCloseEvent>
 #include <QResizeEvent>
+#include <QDir>
+#include <QLineEdit>
+#include <QPushButton>
+#include <QPlainTextEdit>
 #include "global_def.h"
 
 namespace Ui {
@@ -15,6 +21,9 @@ class LiveStreamDialog;
 
 class AudioVideoCapture;
 class StreamRecorder;
+class QmlEngineWrap;
+class TcpClient;
+class VideoCompositor;
 
 class LiveStreamDialog : public QDialog {
     Q_OBJECT
@@ -37,6 +46,11 @@ private slots:
     void onToggleRecordClicked();
     void onCloseClicked();
     void onImportDocClicked();
+    void onViewOnlineClicked();
+    void onUserListReceived(const QJsonArray& users);
+    void onCameraBtnClicked();
+    void onMicBtnClicked();
+    void onCompositedFrame(const QVideoFrame &frame);
 
     void onCaptureError(const QString &error);
     void onRecorderError(const QString &error);
@@ -49,9 +63,14 @@ private slots:
     void updateViewerCount();
     void monitorPlayerState();
     void updatePipLayout();
+    void tryLoadDocumentOverlay();
+
+    void on_sendDanmuBtn_clicked();
+    void onDanmuReceived(const QString& nickname, const QString& content, const QString& color);
 
 protected:
     void resizeEvent(QResizeEvent *event) override;
+    void closeEvent(QCloseEvent *event) override;
 
 private:
     void setupUiByMode();
@@ -59,6 +78,7 @@ private:
     void startPlayer(const QString &source, bool isNetwork);
     QString generateRecordFilePath() const;
     int currentCourseId() const;
+    void setupWhiteboardAndDanmu();
 
     Ui::LiveStreamDialog *ui;
     UserRole m_role;
@@ -78,10 +98,20 @@ private:
 
     bool m_isLiving;
     bool m_isRecording;
+    bool m_isClosing;
     int m_currentLiveId;
     int m_viewerCount;
     QTimer *m_viewerTimer;
     QTimer *m_playerMonitorTimer;
+
+    QmlEngineWrap* m_qmlEngine;
+    TcpClient* m_tcpClient;
+    QLineEdit* m_danmuInput;
+    QPushButton* m_sendDanmuBtn;
+    QPlainTextEdit* m_danmuLog;
+
+    VideoCompositor* m_compositor;
+    bool m_cameraEnabled;
 };
 
 #endif // LIVE_STREAM_DIALOG_H

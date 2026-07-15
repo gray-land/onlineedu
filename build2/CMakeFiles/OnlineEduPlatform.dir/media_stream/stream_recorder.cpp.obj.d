@@ -1,6 +1,6 @@
 CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_recorder.cpp.obj: \
- D:\OnlineEduPlatform\media_stream\stream_recorder.cpp \
- D:\OnlineEduPlatform\media_stream\stream_recorder.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\media_stream\stream_recorder.cpp \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\media_stream\stream_recorder.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qobject.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qobjectdefs.h \
@@ -360,15 +360,16 @@ CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_recorder.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QUrl \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qurl.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QDateTime \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qdatetime.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qcalendar.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qlocale.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QtGlobal \
- D:\OnlineEduPlatform\media_stream\audio_video_capture.h \
- D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QCamera \
- D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qcamera.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qpoint.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qrect.h \
- D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qcameradevice.h \
- D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtvideo.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QVideoFrameInput \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qvideoframeinput.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QVideoFrame \
  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qvideoframe.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtvideo.h \
  D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qvideoframeformat.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qimage.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qcolor.h \
@@ -377,6 +378,8 @@ CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_recorder.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qpaintdevice.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qwindowdefs.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qwindowdefs_win.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qrect.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qpoint.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qpixelformat.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qtransform.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qpolygon.h \
@@ -385,22 +388,8 @@ CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_recorder.cpp.obj: \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/cassert \
  D:/Qt/6.11.1/mingw_64/include/QtCore/q20iterator.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qline.h \
- D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QCameraDevice \
- D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QAudioInput \
- D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudioinput.h \
- D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtaudio.h \
- D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudio.h \
- D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QAudioDevice \
- D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudiodevice.h \
- D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudioformat.h \
- D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaCaptureSession \
- D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediacapturesession.h \
- D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaDevices \
- D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediadevices.h \
- D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QVideoSink \
- D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qvideosink.h \
- D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/QVideoWidget \
- D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qvideowidget.h \
+ D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/QQuickWidget \
+ D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/qquickwidget.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qwidget.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtwidgetsglobal.h \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qtwidgets-config.h \
@@ -419,18 +408,112 @@ CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_recorder.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtWidgets/qsizepolicy.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qcursor.h \
  D:/Qt/6.11.1/mingw_64/include/QtGui/qbitmap.h \
+ D:/Qt/6.11.1/mingw_64/include/QtQuick/qquickwindow.h \
+ D:/Qt/6.11.1/mingw_64/include/QtQuick/qtquickglobal.h \
+ D:/Qt/6.11.1/mingw_64/include/QtQml/qtqmlglobal.h \
+ D:/Qt/6.11.1/mingw_64/include/QtQml/qtqml-config.h \
+ D:/Qt/6.11.1/mingw_64/include/QtNetwork/qtnetworkglobal.h \
+ D:/Qt/6.11.1/mingw_64/include/QtNetwork/qtnetwork-config.h \
+ D:/Qt/6.11.1/mingw_64/include/QtNetwork/qtnetworkexports.h \
+ D:/Qt/6.11.1/mingw_64/include/QtQml/qtqmlexports.h \
+ D:/Qt/6.11.1/mingw_64/include/QtQuick/qtquick-config.h \
+ D:/Qt/6.11.1/mingw_64/include/QtQuick/qtquickexports.h \
+ D:/Qt/6.11.1/mingw_64/include/QtQuick/qsgrendererinterface.h \
+ D:/Qt/6.11.1/mingw_64/include/QtQuick/qsgnode.h \
+ D:/Qt/6.11.1/mingw_64/include/QtQuick/qsggeometry.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QRectF \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/QMatrix4x4 \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qmatrix4x4.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qvector3d.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qvectornd.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qvector4d.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qgenericmatrix.h \
+ D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/float.h \
+ D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/float.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qwindow.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QEvent \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qcoreevent.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qbasictimer.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qabstracteventdispatcher.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qeventloop.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qdeadlinetimer.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QMargins \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QRect \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qnativeinterface.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qsurface.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qsurfaceformat.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qevent.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qiodevice.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qeventpoint.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qvector2d.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qpointingdevice.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qinputdevice.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qscreen.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QList \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QSize \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QSizeF \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/QTransform \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qscreen_platform.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qguiapplication.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qcoreapplication.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qcoreapplication_platform.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qinputmethod.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qguiapplication_platform.h \
+ D:/Qt/6.11.1/mingw_64/include/QtQml/qqml.h \
+ D:/Qt/6.11.1/mingw_64/include/QtQml/qqmlprivate.h \
+ D:/Qt/6.11.1/mingw_64/include/QtQml/qjsprimitivevalue.h \
+ D:/Qt/6.11.1/mingw_64/include/QtQml/qjsnumbercoercion.h \
+ D:/Qt/6.11.1/mingw_64/include/QtQml/qjsvalue.h \
+ D:/Qt/6.11.1/mingw_64/include/QtQml/qqmllist.h \
+ D:/Qt/6.11.1/mingw_64/include/QtQml/qqmlparserstatus.h \
+ D:/Qt/6.11.1/mingw_64/include/QtQml/qqmlpropertyvaluesource.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qmetasequence.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qiterable_impl.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qmetaobject.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qpointer.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qtyperevision.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qversionnumber.h \
+ D:/Qt/6.11.1/mingw_64/include/QtQml/qqmlregistration.h \
+ D:/Qt/6.11.1/mingw_64/include/QtQmlIntegration/qqmlintegration.h \
+ D:/Qt/6.11.1/mingw_64/include/QtQml/qqmldebug.h \
+ D:/Qt/6.11.1/mingw_64/include/QtQml/qqmlinfo.h \
+ D:/Qt/6.11.1/mingw_64/include/QtQml/qqmlerror.h \
+ D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/qtquickwidgetsglobal.h \
+ D:/Qt/6.11.1/mingw_64/include/QtQuickWidgets/qtquickwidgetsexports.h \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QTimer \
+ D:/Qt/6.11.1/mingw_64/include/QtCore/qtimer.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\media_stream\audio_video_capture.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QCamera \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qcamera.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qcameradevice.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QCameraDevice \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QAudioInput \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudioinput.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qtaudio.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudio.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QAudioDevice \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudiodevice.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qaudioformat.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaCaptureSession \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediacapturesession.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QMediaDevices \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qmediadevices.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QVideoSink \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/qvideosink.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/QVideoWidget \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qvideowidget.h \
  D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qtmultimediawidgetsglobal.h \
  D:/Qt/6.11.1/mingw_64/include/QtMultimediaWidgets/qtmultimediawidgetsexports.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QList \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QSize \
- D:/OnlineEduPlatform/database/dao_record_file.h \
- D:/OnlineEduPlatform/base_tool/global_def.h \
- D:/OnlineEduPlatform/base_tool/global_def.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/database/dao_record_file.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/base_tool/global_def.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/base_tool/global_def.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QDir \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qdir.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qdirlisting.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qfiledevice.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qiodevice.h \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/filesystem \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/fs_fwd.h \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/fs_path.h \
@@ -461,23 +544,16 @@ CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_recorder.cpp.obj: \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/codecvt \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/fs_dir.h \
  D:/Qt/Tools/mingw1310_64/lib/gcc/x86_64-w64-mingw32/13.1.0/include/c++/bits/fs_ops.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qdatetime.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qcalendar.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qlocale.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qfile.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qfileinfo.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qtimezone.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/QDateTime \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QFileInfo \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QStorageInfo \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qstorageinfo.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QCoreApplication \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qcoreapplication.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qcoreevent.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qbasictimer.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qabstracteventdispatcher.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qeventloop.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qdeadlinetimer.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qnativeinterface.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/qcoreapplication_platform.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/QDebug
+ D:/Qt/6.11.1/mingw_64/include/QtCore/QDebug \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/QPainter \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qpainter.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qtextoption.h \
+ D:/Qt/6.11.1/mingw_64/include/QtGui/qpen.h \
+ D:/Qt/6.11.1/mingw_64/include/QtMultimedia/QVideoFrameFormat

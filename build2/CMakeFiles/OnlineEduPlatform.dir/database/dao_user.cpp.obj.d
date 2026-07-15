@@ -1,7 +1,7 @@
 CMakeFiles/OnlineEduPlatform.dir/database/dao_user.cpp.obj: \
- D:\OnlineEduPlatform\database\dao_user.cpp \
- D:\OnlineEduPlatform\database\dao_user.h \
- D:/OnlineEduPlatform/base_tool/global_def.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\database\dao_user.cpp \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\database\dao_user.h \
+ D:/OnlineEduPlatform/OnlineEduPlatForm_Z/base_tool/global_def.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qstring.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qchar.h \
@@ -283,8 +283,6 @@ CMakeFiles/OnlineEduPlatform.dir/database/dao_user.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qstringbuilder.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qstringconverter.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qstringconverter_base.h \
- D:\OnlineEduPlatform\database\db_manager.h \
- D:\OnlineEduPlatform\database\db_config.h \
  D:/Qt/6.11.1/mingw_64/include/QtSql/QSqlQuery \
  D:/Qt/6.11.1/mingw_64/include/QtSql/qsqlquery.h \
  D:/Qt/6.11.1/mingw_64/include/QtSql/qtsqlglobal.h \
@@ -353,7 +351,6 @@ CMakeFiles/OnlineEduPlatform.dir/database/dao_user.cpp.obj: \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qobject.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qobject_impl.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qbindingstorage.h \
- D:/Qt/6.11.1/mingw_64/include/QtCore/QVariant \
  D:/Qt/6.11.1/mingw_64/include/QtSql/QSqlError \
  D:/Qt/6.11.1/mingw_64/include/QtSql/qsqlerror.h \
  D:/Qt/6.11.1/mingw_64/include/QtSql/QSqlDatabase

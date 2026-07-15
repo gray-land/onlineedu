@@ -47,7 +47,9 @@ template <> constexpr inline auto StudentBizLogic::qt_create_metaobjectdata<qt_m
         "danmuReceived",
         "nickname",
         "content",
-        "color"
+        "color",
+        "whiteboardDataReceived",
+        "data"
     };
 
     QtMocHelpers::UintData qt_methods {
@@ -62,6 +64,10 @@ template <> constexpr inline auto StudentBizLogic::qt_create_metaobjectdata<qt_m
         // Signal 'danmuReceived'
         QtMocHelpers::SignalData<void(const QString &, const QString &, const QString &)>(6, 2, QMC::AccessPublic, QMetaType::Void, {{
             { QMetaType::QString, 7 }, { QMetaType::QString, 8 }, { QMetaType::QString, 9 },
+        }}),
+        // Signal 'whiteboardDataReceived'
+        QtMocHelpers::SignalData<void(const QString &)>(10, 2, QMC::AccessPublic, QMetaType::Void, {{
+            { QMetaType::QString, 11 },
         }}),
     };
     QtMocHelpers::UintData qt_properties {
@@ -90,6 +96,7 @@ void StudentBizLogic::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int 
         case 1: _t->liveDisconnected(); break;
         case 2: _t->liveError((*reinterpret_cast<std::add_pointer_t<QString>>(_a[1]))); break;
         case 3: _t->danmuReceived((*reinterpret_cast<std::add_pointer_t<QString>>(_a[1])),(*reinterpret_cast<std::add_pointer_t<QString>>(_a[2])),(*reinterpret_cast<std::add_pointer_t<QString>>(_a[3]))); break;
+        case 4: _t->whiteboardDataReceived((*reinterpret_cast<std::add_pointer_t<QString>>(_a[1]))); break;
         default: ;
         }
     }
@@ -101,6 +108,8 @@ void StudentBizLogic::qt_static_metacall(QObject *_o, QMetaObject::Call _c, int 
         if (QtMocHelpers::indexOfMethod<void (StudentBizLogic::*)(const QString & )>(_a, &StudentBizLogic::liveError, 2))
             return;
         if (QtMocHelpers::indexOfMethod<void (StudentBizLogic::*)(const QString & , const QString & , const QString & )>(_a, &StudentBizLogic::danmuReceived, 3))
+            return;
+        if (QtMocHelpers::indexOfMethod<void (StudentBizLogic::*)(const QString & )>(_a, &StudentBizLogic::whiteboardDataReceived, 4))
             return;
     }
 }
@@ -124,14 +133,14 @@ int StudentBizLogic::qt_metacall(QMetaObject::Call _c, int _id, void **_a)
     if (_id < 0)
         return _id;
     if (_c == QMetaObject::InvokeMetaMethod) {
-        if (_id < 4)
+        if (_id < 5)
             qt_static_metacall(this, _c, _id, _a);
-        _id -= 4;
+        _id -= 5;
     }
     if (_c == QMetaObject::RegisterMethodArgumentMetaType) {
-        if (_id < 4)
+        if (_id < 5)
             *reinterpret_cast<QMetaType *>(_a[0]) = QMetaType();
-        _id -= 4;
+        _id -= 5;
     }
     return _id;
 }
@@ -158,5 +167,11 @@ void StudentBizLogic::liveError(const QString & _t1)
 void StudentBizLogic::danmuReceived(const QString & _t1, const QString & _t2, const QString & _t3)
 {
     QMetaObject::activate<void>(this, &staticMetaObject, 3, nullptr, _t1, _t2, _t3);
+}
+
+// SIGNAL 4
+void StudentBizLogic::whiteboardDataReceived(const QString & _t1)
+{
+    QMetaObject::activate<void>(this, &staticMetaObject, 4, nullptr, _t1);
 }
 QT_WARNING_POP

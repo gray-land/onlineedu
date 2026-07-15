@@ -1,6 +1,6 @@
 CMakeFiles/OnlineEduPlatform.dir/media_stream/audio_video_capture.cpp.obj: \
- D:\OnlineEduPlatform\media_stream\audio_video_capture.cpp \
- D:\OnlineEduPlatform\media_stream\audio_video_capture.h \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\media_stream\audio_video_capture.cpp \
+ D:\OnlineEduPlatform\OnlineEduPlatForm_Z\media_stream\audio_video_capture.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/QObject \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qobject.h \
  D:/Qt/6.11.1/mingw_64/include/QtCore/qobjectdefs.h \
