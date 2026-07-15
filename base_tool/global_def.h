@@ -165,6 +165,15 @@ struct TeacherWhitelistInfo {
     QString create_time;
 };
 
+struct DanmuInfo {
+    int danmu_id;
+    int course_id;
+    int user_id;
+    QString content;
+    QString send_time;
+    QString username;
+};
+
 struct RegisterResult {
     bool success;
     QString message;

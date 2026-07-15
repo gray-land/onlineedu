@@ -43,6 +43,8 @@ private slots:
     void onToggleDanmakuClicked();
     void on_manageTeacherBtn_clicked();
     void on_profileBtn_clicked();
+    void on_adminConsoleBtn_clicked();
+    void on_logoutBtn_clicked();
 
 private slots:
     void checkNewCorrections();

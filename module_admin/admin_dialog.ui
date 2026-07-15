@@ -1,0 +1,614 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>AdminDialog</class>
+ <widget class="QDialog" name="AdminDialog">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>960</width>
+    <height>680</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>管理控制台</string>
+  </property>
+  <layout class="QVBoxLayout" name="verticalLayout">
+   <item>
+    <widget class="QTabWidget" name="tabWidget">
+     <property name="currentIndex">
+      <number>0</number>
+     </property>
+     <!-- Tab 1: 账号权限管理 -->
+     <widget class="QWidget" name="tabUserMgr">
+      <attribute name="title">
+       <string>账号权限管理</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="verticalLayout_1">
+       <item>
+        <layout class="QHBoxLayout" name="userBtnLayout">
+         <item>
+          <widget class="QPushButton" name="addUserBtn">
+           <property name="text">
+            <string>新增用户</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="disableUserBtn">
+           <property name="text">
+            <string>禁用/启用</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="resetPwdBtn">
+           <property name="text">
+            <string>重置密码</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="deleteUserBtn">
+           <property name="text">
+            <string>删除用户</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="refreshUserBtn">
+           <property name="text">
+            <string>刷新</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <spacer name="horizontalSpacer_user">
+           <property name="orientation">
+            <enum>Qt::Horizontal</enum>
+           </property>
+           <property name="sizeHint" stdset="0">
+            <size>
+             <width>40</width>
+             <height>20</height>
+            </size>
+           </property>
+          </spacer>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <widget class="QTableWidget" name="userTable">
+         <property name="selectionBehavior">
+          <enum>QAbstractItemView::SelectRows</enum>
+         </property>
+         <property name="editTriggers">
+          <set>QAbstractItemView::NoEditTriggers</set>
+         </property>
+         <column>
+          <property name="text">
+           <string>ID</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>用户名</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>姓名</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>手机号</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>角色</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>状态</string>
+          </property>
+         </column>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <!-- Tab 2: 课程全局管理 -->
+     <widget class="QWidget" name="tabCourseMgr">
+      <attribute name="title">
+       <string>课程全局管理</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="verticalLayout_2">
+       <item>
+        <layout class="QHBoxLayout" name="courseBtnLayout">
+         <item>
+          <widget class="QPushButton" name="approveCourseBtn">
+           <property name="text">
+            <string>审核通过</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="rejectCourseBtn">
+           <property name="text">
+            <string>驳回课程</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="deleteCourseBtn">
+           <property name="text">
+            <string>删除课程</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="refreshCourseBtn">
+           <property name="text">
+            <string>刷新</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="viewLiveBtn">
+           <property name="text">
+            <string>查看直播记录</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <widget class="QPushButton" name="viewRecordBtn">
+           <property name="text">
+            <string>查看录播资源</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <spacer name="horizontalSpacer_course">
+           <property name="orientation">
+            <enum>Qt::Horizontal</enum>
+           </property>
+           <property name="sizeHint" stdset="0">
+            <size>
+             <width>40</width>
+             <height>20</height>
+            </size>
+           </property>
+          </spacer>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <widget class="QTableWidget" name="courseTable">
+         <property name="selectionBehavior">
+          <enum>QAbstractItemView::SelectRows</enum>
+         </property>
+         <property name="editTriggers">
+          <set>QAbstractItemView::NoEditTriggers</set>
+         </property>
+         <column>
+          <property name="text">
+           <string>课程ID</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>课程名称</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>教师ID</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>描述</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>价格</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>课时</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>状态</string>
+          </property>
+         </column>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <!-- Tab 3: 内容风控管理 -->
+     <widget class="QWidget" name="tabContentMod">
+      <attribute name="title">
+       <string>内容风控管理</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="verticalLayout_3">
+       <item>
+        <widget class="QTabWidget" name="contentSubTab">
+         <property name="currentIndex">
+          <number>0</number>
+         </property>
+         <widget class="QWidget" name="tabDanmu">
+          <attribute name="title">
+           <string>弹幕管理</string>
+          </attribute>
+          <layout class="QVBoxLayout" name="verticalLayout_danmu">
+           <item>
+            <layout class="QHBoxLayout" name="danmuBtnLayout">
+             <item>
+              <widget class="QPushButton" name="deleteDanmuBtn">
+               <property name="text">
+                <string>删除选中弹幕</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="refreshDanmuBtn">
+               <property name="text">
+                <string>刷新</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <spacer name="horizontalSpacer_danmu">
+               <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>40</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <widget class="QTableWidget" name="danmuTable">
+             <property name="selectionBehavior">
+              <enum>QAbstractItemView::SelectRows</enum>
+             </property>
+             <property name="editTriggers">
+              <set>QAbstractItemView::NoEditTriggers</set>
+             </property>
+             <column>
+              <property name="text">
+               <string>弹幕ID</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>课程ID</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>用户</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>内容</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>发送时间</string>
+              </property>
+             </column>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+         <widget class="QWidget" name="tabSensitiveWord">
+          <attribute name="title">
+           <string>敏感词管理</string>
+          </attribute>
+          <layout class="QVBoxLayout" name="verticalLayout_sensitive">
+           <item>
+            <layout class="QHBoxLayout" name="sensitiveBtnLayout">
+             <item>
+              <widget class="QPushButton" name="addSensitiveBtn">
+               <property name="text">
+                <string>新增敏感词</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="deleteSensitiveBtn">
+               <property name="text">
+                <string>删除敏感词</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <widget class="QPushButton" name="refreshSensitiveBtn">
+               <property name="text">
+                <string>刷新</string>
+               </property>
+              </widget>
+             </item>
+             <item>
+              <spacer name="horizontalSpacer_sensitive">
+               <property name="orientation">
+                <enum>Qt::Horizontal</enum>
+               </property>
+               <property name="sizeHint" stdset="0">
+                <size>
+                 <width>40</width>
+                 <height>20</height>
+                </size>
+               </property>
+              </spacer>
+             </item>
+            </layout>
+           </item>
+           <item>
+            <widget class="QTableWidget" name="sensitiveTable">
+             <property name="selectionBehavior">
+              <enum>QAbstractItemView::SelectRows</enum>
+             </property>
+             <property name="editTriggers">
+              <set>QAbstractItemView::NoEditTriggers</set>
+             </property>
+             <column>
+              <property name="text">
+               <string>ID</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>敏感词</string>
+              </property>
+             </column>
+             <column>
+              <property name="text">
+               <string>创建时间</string>
+              </property>
+             </column>
+            </widget>
+           </item>
+          </layout>
+         </widget>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+     <!-- Tab 4: 全平台数据统计 -->
+     <widget class="QWidget" name="tabStats">
+      <attribute name="title">
+       <string>全平台数据统计</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="verticalLayout_4">
+       <item>
+        <layout class="QHBoxLayout" name="statsBtnLayout">
+         <item>
+          <widget class="QPushButton" name="refreshStatsBtn">
+           <property name="text">
+            <string>刷新统计</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <spacer name="horizontalSpacer_stats">
+           <property name="orientation">
+            <enum>Qt::Horizontal</enum>
+           </property>
+           <property name="sizeHint" stdset="0">
+            <size>
+             <width>40</width>
+             <height>20</height>
+            </size>
+           </property>
+          </spacer>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <layout class="QGridLayout" name="statsGrid">
+         <item row="0" column="0">
+          <widget class="QGroupBox" name="userStatsGroup">
+           <property name="title">
+            <string>用户统计</string>
+           </property>
+           <layout class="QVBoxLayout" name="userStatsForm">
+            <item>
+             <widget class="QLabel" name="totalUsersLabel">
+              <property name="text">
+               <string>总用户数: 0</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="studentCountLabel">
+              <property name="text">
+               <string>学生人数: 0</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="teacherCountLabel">
+              <property name="text">
+               <string>教师人数: 0</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="adminCountLabel">
+              <property name="text">
+               <string>管理员人数: 0</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </widget>
+         </item>
+         <item row="0" column="1">
+          <widget class="QGroupBox" name="courseStatsGroup">
+           <property name="title">
+            <string>课程统计</string>
+           </property>
+           <layout class="QVBoxLayout" name="courseStatsForm">
+            <item>
+             <widget class="QLabel" name="totalCoursesLabel">
+              <property name="text">
+               <string>总课程数: 0</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="pendingCoursesLabel">
+              <property name="text">
+               <string>待审核: 0</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="approvedCoursesLabel">
+              <property name="text">
+               <string>已上架: 0</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="rejectedCoursesLabel">
+              <property name="text">
+               <string>已驳回: 0</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </widget>
+         </item>
+         <item row="0" column="2">
+          <widget class="QGroupBox" name="contentStatsGroup">
+           <property name="title">
+            <string>内容数据</string>
+           </property>
+           <layout class="QVBoxLayout" name="contentStatsForm">
+            <item>
+             <widget class="QLabel" name="totalHomeworkLabel">
+              <property name="text">
+               <string>作业总数: 0</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="totalSubmitLabel">
+              <property name="text">
+               <string>提交总数: 0</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="totalDanmuLabel">
+              <property name="text">
+               <string>弹幕总数: 0</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="totalLiveLabel">
+              <property name="text">
+               <string>直播场次: 0</string>
+              </property>
+             </widget>
+            </item>
+            <item>
+             <widget class="QLabel" name="totalRecordLabel">
+              <property name="text">
+               <string>录播资源: 0</string>
+              </property>
+             </widget>
+            </item>
+           </layout>
+          </widget>
+         </item>
+        </layout>
+       </item>
+      </layout>
+     </widget>
+     <!-- Tab 5: 系统维护 -->
+     <widget class="QWidget" name="tabSysMaint">
+      <attribute name="title">
+       <string>系统维护</string>
+      </attribute>
+      <layout class="QVBoxLayout" name="verticalLayout_5">
+       <item>
+        <layout class="QHBoxLayout" name="sysBtnLayout">
+         <item>
+          <widget class="QPushButton" name="refreshDbBtn">
+           <property name="text">
+            <string>刷新存储状态</string>
+           </property>
+          </widget>
+         </item>
+         <item>
+          <spacer name="horizontalSpacer_sys">
+           <property name="orientation">
+            <enum>Qt::Horizontal</enum>
+           </property>
+           <property name="sizeHint" stdset="0">
+            <size>
+             <width>40</width>
+             <height>20</height>
+            </size>
+           </property>
+          </spacer>
+         </item>
+        </layout>
+       </item>
+       <item>
+        <widget class="QTableWidget" name="dbTable">
+         <property name="selectionBehavior">
+          <enum>QAbstractItemView::SelectRows</enum>
+         </property>
+         <property name="editTriggers">
+          <set>QAbstractItemView::NoEditTriggers</set>
+         </property>
+         <column>
+          <property name="text">
+           <string>数据表</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>记录数</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>数据大小</string>
+          </property>
+         </column>
+         <column>
+          <property name="text">
+           <string>索引大小</string>
+          </property>
+         </column>
+        </widget>
+       </item>
+      </layout>
+     </widget>
+    </widget>
+   </item>
+  </layout>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>

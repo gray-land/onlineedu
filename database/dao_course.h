@@ -17,6 +17,10 @@ public:
     bool bindTeacher(int course_id, int teacher_id);
     bool updateCourseStatus(int course_id, int status);
     bool updateCourseVideoPath(int course_id, const QString& video_path);
+
+    // Admin: statistics
+    int countAllCourses();
+    int countCoursesByStatus(int status);
 };
 
 #endif // DAO_COURSE_H

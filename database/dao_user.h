@@ -40,6 +40,8 @@ public:
     // 查询
     UserInfo queryUserInfo(int user_id);
     UserInfo queryUserInfoByUsername(const QString& username);
+    QList<UserInfo> queryAllUsers();
+    QList<UserInfo> queryUsersByRole(UserRole role);
 
     // 修改用户状态（管理员审核教师用）
     bool updateUserStatus(int user_id, int status);
@@ -58,6 +60,12 @@ public:
     // 个人中心
     bool changePassword(int user_id, const QString& oldPassword, const QString& newPassword);
     QList<CourseInfo> queryUserCourses(int user_id);
+
+    // 管理员功能
+    bool resetPassword(int user_id, const QString& newPassword);
+    bool deleteUser(int user_id);
+    int countUsersByRole(UserRole role);
+    int countAllUsers();
 };
 
 #endif // DAO_USER_H

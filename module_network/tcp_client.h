@@ -32,6 +32,9 @@ public:
     // 弹幕
     void sendDanmaku(const QString &content, const QString &color = QStringLiteral("#FFFFFF"));
 
+    // 设置用户ID（用于弹幕保存等场景）
+    void setUserId(int id);
+
     // 推流
     void startPush(const QString &streamId);
     void stopPush();
@@ -90,4 +93,5 @@ private:
     QString m_roomId;
     QString m_streamId;
     bool    m_isPusher = false;
+    int     m_userId   = 0;
 };

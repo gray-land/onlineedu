@@ -232,6 +232,30 @@ thread_pool_autogen/fast:
 	$(MAKE) $(MAKESILENT) -f thread_pool\CMakeFiles\thread_pool_autogen.dir\build.make thread_pool/CMakeFiles/thread_pool_autogen.dir/build
 .PHONY : thread_pool_autogen/fast
 
+OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.obj: OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.cpp.obj
+.PHONY : OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.obj
+
+# target to build an object file
+OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.cpp.obj
+.PHONY : OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.cpp.obj
+
+OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.i: OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.cpp.i
+.PHONY : OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.i
+
+# target to preprocess a source file
+OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.cpp.i
+.PHONY : OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.cpp.i
+
+OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.s: OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.cpp.s
+.PHONY : OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.s
+
+# target to generate assembly for a file
+OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.cpp.s
+.PHONY : OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.cpp.s
+
 OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.obj: OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.cpp.obj
 .PHONY : OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.obj
 
@@ -255,6 +279,30 @@ OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.s: OnlineEduPlatform_auto
 OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.cpp.s
 .PHONY : OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.cpp.s
+
+OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.obj: OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp.obj
+.PHONY : OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.obj
+
+# target to build an object file
+OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp.obj
+.PHONY : OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp.obj
+
+OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.i: OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp.i
+.PHONY : OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.i
+
+# target to preprocess a source file
+OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp.i
+.PHONY : OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp.i
+
+OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.s: OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp.s
+.PHONY : OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.s
+
+# target to generate assembly for a file
+OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp.s
+.PHONY : OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.cpp.s
 
 OnlineEduPlatform_autogen/mocs_compilation.obj: OnlineEduPlatform_autogen/mocs_compilation.cpp.obj
 .PHONY : OnlineEduPlatform_autogen/mocs_compilation.obj
@@ -327,6 +375,30 @@ base_tool/msg_encode.s: base_tool/msg_encode.cpp.s
 base_tool/msg_encode.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/base_tool/msg_encode.cpp.s
 .PHONY : base_tool/msg_encode.cpp.s
+
+database/dao_admin.obj: database/dao_admin.cpp.obj
+.PHONY : database/dao_admin.obj
+
+# target to build an object file
+database/dao_admin.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/database/dao_admin.cpp.obj
+.PHONY : database/dao_admin.cpp.obj
+
+database/dao_admin.i: database/dao_admin.cpp.i
+.PHONY : database/dao_admin.i
+
+# target to preprocess a source file
+database/dao_admin.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/database/dao_admin.cpp.i
+.PHONY : database/dao_admin.cpp.i
+
+database/dao_admin.s: database/dao_admin.cpp.s
+.PHONY : database/dao_admin.s
+
+# target to generate assembly for a file
+database/dao_admin.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/database/dao_admin.cpp.s
+.PHONY : database/dao_admin.cpp.s
 
 database/dao_course.obj: database/dao_course.cpp.obj
 .PHONY : database/dao_course.obj
@@ -496,6 +568,30 @@ database/dao_record_file.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/database/dao_record_file.cpp.s
 .PHONY : database/dao_record_file.cpp.s
 
+database/dao_sensitive_word.obj: database/dao_sensitive_word.cpp.obj
+.PHONY : database/dao_sensitive_word.obj
+
+# target to build an object file
+database/dao_sensitive_word.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/database/dao_sensitive_word.cpp.obj
+.PHONY : database/dao_sensitive_word.cpp.obj
+
+database/dao_sensitive_word.i: database/dao_sensitive_word.cpp.i
+.PHONY : database/dao_sensitive_word.i
+
+# target to preprocess a source file
+database/dao_sensitive_word.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/database/dao_sensitive_word.cpp.i
+.PHONY : database/dao_sensitive_word.cpp.i
+
+database/dao_sensitive_word.s: database/dao_sensitive_word.cpp.s
+.PHONY : database/dao_sensitive_word.s
+
+# target to generate assembly for a file
+database/dao_sensitive_word.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/database/dao_sensitive_word.cpp.s
+.PHONY : database/dao_sensitive_word.cpp.s
+
 database/dao_user.obj: database/dao_user.cpp.obj
 .PHONY : database/dao_user.obj
 
@@ -639,6 +735,54 @@ media_stream/stream_recorder.s: media_stream/stream_recorder.cpp.s
 media_stream/stream_recorder.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/media_stream/stream_recorder.cpp.s
 .PHONY : media_stream/stream_recorder.cpp.s
+
+module_admin/admin_dialog.obj: module_admin/admin_dialog.cpp.obj
+.PHONY : module_admin/admin_dialog.obj
+
+# target to build an object file
+module_admin/admin_dialog.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_admin/admin_dialog.cpp.obj
+.PHONY : module_admin/admin_dialog.cpp.obj
+
+module_admin/admin_dialog.i: module_admin/admin_dialog.cpp.i
+.PHONY : module_admin/admin_dialog.i
+
+# target to preprocess a source file
+module_admin/admin_dialog.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_admin/admin_dialog.cpp.i
+.PHONY : module_admin/admin_dialog.cpp.i
+
+module_admin/admin_dialog.s: module_admin/admin_dialog.cpp.s
+.PHONY : module_admin/admin_dialog.s
+
+# target to generate assembly for a file
+module_admin/admin_dialog.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_admin/admin_dialog.cpp.s
+.PHONY : module_admin/admin_dialog.cpp.s
+
+module_admin/admin_service.obj: module_admin/admin_service.cpp.obj
+.PHONY : module_admin/admin_service.obj
+
+# target to build an object file
+module_admin/admin_service.cpp.obj:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_admin/admin_service.cpp.obj
+.PHONY : module_admin/admin_service.cpp.obj
+
+module_admin/admin_service.i: module_admin/admin_service.cpp.i
+.PHONY : module_admin/admin_service.i
+
+# target to preprocess a source file
+module_admin/admin_service.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_admin/admin_service.cpp.i
+.PHONY : module_admin/admin_service.cpp.i
+
+module_admin/admin_service.s: module_admin/admin_service.cpp.s
+.PHONY : module_admin/admin_service.s
+
+# target to generate assembly for a file
+module_admin/admin_service.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles\OnlineEduPlatform.dir\build.make CMakeFiles/OnlineEduPlatform.dir/module_admin/admin_service.cpp.s
+.PHONY : module_admin/admin_service.cpp.s
 
 module_course_mgr/class_manage_dialog.obj: module_course_mgr/class_manage_dialog.cpp.obj
 .PHONY : module_course_mgr/class_manage_dialog.obj
@@ -1281,9 +1425,15 @@ help:
 	@echo ... OnlineEduPlatform
 	@echo ... network
 	@echo ... thread_pool
+	@echo ... OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.obj
+	@echo ... OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.i
+	@echo ... OnlineEduPlatform_autogen/FZLDP5FSSA/qrc_image_resources.s
 	@echo ... OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.obj
 	@echo ... OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.i
 	@echo ... OnlineEduPlatform_autogen/U3KEZPAGAP/qrc_qml_resources.s
+	@echo ... OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.obj
+	@echo ... OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.i
+	@echo ... OnlineEduPlatform_autogen/YF4K7YU2B7/qrc_style_resources.s
 	@echo ... OnlineEduPlatform_autogen/mocs_compilation.obj
 	@echo ... OnlineEduPlatform_autogen/mocs_compilation.i
 	@echo ... OnlineEduPlatform_autogen/mocs_compilation.s
@@ -1293,6 +1443,9 @@ help:
 	@echo ... base_tool/msg_encode.obj
 	@echo ... base_tool/msg_encode.i
 	@echo ... base_tool/msg_encode.s
+	@echo ... database/dao_admin.obj
+	@echo ... database/dao_admin.i
+	@echo ... database/dao_admin.s
 	@echo ... database/dao_course.obj
 	@echo ... database/dao_course.i
 	@echo ... database/dao_course.s
@@ -1314,6 +1467,9 @@ help:
 	@echo ... database/dao_record_file.obj
 	@echo ... database/dao_record_file.i
 	@echo ... database/dao_record_file.s
+	@echo ... database/dao_sensitive_word.obj
+	@echo ... database/dao_sensitive_word.i
+	@echo ... database/dao_sensitive_word.s
 	@echo ... database/dao_user.obj
 	@echo ... database/dao_user.i
 	@echo ... database/dao_user.s
@@ -1332,6 +1488,12 @@ help:
 	@echo ... media_stream/stream_recorder.obj
 	@echo ... media_stream/stream_recorder.i
 	@echo ... media_stream/stream_recorder.s
+	@echo ... module_admin/admin_dialog.obj
+	@echo ... module_admin/admin_dialog.i
+	@echo ... module_admin/admin_dialog.s
+	@echo ... module_admin/admin_service.obj
+	@echo ... module_admin/admin_service.i
+	@echo ... module_admin/admin_service.s
 	@echo ... module_course_mgr/class_manage_dialog.obj
 	@echo ... module_course_mgr/class_manage_dialog.i
 	@echo ... module_course_mgr/class_manage_dialog.s

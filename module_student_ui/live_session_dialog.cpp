@@ -234,7 +234,7 @@ void LiveSessionDialog::setupUi() {
 
     m_qmlDanmu = new QmlEngineWrap(danmuOverlayContainer);
     m_qmlDanmu->setStyleSheet("background-color: transparent;");
-    m_qmlDanmu->loadDanmuOverlay();
+    m_qmlDanmu->loadDanmuArea();
     danmuOverlayLayout->addWidget(m_qmlDanmu);
 
     playerGrid->addWidget(danmuOverlayContainer, 0, 0);
@@ -317,8 +317,18 @@ void LiveSessionDialog::setupConnections() {
         m_danmuLog->appendPlainText("[错误] " + msg);
     });
 
-    // Pass TcpClient to whiteboard QML engine for danmu rendering
-    m_qmlWhiteboard->setTcpClient(client);
+    // Pass TcpClient to QML engine for danmu rendering
+    m_qmlDanmu->setTcpClient(client);
+
+    // Send danmu button
+    connect(m_sendDanmuBtn, &QPushButton::clicked,
+            this, &LiveSessionDialog::on_sendDanmuBtn_clicked);
+
+    // Connect / Disconnect buttons
+    connect(m_connectServerBtn, &QPushButton::clicked,
+            this, &LiveSessionDialog::on_connectServerBtn_clicked);
+    connect(m_disconnectServerBtn, &QPushButton::clicked,
+            this, &LiveSessionDialog::on_disconnectServerBtn_clicked);
 
     // Enter key in danmu input
     connect(m_danmuInput, &QLineEdit::returnPressed,
@@ -340,110 +350,6 @@ void LiveSessionDialog::enterLiveRoom() {
     });
 }
 
-void LiveSessionDialog::startVideoPlayer(const QString& streamUrl) {
-    if (streamUrl.isEmpty()) {
-        m_videoStatusLabel->setText("直播地址为空");
-        return;
-    }
-
-    m_streamPlayer = new StreamPlayer(this);
-    m_streamPlayer->setVideoOutput(m_videoWidget);
-
-    connect(m_streamPlayer, &StreamPlayer::started, this, [this]() {
-        m_videoStatusLabel->setText(QString("直播中 - %1").arg(m_courseName));
-        m_videoStatusLabel->hide();
-    });
-    connect(m_streamPlayer, &StreamPlayer::buffering, this, [this](int progress) {
-        Q_UNUSED(progress)
-        m_videoStatusLabel->setText("缓冲中...");
-        m_videoStatusLabel->show();
-    });
-    connect(m_streamPlayer, &StreamPlayer::errorOccurred, this, [this](const QString& error) {
-        m_videoStatusLabel->setText("播放错误: " + error);
-        m_videoStatusLabel->show();
-        m_danmuLog->appendPlainText("[播放] " + error);
-    });
-    connect(m_streamPlayer, &StreamPlayer::streamStarted, this, [this]() {
-        m_videoStatusLabel->hide();
-    });
-
-    m_danmuLog->appendPlainText("[播放] 正在连接直播流...");
-
-    // Mock: 本地文件用 playLocalFile，网络流用 playNetworkStream
-    if (streamUrl.startsWith("file://")) {
-        QString localPath = streamUrl.mid(8); // Remove "file:///"
-#ifdef Q_OS_WIN
-        if (localPath.startsWith('/')) localPath = localPath.mid(1);
-#endif
-        m_streamPlayer->playLocalFile(localPath);
-    } else {
-        m_streamPlayer->playNetworkStream(streamUrl);
-    }
-
-    // Mock danmu timer: 模拟弹幕效果（不依赖TCP服务器）
-    QTimer* mockDanmuTimer = new QTimer(this);
-    QStringList mockMessages = {
-        "欢迎进入直播间！", "讲得真好！", "666", "老师辛苦了",
-        "这个知识点很重要", "懂了懂了", "打卡", "来了来了",
-        "有回放吗？", "好清晰", "听不懂", "牛啊",
-        "哈哈哈", "学到了", "mark一下", "有人吗？",
-        "前排围观", "老师在哪里？", "正在看", ""
-    };
-    QStringList mockNames = {"小明", "小红", "同学A", "码农", "学霸", "路人甲", "匿名"};
-    connect(mockDanmuTimer, &QTimer::timeout, this, [this, mockMessages, mockNames]() mutable {
-        if (!m_danmuEnabled) return;
-        QString msg = mockMessages[QRandomGenerator::global()->bounded(mockMessages.size())];
-        QString name = mockNames[QRandomGenerator::global()->bounded(mockNames.size())];
-        addDanmuOverlay(msg, name);
-        m_danmuLog->appendPlainText(QString("[%1] %2").arg(name, msg));
-    });
-    mockDanmuTimer->start(2500); // 每2.5秒一条弹幕
-}
-
-// ======================== Fullscreen ========================
-
-void LiveSessionDialog::onToggleFullscreen() {
-    if (m_isFullscreen) {
-        setWindowState(windowState() & ~Qt::WindowFullScreen);
-        m_isFullscreen = false;
-    } else {
-        setWindowState(windowState() | Qt::WindowFullScreen);
-        m_isFullscreen = true;
-    }
-    updateFullscreenButton();
-}
-
-// ======================== Danmu Toggle ========================
-
-void LiveSessionDialog::onToggleDanmu() {
-    m_danmuEnabled = !m_danmuEnabled;
-    if (m_danmuEnabled) {
-        m_toggleDanmuBtn->setText("弹幕: 开");
-        m_toggleDanmuBtn->setStyleSheet(
-            "QPushButton { background: #68A889; color: white; border: none; padding: 4px 8px;"
-            "border-radius: 3px; font-size: 12px; }"
-            "QPushButton:hover { background: #78B899; }");
-        if (m_qmlDanmu) {
-            QQuickItem* root = m_qmlDanmu->findChild<QQuickWidget*>()->rootObject();
-            if (root) {
-                root->setProperty("danmuVisible", true);
-            }
-        }
-    } else {
-        m_toggleDanmuBtn->setText("弹幕: 关");
-        m_toggleDanmuBtn->setStyleSheet(
-            "QPushButton { background: #A0AEC0; color: white; border: none; padding: 4px 8px;"
-            "border-radius: 3px; font-size: 12px; }");
-        if (m_qmlDanmu) {
-            QQuickItem* root = m_qmlDanmu->findChild<QQuickWidget*>()->rootObject();
-            if (root) {
-                root->setProperty("danmuVisible", false);
-                QMetaObject::invokeMethod(root, "clearDanmu");
-            }
-        }
-    }
-}
-
 // ======================== Danmu ========================
 
 void LiveSessionDialog::on_sendDanmuBtn_clicked() {
@@ -453,42 +359,14 @@ void LiveSessionDialog::on_sendDanmuBtn_clicked() {
 
     m_bizLogic->sendDanmu(text);
 
+    // Display danmu locally in QML area (even if network is unavailable)
+    m_qmlDanmu->sendDanmu(text);
+
     QString displayName = m_user.real_name.isEmpty()
                               ? m_user.username
                               : m_user.real_name;
     m_danmuLog->appendPlainText(QString("[%1] %2").arg(displayName, text));
-
-    // 同时显示在视频弹幕叠加层
-    addDanmuOverlay(text, displayName);
-
     m_danmuInput->clear();
-}
-
-void LiveSessionDialog::addDanmuOverlay(const QString& text, const QString& nickname) {
-    if (!m_danmuEnabled || !m_qmlDanmu) return;
-
-    QQuickWidget* quickWidget = m_qmlDanmu->findChild<QQuickWidget*>();
-    if (!quickWidget) return;
-
-    QQuickItem* root = quickWidget->rootObject();
-    if (root) {
-        QMetaObject::invokeMethod(root, "addDanmu",
-                                  Q_ARG(QVariant, text),
-                                  Q_ARG(QVariant, nickname));
-    } else {
-        // Retry when QML is ready
-        connect(quickWidget, &QQuickWidget::statusChanged, this,
-                [this, text, nickname](QQuickWidget::Status status) {
-            if (status == QQuickWidget::Ready) {
-                QQuickItem* r = m_qmlDanmu->findChild<QQuickWidget*>()->rootObject();
-                if (r) {
-                    QMetaObject::invokeMethod(r, "addDanmu",
-                                              Q_ARG(QVariant, text),
-                                              Q_ARG(QVariant, nickname));
-                }
-            }
-        }, Qt::SingleShotConnection);
-    }
 }
 
 void LiveSessionDialog::on_connectServerBtn_clicked() {
@@ -531,6 +409,48 @@ void LiveSessionDialog::onDanmuReceived(const QString& nickname,
                                          const QString& color) {
     Q_UNUSED(color)
     m_danmuLog->appendPlainText(QString("[%1] %2").arg(nickname, content));
-    // 同时显示在视频弹幕叠加层
-    addDanmuOverlay(content, nickname);
+}
+
+void LiveSessionDialog::startVideoPlayer(const QString& streamUrl) {
+    if (!m_streamPlayer) {
+        m_streamPlayer = new StreamPlayer(this);
+        m_streamPlayer->setVideoSink(m_videoWidget->videoSink());
+        connect(m_streamPlayer, &StreamPlayer::playerStateChanged,
+                this, [this](StreamPlayer::PlayerState state) {
+            if (state == StreamPlayer::Playing) {
+                m_videoStatusLabel->setText("");
+            } else if (state == StreamPlayer::Stopped) {
+                m_videoStatusLabel->setText("直播已结束");
+            }
+        });
+        connect(m_streamPlayer, &StreamPlayer::errorOccurred,
+                this, [this](const QString& error) {
+            m_videoStatusLabel->setText("播放错误: " + error);
+        });
+    }
+    m_streamPlayer->playNetworkStream(streamUrl);
+}
+
+void LiveSessionDialog::onToggleFullscreen() {
+    if (m_isFullscreen) {
+        showNormal();
+        m_fullscreenBtn->setText("全屏");
+    } else {
+        showFullScreen();
+        m_fullscreenBtn->setText("退出全屏");
+    }
+    m_isFullscreen = !m_isFullscreen;
+}
+
+void LiveSessionDialog::onToggleDanmu() {
+    m_danmuEnabled = !m_danmuEnabled;
+    m_toggleDanmuBtn->setText(m_danmuEnabled ? "关闭弹幕" : "开启弹幕");
+    if (m_qmlDanmu) {
+        m_qmlDanmu->setVisible(m_danmuEnabled);
+    }
+}
+
+void LiveSessionDialog::addDanmuOverlay(const QString& text, const QString& nickname) {
+    Q_UNUSED(text)
+    Q_UNUSED(nickname)
 }

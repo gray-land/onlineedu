@@ -10,7 +10,6 @@
 	"INPUTS" : 
 	[
 		"D:/OnlineEduPlatform/module_interact_qml/qml_whiteboard.qml",
-		"D:/OnlineEduPlatform/module_interact_qml/qml_danmu_overlay.qml",
 		"D:/OnlineEduPlatform/module_interact_qml/qml_whiteboard_with_danmu.qml",
 		"D:/OnlineEduPlatform/module_interact_qml/qml_danmu_area.qml"
 	],

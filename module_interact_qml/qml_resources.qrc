@@ -4,6 +4,5 @@
         <file>qml_whiteboard.qml</file>
         <file>qml_danmu_area.qml</file>
         <file>qml_whiteboard_with_danmu.qml</file>
-        <file>qml_danmu_overlay.qml</file>
     </qresource>
 </RCC>

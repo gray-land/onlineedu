@@ -71,7 +71,7 @@ module_network/network_autogen/timestamp: D:/Qt/6.11.1/mingw_64/bin/moc.exe
 module_network/network_autogen/timestamp: D:/Qt/6.11.1/mingw_64/bin/uic.exe
 module_network/network_autogen/timestamp: module_network/CMakeFiles/network_autogen.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\OnlineEduPlatform\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target network"
-	cd /d D:\OnlineEduPlatform\module_network && D:\Qt\Tools\CMake_64\bin\cmake.exe -E cmake_autogen D:/OnlineEduPlatform/module_network/CMakeFiles/network_autogen.dir/AutogenInfo.json ""
+	cd /d D:\OnlineEduPlatform\module_network && D:\Qt\Tools\CMake_64\bin\cmake.exe -E cmake_autogen D:/OnlineEduPlatform/module_network/CMakeFiles/network_autogen.dir/AutogenInfo.json Debug
 	cd /d D:\OnlineEduPlatform\module_network && D:\Qt\Tools\CMake_64\bin\cmake.exe -E touch D:/OnlineEduPlatform/module_network/network_autogen/timestamp
 
 network_autogen: module_network/CMakeFiles/network_autogen

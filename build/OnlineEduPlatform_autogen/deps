@@ -10,6 +10,8 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/OnlineEduPlatform/build/CMakeFiles/3.30.5/CMakeRCCompiler.cmake \
 	D:/OnlineEduPlatform/build/CMakeFiles/3.30.5/CMakeSystem.cmake \
 	D:/OnlineEduPlatform/build/OnlineEduPlatform_autogen/moc_predefs.h \
+	D:/OnlineEduPlatform/database/dao_admin.cpp \
+	D:/OnlineEduPlatform/database/dao_admin.h \
 	D:/OnlineEduPlatform/database/dao_course.cpp \
 	D:/OnlineEduPlatform/database/dao_course.h \
 	D:/OnlineEduPlatform/database/dao_course_class.cpp \
@@ -24,6 +26,8 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/OnlineEduPlatform/database/dao_operation_log.h \
 	D:/OnlineEduPlatform/database/dao_record_file.cpp \
 	D:/OnlineEduPlatform/database/dao_record_file.h \
+	D:/OnlineEduPlatform/database/dao_sensitive_word.cpp \
+	D:/OnlineEduPlatform/database/dao_sensitive_word.h \
 	D:/OnlineEduPlatform/database/dao_user.cpp \
 	D:/OnlineEduPlatform/database/dao_user.h \
 	D:/OnlineEduPlatform/database/db_manager.cpp \
@@ -35,6 +39,10 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/OnlineEduPlatform/media_stream/stream_player.h \
 	D:/OnlineEduPlatform/media_stream/stream_recorder.cpp \
 	D:/OnlineEduPlatform/media_stream/stream_recorder.h \
+	D:/OnlineEduPlatform/module_admin/admin_dialog.cpp \
+	D:/OnlineEduPlatform/module_admin/admin_dialog.h \
+	D:/OnlineEduPlatform/module_admin/admin_service.cpp \
+	D:/OnlineEduPlatform/module_admin/admin_service.h \
 	D:/OnlineEduPlatform/module_course_mgr/class_manage_dialog.cpp \
 	D:/OnlineEduPlatform/module_course_mgr/class_manage_dialog.h \
 	D:/OnlineEduPlatform/module_course_mgr/course_create_dialog.cpp \
@@ -104,6 +112,7 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QString \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QTimer \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QUrl \
+	D:/Qt/6.11.1/mingw_64/include/QtCore/QVariant \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/QtGlobal \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/q17memory.h \
 	D:/Qt/6.11.1/mingw_64/include/QtCore/q20bit.h \
@@ -1534,6 +1543,7 @@ OnlineEduPlatform_autogen/timestamp: \
 	D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/time.h \
 	D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/vadefs.h \
 	D:/Qt/Tools/mingw1310_64/x86_64-w64-mingw32/include/wchar.h \
+	D:/OnlineEduPlatform/module_admin/admin_dialog.ui \
 	D:/OnlineEduPlatform/module_course_mgr/course_create_dialog.ui \
 	D:/OnlineEduPlatform/module_homework/homework_correct_dialog.ui \
 	D:/OnlineEduPlatform/module_homework/homework_create_dialog.ui \

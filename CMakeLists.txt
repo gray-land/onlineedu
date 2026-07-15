@@ -40,6 +40,8 @@ add_executable(OnlineEduPlatform
     database/dao_operation_log.cpp
     database/dao_record_file.cpp
     database/dao_live_stream.cpp
+    database/dao_sensitive_word.cpp
+    database/dao_admin.cpp
     module_login/login_verify.cpp
     module_login/login_window.cpp
     module_login/register_dialog.cpp
@@ -72,6 +74,8 @@ add_executable(OnlineEduPlatform
     module_student_ui/student_biz_logic.cpp
     module_student_ui/live_session_dialog.cpp
     module_student_ui/enroll_dialog.cpp
+    module_admin/admin_service.cpp
+    module_admin/admin_dialog.cpp
 )
 
 target_link_libraries(OnlineEduPlatform PRIVATE
@@ -102,12 +106,17 @@ target_include_directories(OnlineEduPlatform PRIVATE
     ${CMAKE_CURRENT_SOURCE_DIR}/thread_pool
     ${CMAKE_CURRENT_SOURCE_DIR}/media_stream
     ${CMAKE_CURRENT_SOURCE_DIR}/module_student_ui
-    ${MYSQL_DIR}/include
+    ${CMAKE_CURRENT_SOURCE_DIR}/module_admin
 )
 
-target_link_directories(OnlineEduPlatform PRIVATE
-    ${MYSQL_DIR}/lib
-)
+if(DEFINED MYSQL_DIR AND NOT MYSQL_DIR STREQUAL "")
+    target_include_directories(OnlineEduPlatform PRIVATE
+        ${MYSQL_DIR}/include
+    )
+    target_link_directories(OnlineEduPlatform PRIVATE
+        ${MYSQL_DIR}/lib
+    )
+endif()
 
 if(WIN32)
     set(QT_BIN_DIR "${Qt6_DIR}/../../../bin")

@@ -108,7 +108,12 @@ void TcpClient::sendDanmaku(const QString &content, const QString &color)
     msg[QStringLiteral("cmd")]     = NetConst::Cmd::Danmaku;
     msg[QStringLiteral("content")] = content;
     msg[QStringLiteral("color")]   = color;
+    msg[QStringLiteral("user_id")] = m_userId;
     sendMessage(msg);
+}
+
+void TcpClient::setUserId(int id) {
+    m_userId = id;
 }
 
 // ======================== 推流 ========================

@@ -1355,6 +1355,12 @@
 			null
 		],
 		[
+			"D:/OnlineEduPlatform/database/dao_admin.h",
+			"MU",
+			"BL3K65LMA5/moc_dao_admin.cpp",
+			null
+		],
+		[
 			"D:/OnlineEduPlatform/database/dao_course.h",
 			"MU",
 			"BL3K65LMA5/moc_dao_course.cpp",
@@ -1397,6 +1403,12 @@
 			null
 		],
 		[
+			"D:/OnlineEduPlatform/database/dao_sensitive_word.h",
+			"MU",
+			"BL3K65LMA5/moc_dao_sensitive_word.cpp",
+			null
+		],
+		[
 			"D:/OnlineEduPlatform/database/dao_user.h",
 			"MU",
 			"BL3K65LMA5/moc_dao_user.cpp",
@@ -1424,6 +1436,18 @@
 			"D:/OnlineEduPlatform/media_stream/stream_recorder.h",
 			"MU",
 			"M4TOTUKTOE/moc_stream_recorder.cpp",
+			null
+		],
+		[
+			"D:/OnlineEduPlatform/module_admin/admin_dialog.h",
+			"MU",
+			"P53Z2SRVOV/moc_admin_dialog.cpp",
+			null
+		],
+		[
+			"D:/OnlineEduPlatform/module_admin/admin_service.h",
+			"MU",
+			"P53Z2SRVOV/moc_admin_service.cpp",
 			null
 		],
 		[
@@ -1595,7 +1619,6 @@
 		"QT_MULTIMEDIAWIDGETS_LIB",
 		"QT_MULTIMEDIA_LIB",
 		"QT_NETWORK_LIB",
-		"QT_NO_DEBUG",
 		"QT_OPENGL_LIB",
 		"QT_QMLINTEGRATION_LIB",
 		"QT_QML_LIB",
@@ -1632,7 +1655,7 @@
 		"D:/OnlineEduPlatform/thread_pool",
 		"D:/OnlineEduPlatform/media_stream",
 		"D:/OnlineEduPlatform/module_student_ui",
-		"/include",
+		"D:/OnlineEduPlatform/module_admin",
 		"D:/OnlineEduPlatform/base_tool",
 		"D:/OnlineEduPlatform/database",
 		"D:/OnlineEduPlatform/module_network",
@@ -1693,6 +1716,7 @@
 	[
 		[ "D:/OnlineEduPlatform/base_tool/file_util.cpp", "MU", null ],
 		[ "D:/OnlineEduPlatform/base_tool/msg_encode.cpp", "MU", null ],
+		[ "D:/OnlineEduPlatform/database/dao_admin.cpp", "MU", null ],
 		[ "D:/OnlineEduPlatform/database/dao_course.cpp", "MU", null ],
 		[ "D:/OnlineEduPlatform/database/dao_course_class.cpp", "MU", null ],
 		[ "D:/OnlineEduPlatform/database/dao_danmu.cpp", "MU", null ],
@@ -1700,6 +1724,7 @@
 		[ "D:/OnlineEduPlatform/database/dao_live_stream.cpp", "MU", null ],
 		[ "D:/OnlineEduPlatform/database/dao_operation_log.cpp", "MU", null ],
 		[ "D:/OnlineEduPlatform/database/dao_record_file.cpp", "MU", null ],
+		[ "D:/OnlineEduPlatform/database/dao_sensitive_word.cpp", "MU", null ],
 		[ "D:/OnlineEduPlatform/database/dao_user.cpp", "MU", null ],
 		[ "D:/OnlineEduPlatform/database/db_manager.cpp", "MU", null ],
 		[ "D:/OnlineEduPlatform/main.cpp", "MU", null ],
@@ -1710,6 +1735,8 @@
 		],
 		[ "D:/OnlineEduPlatform/media_stream/stream_player.cpp", "MU", null ],
 		[ "D:/OnlineEduPlatform/media_stream/stream_recorder.cpp", "MU", null ],
+		[ "D:/OnlineEduPlatform/module_admin/admin_dialog.cpp", "MU", null ],
+		[ "D:/OnlineEduPlatform/module_admin/admin_service.cpp", "MU", null ],
 		[
 			"D:/OnlineEduPlatform/module_course_mgr/class_manage_dialog.cpp",
 			"MU",

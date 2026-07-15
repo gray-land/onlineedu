@@ -3,6 +3,7 @@
 
 #include <QString>
 #include <QApplication>
+#include <QFile>
 
 class StyleManager {
 public:

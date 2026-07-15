@@ -71,7 +71,7 @@ OnlineEduPlatform_autogen/timestamp: D:/Qt/6.11.1/mingw_64/bin/moc.exe
 OnlineEduPlatform_autogen/timestamp: D:/Qt/6.11.1/mingw_64/bin/uic.exe
 OnlineEduPlatform_autogen/timestamp: CMakeFiles/OnlineEduPlatform_autogen.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\OnlineEduPlatform\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target OnlineEduPlatform"
-	D:\Qt\Tools\CMake_64\bin\cmake.exe -E cmake_autogen D:/OnlineEduPlatform/CMakeFiles/OnlineEduPlatform_autogen.dir/AutogenInfo.json ""
+	D:\Qt\Tools\CMake_64\bin\cmake.exe -E cmake_autogen D:/OnlineEduPlatform/CMakeFiles/OnlineEduPlatform_autogen.dir/AutogenInfo.json Debug
 	D:\Qt\Tools\CMake_64\bin\cmake.exe -E touch D:/OnlineEduPlatform/OnlineEduPlatform_autogen/timestamp
 
 OnlineEduPlatform_autogen: CMakeFiles/OnlineEduPlatform_autogen

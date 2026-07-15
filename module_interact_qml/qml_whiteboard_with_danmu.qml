@@ -91,8 +91,9 @@ Rectangle {
         anchors.right: parent.right
         color: "#ffffff"
 
+        // 背景层：白底+网格（不受橡皮擦影响）
         Canvas {
-            id: canvas
+            id: gridCanvas
             anchors.fill: parent
             onPaint: {
                 var ctx = getContext("2d")
@@ -112,71 +113,218 @@ Rectangle {
                     ctx.lineTo(width, j)
                     ctx.stroke()
                 }
+            }
+        }
 
-                for (var k = 0; k < whiteboardArea.paths.length; k++) {
-                    var path = whiteboardArea.paths[k]
-                    ctx.beginPath()
-                    ctx.strokeStyle = path.color
-                    ctx.lineWidth = path.width
-                    ctx.lineCap = "round"
-                    ctx.lineJoin = "round"
-                    ctx.moveTo(path.points[0].x, path.points[0].y)
-                    for (var l = 1; l < path.points.length; l++) {
-                        ctx.lineTo(path.points[l].x, path.points[l].y)
-                    }
-                    ctx.stroke()
+        // 笔迹层：透明背景，绘制用户路径和橡皮擦遮罩
+        Canvas {
+            id: strokeCanvas
+            anchors.fill: parent
+            Component.onCompleted: requestPaint()
+
+            function schedulePaint() {
+                // 画笔模式始终直接重绘，橡皮擦模式且已有遮罩时才限频
+                if (!whiteboardArea.isEraser || whiteboardArea.eraserMask.length === 0) {
+                    requestPaint()
+                } else {
+                    paintCoalescer.restart()
                 }
+            }
 
-                if (whiteboardArea.currentPoints.length > 0) {
-                    ctx.beginPath()
-                    var drawColor = whiteboardArea.isEraser ? "#ffffff" : whiteboardArea.penColor
-                    var drawWidth = whiteboardArea.isEraser ? whiteboardArea.penWidth * 3 : whiteboardArea.penWidth
-                    ctx.strokeStyle = drawColor
-                    ctx.lineWidth = drawWidth
+            onPaint: {
+                try {
+                    var ctx = getContext("2d")
+                    if (!ctx) {
+                        // 画布未就绪，稍后重试
+                        console.log("Paint: ctx not ready, scheduling retry")
+                        paintCoalescer.restart()
+                        return
+                    }
+                    ctx.clearRect(0, 0, width, height)
+                    // 关键：每次 onPaint 都显式重置 composite 为 source-over
+                    // 防止之前调用的 destination-out 状态渗透到当前绘制
+                    ctx.globalCompositeOperation = "source-over"
                     ctx.lineCap = "round"
                     ctx.lineJoin = "round"
-                    ctx.moveTo(whiteboardArea.currentPoints[0].x, whiteboardArea.currentPoints[0].y)
-                    for (var m = 1; m < whiteboardArea.currentPoints.length; m++) {
-                        ctx.lineTo(whiteboardArea.currentPoints[m].x, whiteboardArea.currentPoints[m].y)
+
+                    // 1. 绘制所有已保存的笔迹
+                    for (var k = 0; k < whiteboardArea.paths.length; k++) {
+                        var path = whiteboardArea.paths[k]
+                        if (!path || !path.points || path.points.length < 1) continue
+                        ctx.beginPath()
+                        ctx.strokeStyle = path.strokeColor
+                        ctx.lineWidth = path.strokeWidth
+                        ctx.moveTo(path.points[0].x, path.points[0].y)
+                        for (var l = 1; l < path.points.length; l++) {
+                            ctx.lineTo(path.points[l].x, path.points[l].y)
+                        }
+                        ctx.stroke()
                     }
-                    ctx.stroke()
+
+                    // 2. 应用已存储的橡皮擦遮罩
+                    if (whiteboardArea.eraserMask.length > 0) {
+                        ctx.save()
+                        ctx.globalCompositeOperation = "destination-out"
+                        ctx.lineCap = "round"
+                        ctx.lineJoin = "round"
+                        for (var i = 0; i < whiteboardArea.eraserMask.length; i++) {
+                            var ePath = whiteboardArea.eraserMask[i]
+                            if (!ePath || !ePath.points || ePath.points.length < 1) continue
+                            ctx.beginPath()
+                            ctx.lineWidth = ePath.strokeWidth
+                            ctx.moveTo(ePath.points[0].x, ePath.points[0].y)
+                            for (var j = 1; j < ePath.points.length; j++) {
+                                ctx.lineTo(ePath.points[j].x, ePath.points[j].y)
+                            }
+                            ctx.stroke()
+                        }
+                        ctx.restore()
+                    }
+
+                    // 2.5 重绘最后擦除后添加的新路径，使其不受 eraserMask 的 destination-out 影响
+                    if (whiteboardArea.lastErasePathId >= 0) {
+                        for (var n = 0; n < whiteboardArea.paths.length; n++) {
+                            var newPath = whiteboardArea.paths[n]
+                            if (!newPath || !newPath.points || newPath.points.length < 1) continue
+                            if (newPath.pathId !== undefined && newPath.pathId > whiteboardArea.lastErasePathId) {
+                                ctx.beginPath()
+                                ctx.strokeStyle = newPath.strokeColor
+                                ctx.lineWidth = newPath.strokeWidth
+                                ctx.lineCap = "round"
+                                ctx.lineJoin = "round"
+                                ctx.moveTo(newPath.points[0].x, newPath.points[0].y)
+                                for (var o = 1; o < newPath.points.length; o++) {
+                                    ctx.lineTo(newPath.points[o].x, newPath.points[o].y)
+                                }
+                                ctx.stroke()
+                            }
+                        }
+                    }
+
+                    // 3. 实时绘制当前轨迹
+                    if (whiteboardArea.isEraser && whiteboardArea.currentPoints.length > 0) {
+                        if (whiteboardArea.eraserType === "object") {
+                            ctx.beginPath()
+                            ctx.strokeStyle = "rgba(255, 0, 0, 0.35)"
+                            ctx.lineWidth = whiteboardArea.penWidth * 3
+                            ctx.lineCap = "round"
+                            ctx.lineJoin = "round"
+                            ctx.moveTo(whiteboardArea.currentPoints[0].x, whiteboardArea.currentPoints[0].y)
+                            for (var m = 1; m < whiteboardArea.currentPoints.length; m++) {
+                                ctx.lineTo(whiteboardArea.currentPoints[m].x, whiteboardArea.currentPoints[m].y)
+                            }
+                            ctx.stroke()
+                        } else {
+                            ctx.save()
+                            ctx.globalCompositeOperation = "destination-out"
+                            ctx.beginPath()
+                            ctx.lineWidth = whiteboardArea.penWidth * 3
+                            ctx.lineCap = "round"
+                            ctx.lineJoin = "round"
+                            ctx.moveTo(whiteboardArea.currentPoints[0].x, whiteboardArea.currentPoints[0].y)
+                            for (var m = 1; m < whiteboardArea.currentPoints.length; m++) {
+                                ctx.lineTo(whiteboardArea.currentPoints[m].x, whiteboardArea.currentPoints[m].y)
+                            }
+                            ctx.stroke()
+                            ctx.restore()
+                        }
+                    } else if (whiteboardArea.currentPoints.length > 0) {
+                        ctx.beginPath()
+                        ctx.strokeStyle = String(whiteboardArea.penColor)
+                        ctx.lineWidth = whiteboardArea.penWidth
+                        ctx.lineCap = "round"
+                        ctx.lineJoin = "round"
+                        ctx.moveTo(whiteboardArea.currentPoints[0].x, whiteboardArea.currentPoints[0].y)
+                        for (var m = 1; m < whiteboardArea.currentPoints.length; m++) {
+                            ctx.lineTo(whiteboardArea.currentPoints[m].x, whiteboardArea.currentPoints[m].y)
+                        }
+                        ctx.stroke()
+                    }
+                } catch (e) {
+                    console.log("Paint error: " + e)
                 }
             }
         }
 
         property var paths: []
+        property var eraserMask: []
         property var currentPoints: []
         property color penColor: "#000000"
         property int penWidth: 3
         property bool isEraser: false
+        property string eraserType: "pixel"
+        // 用于区分	旧路径"和	新路径"，确保新路径不被已存在的 eraserMask 擦除
+        property int pathIdCounter: 0          // 路径ID计数器，每条路径创建时分配唯一ID
+        property int lastErasePathId: -1       // 最后一次像素擦除时的最大路径ID
+
+        // 绘画频率限制器：eraserMask 非空时限频
+        Timer {
+            id: paintCoalescer
+            interval: 16
+            repeat: false
+            onTriggered: strokeCanvas.requestPaint()
+        }
+
+        // 对象橡皮擦碰撞检测
+        function isPathHitByEraser(path, eraserPoints, threshold) {
+            for (var i = 0; i < eraserPoints.length; i++) {
+                var ep = eraserPoints[i]
+                for (var j = 0; j < path.points.length; j++) {
+                    var pp = path.points[j]
+                    var dx = ep.x - pp.x
+                    var dy = ep.y - pp.y
+                    if (dx * dx + dy * dy < threshold * threshold) {
+                        return true
+                    }
+                }
+            }
+            return false
+        }
 
         MouseArea {
-            anchors.fill: canvas
+            anchors.fill: parent
             onPressed: {
-                if (whiteboardArea.isEraser) {
-                    whiteboardArea.currentPoints = [{x: mouse.x, y: mouse.y}]
-                } else {
-                    whiteboardArea.currentPoints = [{x: mouse.x, y: mouse.y}]
-                }
+                whiteboardArea.currentPoints = [{x: mouse.x, y: mouse.y}]
+                strokeCanvas.schedulePaint()
             }
             onPositionChanged: {
                 if (whiteboardArea.currentPoints.length > 0) {
-                    whiteboardArea.currentPoints = whiteboardArea.currentPoints.concat([{x: mouse.x, y: mouse.y}])
-                    canvas.requestPaint()
+                    whiteboardArea.currentPoints.push({x: mouse.x, y: mouse.y})
+                    strokeCanvas.schedulePaint()
                 }
             }
             onReleased: {
                 if (whiteboardArea.currentPoints.length > 1) {
-                    var drawColor = whiteboardArea.isEraser ? "#ffffff" : whiteboardArea.penColor
-                    var drawWidth = whiteboardArea.isEraser ? whiteboardArea.penWidth * 3 : whiteboardArea.penWidth
-                    whiteboardArea.paths = whiteboardArea.paths.concat([{
-                        color: drawColor,
-                        width: drawWidth,
-                        points: whiteboardArea.currentPoints
-                    }])
+                    if (whiteboardArea.isEraser && whiteboardArea.eraserType === "object") {
+                        var threshold = whiteboardArea.penWidth * 3 / 2 + 2
+                        var remaining = []
+                        for (var i = 0; i < whiteboardArea.paths.length; i++) {
+                            if (!whiteboardArea.isPathHitByEraser(whiteboardArea.paths[i], whiteboardArea.currentPoints, threshold)) {
+                                remaining.push(whiteboardArea.paths[i])
+                            }
+                        }
+                        whiteboardArea.paths = remaining
+                    } else if (whiteboardArea.isEraser) {
+                        whiteboardArea.eraserMask.push({
+                            strokeWidth: whiteboardArea.penWidth * 3,
+                            points: whiteboardArea.currentPoints.slice()
+                        })
+                        // 记录此时已有的最大路径ID，之后添加的新路径将不受此遮罩影响
+                        whiteboardArea.lastErasePathId = whiteboardArea.pathIdCounter - 1
+                    } else {
+                        var drawColor = String(whiteboardArea.penColor)
+                        var drawWidth = whiteboardArea.penWidth
+                        whiteboardArea.paths.push({
+                            strokeColor: drawColor,
+                            strokeWidth: drawWidth,
+                            points: whiteboardArea.currentPoints.slice(),
+                            pathId: whiteboardArea.pathIdCounter++
+                        })
+                    }
                 }
                 whiteboardArea.currentPoints = []
-                canvas.requestPaint()
+                paintCoalescer.stop()
+                strokeCanvas.requestPaint()
             }
         }
 
@@ -190,15 +338,43 @@ Rectangle {
                 text: "清空"
                 onClicked: {
                     whiteboardArea.paths = []
+                    whiteboardArea.eraserMask = []
                     whiteboardArea.currentPoints = []
-                    canvas.requestPaint()
+                    whiteboardArea.pathIdCounter = 0
+                    whiteboardArea.lastErasePathId = -1
+                    paintCoalescer.stop()
+                    strokeCanvas.requestPaint()
                 }
             }
 
             Button {
-                text: whiteboardArea.isEraser ? "擦除中" : "橡皮擦"
+                text: !whiteboardArea.isEraser ? "画笔  " : "画笔"
                 onClicked: {
-                    whiteboardArea.isEraser = !whiteboardArea.isEraser
+                    whiteboardArea.isEraser = false
+                }
+            }
+
+            Button {
+                text: whiteboardArea.isEraser && whiteboardArea.eraserType === "pixel" ? "像素  " : "像素橡皮"
+                onClicked: {
+                    if (whiteboardArea.isEraser && whiteboardArea.eraserType === "pixel") {
+                        whiteboardArea.isEraser = false
+                    } else {
+                        whiteboardArea.isEraser = true
+                        whiteboardArea.eraserType = "pixel"
+                    }
+                }
+            }
+
+            Button {
+                text: whiteboardArea.isEraser && whiteboardArea.eraserType === "object" ? "对象  " : "对象橡皮"
+                onClicked: {
+                    if (whiteboardArea.isEraser && whiteboardArea.eraserType === "object") {
+                        whiteboardArea.isEraser = false
+                    } else {
+                        whiteboardArea.isEraser = true
+                        whiteboardArea.eraserType = "object"
+                    }
                 }
             }
 

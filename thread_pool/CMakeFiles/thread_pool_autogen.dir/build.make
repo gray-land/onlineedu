@@ -71,7 +71,7 @@ thread_pool/thread_pool_autogen/timestamp: D:/Qt/6.11.1/mingw_64/bin/moc.exe
 thread_pool/thread_pool_autogen/timestamp: D:/Qt/6.11.1/mingw_64/bin/uic.exe
 thread_pool/thread_pool_autogen/timestamp: thread_pool/CMakeFiles/thread_pool_autogen.dir/compiler_depend.ts
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --blue --bold --progress-dir=D:\OnlineEduPlatform\CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Automatic MOC and UIC for target thread_pool"
-	cd /d D:\OnlineEduPlatform\thread_pool && D:\Qt\Tools\CMake_64\bin\cmake.exe -E cmake_autogen D:/OnlineEduPlatform/thread_pool/CMakeFiles/thread_pool_autogen.dir/AutogenInfo.json ""
+	cd /d D:\OnlineEduPlatform\thread_pool && D:\Qt\Tools\CMake_64\bin\cmake.exe -E cmake_autogen D:/OnlineEduPlatform/thread_pool/CMakeFiles/thread_pool_autogen.dir/AutogenInfo.json Debug
 	cd /d D:\OnlineEduPlatform\thread_pool && D:\Qt\Tools\CMake_64\bin\cmake.exe -E touch D:/OnlineEduPlatform/thread_pool/thread_pool_autogen/timestamp
 
 thread_pool_autogen: thread_pool/CMakeFiles/thread_pool_autogen

@@ -38,7 +38,6 @@ bool StreamPlayer::playLocalFile(const QString &filePath)
         return false;
     }
 
-    m_stoppedByUser = false;
     m_playMode = LocalFileMode;
     m_currentPath = filePath;
     emit playModeChanged(LocalFileMode);
@@ -56,7 +55,7 @@ bool StreamPlayer::playNetworkStream(const QString &streamUrl)
         return false;
     }
 
-    m_stoppedByUser = false;
+m_stoppedByUser = false;
     m_playMode = NetworkStreamMode;
     m_currentPath = streamUrl;
     emit playModeChanged(NetworkStreamMode);
@@ -282,11 +281,11 @@ void StreamPlayer::onPlaybackStateChanged(QMediaPlayer::PlaybackState state)
         emit paused();
         break;
     case QMediaPlayer::StoppedState:
+        qDebug() << "Player stopped unexpectedly, attempting to restart...";
         m_state = Stopped;
         emit playerStateChanged(Stopped);
         emit stopped();
 
-        // 用户手动停止则不自动重启
         if (!m_stoppedByUser && !m_currentPath.isEmpty() && m_playMode == LocalFileMode) {
             qDebug() << "Restarting playback of:" << m_currentPath;
             m_player->setSource(QUrl::fromLocalFile(m_currentPath));

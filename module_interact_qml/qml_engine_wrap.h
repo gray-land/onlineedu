@@ -17,7 +17,6 @@ public:
     void loadWhiteboard();
     void loadDanmuArea();
     void loadWhiteboardWithDanmu();
-    void loadDanmuOverlay();
 
     void sendDanmu(const QString& text);
     void syncWhiteboardData(const QString& data);

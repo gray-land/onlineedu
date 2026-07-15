@@ -16,6 +16,7 @@
 #include "teacher_manage_dialog.h"
 #include "profile_dialog.h"
 #include "class_manage_dialog.h"
+#include "../module_admin/admin_dialog.h"
 #include "dao_live_stream.h"
 #include <QMessageBox>
 #include <QTableWidgetItem>
@@ -48,6 +49,13 @@ MainWindow::MainWindow(QWidget *parent) :
     connect(manageTeacherBtn, &QPushButton::clicked,
             this, &MainWindow::on_manageTeacherBtn_clicked);
     ui->adminBtnLayout->addWidget(manageTeacherBtn);
+
+    // 管理员专属：添加"管理控制台"按钮
+    QPushButton *adminConsoleBtn = new QPushButton("管理控制台", this);
+    adminConsoleBtn->setObjectName("adminConsoleBtn");
+    connect(adminConsoleBtn, &QPushButton::clicked,
+            this, &MainWindow::on_adminConsoleBtn_clicked);
+    ui->adminBtnLayout->addWidget(adminConsoleBtn);
 
     // 个人中心按钮（所有角色可见）
     QPushButton *profileBtn = new QPushButton("个人中心", this);
@@ -531,6 +539,21 @@ void MainWindow::on_profileBtn_clicked() {
     dialog.setUserInfo(m_user);
     connect(&dialog, &ProfileDialog::logoutRequested, this, &MainWindow::logoutRequested);
     dialog.exec();
+}
+
+void MainWindow::on_adminConsoleBtn_clicked() {
+    if (m_user.role != UserRole::Admin) {
+        QMessageBox::warning(this, "无权限", "只有管理员可以进入管理控制台");
+        return;
+    }
+    AdminDialog dialog(m_user, this);
+    dialog.exec();
+}
+
+void MainWindow::on_logoutBtn_clicked() {
+    if (QMessageBox::question(this, "确认退出", "确定要退出登录吗？") == QMessageBox::Yes) {
+        emit logoutRequested();
+    }
 }
 
 void MainWindow::showNotificationBadge(bool hasNew) {

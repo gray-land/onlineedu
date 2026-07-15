@@ -39,7 +39,6 @@
 		"MINGW_HAS_SECURE_API=1",
 		"QT_CORE_LIB",
 		"QT_NETWORK_LIB",
-		"QT_NO_DEBUG",
 		"UNICODE",
 		"WIN32",
 		"WIN64",
@@ -58,6 +57,7 @@
 	[
 		"D:/OnlineEduPlatform/build/module_network",
 		"D:/OnlineEduPlatform/module_network",
+		"D:/OnlineEduPlatform/database",
 		"D:/Qt/6.11.1/mingw_64/include/QtCore",
 		"D:/Qt/6.11.1/mingw_64/include",
 		"D:/Qt/6.11.1/mingw_64/mkspecs/win32-g++",
